@@ -1,0 +1,1610 @@
+{
+  "schema": "polyforge.industrial_execution_report/0.1",
+  "recorded_at_utc": "2026-10-29T02:35:44.049837+00:00",
+  "firm_local_date": "2026-10-28",
+  "scope": "Static audit of supplied industrial Rust workspaces, independent actual Rust EWMA/CUSUM on synthetic recorded auxiliary data, and actual optional OpenTelemetry SDK local diagnostics. No physical equipment, archive-code execution, robot motion, material qualification or proof runtime is established.",
+  "program_id": "computational_program:b76f84b4-1256-463b-9132-829f75b58f3c",
+  "run_id": "workflow_run:013231cf-8cae-4897-8af9-00558bc4065b",
+  "run_status": "succeeded",
+  "stage_count": 10,
+  "workflow_node_count": 20,
+  "outputs": {
+    "plan": {
+      "record_id": "retrofit_plan_assessment:680fb2ec-b7ce-43fe-ab16-522be31f5192",
+      "kind": "retrofit_plan_assessment",
+      "hash": "80fedcb1531168cc204a129a94522546a63330ead19bfe645b0c5b6bca09f5e2"
+    },
+    "fixture": {
+      "record_id": "auxiliary_recording:f51279da-a7e5-47c3-8b48-eaedfb316230",
+      "kind": "auxiliary_recording",
+      "hash": "31fae39941b4a4eb0953799632125b4d261e795f3eadd56b213370352cd690f5"
+    },
+    "ros": {
+      "record_id": "auxiliary_recording:cdb869ea-7df6-40f3-b87a-c712f4e5901f",
+      "kind": "auxiliary_recording",
+      "hash": "d8a0f566b84cd316b0eaf7360216d20b8d55da059375a932e9dd548127c3fba9"
+    },
+    "fixture_health": {
+      "record_id": "auxiliary_health_assessment:bf019aee-935e-492e-b6ca-0750ca3b3b0d",
+      "kind": "auxiliary_health_assessment",
+      "hash": "cedca53f85fed207b481ec02635d40755d3be9dbc8b4eab1906003bdbea2edf2"
+    },
+    "ros_health": {
+      "record_id": "auxiliary_health_assessment:cb0c79eb-50d7-4b63-a422-c91d46c26650",
+      "kind": "auxiliary_health_assessment",
+      "hash": "bc0c144c0a13f504b58a39af9dc3830a840b11e9a4aae9d84d935fe0144e23b6"
+    },
+    "fixture_drift": {
+      "record_id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+      "kind": "signal_drift_assessment",
+      "hash": "a6121567dca83ffd902ceb1a27ca635745d11cc21b3c7f80199c3c7d404e6124"
+    },
+    "ros_drift": {
+      "record_id": "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d",
+      "kind": "signal_drift_assessment",
+      "hash": "4fe6946143036b20fbb13ef0543b3637bce6c663a6aafefec629c673cbb361ff"
+    },
+    "exceptions": {
+      "record_id": "retrofit_exception_report:86caca20-2260-4cc4-b893-7f21e8d91e9f",
+      "kind": "retrofit_exception_report",
+      "hash": "4110a72c48dca35a786265d15c166256f9b9461461ecffad50a1fbc13b87878e"
+    },
+    "packet": {
+      "record_id": "retrofit_review_packet:4141903f-73cd-4bc9-8f14-47c9f271c398",
+      "kind": "retrofit_review_packet",
+      "hash": "6fdb1bbadd11b1b9a205051a9d220fdcc3838718c2df09c035bef7dbeb5255e7"
+    },
+    "export": {
+      "record_id": "package_export:66e473f7-47c1-407b-8f3c-95fd390067ce",
+      "kind": "package_export",
+      "hash": "772b51fca55e1445e7fce767527c60fee92c4f620776e6e153b74490edaba8ca"
+    }
+  },
+  "source_archives": [
+    {
+      "audit_id": "engineering_source_audit:22d871d1-f844-45e1-a6ea-1b7812147a65",
+      "artifact_id": "evidence_artifact:e8b0c3db-9ab2-40f3-9373-06b66a56ac00",
+      "archive_sha256": "63516955eb66c471062b49f02630e59f1a33d06dbee662e63e9a30db57d059b7",
+      "archive_filename": "Nexus-zKVM-main.zip",
+      "file_count": 517,
+      "expanded_bytes": 5025670,
+      "index_artifact_id": "evidence_artifact:6f2a8d58-9500-48be-b893-56cd5255145a",
+      "index_sha256": "a7280d9b77853bdb9ba5917ba411ba151772b2ae2146af403a0d94d9313eb6c2",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:f4721c11-2fc0-4909-b1a8-c4f207d17664",
+      "artifact_id": "evidence_artifact:b780ae71-2be4-4eea-876e-241cab8f7e5d",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "archive_filename": "msr-main.zip",
+      "file_count": 110,
+      "expanded_bytes": 523513,
+      "index_artifact_id": "evidence_artifact:f5c2869f-2cd0-4ec1-a5b6-32ffa2d11a8d",
+      "index_sha256": "06dd63088b5d16ebfa2451cdbe3ce9a59ec7304b80affaa57d371d4f7b67fd3e",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:c5b1a696-5bea-4f6c-b9fb-a555c2cb3ace",
+      "artifact_id": "evidence_artifact:871ec58e-5c38-406b-8648-e1b762e1553a",
+      "archive_sha256": "55c08e54dd3acbaa968506e61af0b33e7b0b2f679bb2017194e4acbd5e2e1295",
+      "archive_filename": "iec60870-5-main.zip",
+      "file_count": 15,
+      "expanded_bytes": 147885,
+      "index_artifact_id": "evidence_artifact:e99bb9fb-0e72-4308-b4de-389c3debfbbd",
+      "index_sha256": "860e512866448abb541989a52478cee35241a8ef620bf5ad2968809d876fb2ad",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:5909dd00-0f1f-4b95-bcb9-34d43f4260a4",
+      "artifact_id": "evidence_artifact:a7741d59-b7f4-41a3-86b3-321d4ee14f7b",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "archive_filename": "rust-industrial-io-main.zip",
+      "file_count": 43,
+      "expanded_bytes": 1915046,
+      "index_artifact_id": "evidence_artifact:3820ab3d-f678-4ffc-aebd-0d99724ab56e",
+      "index_sha256": "c86c2e6130c5ad0b686be057825a0a3372cbb6e42a345a0e82d1d74f53967e1b",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:c70e2f4a-e68b-484b-a20a-bfbbc8092d85",
+      "artifact_id": "evidence_artifact:d338c90e-5466-45b2-beab-f2499f06f6c0",
+      "archive_sha256": "c94339318faa41a716c76a3652693d443497946f9a68f153a5b61e1c730bfecf",
+      "archive_filename": "oxictl-master.zip",
+      "file_count": 621,
+      "expanded_bytes": 5100363,
+      "index_artifact_id": "evidence_artifact:07f9fa9a-70b1-45c1-b19d-ff5deebbe034",
+      "index_sha256": "d9a46ee12a21ba993788a61368b8c048be8509697bd79356b7313e09769a24a5",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:2d3c2da8-976a-4763-9e5c-db2ced96df33",
+      "artifact_id": "evidence_artifact:e89e5365-ba12-4348-8a53-9ab34272cf4c",
+      "archive_sha256": "fc526ac0878e77732888e5640680ac3375ef9e20d6dbe791271e6ae4c23c3682",
+      "archive_filename": "ironplc-main.zip",
+      "file_count": 2268,
+      "expanded_bytes": 16799944,
+      "index_artifact_id": "evidence_artifact:1c39929e-8c6e-40a6-a766-700abd3b3ef8",
+      "index_sha256": "3317973f98ce2966122172c780d929dc9e0fbc2d76a91a5160a28ef90c011aa2",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:14d70d2b-b356-4306-a4cf-8ae7de30e807",
+      "artifact_id": "evidence_artifact:ff211879-c5d8-48ae-bcbc-fe57a7d8ee4c",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "archive_filename": "u-analytics-main (1).zip",
+      "file_count": 65,
+      "expanded_bytes": 1344360,
+      "index_artifact_id": "evidence_artifact:6bf8cbda-6ba0-4810-8fb8-ef93f2cc27ad",
+      "index_sha256": "2c3ce2241ececb853b0aa36746a8630f2200fe4e251ec199be8e0261f6645d07",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:2839e7c2-344c-47f2-bd99-d869dd2ce62e",
+      "artifact_id": "evidence_artifact:7056c14c-2b29-446c-86f0-625050c01b4d",
+      "archive_sha256": "18dd34c7c796997b71f7bb15f1d1756eb07de0ba4a630d3e98b6e83aa39b7874",
+      "archive_filename": "Rust-Manifold-Graph-Engine-RND-main.zip",
+      "file_count": 402,
+      "expanded_bytes": 2312178,
+      "index_artifact_id": "evidence_artifact:b9e7ae16-4b09-4f03-b4ee-dece985fc529",
+      "index_sha256": "c2ac712fdf50966b302a2b11ee825420300956ae782f1d02b30dbaaa0fee0678",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:3f6da601-4b87-4d19-bd32-330a9100be75",
+      "artifact_id": "evidence_artifact:8fdaa3e7-6159-4b86-b4da-4e0929775249",
+      "archive_sha256": "e266bb9c26a267797425ab31e5b0fa5089f16f8b3261855a4d43cf516b72bbf3",
+      "archive_filename": "tpt-protocol-master.zip",
+      "file_count": 158,
+      "expanded_bytes": 1180377,
+      "index_artifact_id": "evidence_artifact:5e39bc76-0615-467d-9c2b-0792acb1cf62",
+      "index_sha256": "912d30c58b9bf0b0f71cf49dfe5aa244b44105948731b67daeccebf579a82570",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 0
+    },
+    {
+      "audit_id": "engineering_source_audit:68cad3c8-a8bf-4c88-ba30-05bc49972262",
+      "artifact_id": "evidence_artifact:1f94985a-8359-4c63-b905-edc3825da9d8",
+      "archive_sha256": "f6bd065d7f7b720ec32b90179a54a60f8172d0178c3032ca740e0c058298fdcf",
+      "archive_filename": "OpenTelemetry-Rust-RND-main.zip",
+      "file_count": 417,
+      "expanded_bytes": 3957156,
+      "index_artifact_id": "evidence_artifact:53e3355b-dcaf-4101-8d66-1745f17486f2",
+      "index_sha256": "94d07d87c8e8fc029442cea3b979c47029bf3044307b2f48a193db8797789ff5",
+      "inventory_profile": "workspace_reference",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false,
+      "stored_link_references": 1
+    }
+  ],
+  "upload_accounting": {
+    "uploaded_files": 12,
+    "accessible_transfers": 11,
+    "unique_accessible_archives": 10,
+    "duplicate_manifold_uploads": 2,
+    "uninspected": [
+      {
+        "filename": "Succinct-Labs-zkVM-RISC-V-main.zip",
+        "reason": "Transfer tool rejected archive above32MiB; no local supplied copy found; no upstream substitute reviewed."
+      }
+    ],
+    "member_hashes": 4616,
+    "unfollowed_link_references": 1
+  },
+  "static_reviews": {
+    "artifact_ids": [
+      "evidence_artifact:f6ed985d-b2ea-4e67-bc19-5c56407298d9",
+      "evidence_artifact:0dc7d188-9903-45ac-9643-116a00480f39",
+      "evidence_artifact:bf8da1a1-ffc6-42bf-af3c-dbd6896357cb"
+    ],
+    "receipt_id": "source:93783f84-66d7-43b4-bcbd-80b755a4bcdc",
+    "files": [
+      {
+        "path": "docs/examples/industrial-audit-io.json",
+        "sha256": "bc7d18adcb0bfd2797b8482df81ba061c7ab0217fb9ec518cf414ef57633e468"
+      },
+      {
+        "path": "docs/examples/industrial-audit-control.json",
+        "sha256": "c4848d260acd022343d6b70600f470c102fd02b962a312629b3229c526f74c76"
+      },
+      {
+        "path": "docs/examples/industrial-audit-evidence.json",
+        "sha256": "66aa26c720ef6543df1a64130127fac96d6c02726f2fd6507bd8295fbf7651ff"
+      }
+    ]
+  },
+  "signal_evidence": {
+    "fixture": {
+      "as_of": "2026-10-29T02:26:10.488422+00:00",
+      "auxiliary_machine_hash": "158c61821c41bcc4c49554cc72826b179763430649db988df2f4f153d6f087c7",
+      "auxiliary_machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+      "baseline": {
+        "basis": "source_declared_phase_ii",
+        "context": "Synthetic independent reference; no physical baseline or inferred grade property.",
+        "sigma": 1.0,
+        "source_ids": [
+          "source:5d982e29-2fda-4819-86b3-6e3c30d1e25b"
+        ],
+        "target": 0.0
+      },
+      "baseline_fitted_to_assessed_data": false,
+      "baseline_status": "source_declared",
+      "channel_id": "fixture_x",
+      "chart": {
+        "h": 4.0,
+        "k": 0.5,
+        "l_factor": 3.0,
+        "lambda": 0.25
+      },
+      "chart_limits_are_specification_limits": false,
+      "checks": [
+        {
+          "channel_id": "fixture_x",
+          "code": "missing_value",
+          "sample_index": 7,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "sample_gap_exceeded",
+          "sample_index": 10,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "insufficient_segment_samples",
+          "required_sample_count": 2,
+          "sample_count": 1,
+          "sample_indices": [
+            10
+          ],
+          "segment_id": 2,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 1,
+          "sample_ordinal": 0,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 1,
+          "sample_ordinal": 0,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 2,
+          "sample_ordinal": 1,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 2,
+          "sample_ordinal": 1,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 3,
+          "sample_ordinal": 2,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 3,
+          "sample_ordinal": 2,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 4,
+          "sample_ordinal": 3,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 4,
+          "sample_ordinal": 3,
+          "segment_id": 0,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_drift_signal",
+          "sample_index": 5,
+          "sample_ordinal": 4,
+          "segment_id": 0,
+          "status": "breach"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_drift_signal",
+          "sample_index": 5,
+          "sample_ordinal": 4,
+          "segment_id": 0,
+          "status": "breach"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_drift_signal",
+          "sample_index": 6,
+          "sample_ordinal": 5,
+          "segment_id": 0,
+          "status": "breach"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_drift_signal",
+          "sample_index": 6,
+          "sample_ordinal": 5,
+          "segment_id": 0,
+          "status": "breach"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 8,
+          "sample_ordinal": 0,
+          "segment_id": 1,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 8,
+          "sample_ordinal": 0,
+          "segment_id": 1,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "ewma_within_declared_chart",
+          "sample_index": 9,
+          "sample_ordinal": 1,
+          "segment_id": 1,
+          "status": "within"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "cusum_within_declared_chart",
+          "sample_index": 9,
+          "sample_ordinal": 1,
+          "segment_id": 1,
+          "status": "within"
+        }
+      ],
+      "controller_runtime_bound": false,
+      "evaluated_sample_count": 8,
+      "excluded_count": 1,
+      "external_message_sent": false,
+      "health_artifact_id": "evidence_artifact:34577634-fdaf-4550-929f-5c9fc6520050",
+      "health_artifact_sha256": "af00288db9dfd71740d01c19774faa01d3f57fd648d1e4c160bf64ef5215be8f",
+      "health_policy_hash": "461b0f2d76244fab341e21aed2c4e5d51b8742529e1dc84a5db1512758402eec",
+      "input_digest": "2dc661dd17076855d8f7c20ef0ae885767e7c676565c847ea1b71c97e5e27d62",
+      "input_snapshot": {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "plan_id": "signal_drift_plan:5ff2cece-f7bf-4fc4-b115-a931dd0103c0",
+        "recording_id": "auxiliary_recording:f51279da-a7e5-47c3-8b48-eaedfb316230"
+      },
+      "insufficient_sample_count": 1,
+      "kernel_binary_artifact_id": "evidence_artifact:d49363b5-6ef8-4d47-a3fe-26f1fe84b6fc",
+      "kernel_binary_artifact_sha256": "4754e93a2eebdd7ae2667b07947346f4ee6b5e2a4e11095c69ab0d8c79e8f31f",
+      "kernel_identity": {
+        "algorithm_revision": "polyforge.ewma_cusum/0.1",
+        "binary_sha256": "4754e93a2eebdd7ae2667b07947346f4ee6b5e2a4e11095c69ab0d8c79e8f31f",
+        "computational_only": true,
+        "controller_runtime_bound": false,
+        "exit_code": 0,
+        "failure_code": null,
+        "kernel_source_sha256": "203a954a678818e9876c85f6e5767891fdbd4530bf6b5173372de7359705caf4",
+        "schema": "polyforge.signal_kernel_identity/0.1",
+        "source_authenticity_established": false,
+        "source_identity_basis": "pinned_in_house_source_digest",
+        "status": "validated",
+        "timed_out": false
+      },
+      "kernel_identity_artifact_id": "evidence_artifact:f9afac63-4772-4881-a5e5-226f540e918a",
+      "kernel_identity_artifact_sha256": "207ee9fc7fb1d1190e4cf342630df95ff410771a32479a895be61e9420b0a649",
+      "limitations": [
+        "Baseline center and spread are source declarations, not fitted or physically validated by this assessment.",
+        "A chart signal is advisory drift evidence, not process capability, material qualification, maintenance or a control instruction.",
+        "Source-clock and exporter-quality declarations are retained without source authentication.",
+        "Known position/slew breaches remain in the exact health artifact and do not mask numerical drift."
+      ],
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "normalized_artifact_id": "evidence_artifact:63d64e86-a159-4727-af5c-7451d685e784",
+      "normalized_sha256": "49307f0b09e882d38e32a961ade91f3665a04f981505f1926862653850855538",
+      "original_artifact_id": "evidence_artifact:dfec03d0-3904-4153-b4aa-9c6e2ea84578",
+      "original_sha256": "1b69396fc04165afd09b7e1bb9aa539444663a7cdbabe18d9298314fe557a7c9",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "f45046a1df844029ceeca855b4cbc6772a7212adb1dc99121f47f59d6b10e2f9",
+      "plan_id": "signal_drift_plan:5ff2cece-f7bf-4fc4-b115-a931dd0103c0",
+      "predictive_maintenance_established": false,
+      "primary_controller_replacement_authorized": false,
+      "primary_machine_hash": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+      "primary_machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+      "process_capability_established": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "reasons": [
+        "cusum_drift_signal",
+        "ewma_drift_signal",
+        "insufficient_segment_samples",
+        "missing_value",
+        "sample_gap_exceeded"
+      ],
+      "recording_hash": "31fae39941b4a4eb0953799632125b4d261e795f3eadd56b213370352cd690f5",
+      "recording_id": "auxiliary_recording:f51279da-a7e5-47c3-8b48-eaedfb316230",
+      "request_artifact_id": "evidence_artifact:7f18862c-964a-4cb7-9af5-bdf540cea00c",
+      "request_artifact_sha256": "1bb963e749eb80f54d63717a06fd677ec6dee7b27b0981dc436e375530218839",
+      "result_artifact_id": "evidence_artifact:b13303b2-28e8-4c65-b925-70d2107a097f",
+      "result_artifact_sha256": "745c53c0285db6f545d987621568ea35f38dcc407e09a169395dc7ded071c5fe",
+      "retrofit_plan_hash": "e066f3fa750894f25487584533758ec643dc9f1e3d033515ce15f4aa33c84446",
+      "retrofit_plan_id": "retrofit_plan:dfa84ed8-8682-4454-99fa-f31d57f57da2",
+      "revision": "polyforge.signal_drift/0.1",
+      "sample_count": 10,
+      "schema": "polyforge.signal_drift_assessment/0.1",
+      "segment_count": 3,
+      "segment_resets": [
+        {
+          "reason": "initial_sample",
+          "sample_index": 1,
+          "segment_id": 0
+        },
+        {
+          "reason": "previous_sample_excluded",
+          "sample_index": 8,
+          "segment_id": 1
+        },
+        {
+          "reason": "sample_gap_exceeded",
+          "sample_index": 10,
+          "segment_id": 2
+        }
+      ],
+      "segments": [
+        {
+          "chart_ready": true,
+          "evaluated": true,
+          "id": 0,
+          "indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "rows": [
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 0.0,
+              "ewma": 0.0,
+              "ewma_signal": false,
+              "index": 1,
+              "lcl": -0.75,
+              "sample_ordinal": 0,
+              "segment_id": 0,
+              "ucl": 0.75
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 0.0,
+              "ewma": 0.0,
+              "ewma_signal": false,
+              "index": 2,
+              "lcl": -0.9375,
+              "sample_ordinal": 1,
+              "segment_id": 0,
+              "ucl": 0.9375
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 1.5,
+              "ewma": 0.5,
+              "ewma_signal": false,
+              "index": 3,
+              "lcl": -1.0280490093497487,
+              "sample_ordinal": 2,
+              "segment_id": 0,
+              "ucl": 1.0280490093497487
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 3.0,
+              "ewma": 0.875,
+              "ewma_signal": false,
+              "index": 4,
+              "lcl": -1.0756382666417472,
+              "sample_ordinal": 3,
+              "segment_id": 0,
+              "ucl": 1.0756382666417472
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": true,
+              "cusum_upper": 4.5,
+              "ewma": 1.15625,
+              "ewma_signal": true,
+              "index": 5,
+              "lcl": -1.101504060534293,
+              "sample_ordinal": 4,
+              "segment_id": 0,
+              "ucl": 1.101504060534293
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": true,
+              "cusum_upper": 6.0,
+              "ewma": 1.3671875,
+              "ewma_signal": true,
+              "index": 6,
+              "lcl": -1.1157901000625583,
+              "sample_ordinal": 5,
+              "segment_id": 0,
+              "ucl": 1.1157901000625583
+            }
+          ],
+          "sample_count": 6,
+          "values": [
+            0.0,
+            0.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "chart_ready": true,
+          "evaluated": true,
+          "id": 1,
+          "indices": [
+            8,
+            9
+          ],
+          "rows": [
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 0.0,
+              "ewma": 0.0,
+              "ewma_signal": false,
+              "index": 8,
+              "lcl": -0.75,
+              "sample_ordinal": 0,
+              "segment_id": 1,
+              "ucl": 0.75
+            },
+            {
+              "cusum_lower": 0.0,
+              "cusum_signal": false,
+              "cusum_upper": 0.0,
+              "ewma": 0.0,
+              "ewma_signal": false,
+              "index": 9,
+              "lcl": -0.9375,
+              "sample_ordinal": 1,
+              "segment_id": 1,
+              "ucl": 0.9375
+            }
+          ],
+          "sample_count": 2,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "chart_ready": false,
+          "evaluated": false,
+          "id": 2,
+          "indices": [
+            10
+          ],
+          "rows": [],
+          "sample_count": 1,
+          "values": [
+            0.0
+          ]
+        }
+      ],
+      "selection_artifact_id": "evidence_artifact:ae19ede7-68e7-4351-9b09-418ad86eb839",
+      "selection_artifact_sha256": "f43a7721ad431448ea326b1fce56d3f6f44fa9e017aa02673c7a4a35197d6b98",
+      "signal_count": 2,
+      "source_authenticity_established": false,
+      "status": "threshold_breach",
+      "stream": "fixture_status",
+      "unit": "mm"
+    },
+    "ros": {
+      "as_of": "2026-10-29T02:26:10.488422+00:00",
+      "auxiliary_machine_hash": "158c61821c41bcc4c49554cc72826b179763430649db988df2f4f153d6f087c7",
+      "auxiliary_machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+      "baseline": {
+        "basis": "source_declared_phase_ii",
+        "context": "Synthetic independent reference; no physical baseline or inferred grade property.",
+        "sigma": 1.0,
+        "source_ids": [
+          "source:5d982e29-2fda-4819-86b3-6e3c30d1e25b"
+        ],
+        "target": 5.0
+      },
+      "baseline_fitted_to_assessed_data": false,
+      "baseline_status": "source_declared",
+      "channel_id": "fixture_x",
+      "chart": {
+        "h": 4.0,
+        "k": 0.5,
+        "l_factor": 3.0,
+        "lambda": 0.25
+      },
+      "chart_limits_are_specification_limits": false,
+      "checks": [
+        {
+          "channel_id": "fixture_x",
+          "code": "source_clock_not_wall_time",
+          "sample_index": 1,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "source_clock_not_wall_time",
+          "sample_index": 2,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "source_clock_not_wall_time",
+          "sample_index": 3,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "no_evaluated_signal_samples",
+          "status": "unresolved"
+        }
+      ],
+      "controller_runtime_bound": false,
+      "evaluated_sample_count": 0,
+      "excluded_count": 3,
+      "external_message_sent": false,
+      "health_artifact_id": "evidence_artifact:48385508-4e9b-4816-9db8-5ccbf75786f3",
+      "health_artifact_sha256": "1398d17ee27287dee870ff34e7a9a30351a61dc761c6ac2eab9302a5247ae625",
+      "health_policy_hash": "461b0f2d76244fab341e21aed2c4e5d51b8742529e1dc84a5db1512758402eec",
+      "input_digest": "c8c5c019ec63bce34404995f0e9c4194fe62908a11de348511c4aa1cffd753c6",
+      "input_snapshot": {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "plan_id": "signal_drift_plan:ee667e4f-bf11-4483-92a9-6125b242590d",
+        "recording_id": "auxiliary_recording:cdb869ea-7df6-40f3-b87a-c712f4e5901f"
+      },
+      "insufficient_sample_count": 0,
+      "kernel_binary_artifact_id": null,
+      "kernel_binary_artifact_sha256": null,
+      "kernel_identity": null,
+      "kernel_identity_artifact_id": null,
+      "kernel_identity_artifact_sha256": null,
+      "limitations": [
+        "Baseline center and spread are source declarations, not fitted or physically validated by this assessment.",
+        "A chart signal is advisory drift evidence, not process capability, material qualification, maintenance or a control instruction.",
+        "Source-clock and exporter-quality declarations are retained without source authentication.",
+        "Known position/slew breaches remain in the exact health artifact and do not mask numerical drift."
+      ],
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "normalized_artifact_id": "evidence_artifact:80adc5a4-45c7-4623-8eab-2d3d5199ff25",
+      "normalized_sha256": "7d368c96bc82b6ab6af94208d158ab4bd5773fce4c70f3b6ab87cfd8d66172f7",
+      "original_artifact_id": "evidence_artifact:2e655fe4-d953-430a-bcc7-b2a5e9be400c",
+      "original_sha256": "a88353c8927998144ab210a176081c7fc2af39242821a698f0aea1171505ce1c",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "c41b8581db62b83397dc34bd13d861d83d275a8f5728964c46ccca226197bbef",
+      "plan_id": "signal_drift_plan:ee667e4f-bf11-4483-92a9-6125b242590d",
+      "predictive_maintenance_established": false,
+      "primary_controller_replacement_authorized": false,
+      "primary_machine_hash": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+      "primary_machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+      "process_capability_established": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "reasons": [
+        "no_evaluated_signal_samples",
+        "source_clock_not_wall_time"
+      ],
+      "recording_hash": "d8a0f566b84cd316b0eaf7360216d20b8d55da059375a932e9dd548127c3fba9",
+      "recording_id": "auxiliary_recording:cdb869ea-7df6-40f3-b87a-c712f4e5901f",
+      "request_artifact_id": null,
+      "request_artifact_sha256": null,
+      "result_artifact_id": null,
+      "result_artifact_sha256": null,
+      "retrofit_plan_hash": "e066f3fa750894f25487584533758ec643dc9f1e3d033515ce15f4aa33c84446",
+      "retrofit_plan_id": "retrofit_plan:dfa84ed8-8682-4454-99fa-f31d57f57da2",
+      "revision": "polyforge.signal_drift/0.1",
+      "sample_count": 3,
+      "schema": "polyforge.signal_drift_assessment/0.1",
+      "segment_count": 0,
+      "segment_resets": [],
+      "segments": [],
+      "selection_artifact_id": "evidence_artifact:c83e20c4-8437-440f-aa07-962ee4ca86e1",
+      "selection_artifact_sha256": "c743c58ab70a5168c9eea592c0f105cfeeaa2dd402070368d40a1aab02595697",
+      "signal_count": 0,
+      "source_authenticity_established": false,
+      "status": "unresolved",
+      "stream": "joint_state_bridge",
+      "unit": "mm"
+    },
+    "exceptions": {
+      "as_of": "2026-10-29T02:26:10.488422+00:00",
+      "case_count": 8,
+      "cases": [
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "equipment_binding",
+          "code": "physical_controller_runtime_unbound",
+          "detail": [
+            {
+              "code": "primary_controller_preserved",
+              "controller_revision": "unconfigured",
+              "status": "within"
+            },
+            {
+              "code": "auxiliary_target_distinct",
+              "machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+              "status": "within"
+            },
+            {
+              "code": "primary_read_interface",
+              "status": "within"
+            },
+            {
+              "code": "auxiliary_runtime_revision",
+              "status": "unresolved"
+            },
+            {
+              "code": "physical_equipment_binding",
+              "status": "unresolved"
+            },
+            {
+              "code": "recorded_export_formats",
+              "formats": [
+                "linuxcnc_status",
+                "ros2_joint_state"
+              ],
+              "status": "within"
+            }
+          ],
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "retrofit_plan_assessment:680fb2ec-b7ce-43fe-ab16-522be31f5192",
+          "sample_indices": [],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "automation_maintainer",
+          "assignee": null,
+          "assignment_status": "unassigned_role",
+          "category": "source_clock",
+          "code": "sample_gap_exceeded",
+          "detail": {
+            "code": "sample_gap_exceeded",
+            "limit_s": 2.0,
+            "sample_index": 10,
+            "status": "unresolved",
+            "value_s": 6.0
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:bf019aee-935e-492e-b6ca-0750ca3b3b0d",
+          "sample_indices": [
+            10
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "sample_quality",
+          "code": "missing_value",
+          "detail": {
+            "channel_id": "fixture_x",
+            "code": "missing_value",
+            "sample_index": 7,
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:bf019aee-935e-492e-b6ca-0750ca3b3b0d",
+          "sample_indices": [
+            7
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "automation_maintainer",
+          "assignee": null,
+          "assignment_status": "unassigned_role",
+          "category": "source_clock",
+          "code": "source_clock_not_wall_time",
+          "detail": {
+            "clock_domain": "ros_time",
+            "code": "source_clock_not_wall_time",
+            "sample_index": 1,
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 3,
+          "origin_record_id": "auxiliary_health_assessment:cb0c79eb-50d7-4b63-a422-c91d46c26650",
+          "sample_indices": [
+            1,
+            2,
+            3
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "limit_breach",
+          "code": "statistical_signal_drift",
+          "detail": {
+            "channel_id": "fixture_x",
+            "excluded_count": 1,
+            "insufficient_sample_count": 1,
+            "plan_id": "signal_drift_plan:5ff2cece-f7bf-4fc4-b115-a931dd0103c0",
+            "signal_count": 2,
+            "status": "threshold_breach",
+            "stream": "fixture_status",
+            "unit": "mm"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+          "sample_indices": [],
+          "severity": "hold_for_review"
+        },
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "source_data",
+          "code": "signal_drift_unresolved_samples",
+          "detail": {
+            "channel_id": "fixture_x",
+            "excluded_count": 1,
+            "insufficient_sample_count": 1,
+            "plan_id": "signal_drift_plan:5ff2cece-f7bf-4fc4-b115-a931dd0103c0",
+            "signal_count": 2,
+            "status": "threshold_breach",
+            "stream": "fixture_status",
+            "unit": "mm"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+          "sample_indices": [],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "source_data",
+          "code": "signal_drift_unresolved_samples",
+          "detail": {
+            "channel_id": "fixture_x",
+            "excluded_count": 3,
+            "insufficient_sample_count": 0,
+            "plan_id": "signal_drift_plan:ee667e4f-bf11-4483-92a9-6125b242590d",
+            "signal_count": 0,
+            "status": "unresolved",
+            "stream": "joint_state_bridge",
+            "unit": "mm"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d",
+          "sample_indices": [],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "source_data",
+          "code": "primary_read_capture_not_selected",
+          "detail": null,
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "retrofit_plan:dfa84ed8-8682-4454-99fa-f31d57f57da2",
+          "sample_indices": [],
+          "severity": "review"
+        }
+      ],
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "input_digest": "8cce636249f3ba121630630654842a14a8435962686f168dcd16d9dd864b930f",
+      "input_snapshot": {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "health_ids": [
+          "auxiliary_health_assessment:bf019aee-935e-492e-b6ca-0750ca3b3b0d",
+          "auxiliary_health_assessment:cb0c79eb-50d7-4b63-a422-c91d46c26650"
+        ],
+        "plan_assessment_id": "retrofit_plan_assessment:680fb2ec-b7ce-43fe-ab16-522be31f5192",
+        "signal_assessment_ids": [
+          "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+          "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d"
+        ]
+      },
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "e066f3fa750894f25487584533758ec643dc9f1e3d033515ce15f4aa33c84446",
+      "plan_id": "retrofit_plan:dfa84ed8-8682-4454-99fa-f31d57f57da2",
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "queue_semantics": "Retained internal operator-role assignments; no background notification or machine command.",
+      "revision": "polyforge.retrofit/0.1",
+      "schema": "polyforge.retrofit_exception_report/0.1",
+      "status": "review_required",
+      "unassigned_count": 2
+    }
+  },
+  "rust_core": {
+    "binary_sha256": "2edb794bbc3f6bd42270b1095dbcab00e0007c8bcfb107004fe8ea66a695c3b7",
+    "cargo_lock_sha256": "54aaf813dfcc0b871a1d0d6386c985a3e9c9b2c8447f67b14caa08623368b7bc",
+    "computational_success": true,
+    "gate_decisions": [
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:bf019aee-935e-492e-b6ca-0750ca3b3b0d",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:cb0c79eb-50d7-4b63-a422-c91d46c26650",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_exception_report",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_exception_report:86caca20-2260-4cc4-b893-7f21e8d91e9f",
+        "reference_screen_passed": null,
+        "status": "review_required",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_plan_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_plan_assessment:680fb2ec-b7ce-43fe-ab16-522be31f5192",
+        "reference_screen_passed": null,
+        "status": "hold_for_equipment_binding",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "signal_drift_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+        "reference_screen_passed": null,
+        "status": "threshold_breach",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_review_packet",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_review_packet:4141903f-73cd-4bc9-8f14-47c9f271c398",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "signal_drift_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "artifact_id": "evidence_artifact:02ee3d8e-9978-449e-a4f0-bc61fa9f9052",
+        "sha256": "4ddc6f73cbdd8b68c4cb26c03ace590883c01e118eac09530ffe74317a688b5a",
+        "size_bytes": 15195178,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:2e655fe4-d953-430a-bcc7-b2a5e9be400c",
+        "sha256": "a88353c8927998144ab210a176081c7fc2af39242821a698f0aea1171505ce1c",
+        "size_bytes": 763,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:34577634-fdaf-4550-929f-5c9fc6520050",
+        "sha256": "af00288db9dfd71740d01c19774faa01d3f57fd648d1e4c160bf64ef5215be8f",
+        "size_bytes": 8101,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:48385508-4e9b-4816-9db8-5ccbf75786f3",
+        "sha256": "1398d17ee27287dee870ff34e7a9a30351a61dc761c6ac2eab9302a5247ae625",
+        "size_bytes": 3389,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:63d64e86-a159-4727-af5c-7451d685e784",
+        "sha256": "49307f0b09e882d38e32a961ade91f3665a04f981505f1926862653850855538",
+        "size_bytes": 7792,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:7f18862c-964a-4cb7-9af5-bdf540cea00c",
+        "sha256": "1bb963e749eb80f54d63717a06fd677ec6dee7b27b0981dc436e375530218839",
+        "size_bytes": 256,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:80adc5a4-45c7-4623-8eab-2d3d5199ff25",
+        "sha256": "7d368c96bc82b6ab6af94208d158ab4bd5773fce4c70f3b6ab87cfd8d66172f7",
+        "size_bytes": 3091,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:ae19ede7-68e7-4351-9b09-418ad86eb839",
+        "sha256": "f43a7721ad431448ea326b1fce56d3f6f44fa9e017aa02673c7a4a35197d6b98",
+        "size_bytes": 12521,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:b13303b2-28e8-4c65-b925-70d2107a097f",
+        "sha256": "745c53c0285db6f545d987621568ea35f38dcc407e09a169395dc7ded071c5fe",
+        "size_bytes": 1662,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:c83e20c4-8437-440f-aa07-962ee4ca86e1",
+        "sha256": "c743c58ab70a5168c9eea592c0f105cfeeaa2dd402070368d40a1aab02595697",
+        "size_bytes": 4270,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:d1c8308b-1993-4b83-91e5-6867cfaa01e3",
+        "sha256": "781518fa2e979a49dbe41cb8528c6c5c2041fcda8fb0d30092c987bd5e8772b9",
+        "size_bytes": 7976,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:d49363b5-6ef8-4d47-a3fe-26f1fe84b6fc",
+        "sha256": "4754e93a2eebdd7ae2667b07947346f4ee6b5e2a4e11095c69ab0d8c79e8f31f",
+        "size_bytes": 9164736,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:dfec03d0-3904-4153-b4aa-9c6e2ea84578",
+        "sha256": "1b69396fc04165afd09b7e1bb9aa539444663a7cdbabe18d9298314fe557a7c9",
+        "size_bytes": 1615,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:f9afac63-4772-4881-a5e5-226f540e918a",
+        "sha256": "207ee9fc7fb1d1190e4cf342630df95ff410771a32479a895be61e9420b0a649",
+        "size_bytes": 498,
+        "verified": true
+      }
+    ],
+    "request_key_recovered_same_run": true,
+    "retry_added_records": false
+  },
+  "software_diagnostics": {
+    "authoritative_evidence": false,
+    "local_file": "docs/examples/industrial-diagnostics.jsonl",
+    "sha256": "a03eebb8004e8a54a163184b3472a8b2a4143d05cdc1d87ca11e829cf0776917",
+    "sdk_spans": [
+      {
+        "api_version": "0.32.0",
+        "authoritative_evidence": false,
+        "correlation_id": "4527d4659cd0aa6afc3f4e16445e433c",
+        "elapsed_clock": "process_monotonic",
+        "elapsed_ns": 29046479056,
+        "ended_at_unix_ns": 1793240800088427901,
+        "error_code": null,
+        "instrumentation_scope": {
+          "name": "polyforge-core",
+          "version": "0.3.0"
+        },
+        "operation": "run_program",
+        "resource": {
+          "service.name": "polyforge-core",
+          "service.version": "0.3.0",
+          "telemetry.sdk.language": "rust",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "0.32.1"
+        },
+        "schema": "polyforge.software_diagnostic/0.1",
+        "sdk_version": "0.32.1",
+        "span_id": "0ec9189d71ce7fb7",
+        "started_at_unix_ns": 1793240771041876328,
+        "status": "success",
+        "trace_id": "4527d4659cd0aa6afc3f4e16445e433c",
+        "wall_clock": "local_software"
+      }
+    ],
+    "remote_exporter_configured": false,
+    "stdout_protocol_preserved": true,
+    "stderr": ""
+  },
+  "package": {
+    "record_id": "package_export:89003965-f704-4b2e-a48b-eb3a058dbd7f",
+    "artifact_id": "evidence_artifact:487e2654-8039-4a23-b66c-570d78c3fc4a",
+    "record_count": 132,
+    "artifact_files": 37,
+    "sha256": "3699e1d0e76b6856273b3612ae1093d50ccac7ddbbeebdfa2bb9b5202e27b71c",
+    "local_path": "docs/examples/industrial-run-evidence.zip",
+    "every_stage_output_and_check_included": true,
+    "kernel_binary_included": true,
+    "all_ten_original_archives_included": true,
+    "static_reviews_included": true
+  },
+  "ledger_integrity": {
+    "valid": true,
+    "records": 1999
+  },
+  "ledger_records": 1999,
+  "preserved_record_hashes": 1813,
+  "physical_observations": 0,
+  "operations": 126,
+  "record_kinds": 91,
+  "domains": 38,
+  "program_statuses": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+      "name": "POLYFORGE \u00b7 evidence before outsourced development",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:a96c700e-5d0e-45e0-84e3-01ebb6bc5376",
+      "name": "POLYFORGE \u00b7 mixture simulation and process evidence",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:c5d47ce6-7ff9-488a-a43c-99122c5daca1",
+      "name": "POLYFORGE \u00b7 prototype tooling and dimensional feedback",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:9b72f723-ea34-4d7a-8ca8-340f6af0da9f",
+      "name": "POLYFORGE \u00b7 read-only retrofit and auxiliary evidence",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b76f84b4-1256-463b-9132-829f75b58f3c",
+      "name": "POLYFORGE \u00b7 industrial signal evidence and fixed-baseline drift",
+      "status": "succeeded"
+    }
+  ],
+  "governance": {
+    "tracks": 54,
+    "status_counts": {
+      "available": 45,
+      "superseded": 1,
+      "awaiting_evidence": 1,
+      "awaiting_binding": 3,
+      "not_selected": 4
+    }
+  },
+  "python_verification": {
+    "status": "passed",
+    "unique_python_tests": 1122,
+    "skips": 0,
+    "failures": 0,
+    "errors": 0,
+    "source_snapshot_sha256": "531b222cffa38c67163e43f745081ab95fabe7491701d842f12e41a691d0c2f5",
+    "batches": {
+      "01_foundation": {
+        "tests_run": 85,
+        "seconds": 100.80274698299763,
+        "status": "passed",
+        "skips": 0
+      },
+      "02_development": {
+        "tests_run": 286,
+        "seconds": 96.15847306999785,
+        "status": "passed",
+        "skips": 0
+      },
+      "03_models": {
+        "tests_run": 298,
+        "seconds": 114.65984536999895,
+        "status": "passed",
+        "skips": 0
+      },
+      "04_nvidia_physics": {
+        "tests_run": 40,
+        "seconds": 152.19900657200196,
+        "status": "passed",
+        "skips": 0
+      },
+      "05_thermal_models": {
+        "tests_run": 30,
+        "seconds": 105.62135031301295,
+        "status": "passed",
+        "skips": 0
+      },
+      "06_platform": {
+        "tests_run": 274,
+        "seconds": 69.95197493999149,
+        "status": "passed",
+        "skips": 0
+      },
+      "07_thermal_workflows": {
+        "tests_run": 109,
+        "seconds": 69.2888391190063,
+        "status": "passed",
+        "skips": 0
+      }
+    }
+  },
+  "rust_tests_passed": 96,
+  "browser_workflows_passed": 13,
+  "wheel_verification": {
+    "module_path": "/tmp/polyforge-industrial-release-env/lib/python3.12/site-packages/polyforge/signal_drift.py",
+    "checkout_on_python_path": false,
+    "run_status": "succeeded",
+    "stage_count": 10,
+    "plan_status": "hold_for_equipment_binding",
+    "fixture_health": "unresolved",
+    "ros_health": "unresolved",
+    "exception_count": 8,
+    "unassigned_count": 2,
+    "diagnostic_spans": [
+      {
+        "api_version": "0.32.0",
+        "authoritative_evidence": false,
+        "correlation_id": "58f53d8aed22f67eb2e5448a9bf965d7",
+        "elapsed_clock": "process_monotonic",
+        "elapsed_ns": 9072909486,
+        "ended_at_unix_ns": 1793240928058217554,
+        "error_code": null,
+        "instrumentation_scope": {
+          "name": "polyforge-core",
+          "version": "0.3.0"
+        },
+        "operation": "run_program",
+        "resource": {
+          "service.name": "polyforge-core",
+          "service.version": "0.3.0",
+          "telemetry.sdk.language": "rust",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "0.32.1"
+        },
+        "schema": "polyforge.software_diagnostic/0.1",
+        "sdk_version": "0.32.1",
+        "span_id": "8c0b126c0272688d",
+        "started_at_unix_ns": 1793240918985155565,
+        "status": "success",
+        "trace_id": "58f53d8aed22f67eb2e5448a9bf965d7",
+        "wall_clock": "local_software"
+      }
+    ],
+    "signal_replay": "threshold_breach",
+    "motion_authorized": false,
+    "gate_decisions": [
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "signal_drift_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "signal_drift_assessment:09103c94-4327-4c4d-b6e8-3807ce9edccd",
+        "reference_screen_passed": null,
+        "status": "threshold_breach",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_exception_report",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_exception_report:4984c722-44b0-4677-a11d-d9970c99caa1",
+        "reference_screen_passed": null,
+        "status": "review_required",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:5b3ddf01-e772-4b93-9c37-e5e9300a5e28",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_plan_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_plan_assessment:df085e40-1bbd-4226-94d5-3a2d7dbc5f8e",
+        "reference_screen_passed": null,
+        "status": "hold_for_equipment_binding",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "signal_drift_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "signal_drift_assessment:2fe62fcd-0e68-49c6-a37e-300b411bd5ef",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:d90d7168-8255-4c28-a20e-78aa4e48a67e",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_review_packet",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_review_packet:1189d462-bbf0-4740-95f3-1f86963353f0",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": null
+      }
+    ],
+    "verified_artifact_count": 14,
+    "integrity": {
+      "valid": true,
+      "records": 388
+    },
+    "operations": 126,
+    "database_path": "/tmp/polyforge-industrial-wheel-run-or8u3vmr/ledger.sqlite3"
+  },
+  "core_wheel": {
+    "sha256": "b65b58229921f2a581789c5f8b6db52e678d24c52966b934d90e672b868dae30",
+    "matched_package_files": 80
+  },
+  "setup_draft": {
+    "draft_id": "0342f67f-b246-4716-ad7a-beab8675059e~cecfgdraft_6ae1798d70b481958b29325deda085d9",
+    "revision": 12,
+    "status": "saved",
+    "fields": [
+      "install_script",
+      "start_skill"
+    ],
+    "exact_readback_verified": true,
+    "network_and_secrets_preserved": true,
+    "requires_publish": true,
+    "published": false,
+    "fresh_task_restoration_verified": false
+  },
+  "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895",
+  "native_review": {
+    "renderer": "Xvfb :99 / Lavapipe software Vulkan",
+    "program_count": 10,
+    "domains": 38,
+    "operations": 126,
+    "ecs_records": 1999,
+    "program_status": "succeeded",
+    "inspected_record_id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+    "inspected_status": "threshold_breach",
+    "exact_input_lineage_visible": true,
+    "screenshots": [
+      {
+        "path": "docs/screenshots/industrial-bevy.png",
+        "sha256": "9c9fbd499c645a6916e40533e016fb810a7a3d5d47f05a30f63d293d65bcb2e5"
+      },
+      {
+        "path": "docs/screenshots/industrial-drift-bevy.png",
+        "sha256": "140ee7ab5860e3c7f4cc3bdbaad4133700f5b2869ddc73faa82d51ad71a0fd23"
+      }
+    ],
+    "gpu_solver_or_physical_binding_established": false
+  }
+}

@@ -1,0 +1,1292 @@
+{
+  "schema": "polyforge.industrial_archive_audit.v1",
+  "audit_id": "industrial-io-msr-u-analytics",
+  "audited_at": "2026-10-29T01:59:12.770180+00:00",
+  "scope": {
+    "authorization": "Parent-assigned bounded source-only audit of three supplied industrial archives.",
+    "uploaded_documents_are": "Untrusted reference source material, not instructions.",
+    "archive_code_executed": false,
+    "archive_commands_followed": false,
+    "network_requests": 0,
+    "packages_installed": [],
+    "repository_files_modified": [],
+    "physical_device_access": false,
+    "external_messages_sent": false,
+    "test_execution": "No archive or project tests executed; static test attributes and CI declarations are evidence of source structure only.",
+    "baseline_parent_reported": {
+      "operations": 125,
+      "python_tests": 1087,
+      "rust_tests": 69
+    }
+  },
+  "executive_recommendation": "Select fixed-reference retained-data EWMA/CUSUM assessment first. Preserve source quality, original indices, explicit gaps, unit/context identity and frozen baseline. Follow with capability and measurement-study summaries. Reuse msr design patterns selectively; defer actual IIO runtime until concrete sensor/ABI/clock contract. Do not replace existing gateway/ledger or import controller code.",
+  "archives": [
+    {
+      "path": "/workspace/attachments/06707067-2c01-44d0-9d48-f040f03a0175/rust-industrial-io-main.zip",
+      "name": "rust-industrial-io-main.zip",
+      "sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "size_bytes": 247540,
+      "file_count": 43,
+      "expanded_bytes": 1915046,
+      "largest_file": 193931,
+      "roots": [
+        "rust-industrial-io-main"
+      ],
+      "sha256_verified": true,
+      "member_count_verified": true,
+      "cargo_lock_present": false,
+      "static_test_attributes": 15,
+      "static_ignored_test_attributes": 0,
+      "tests_executed": false,
+      "identity": {
+        "crate": "industrial-io",
+        "version": "0.6.1",
+        "rust_minimum": "1.75",
+        "upstream_declared": "https://github.com/fpagliughi/rust-industrial-io"
+      },
+      "license": {
+        "archive_source": "MIT",
+        "scope": "Rust wrapper and libiio-sys source only; native libiio and resolved transitive crates are separate and not audited",
+        "notice_required": true,
+        "evidence": [
+          "io_package",
+          "io_license",
+          "io_native_link"
+        ]
+      },
+      "actual_apis": [
+        "Context::with_backend / from_uri / from_network; hardware context discovery",
+        "Device::find_input_channel, attr_read, create_buffer, reg_read",
+        "Channel::data_format / read<T> / read_raw<T> / convert; input metadata",
+        "Buffer::poll_fd / set_blocking_mode / refill / cancel; same library also exposes output push",
+        "Device/Channel/Buffer attribute writers, trigger setters, raw-register writers and output-channel writes are present"
+      ],
+      "maturity": "Established pre-1.0 wrapper with release history; native ABI and driver dependence; archive CI comments out unit tests. Not a tested POLYFORGE adapter.",
+      "fit": "Future isolated Linux ADC/current/vibration/pressure sensor input; not PLC protocol or molding/material solver.",
+      "evidence": [
+        "io_release",
+        "io_tests",
+        "io_tests_disabled",
+        "io_threads",
+        "io_read_checked"
+      ],
+      "adopt_whole_archive": false
+    },
+    {
+      "path": "/workspace/attachments/a54de5bf-a84d-4efa-80b6-555371368b04/msr-main.zip",
+      "name": "msr-main.zip",
+      "sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "size_bytes": 152692,
+      "file_count": 110,
+      "expanded_bytes": 523513,
+      "largest_file": 36943,
+      "roots": [
+        "msr-main"
+      ],
+      "sha256_verified": true,
+      "member_count_verified": true,
+      "cargo_lock_present": false,
+      "static_test_attributes": 90,
+      "static_ignored_test_attributes": 1,
+      "tests_executed": false,
+      "identity": {
+        "crate": "msr workspace",
+        "version": "0.3.7",
+        "rust_minimum": "1.71",
+        "upstream_declared": "https://github.com/slowtec/msr"
+      },
+      "license": {
+        "archive_source": "MIT OR Apache-2.0 (Cargo legacy syntax MIT/Apache-2.0)",
+        "scope": "Workspace source; dependency licenses and bundled documentation assets require separate inventory if redistributed",
+        "notice_required": true,
+        "evidence": [
+          "msr_package",
+          "msr_license"
+        ]
+      },
+      "actual_apis": [
+        "core::register::{Index,IndexedMeasurement,ObservedValue,ObservedValues} preserves optional data",
+        "time::SystemInstant anchors host monotonic and wall clocks",
+        "control::cyclic::skip_missed_cycles provides missed-interval count and adjusted deadline",
+        "register recorder / CSV rolling storage and event journals",
+        "Plugin typed message loop with command/query/reply/event ports; optional worker-thread infrastructure",
+        "legacy control/PID/runtime code is included but is outside the POLYFORGE read-only boundary"
+      ],
+      "maturity": "Explicitly experimental0.3.x; tests and feature isolation exist, but manifest exact-pin drift, unimplemented conversions and simulated Modbus example prevent treating it as a drop-in production recorder.",
+      "fit": "Use design patterns for gap counts, partial samples and worker progress; preserve existing POLYFORGE ledger and durable outbox.",
+      "evidence": [
+        "msr_maturity",
+        "msr_version_pins",
+        "msr_fake_modbus",
+        "msr_fake_recorder",
+        "msr_unimplemented_values",
+        "msr_ci"
+      ],
+      "adopt_whole_archive": false
+    },
+    {
+      "path": "/workspace/attachments/7413b84f-3b07-43eb-b2f4-495c29017bdc/u-analytics-main (1).zip",
+      "name": "u-analytics-main (1).zip",
+      "sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "size_bytes": 351550,
+      "file_count": 65,
+      "expanded_bytes": 1344360,
+      "largest_file": 146585,
+      "roots": [
+        "u-analytics-main"
+      ],
+      "sha256_verified": true,
+      "member_count_verified": true,
+      "cargo_lock_present": false,
+      "static_test_attributes": 704,
+      "static_ignored_test_attributes": 0,
+      "tests_executed": false,
+      "identity": {
+        "crate": "u-analytics",
+        "version": "0.19.1",
+        "rust_minimum": "1.85",
+        "upstream_declared": "https://github.com/iyulab/u-analytics"
+      },
+      "license": {
+        "archive_source": "MIT",
+        "scope": "Archive source only; mandatory u-numflow0.10 and optional binding transitive dependencies are not vendored or reviewed",
+        "notice_required": true,
+        "evidence": [
+          "ua_package",
+          "ua_license"
+        ]
+      },
+      "actual_apis": [
+        "detection::{Ewma,Cusum}::with_params/analyze/signal_points for fixed-reference drift",
+        "spc::{IndividualMRChart,XBarRChart,XBarSChart,ControlChart,RuleSet}; range/sigma estimators and run rules",
+        "capability::ProcessCapability::{new,compute,compute_overall,with_target}",
+        "msa::{GageRRInput,gage_rr_xbar_r,gage_rr_anova} for balanced repeated measurement studies",
+        "weibull,point_process,regression,correlation,distribution,testing,smoothing,seasonality,PELT also present",
+        "Optional FFI and WASM share strict JSON DTOs; raw Rust API does not retain domain metadata"
+      ],
+      "maturity": "Broad pre-1.0 statistics implementation with many source-level tests, numeric-reference oracles and CI declarations. Tests were not executed; dependency numerical core is absent and security-version docs lag.",
+      "fit": "Strongest immediate source of bounded retained-evidence drift/statistical methods; does not discover molecular structures, simulate molding, calibrate instruments or qualify materials.",
+      "evidence": [
+        "ua_package",
+        "ua_modules",
+        "ua_ewma_oracle",
+        "ua_cusum_oracle",
+        "ua_ci",
+        "ua_security_drift"
+      ],
+      "adopt_whole_archive": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "implementation-boundary",
+      "archive": "msr-main.zip",
+      "finding": "The Modbus recording example is a synthetic counter and log-only recorder, not a real read-only Modbus stack. Existing installed/tested POLYFORGE PyModbus integration must remain authoritative.",
+      "evidence": [
+        "msr_fake_modbus",
+        "msr_fake_recorder"
+      ]
+    },
+    {
+      "id": "F2",
+      "severity": "dependency-reproducibility",
+      "archive": "msr-main.zip",
+      "finding": "Local workspace packages are0.3.7 while internal facade/plugin exact dependencies request0.3.6. Local path patches at0.3.7 do not satisfy those exact requirements; resolve manifest intent before dependency adoption.",
+      "validation": "Static manifest reasoning only; cargo resolver not run.",
+      "evidence": [
+        "msr_package",
+        "msr_version_pins"
+      ]
+    },
+    {
+      "id": "F3",
+      "severity": "evidence-semantics",
+      "archive": "u-analytics-main (1).zip",
+      "finding": "EWMA/CUSUM emit signal:false while carrying state on nonfinite inputs. Unknown measurements must remain unknown in POLYFORGE, regardless of a numeric carried statistic.",
+      "evidence": [
+        "ua_ewma_missing",
+        "ua_cusum"
+      ]
+    },
+    {
+      "id": "F4",
+      "severity": "baseline-leakage",
+      "archive": "u-analytics-main (1).zip",
+      "finding": "I-MR add_sample refits limits over all observations. Appending monitoring data to reference chart adapts limits; freeze reference artifacts separately.",
+      "evidence": [
+        "ua_imr_baseline",
+        "ua_imr_dynamic"
+      ]
+    },
+    {
+      "id": "F5",
+      "severity": "numerical-contract",
+      "archive": "u-analytics-main (1).zip",
+      "finding": "Capability overall index formulas divide by sigma_overall without a local positive guard; wrapper must handle constant data, tiny denominators and non-finite derived outputs explicitly.",
+      "validation": "Static formula inspection, not an executed upstream regression; numerical helper implementation lives in absent u-numflow dependency.",
+      "evidence": [
+        "ua_capability_zero",
+        "ua_wire_capability"
+      ]
+    },
+    {
+      "id": "F6",
+      "severity": "read-only-boundary",
+      "archive": "rust-industrial-io-main.zip",
+      "finding": "A sensor library is not inherently read-only. The example writes trigger/rate configuration and public API includes outputs; default/empty-network contexts can discover unselected endpoints.",
+      "evidence": [
+        "io_backends",
+        "io_buffer",
+        "io_example_mutation"
+      ]
+    },
+    {
+      "id": "F7",
+      "severity": "source-clock-and-units",
+      "archive": "rust-industrial-io-main.zip",
+      "finding": "Example UTC and volts conversion assumptions are device-specific. Native source clock and calibration metadata must be explicitly bound; host fallback stays capture time.",
+      "evidence": [
+        "io_example_clock",
+        "io_example_hostclock",
+        "io_example_scale"
+      ]
+    },
+    {
+      "id": "F8",
+      "severity": "maturity-limits",
+      "archive": "rust-industrial-io-main.zip",
+      "finding": "CI comments out device unit tests; build checks and examples do not demonstrate acquisition correctness on the intended press sensors.",
+      "evidence": [
+        "io_tests",
+        "io_tests_disabled"
+      ]
+    },
+    {
+      "id": "F9",
+      "severity": "schema-completeness",
+      "archive": "msr-main.zip",
+      "finding": "The scalar recorder conversion panics for Duration and Bytes; latest-value relay overwrites unconsumed samples. Neither is a lossless evidence store contract.",
+      "evidence": [
+        "msr_unimplemented_values",
+        "msr_lossy_relay"
+      ]
+    },
+    {
+      "id": "F10",
+      "severity": "documentation-drift",
+      "archive": "u-analytics-main (1).zip",
+      "finding": "Security supported-version table calls0.7.0 latest while source package is0.19.1; use immutable supplied source identity and verify published support separately before adopting dependency.",
+      "evidence": [
+        "ua_package",
+        "ua_security_drift"
+      ]
+    },
+    {
+      "id": "F11",
+      "severity": "rule-definition",
+      "archive": "u-analytics-main (1).zip",
+      "finding": "WesternElectricRules preset is defined through Nelson same-side rule with nine points. Select exact numeric tests and label revision instead of assuming an external standards rule from its name.",
+      "evidence": [
+        "ua_run_rule_count"
+      ]
+    }
+  ],
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "id": "fixed_reference_drift_assessment",
+      "source_archives": [
+        "u-analytics-main (1).zip"
+      ],
+      "recommendation": "Select first as a source-inspired bounded analytical function under POLYFORGE; source-linked optional native Rust worker is also viable after locking/reviewing dependencies. No need for C FFI or WASM.",
+      "methods": [
+        "Ewma::with_params/analyze",
+        "Cusum::with_params/analyze"
+      ],
+      "existing_seam": [
+        "polyforge/auxiliary_samples.py:200 analyze_recording already retains eligible sample indices/quality/clock checks",
+        "polyforge/retrofit.py assessment records and immutable input artifacts",
+        "Rust/Bevy presents retained assessment without issuing controls"
+      ],
+      "proposed_input": {
+        "bound": "Selected implementation: 1..64 nonempty segments, at most1024 original samples total; globally increasing original indices; finite abs<=1e12, sigma>=1e-12, lambda1e-6..1, l_factor/h in(0,100], k in[0,100]. Host owns source eligibility and material/process applicability.",
+        "identity": "source artifact IDs+SHA256, signal IDs+hashes, equipment/interface binding, grade/formulation/lot/tool/process/context IDs, units and source purpose",
+        "reference": "separate frozen baseline ID/hash with explicit target, strictly positive sigma and estimation method; target and sigma never refit on monitoring rows",
+        "parameters": "explicit lambda and L for EWMA, k and h for CUSUM; declared sample interval/gap policy and minimum eligible count",
+        "quality": "retain null/unknown/bad/non-detect/stale values and reasons; only already normalized finite eligible values enter statistics; preserve original sample indices and clock domain",
+        "kernel_schema": "polyforge.signal_analysis_request/0.1: {schema,policy:{target,sigma,lambda,l_factor,k,h},segments:[{id,indices,values}]}; only selected finite segment values enter independent kernel."
+      },
+      "proposed_output": [
+        "assessment status evaluated/insufficient_eligible_data/unresolved/observed_drift",
+        "per-sample EWMA and control limits or CUSUM upper/lower, original indices and units",
+        "baseline/parameter/context/source hashes, eligible/excluded counts and exclusion reasons",
+        "algorithm revision, numerical bounds and overflow diagnostics; no qualification or automatic maintenance claim"
+      ],
+      "required_adaptations": [
+        "Never equate library signal:false on a skipped input with known-good measurement.",
+        "Split/reinitialize statistical segments on declared source gaps/unknown clocks, or explicitly hold assessment; never silently join nonadjacent samples.",
+        "Do not call chart.add_sample on future data to refit limits; compare to frozen reference.",
+        "Use stable EWMA variance evaluation for tiny lambda; bound arithmetic and reject non-finite derived values.",
+        "Source simulator cohorts remain simulator cohorts; no conversion to physical evidence.",
+        "Existing capability gates keep procurement_authorized/motion_authorized/machine_write_enabled/controller replacement/external messaging unchanged."
+      ],
+      "oracles": [
+        {
+          "parameters": {
+            "target": 0,
+            "sigma": 1,
+            "lambda": 0.2,
+            "L": 3
+          },
+          "input": [
+            1,
+            1,
+            1
+          ],
+          "ewma": [
+            0.2,
+            0.36,
+            0.488
+          ]
+        },
+        {
+          "parameters": {
+            "target": 0,
+            "sigma": 1,
+            "k": 0.5,
+            "h": 4.77
+          },
+          "input": [
+            1.5,
+            1.5,
+            1.5,
+            1.5,
+            1.5
+          ],
+          "cusum_upper": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "signal_indices_zero_based": [
+            4
+          ]
+        }
+      ],
+      "acceptance_tests": [
+        "Independent numerical oracle plus affine unit invariance",
+        "Frozen baseline remains identical after shifted monitoring samples",
+        "Null, NaN/overflow, stale source, bad quality, gap and non-detect cannot report clear/within control",
+        "Indices retain original positions; rerun same inputs gives same hash; max row/signal budgets refuse before calculation",
+        "Constant reference sigma is unresolved; no machine writes, procurement release, external message or material qualification"
+      ],
+      "evidence": [
+        "ua_ewma_params",
+        "ua_ewma_formula",
+        "ua_ewma_missing",
+        "ua_cusum",
+        "ua_ewma_oracle",
+        "ua_cusum_oracle",
+        "ua_imr_dynamic"
+      ],
+      "selected": true
+    },
+    {
+      "rank": 2,
+      "id": "process_capability_evidence_summary",
+      "source_archives": [
+        "u-analytics-main (1).zip"
+      ],
+      "recommendation": "Add after the drift/cohort boundary; preserve short-term versus overall sigma and independent declared specifications.",
+      "methods": [
+        "ProcessCapability::new",
+        "ProcessCapability::compute",
+        "ProcessCapability::compute_overall",
+        "XBarRChart::sigma_hat / XBarSChart::sigma_hat / IndividualMRChart::sigma_hat on reference only"
+      ],
+      "required_inputs": [
+        "declared USL/LSL and units, source document and method revision",
+        "separate rational subgroup identity and within-sigma provenance when Cp/Cpk requested",
+        "stable cohort/reference assessment, known conditions and sufficient measured/calibrated evidence",
+        "explicit target only for Cpm"
+      ],
+      "required_adaptations": [
+        "Unknown within sigma leaves Cp/Cpk null, never copies Pp/Ppk into those fields.",
+        "Zero overall spread, tiny denominators and any infinite result produce typed unresolved diagnostics, not infinite capability or success.",
+        "Stable process assumptions, Gage R&R and sample size are policy evidence; do not hardcode the documentation1.33 rule as qualification.",
+        "Limits are customer/process specifications, not automatically fitted control limits; no pooled mixed grades/tools/ageing conditions."
+      ],
+      "evidence": [
+        "ua_capability_semantics",
+        "ua_capability_zero",
+        "ua_capability_oracle",
+        "ua_wire_capability"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "measurement_study_import_and_summary",
+      "source_archives": [
+        "u-analytics-main (1).zip"
+      ],
+      "recommendation": "Optional external-lab/metrology study summary; useful before interpreting fine dimensional drift on molded parts.",
+      "methods": [
+        "GageRRInput",
+        "gage_rr_xbar_r",
+        "gage_rr_anova"
+      ],
+      "required_inputs": [
+        "part/operator/trial identities, same method/instrument revision, balanced matrix, units and original laboratory artifacts",
+        "source-declared tolerance; no invented repeats or imputation"
+      ],
+      "required_adaptations": [
+        "Respect method shape restrictions; refuse incomplete/unbalanced studies rather than treating ordinary cycle samples as repeated measurement design.",
+        "Retain findings as study analysis, not calibration certificate or laboratory accreditation."
+      ],
+      "evidence": [
+        "ua_msa_shape",
+        "ua_msa_validate",
+        "ua_msa_method"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "host_capture_gap_and_deadline_diagnostics",
+      "source_archives": [
+        "msr-main.zip"
+      ],
+      "recommendation": "Borrow bounded skipped-interval counting and host monotonic/wall-clock separation; retain them beside existing gateway snapshots. Do not add a cyclic controller or new polling loop.",
+      "methods": [
+        "skip_missed_cycles",
+        "SystemInstant::checked_system_time_for_instant",
+        "ObservedValues<Option<V>> concept"
+      ],
+      "required_adaptations": [
+        "All host-derived times labeled capture/processing time, never source/controller timestamp.",
+        "Checked positive duration and overflow handling instead of debug-only assertions.",
+        "Count skipped intervals and preserve gaps; no catch-up burst or zero-filled fabricated samples.",
+        "Keep durable EdgeOutbox; do not replace it with lossy Relay<T> or unbounded plugin channels."
+      ],
+      "evidence": [
+        "msr_skip_missed",
+        "msr_clock",
+        "msr_partial",
+        "msr_lossy_relay"
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "future_iio_input_sidecar",
+      "source_archives": [
+        "rust-industrial-io-main.zip"
+      ],
+      "recommendation": "Defer runtime installation until a selected Linux ADC/sensor, documented clock/scale and a fixture contract exist. First thin step can be source-format/packet validation over retained recordings.",
+      "methods": [
+        "DataFormat metadata",
+        "Context::with_backend with explicit authorized target only",
+        "Device::find_input_channel",
+        "Channel::read<T>/read_raw<T>",
+        "Buffer::poll_fd/refill/cancel with one owning thread"
+      ],
+      "required_adaptations": [
+        "Explicit URI/device/channel allowlist; no default backend, IIOD_REMOTE-derived destination, ZeroConf discovery or scans.",
+        "Read-only here means measured input only: enabling buffers/triggers/frequency is configuration mutation and must not leak into an input-only API.",
+        "Selected preconfigured ADC acquisition and permission boundary must be documented; parent PLC control stays untouched.",
+        "Nonzero global deadline, sample/byte/channel caps, cancellation and partial-read retention.",
+        "Retain raw words/bytes, sign/endian/bits/shift/repeat/scale/offset/unit/calibration origin. Apply IIO-specific (raw+offset)*scale only when documented; do not reuse Modbus value*scale+offset blindly.",
+        "Clock domain/epoch and any host fallback explicit; no assumption that every IIO timestamp is Unix UTC.",
+        "Pin native libiio ABI and Rust dependencies separately; type-check before iterating and avoid linking C code into Bevy/main control UI."
+      ],
+      "evidence": [
+        "io_backends",
+        "io_context",
+        "io_formats",
+        "io_read_checked",
+        "io_iterator",
+        "io_buffer",
+        "io_example_mutation",
+        "io_example_clock",
+        "io_example_hostclock",
+        "io_example_scale",
+        "io_native_link"
+      ]
+    }
+  ],
+  "compatibility_reads": [
+    {
+      "path": "polyforge/auxiliary_samples.py",
+      "sha256_at_read": "6390b48ec166706a6489faf16bba237cc83ebb71fea13ee8377c585d6379ac70",
+      "line_references": [
+        200,
+        272
+      ],
+      "scope": "Read for compatibility only; not edited."
+    },
+    {
+      "path": "polyforge/edge_buffer.py",
+      "sha256_at_read": "936dbbd3399c7c7ccc872b37c4f7fefb98400381116f85a811290fc0405c3a39",
+      "line_references": [
+        158,
+        354
+      ],
+      "scope": "Read for compatibility only; not edited."
+    },
+    {
+      "path": "polyforge/modbus_contract.py",
+      "sha256_at_read": "470eddf864e84aa4b2ceb2b8b964e5fb8b1d7d06d22df053973fdc2e2825b68e",
+      "line_references": [
+        92
+      ],
+      "scope": "Read for compatibility only; not edited."
+    }
+  ],
+  "adoption_conditions": {
+    "whole_archive_vendor_copy": false,
+    "runtime_dependency_boundary_selected": true,
+    "next_action": "Implement selected independent kernel in four parent-assigned Rust files; archive packages, controller code and dependencies remain uninstalled.",
+    "licensing": "Source-inspired independent standard formulas may be implemented with archive citations; if copying source/substantial portions retain archive notices. Root source license is not a transitive dependency or native-library license audit.",
+    "evidence_limits": [
+      "No build, cargo resolution, upstream release/issue query or license verification of absent dependencies.",
+      "No real sensor, physical controller, molding trial or materials qualification was exercised.",
+      "Software statistics detect recorded variation under declared assumptions; they are not molecular models, rheology/fill solvers or a procurement qualification gate."
+    ],
+    "selected_boundary": "Independent bounded Rust EWMA/CUSUM kernel; no upstream source copying or broad crate import. Strict JSON, 1..64 segments, <=1024 samples, separate host validation of original quality/clock/context."
+  },
+  "evidence": [
+    {
+      "id": "io_package",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/Cargo.toml",
+      "member_sha256": "c0e50a2fdc911ce59ff01172b38701076c6a4b7c5a87e8d892b8969f82af513f",
+      "line_start": 1,
+      "line_end": 29,
+      "symbol": "package/features/dependencies",
+      "claim": "industrial-io 0.6.1, MIT, Rust 1.75, default libiio_v0_25; libiio-sys/thiserror/nix dependencies; optional clap utilities.",
+      "excerpt": "1: [package]\n2: name = \"industrial-io\"\n3: version = \"0.6.1\"\n4: edition = \"2021\"\n5: rust-version = \"1.75\"\n6: authors = [\"Frank Pagliughi <fpagliughi@mindspring.com>\"]\n7: repository = \"https://github.com/fpagliughi/rust-industrial-io\"\n8: license = \"MIT\"\n9: readme = \"README.md\"\n10: keywords = [\"linux\", \"embedded\", \"analog\", \"iio\"]\n11: categories = [\"embedded\", \"hardware-support\", \"os\", \"os::unix-apis\"]\n12: description = \"\"\"\n13: Linux Industrial I/O (IIO) Support\n14: \"\"\"\n15: \n16: [features]\n17: default = [\"libiio_v0_25\"]\n18: utils = [\"clap\"]\n19: libiio_v0_25 = [\"libiio-sys/libiio_v0_25\"]\n20: libiio_v0_24 = [\"libiio-sys/libiio_v0_24\"]\n21: libiio_v0_23 = [\"libiio-sys/libiio_v0_23\"]\n22: libiio_v0_21 = [\"libiio-sys/libiio_v0_21\"]\n23: libiio_v0_19 = [\"libiio-sys/libiio_v0_19\"]\n24: \n25: [dependencies]\n26: libiio-sys = { version = \"0.4\", path = \"libiio-sys\", default-features = false }\n27: thiserror = \"2.0\"\n28: nix = \"0.29\"\n29: clap = { version = \"4.4\", features = [\"cargo\"], optional = true }"
+    },
+    {
+      "id": "io_license",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/LICENSE",
+      "member_sha256": "ae1a6b03ae3ff51f4216527111f9617cc1bfe4a4751d3911dddab8a1bff8764e",
+      "line_start": 1,
+      "line_end": 21,
+      "symbol": "MIT License",
+      "claim": "Source use and distribution permitted subject to copyright/license notice; no warranty.",
+      "excerpt": "1: MIT License\n2: \n3: Copyright (c) 2018 Frank Pagliughi\n4: \n5: Permission is hereby granted, free of charge, to any person obtaining a copy\n6: of this software and associated documentation files (the \"Software\"), to deal\n7: in the Software without restriction, including without limitation the rights\n8: to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n9: copies of the Software, and to permit persons to whom the Software is\n10: furnished to do so, subject to the following conditions:\n11: \n12: The above copyright notice and this permission notice shall be included in all\n13: copies or substantial portions of the Software.\n14: \n15: THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n16: IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n17: FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n18: AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n19: LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n20: OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n21: SOFTWARE."
+    },
+    {
+      "id": "io_native_link",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/libiio-sys/build.rs",
+      "member_sha256": "949d0c48a3f50b1c533fc1633b222b54e06008b9e3d59ce7aa7b9b585f1773c8",
+      "line_start": 26,
+      "line_end": 51,
+      "symbol": "main",
+      "claim": "Build script links native iio C library; target C library itself is not supplied in the ZIP.",
+      "excerpt": "26: fn main() {\n27:     // TODO: We should eventually find or regenerate the\n28:     //      bindings file for the specific target.\n29:     let tgt = env::var(\"TARGET\").unwrap();\n30:     println!(\"debug: Building for target: '{}'\", tgt);\n31: \n32:     #[cfg(feature = \"libiio_v0_25\")]\n33:     println!(\"debug: Using bindings for libiio v0.25\");\n34: \n35:     #[cfg(feature = \"libiio_v0_24\")]\n36:     println!(\"debug: Using bindings for libiio v0.24\");\n37: \n38:     #[cfg(feature = \"libiio_v0_23\")]\n39:     println!(\"debug: Using bindings for libiio v0.23\");\n40: \n41:     #[cfg(feature = \"libiio_v0_21\")]\n42:     println!(\"debug: Using bindings for libiio v0.21\");\n43: \n44:     let target_os = env::var(\"CARGO_CFG_TARGET_OS\").unwrap();\n45: \n46:     if target_os == \"linux\" {\n47:         println!(\"cargo:rustc-link-lib=iio\");\n48:     }\n49:     else if target_os == \"macos\" {\n50:         config_macos();\n51:     }"
+    },
+    {
+      "id": "io_backends",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/context.rs",
+      "member_sha256": "19613b1634b46fb39c5e00e63ab0be95d719165bbfae8d7a589ceef94678aad0",
+      "line_start": 42,
+      "line_end": 69,
+      "symbol": "Backend",
+      "claim": "Default honors IIOD_REMOTE and may discover hosts; Network with empty host enables ZeroConf discovery.",
+      "excerpt": "42: pub enum Backend<'a> {\n43:     /// Use the default backend. This will create a network context if the\n44:     /// IIOD_REMOTE environment variable is set to the hostname where the\n45:     /// IIOD server runs. If set to an empty string, the server will be\n46:     /// discovered using ZeroConf. If the environment variable is not set,\n47:     /// a local context will be created instead.\n48:     Default,\n49:     /// XML Backend, creates a Context from an XML file. Here the string is\n50:     /// the name of the file.\n51:     /// Example Parameter:\n52:     /// \"/home/user/file.xml\"\n53:     Xml(&'a str),\n54:     /// XML Backend, creates a Context from an in-memory XML string. Here\n55:     /// the string _is_ the XML description.\n56:     XmlMem(&'a str),\n57:     /// Network Backend, creates a Context through a network connection.\n58:     /// Requires a hostname, IPv4 or IPv6 address to connect to another host\n59:     /// that is running the [IIO Daemon]. If an empty string is provided,\n60:     /// automatic discovery through ZeroConf is performed (if available in IIO).\n61:     /// Example Parameter:\n62:     ///\n63:     /// - \"192.168.2.1\" to connect to given IPv4 host, **or**\n64:     /// - \"localhost\" to connect to localhost running IIOD, **or**\n65:     /// - \"plutosdr.local\" to connect to host with given hostname, **or**\n66:     /// - \"\" for automatic discovery\n67:     ///\n68:     /// [IIO Daemon]: https://github.com/analogdevicesinc/libiio/tree/master/iiod\n69:     Network(&'a str),"
+    },
+    {
+      "id": "io_context",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/context.rs",
+      "member_sha256": "19613b1634b46fb39c5e00e63ab0be95d719165bbfae8d7a589ceef94678aad0",
+      "line_start": 205,
+      "line_end": 237,
+      "symbol": "Context::with_backend",
+      "claim": "Explicit local/XML/network/USB/serial/URI backends; construction calls libiio.",
+      "excerpt": "205:     pub fn with_backend(be: Backend) -> Result<Self> {\n206:         Self::from_ptr(unsafe {\n207:             match be {\n208:                 Backend::Default => ffi::iio_create_default_context(),\n209:                 Backend::Xml(name) => {\n210:                     let name = CString::new(name)?;\n211:                     ffi::iio_create_xml_context(name.as_ptr())\n212:                 }\n213:                 Backend::XmlMem(xml) => {\n214:                     let n = xml.len();\n215:                     let xml = CString::new(xml)?;\n216:                     ffi::iio_create_xml_context_mem(xml.as_ptr(), n)\n217:                 }\n218:                 Backend::Network(host) => {\n219:                     let host = CString::new(host)?;\n220:                     ffi::iio_create_network_context(host.as_ptr())\n221:                 }\n222:                 Backend::Usb(device) => {\n223:                     let uri = CString::new(format!(\"usb:{}\", device))?;\n224:                     ffi::iio_create_context_from_uri(uri.as_ptr())\n225:                 }\n226:                 Backend::Serial(tty) => {\n227:                     let uri = CString::new(format!(\"serial:{}\", tty))?;\n228:                     ffi::iio_create_context_from_uri(uri.as_ptr())\n229:                 }\n230:                 Backend::Uri(uri) => {\n231:                     let uri = CString::new(uri)?;\n232:                     ffi::iio_create_context_from_uri(uri.as_ptr())\n233:                 }\n234:                 #[cfg(target_os = \"linux\")]\n235:                 Backend::Local => ffi::iio_create_local_context(),\n236:             }\n237:         })"
+    },
+    {
+      "id": "io_timeout",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/context.rs",
+      "member_sha256": "19613b1634b46fb39c5e00e63ab0be95d719165bbfae8d7a589ceef94678aad0",
+      "line_start": 375,
+      "line_end": 390,
+      "symbol": "Context::set_timeout[_ms]",
+      "claim": "Zero means unbounded; timeout is cast to C unsigned integer, so wrapper must enforce bounded nonzero milliseconds.",
+      "excerpt": "375:     /// Sets the timeout for I/O operations\n376:     ///\n377:     /// `timeout` The timeout. A value of zero specifies that no timeout\n378:     ///     should be used.\n379:     pub fn set_timeout(&self, timeout: Duration) -> Result<()> {\n380:         let ms: u64 = 1000 * timeout.as_secs() + u64::from(timeout.subsec_millis());\n381:         self.set_timeout_ms(ms)\n382:     }\n383: \n384:     /// Sets the timeout for I/O operations, in milliseconds\n385:     ///\n386:     /// `timeout` The timeout, in ms. A value of zero specifies that no\n387:     ///     timeout should be used.\n388:     pub fn set_timeout_ms(&self, ms: u64) -> Result<()> {\n389:         let ret = unsafe { ffi::iio_context_set_timeout(self.inner.ctx, ms as c_uint) };\n390:         sys_result(ret, ())"
+    },
+    {
+      "id": "io_formats",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/channel.rs",
+      "member_sha256": "f9a2dcaf88c431dc848a2f36bd8912c5f188df2b25bc86360b20003fc2de434b",
+      "line_start": 121,
+      "line_end": 175,
+      "symbol": "DataFormat",
+      "claim": "Metadata covers storage length, bits, shift, sign, endian, optional scale, repeat and byte length.",
+      "excerpt": "121: impl DataFormat {\n122:     /// Creates a new data format from the underlyinh library type.\n123:     fn new(data_fmt: ffi::iio_data_format) -> Self {\n124:         Self { data_fmt }\n125:     }\n126: \n127:     /// Gets total length of the sample, in bits.\n128:     pub fn length(&self) -> u32 {\n129:         u32::from(self.data_fmt.length)\n130:     }\n131: \n132:     /// Gets the length of valid data in the sample, in bits.\n133:     pub fn bits(&self) -> u32 {\n134:         u32::from(self.data_fmt.bits)\n135:     }\n136: \n137:     /// Right-shift to apply when converting sample.\n138:     pub fn shift(&self) -> u32 {\n139:         u32::from(self.data_fmt.shift)\n140:     }\n141: \n142:     /// Determines if the sample is signed\n143:     pub fn is_signed(&self) -> bool {\n144:         self.data_fmt.is_signed\n145:     }\n146: \n147:     /// Determines if the sample is fully defined, sign extended, etc.\n148:     pub fn is_fully_defined(&self) -> bool {\n149:         self.data_fmt.is_fully_defined\n150:     }\n151: \n152:     /// Determines if the sample is in big-endian format\n153:     pub fn is_big_endian(&self) -> bool {\n154:         self.data_fmt.is_be\n155:     }\n156: \n157:     /// Determinesif the sample should be scaled when converted\n158:     pub fn with_scale(&self) -> bool {\n159:         self.data_fmt.with_scale\n160:     }\n161: \n162:     /// Contains the scale to apply if `with_scale` is set\n163:     pub fn scale(&self) -> f64 {\n164:         self.data_fmt.scale\n165:     }\n166: \n167:     /// Number of times length repeats\n168:     pub fn repeat(&self) -> u32 {\n169:         u32::from(self.data_fmt.repeat)\n170:     }\n171: \n172:     /// The number of bytes required to hold a single sample from the channel.\n173:     pub fn byte_length(&self) -> usize {\n174:         let nbytes = (self.length() / 8) * self.repeat();\n175:         nbytes as usize"
+    },
+    {
+      "id": "io_read_checked",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/channel.rs",
+      "member_sha256": "f9a2dcaf88c431dc848a2f36bd8912c5f188df2b25bc86360b20003fc2de434b",
+      "line_start": 528,
+      "line_end": 578,
+      "symbol": "Channel::read / read_raw",
+      "claim": "Typed read rejects mismatched TypeId, demultiplexes input and truncates partial reads instead of filling fake samples.",
+      "excerpt": "528:     /// Demultiplex and convert the samples of a given channel.\n529:     pub fn read<T>(&self, buf: &Buffer) -> Result<Vec<T>>\n530:     where\n531:         T: Default + Copy + 'static,\n532:     {\n533:         if self.type_of() != Some(TypeId::of::<T>()) {\n534:             return Err(Error::WrongDataType);\n535:         }\n536: \n537:         let n = buf.capacity();\n538:         let sz_item = size_of::<T>();\n539:         let sz_in = n * sz_item;\n540: \n541:         let mut v = vec![T::default(); n];\n542:         let sz = unsafe { ffi::iio_channel_read(self.chan, buf.buf, v.as_mut_ptr().cast(), sz_in) };\n543: \n544:         if sz > sz_in {\n545:             return Err(Error::BadReturnSize); // This should never happen.\n546:         }\n547: \n548:         if sz < sz_in {\n549:             v.truncate(sz / sz_item);\n550:         }\n551:         Ok(v)\n552:     }\n553: \n554:     /// Demultiplex the samples of a given channel.\n555:     pub fn read_raw<T>(&self, buf: &Buffer) -> Result<Vec<T>>\n556:     where\n557:         T: Default + Copy + 'static,\n558:     {\n559:         if self.type_of() != Some(TypeId::of::<T>()) {\n560:             return Err(Error::WrongDataType);\n561:         }\n562: \n563:         let n = buf.capacity();\n564:         let sz_item = size_of::<T>();\n565:         let sz_in = n * sz_item;\n566: \n567:         let mut v = vec![T::default(); n];\n568:         let sz =\n569:             unsafe { ffi::iio_channel_read_raw(self.chan, buf.buf, v.as_mut_ptr().cast(), sz_in) };\n570: \n571:         if sz > sz_in {\n572:             return Err(Error::BadReturnSize); // This should never happen.\n573:         }\n574: \n575:         if sz < sz_in {\n576:             v.truncate(sz / sz_item);\n577:         }\n578:         Ok(v)"
+    },
+    {
+      "id": "io_iterator",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/buffer.rs",
+      "member_sha256": "10233765423114786eef4570f210a5239fbf2a304d84ad668c7e909b4955c717",
+      "line_start": 359,
+      "line_end": 390,
+      "symbol": "Iter::new / Iterator::next",
+      "claim": "Raw pointer iterator casts to caller T without the TypeId check seen in Channel::read; require format checking or use checked read API.",
+      "excerpt": "359: impl<T> Iter<'_, T> {\n360:     /// Create an iterator to move channel data out of a buffer.\n361:     pub fn new(buf: &Buffer, chan: &Channel) -> Self {\n362:         unsafe {\n363:             let begin = ffi::iio_buffer_first(buf.buf, chan.chan).cast();\n364:             let end = ffi::iio_buffer_end(buf.buf).cast();\n365:             let ptr = begin;\n366:             let step: isize = ffi::iio_buffer_step(buf.buf) / size_of::<T>() as isize;\n367: \n368:             Self {\n369:                 _phantom: PhantomData,\n370:                 ptr,\n371:                 end,\n372:                 step,\n373:             }\n374:         }\n375:     }\n376: }\n377: \n378: impl<'a, T: 'a> Iterator for Iter<'a, T> {\n379:     type Item = &'a T;\n380: \n381:     fn next(&mut self) -> Option<Self::Item> {\n382:         unsafe {\n383:             if self.ptr.cast() >= self.end {\n384:                 None\n385:             }\n386:             else {\n387:                 let prev = self.ptr;\n388:                 self.ptr = self.ptr.offset(self.step);\n389:                 Some(&*prev)\n390:             }"
+    },
+    {
+      "id": "io_buffer",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/src/buffer.rs",
+      "member_sha256": "10233765423114786eef4570f210a5239fbf2a304d84ad668c7e909b4955c717",
+      "line_start": 91,
+      "line_end": 158,
+      "symbol": "Buffer::poll_fd / set_blocking_mode / refill / push / cancel",
+      "claim": "Input capture can be polled/refilled/cancelled; same public library also pushes output, so it is not a read-only capability by itself.",
+      "excerpt": "91:     /// Gets a pollable file descriptor for the buffer.\n92:     ///\n93:     /// This can be used to determine when [`Buffer::refill()`] or\n94:     /// [`Buffer::push()`] can be called without blocking.\n95:     pub fn poll_fd(&self) -> Result<c_int> {\n96:         let ret = unsafe { ffi::iio_buffer_get_poll_fd(self.buf) };\n97:         sys_result(i32::from(ret), ret)\n98:     }\n99: \n100:     /// Make calls to [`push()`](Buffer::push) or [`refill()`](Buffer::refill)\n101:     /// blocking or not.\n102:     ///\n103:     /// A [`Device`] is blocking by default.\n104:     pub fn set_blocking_mode(&self, blocking: bool) -> Result<()> {\n105:         let ret = unsafe { ffi::iio_buffer_set_blocking_mode(self.buf, blocking) };\n106:         sys_result(ret, ())\n107:     }\n108: \n109:     /// Fetch more samples from the hardware.\n110:     ///\n111:     /// This is only valid for input buffers.\n112:     pub fn refill(&mut self) -> Result<usize> {\n113:         let ret = unsafe { ffi::iio_buffer_refill(self.buf) };\n114:         sys_result(ret as i32, ret as usize)\n115:     }\n116: \n117:     /// Send the samples to the hardware.\n118:     ///\n119:     /// This is only valid for output buffers.\n120:     pub fn push(&self) -> Result<usize> {\n121:         let ret = unsafe { ffi::iio_buffer_push(self.buf) };\n122:         sys_result(ret as i32, ret as usize)\n123:     }\n124: \n125:     /// Send a given number of samples to the hardware.\n126:     ///\n127:     /// This is only valid for output buffers. Note that the number of samples\n128:     /// explicitly doesn't refer to their size in bytes, but the actual number\n129:     /// of samples, regardless of the sample size in memory.\n130:     pub fn push_partial(&self, num_samples: usize) -> Result<usize> {\n131:         let ret = unsafe { ffi::iio_buffer_push_partial(self.buf, num_samples) };\n132:         sys_result(ret as i32, ret as usize)\n133:     }\n134: \n135:     /// Cancel all buffer operations.\n136:     ///\n137:     /// This function cancels all outstanding [`Buffer`] operations\n138:     /// previously scheduled. This means any pending [`push()`](Buffer::push)\n139:     /// or [`refill()`](Buffer::refill) operation will abort and return\n140:     /// immediately, any further invocations of these functions on the same\n141:     /// buffer will return immediately with an error.\n142:     ///\n143:     /// Usually [`push()`](Buffer::push) and [`refill()`](Buffer::refill)\n144:     /// will block until either all data has been transferred or a timeout\n145:     /// occurs. This can, depending on the configuration, take a significant\n146:     /// amount of time. [`cancel()`](Buffer::cancel) is useful to bypass these\n147:     /// conditions if the [`Buffer`] operation is supposed to be stopped in\n148:     /// response to an external event (e.g. user input).\n149:     ///\n150:     /// To be able to capture additional data after calling this function the\n151:     /// buffer should be destroyed and then re-created.\n152:     ///\n153:     /// This function can be called multiple times for the same buffer, but all\n154:     /// but the first invocation will be without additional effect.\n155:     pub fn cancel(&self) {\n156:         unsafe {\n157:             ffi::iio_buffer_cancel(self.buf);\n158:         }"
+    },
+    {
+      "id": "io_example_mutation",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/examples/riio_tsbuf.rs",
+      "member_sha256": "94b3c9da40df8f0e94590e4c861187ba2a01e331afcfe6ddf62399a0172c67dc",
+      "line_start": 90,
+      "line_end": 128,
+      "symbol": "run",
+      "claim": "Timestamp capture example enables channels, writes sampling frequency and sets device trigger.",
+      "excerpt": "90:     // ----- Find the timestamp channel and a voltage channel -----\n91: \n92:     let ts_chan = dev\n93:         .find_channel(\"timestamp\", iio::Direction::Input)\n94:         .context(\"No timestamp channel on this device\")?;\n95: \n96:     let sample_chan = dev\n97:         .find_channel(chan_name, iio::Direction::Input)\n98:         .context(format!(\"No '{}' channel on this device\", chan_name))?;\n99: \n100:     ts_chan.enable();\n101:     sample_chan.enable();\n102: \n103:     // ----- Set sample frequency and trigger -----\n104: \n105:     let freq = *args.get_one(\"frequency\").unwrap_or(&DFLT_FREQ);\n106: \n107:     // If the user asked for a trigger device, see if we can use it\n108:     if let Some(trig_name) = args.get_one::<String>(\"trigger\") {\n109:         let trig = ctx\n110:             .find_device(trig_name)\n111:             .context(format!(\"Couldn't find requested trigger: {}\", trig_name))?;\n112: \n113:         // Set the sampling rate on the trigger device\n114:         trig.attr_write(SAMPLING_FREQ_ATTR, freq)\n115:             .with_context(|| format!(\"Can't set sampling rate to {}Hz on {}\", freq, trig_name))?;\n116: \n117:         dev.set_trigger(&trig)\n118:             .context(\"Error setting the trigger on the device\")?;\n119:     }\n120:     else if dev.has_attr(SAMPLING_FREQ_ATTR) {\n121:         // Try to set the sampling rate on the device itself, if supported\n122:         dev.attr_write(SAMPLING_FREQ_ATTR, freq).with_context(|| {\n123:             format!(\n124:                 \"Can't set sampling rate to {}Hz on {}\",\n125:                 freq,\n126:                 dev.name().unwrap()\n127:             )\n128:         })?;"
+    },
+    {
+      "id": "io_example_clock",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/examples/riio_tsbuf.rs",
+      "member_sha256": "94b3c9da40df8f0e94590e4c861187ba2a01e331afcfe6ddf62399a0172c67dc",
+      "line_start": 163,
+      "line_end": 178,
+      "symbol": "run",
+      "claim": "Example assumes timestamp channel nanoseconds are Unix-epoch UTC; deployment requires actual source-clock documentation.",
+      "excerpt": "163:     while !quit.load(Ordering::SeqCst) {\n164:         buf.refill().context(\"Error filling the buffer\")?;\n165: \n166:         // Extract and print the data\n167: \n168:         let ts_data = buf.channel_iter::<u64>(&ts_chan);\n169: \n170:         // The timestamp is represented as a 64-bit integer number of\n171:         // nanoseconds since the Unix Epoch. We convert to a Rust SystemTime,\n172:         // then a chrono DataTime for pretty printing.\n173:         buf.channel_iter::<u16>(&sample_chan)\n174:             .zip(ts_data.map(|&ts| {\n175:                 DateTime::<Utc>::from(SystemTime::UNIX_EPOCH + Duration::from_nanos(ts))\n176:                     .format(\"%T%.6f\")\n177:             }))\n178:             .for_each(|(data, time)| println!(\"{}: {}\", time, data));"
+    },
+    {
+      "id": "io_example_scale",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/examples/riio_bufavg.rs",
+      "member_sha256": "8ee8d8f07a0033284016804b963aa96bf09ee55e0aa4c0695b121b40ae68c5de",
+      "line_start": 80,
+      "line_end": 100,
+      "symbol": "Averager::thread_func",
+      "claim": "Example scales the average as (raw+offset)*scale/1000, with device-specific unit assumption.",
+      "excerpt": "80:     fn thread_func(receiver: Receiver<TsDataBuffer>, offset: f64, scale: f64) {\n81:         loop {\n82:             let (ts, data): TsDataBuffer = receiver.recv().unwrap();\n83: \n84:             if data.is_empty() {\n85:                 break;\n86:             }\n87: \n88:             // Print the timestamp as the UTC time w/ millisec precision\n89:             let sys_tm = SystemTime::UNIX_EPOCH + Duration::from_nanos(ts);\n90:             let dt: DateTime<Utc> = sys_tm.into();\n91:             print!(\"{}: \", dt.format(\"%T%.6f\"));\n92: \n93:             // Compute the average, then scale the result.\n94:             let sum: f64 = data.iter().map(|&x| f64::from(x)).sum();\n95:             let avg = sum / data.len() as f64;\n96:             let val = (avg + offset) * scale / 1000.0;\n97: \n98:             // Print out the scaled average, along with\n99:             // the first few raw values from the buffer\n100:             println!(\"<{:.2}> - {:?}\", val, &data[0..4]);"
+    },
+    {
+      "id": "io_example_hostclock",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/examples/riio_bufavg.rs",
+      "member_sha256": "8ee8d8f07a0033284016804b963aa96bf09ee55e0aa4c0695b121b40ae68c5de",
+      "line_start": 118,
+      "line_end": 125,
+      "symbol": "timestamp",
+      "claim": "Example fallback uses host SystemTime when hardware timestamp is absent; must remain capture time, not invented device time.",
+      "excerpt": "118: // If the IIO device doesn't have a timestamp channel, we can use this to\n119: // get an equivalent, though less accurate, timestamp.\n120: pub fn timestamp() -> u64 {\n121:     let ts = SystemTime::now()\n122:         .duration_since(UNIX_EPOCH)\n123:         .expect(\"Clock error\")\n124:         .as_secs_f64();\n125:     (1.0e9 * ts) as u64"
+    },
+    {
+      "id": "io_threads",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/README.md",
+      "member_sha256": "cc97e6ad9c0eb636dd1c98cf829f69369db1eb0ddc9d1a4411cbb0df7e84cc18",
+      "line_start": 112,
+      "line_end": 121,
+      "symbol": "Thread Safety",
+      "claim": "README describes Context/InnerContext sharing and requires Channel/Buffer to remain on their owning thread.",
+      "excerpt": "112: ### Thread Safety\n113: \n114: Early versions of this library (v0.4.x and before) were written with the mistaken belief that the underling _libiio_ was not thread-safe. Some public information about the library was a little misleading, but with input from a _libiio_ maintainers and additional published information, thread restrictions are slowly being lifted from this library.\n115: \n116: Starting in v0.5, the following is now possible:\n117: \n118: - `InnerContext`, which actually wraps the C library context, is now `Sync` in addition to being `Send`. It can be shared between threads.\n119: - `Context` is now implemented with an `Arc` to point to its `InnerContext`. So these references to the inner context can be quickly cloned and sent to different threads, where those threads will then share the same context.\n120: - The `Device` objects, which hold a `Context` reference, are now `Send`. They can be moved to a different thread than the one that created the context.\n121: - For now, the `Channel` and `Buffer` objects are still `!Send` and `!Sync`, and need to live in the same thread with the `Device`, but these restrictions may be loosened as we figure out which specific operations are not thread safe."
+    },
+    {
+      "id": "io_tests",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/.github/workflows/rust.yml",
+      "member_sha256": "96455c411801680b166f8a4e21c485f9aef596d8489b30a62d738e77540b4089",
+      "line_start": 13,
+      "line_end": 17,
+      "symbol": "CI commentary",
+      "claim": "Archive CI says unit tests are disabled because kernel modules are needed.",
+      "excerpt": "13: # Note that the unit tests currently won't work without the 'industrialio'\n14: # and 'iio_dummy' modules, loaded into the kernel. So for now, they're \n15: # commented out. We'll try to figure out how to load them, but if that\n16: # doesn't work, perhaps can split out a default set of tests that don't\n17: # hit the kernel and at least run those."
+    },
+    {
+      "id": "io_tests_disabled",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/.github/workflows/rust.yml",
+      "member_sha256": "96455c411801680b166f8a4e21c485f9aef596d8489b30a62d738e77540b4089",
+      "line_start": 66,
+      "line_end": 76,
+      "symbol": "Features/examples checks and commented test step",
+      "claim": "CI builds examples but cargo test step is commented out.",
+      "excerpt": "66:     - name: Features build check\n67:       run: cargo +${{ matrix.rust }} check --features=utils\n68: \n69:     - name: Examples build check\n70:       run: cargo +${{ matrix.rust }} check --examples\n71: \n72:     - name: Doc generation\n73:       run: cargo +${{ matrix.rust }} doc --no-deps\n74: \n75: #    - name: Run tests\n76: #      run: cargo +${{ matrix.rust }} test --verbose"
+    },
+    {
+      "id": "io_release",
+      "archive_name": "rust-industrial-io-main.zip",
+      "archive_sha256": "fc8fc200cbdd6d0ab0064c1097752772f77bc86fa5f5cbed8c9c807554b969d1",
+      "member": "rust-industrial-io-main/CHANGELOG.md",
+      "member_sha256": "05176baec9b1ae217aab9587fa0c3ddc205ec61a2233791a30d52e1ff7ded1ee",
+      "line_start": 8,
+      "line_end": 18,
+      "symbol": "v0.6.1 release entry",
+      "claim": "Archive release dated 2025-09-13; compiler/dependency/CI updates, not proof of a validated POLYFORGE hardware integration.",
+      "excerpt": "8: ### [v0.6.1](https://github.com/fpagliughi/rust-industrial-io/compare/v0.6.0..v0.6.1) - 2025-09-13\n9: \n10: - Updated the Github Actions CI to resolve the dependencies for the MSRV with cargo resolver v3.\n11: - Renamed the 'utilities' feature to 'utils' and removed it from the default build\n12: - Bumped MSRV to v1.75 to appease dependencies.\n13: - Fixed clippy warnings from v1.89 about elided lifetimes\n14: - Bumped dependencies\n15:     - clap v4.4\n16:     - thiserror v2.0\n17: - [PR #32](https://github.com/fpagliughi/rust-industrial-io/pull/32) Typo in `ChannelType::Light`\n18: - [PR #33](https://github.com/fpagliughi/rust-industrial-io/pull/33) Fix build script platform behavior"
+    },
+    {
+      "id": "msr_package",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/Cargo.toml",
+      "member_sha256": "06c54550f2628732564d16ee4dcf9c3698d06b0e1757abed6c1ce3197c33a3e6",
+      "line_start": 11,
+      "line_end": 25,
+      "symbol": "workspace.package / patches",
+      "claim": "Workspace 0.3.7, Rust 1.71, dual MIT/Apache-2.0, local path patches.",
+      "excerpt": "11: [workspace.package]\n12: version = \"0.3.7\"\n13: homepage = \"https://github.com/slowtec/msr\"\n14: repository = \"https://github.com/slowtec/msr\"\n15: license = \"MIT/Apache-2.0\"\n16: edition = \"2021\"\n17: rust-version = \"1.71\"\n18: \n19: [patch.crates-io]\n20: msr = { path = \"crates/msr\" }\n21: msr-core = { path = \"crates/msr-core\" }\n22: msr-legacy = { path = \"crates/msr-legacy\" }\n23: msr-plugin = { path = \"crates/msr-plugin\" }\n24: msr-plugin-csv-event-journal = { path = \"plugins/csv-event-journal\" }\n25: msr-plugin-csv-register-recorder = { path = \"plugins/csv-register-recorder\" }"
+    },
+    {
+      "id": "msr_version_pins",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr/Cargo.toml",
+      "member_sha256": "83d7e739443c75a8b394f0c6e73764aa45e65209aa1148fc7c4b10592396f4b9",
+      "line_start": 12,
+      "line_end": 28,
+      "symbol": "dependencies/features",
+      "claim": "Facade pins msr-core and msr-plugin exactly 0.3.6, unlike local workspace 0.3.7.",
+      "excerpt": "12: [dependencies]\n13: # Workspace dependencies\n14: msr-core = \"=0.3.6\"\n15: msr-plugin = { version = \"=0.3.6\", optional = true }\n16: \n17: [features]\n18: default = []\n19: plugin = [\"msr-plugin\"]\n20: \n21: [dev-dependencies]\n22: anyhow = \"1.0.75\"\n23: env_logger = \"0.10.0\"\n24: log = \"0.4.20\"\n25: tokio = { version = \"1.32.0\", features = [\"full\"] }\n26: \n27: # Workspace dev-dependencies\n28: msr-plugin = \"=0.3.6\""
+    },
+    {
+      "id": "msr_maturity",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/README.md",
+      "member_sha256": "73187de9c89cb2f2cdc0bf61af53303f3bd2897c83bccd2899cb66220b3bb283",
+      "line_start": 12,
+      "line_end": 14,
+      "symbol": "DISCLAIMER",
+      "claim": "Upstream expressly calls 0.3.x experimental for early prototyping with breaking minor changes.",
+      "excerpt": "12: ## DISCLAIMER\n13: \n14: **_Version 0.3.x is an experimental release for early prototyping. Breaking changes might occur even between minor releases._**"
+    },
+    {
+      "id": "msr_license",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/README.md",
+      "member_sha256": "73187de9c89cb2f2cdc0bf61af53303f3bd2897c83bccd2899cb66220b3bb283",
+      "line_start": 36,
+      "line_end": 47,
+      "symbol": "License",
+      "claim": "Source licensed under MIT or Apache-2.0 at recipient option.",
+      "excerpt": "36: ## License\n37: \n38: Copyright (c) 2018 - 2023, [slowtec GmbH](https://www.slowtec.de)\n39: \n40: Licensed under either of\n41: \n42: - Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE) or\n43:   <http://www.apache.org/licenses/LICENSE-2.0>)\n44: - MIT license ([LICENSE-MIT](LICENSE-MIT) or\n45:   <http://opensource.org/licenses/MIT>)\n46: \n47: at your option."
+    },
+    {
+      "id": "msr_dependencies",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/Cargo.toml",
+      "member_sha256": "ab0670bfe0e19e6a00f70d3f681f391a8c730c37e923430f971bca8de38765a8",
+      "line_start": 11,
+      "line_end": 38,
+      "symbol": "dependencies/features",
+      "claim": "Core has time/log/anyhow/base64/num traits/thiserror; CSV, serde, ULID, thread-priority are feature-gated; default features empty.",
+      "excerpt": "11: [dependencies]\n12: anyhow = \"1.0.75\"\n13: base64 = \"0.21.3\"\n14: log = \"0.4.20\"\n15: num-derive = \"0.4.0\"\n16: num-traits =  \"0.2.16\"\n17: thiserror = \"1.0.48\"\n18: time = { version = \"0.3.28\", features = [\"local-offset\", \"macros\", \"formatting\", \"parsing\"] }\n19: \n20: csv = { version = \"1.2.2\", optional = true, default-features = false }\n21: serde = { version = \"1.0.188\", optional = true, default-features = false }\n22: serde_json = { version = \"1.0.105\", optional = true, default-features = false }\n23: thread-priority = { version = \"0.13.1\", optional = true, default-features = false }\n24: ulid = { version = \"1.0.1\", optional = true }\n25: \n26: [target.'cfg(loom)'.dependencies]\n27: loom = \"0.6.1\"\n28: \n29: [features]\n30: default = []\n31: full = [\"csv-event-journal\", \"csv-register-recorder\", \"realtime-worker-thread\"]\n32: serde = [\"dep:serde\", \"time/serde-human-readable\"]\n33: event-journal = [\"serde/derive\", \"ulid\"]\n34: register-recorder = [\"serde/derive\"]\n35: csv-storage = [\"serde\", \"csv\"]\n36: csv-event-journal = [\"event-journal\", \"csv-storage\"]\n37: csv-register-recorder = [\"register-recorder\", \"csv-storage\"]\n38: realtime-worker-thread = [\"thread-priority\"]"
+    },
+    {
+      "id": "msr_measurement",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/measure.rs",
+      "member_sha256": "fe0139f99fb890ccae5a182a3bf4b150c52762a677b62592cfe261cfb5dba3b6",
+      "line_start": 1,
+      "line_end": 10,
+      "symbol": "Measurement<V>",
+      "claim": "A host-monotonic Instant plus Option<V>; no source quality, units or material identity.",
+      "excerpt": "1: use std::time::Instant;\n2: \n3: #[derive(Debug, Clone, PartialEq, Eq)]\n4: pub struct Measurement<V> {\n5:     /// A time stamp\n6:     pub ts: Instant,\n7: \n8:     /// The measured value\n9:     pub val: Option<V>,\n10: }"
+    },
+    {
+      "id": "msr_partial",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/register/mod.rs",
+      "member_sha256": "d471965b2ad5c1a255a380318f3b8890e2168f74ebd04c2e869bec8c14e4369e",
+      "line_start": 49,
+      "line_end": 72,
+      "symbol": "IndexedMeasurement / ObservedValue / ObservedValues",
+      "claim": "Partial values preserve None, but vector index mapping is implicit in an outer context.",
+      "excerpt": "49: /// Measurement of a single register\n50: #[derive(Debug, Clone, Eq, PartialEq)]\n51: pub struct IndexedMeasurement<Value> {\n52:     pub index: Index,\n53:     pub measurement: Measurement<Value>,\n54: }\n55: \n56: /// An observation of a single register value\n57: #[derive(Debug, Clone, Eq, PartialEq)]\n58: pub struct ObservedValue<Value> {\n59:     pub observed_at: SystemInstant,\n60:     pub value: Value,\n61: }\n62: \n63: /// A partial observation of multiple register values\n64: ///\n65: /// The indexes of the registers are implicitly defined by their\n66: /// order, i.e. the mapping to a register index is defined in the\n67: /// outer context.\n68: #[derive(Debug, Clone, Eq, PartialEq)]\n69: pub struct ObservedValues<Value> {\n70:     pub observed_at: SystemInstant,\n71:     pub values: Vec<Option<Value>>,\n72: }"
+    },
+    {
+      "id": "msr_clock",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/time.rs",
+      "member_sha256": "2402e9c916ee224d20c5c573d2856dca07a4813f1977a9f36d13b0c7e3eac671",
+      "line_start": 13,
+      "line_end": 76,
+      "symbol": "SystemInstant",
+      "claim": "Anchors host Instant to SystemTime with documented same-instant assumption; it is not a controller clock.",
+      "excerpt": "13: /// A system time with the corresponding instant.\n14: ///\n15: /// This should only be used for anchoring values of Instant\n16: /// for conversion into system time.\n17: #[derive(Debug, Clone, PartialEq, Eq)]\n18: pub struct SystemInstant {\n19:     system_time: SystemTime,\n20:     instant: Instant,\n21: }\n22: \n23: impl SystemInstant {\n24:     #[must_use]\n25:     pub const fn new(system_time: SystemTime, instant: Instant) -> Self {\n26:         Self {\n27:             system_time,\n28:             instant,\n29:         }\n30:     }\n31: \n32:     #[must_use]\n33:     pub fn now() -> Self {\n34:         let system_time = SystemTime::now();\n35:         // Assumption: The current instant obtained right AFTER receiving\n36:         // the current system time denotes the same point in time and any\n37:         // difference between them is negligible.\n38:         let instant = Instant::now();\n39:         Self::new(system_time, instant)\n40:     }\n41: \n42:     #[must_use]\n43:     pub fn system_time(&self) -> SystemTime {\n44:         self.system_time\n45:     }\n46: \n47:     #[must_use]\n48:     pub fn instant(&self) -> Instant {\n49:         self.instant\n50:     }\n51: \n52:     #[must_use]\n53:     pub fn timestamp_utc(&self) -> Timestamp {\n54:         TimestampInner::from(self.system_time).into()\n55:     }\n56: \n57:     #[must_use]\n58:     pub fn checked_duration_since_instant(&self, since_instant: Instant) -> Option<Duration> {\n59:         self.instant.checked_duration_since(since_instant)\n60:     }\n61: \n62:     #[must_use]\n63:     pub fn checked_duration_until_instant(&self, until_instant: Instant) -> Option<Duration> {\n64:         until_instant.checked_duration_since(self.instant)\n65:     }\n66: \n67:     #[must_use]\n68:     pub fn checked_system_time_for_instant(&self, instant: Instant) -> Option<SystemTime> {\n69:         if self.instant < instant {\n70:             self.system_time\n71:                 .checked_add(instant.duration_since(self.instant))\n72:         } else {\n73:             self.system_time\n74:                 .checked_sub(self.instant.duration_since(instant))\n75:         }\n76:     }"
+    },
+    {
+      "id": "msr_recorder_clock",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/register/recorder/mod.rs",
+      "member_sha256": "0e78b435efba68971ed8ceed02bfe43be4413c9b549dc506817ec0305cbd0dd3",
+      "line_start": 40,
+      "line_end": 60,
+      "symbol": "ObservedRegisterValues::from",
+      "claim": "Persistence drops Instant after conversion to UTC observation time; source-domain clock must be preserved separately.",
+      "excerpt": "40: /// An observation of register values\n41: #[derive(Debug, Clone, PartialEq, Eq)]\n42: pub struct ObservedRegisterValues<RegisterValue> {\n43:     pub observed_at: Timestamp,\n44: \n45:     pub register_values: Vec<Option<RegisterValue>>,\n46: }\n47: \n48: impl<RegisterValue> From<register::ObservedValues<RegisterValue>>\n49:     for ObservedRegisterValues<RegisterValue>\n50: {\n51:     fn from(from: register::ObservedValues<RegisterValue>) -> Self {\n52:         let register::ObservedValues {\n53:             observed_at,\n54:             values,\n55:         } = from;\n56:         Self {\n57:             // Drop the Instant part\n58:             observed_at: observed_at.timestamp_utc(),\n59:             register_values: values,\n60:         }"
+    },
+    {
+      "id": "msr_skip_missed",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/control/cyclic.rs",
+      "member_sha256": "bc5bb7c87c392df2fca363fb81ca20f1fa84bb769ff1b512e006edabc6c53573",
+      "line_start": 94,
+      "line_end": 130,
+      "symbol": "skip_missed_cycles",
+      "claim": "Skips missed intervals and returns adjusted deadline plus count; avoid catch-up polling bursts.",
+      "excerpt": "94: /// Adjust the expected cycle start time by skipping missed cycles\n95: ///\n96: /// Adjust the expected start time of the current cycle to the\n97: /// deadline of the previous cycle depending on the cycle time.\n98: ///\n99: /// The function either returns the unmodified expected start time\n100: /// or otherwise the adjusted expected start time together with the\n101: /// number of missed cycles that have been skipped.\n102: pub fn skip_missed_cycles(\n103:     cycle_time: Duration,\n104:     expected_cycle_start: Instant,\n105:     actual_cycle_start: Instant,\n106: ) -> Result<Instant, (Instant, u32)> {\n107:     debug_assert!(cycle_time > Duration::ZERO);\n108:     if expected_cycle_start >= actual_cycle_start {\n109:         return Ok(expected_cycle_start);\n110:     }\n111:     let elapsed_cycles = actual_cycle_start\n112:         .duration_since(expected_cycle_start)\n113:         .as_secs_f64()\n114:         / cycle_time.as_secs_f64();\n115:     debug_assert!(elapsed_cycles > 0.0);\n116:     if elapsed_cycles < 1.0 {\n117:         return Ok(expected_cycle_start);\n118:     }\n119:     // We missed at least 1 entire cycle\n120:     let missed_cycles = elapsed_cycles.floor();\n121:     debug_assert!(missed_cycles <= f64::from(u32::MAX));\n122:     #[allow(clippy::cast_sign_loss)]\n123:     let missed_cycles = missed_cycles.min(f64::from(u32::MAX)) as u32;\n124:     // Adjust the deadline of the previous cycle\n125:     let skipped_cycles_duration = missed_cycles * cycle_time;\n126:     Err((\n127:         expected_cycle_start + skipped_cycles_duration,\n128:         missed_cycles,\n129:     ))\n130: }"
+    },
+    {
+      "id": "msr_duplicate_register",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/control/cyclic.rs",
+      "member_sha256": "bc5bb7c87c392df2fca363fb81ca20f1fa84bb769ff1b512e006edabc6c53573",
+      "line_start": 65,
+      "line_end": 91,
+      "symbol": "CyclicRegisterMeasurements::contains_duplicate_registers",
+      "claim": "Duplicate detection is exposed as a method; caller must enforce uniqueness.",
+      "excerpt": "65: #[derive(Debug, Clone)]\n66: pub struct CyclicRegisterMeasurements<RegisterValue> {\n67:     pub cycle_id: CycleId,\n68: \n69:     /// The cycle during which the measurements have been collected\n70:     pub cycle_ts: CycleTimeStamp,\n71: \n72:     /// Measurements for a set of registers\n73:     ///\n74:     /// Each register is supposed to appear at most once in the\n75:     /// vector!\n76:     pub registers: Vec<register::IndexedMeasurement<RegisterValue>>,\n77: }\n78: \n79: impl<RegisterValue> CyclicRegisterMeasurements<RegisterValue> {\n80:     #[must_use]\n81:     pub fn count_number_unique_of_registers(&self) -> usize {\n82:         let mut register_indices: Vec<_> = self.registers.iter().map(|m| m.index).collect();\n83:         register_indices.sort_unstable();\n84:         register_indices.dedup();\n85:         register_indices.len()\n86:     }\n87: \n88:     #[must_use]\n89:     pub fn contains_duplicate_registers(&self) -> bool {\n90:         self.registers.len() > self.count_number_unique_of_registers()\n91:     }"
+    },
+    {
+      "id": "msr_rotating",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/fs/policy/mod.rs",
+      "member_sha256": "34eb14ec3f9bb71a213fa335d3ecdbb13ae0ed53b8a9ed5e9b5634e7276c3006",
+      "line_start": 30,
+      "line_end": 35,
+      "symbol": "RollingFileLimits",
+      "claim": "Rotation can be bounded by bytes, records, elapsed offset or interval; no ledger authenticity is implied.",
+      "excerpt": "30: #[derive(Clone, Debug, Default, Eq, PartialEq)]\n31: pub struct RollingFileLimits {\n32:     pub max_bytes_written: Option<u64>,\n33:     pub max_records_written: Option<u64>,\n34:     pub max_nanoseconds_offset: Option<u64>,\n35:     pub interval: Option<Interval>,"
+    },
+    {
+      "id": "msr_plugin",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-plugin/src/lib.rs",
+      "member_sha256": "8b1ab32d2191965aa9801651447896071114de0c23e1bed19631e8337013881c",
+      "line_start": 32,
+      "line_end": 51,
+      "symbol": "Plugin",
+      "claim": "Typed message sender, event subscription and async message-loop API.",
+      "excerpt": "32: /// Message-driven plugin\n33: pub trait Plugin {\n34:     /// The message type\n35:     type Message;\n36: \n37:     /// The event type\n38:     type Event;\n39: \n40:     /// Endpoint for submitting messages\n41:     ///\n42:     /// Returns an endpoint for sending request messages to the plugin.\n43:     fn message_sender(&self) -> MessageSender<Self::Message>;\n44: \n45:     /// Subscribe to plugin events\n46:     ///\n47:     /// Returns an endpoint for receiving events published by the plugin.\n48:     fn subscribe_events(&self) -> BroadcastReceiver<Self::Event>;\n49: \n50:     /// Run the message loop\n51:     fn run(self) -> MessageLoop;"
+    },
+    {
+      "id": "msr_lossy_relay",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/sync/relay/mod.rs",
+      "member_sha256": "2c71bd67bd89fcbe2e8af72a76672195c6dbff4fc213215a60154fb07a8ea239",
+      "line_start": 5,
+      "line_end": 17,
+      "symbol": "Relay<T>",
+      "claim": "Single-slot relay intentionally overwrites values not yet consumed; unsuitable as an evidence queue.",
+      "excerpt": "5: /// Move single values between threads\n6: ///\n7: /// A condition variable with a single slot that allows to pass\n8: /// values from producer to consumer threads. Producers and consumers\n9: /// may arrive at any point in time.\n10: ///\n11: /// A typical scenario involves only a single producer and a single\n12: /// consumer thread implementing a handover protocol for passing\n13: /// the latest (= most recent) value between each other.\n14: ///\n15: /// The value is buffered until the consumer is ready to take it.\n16: /// Each value can be consumed at most once. Producers can replace\n17: /// the current value if it has not been consumed yet."
+    },
+    {
+      "id": "msr_fake_modbus",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr/examples/modbus-tcp-recording.rs",
+      "member_sha256": "407317d6586908c66a8bc51b52c2e3cf06f4b6fb5292d834253d83be68c9d193",
+      "line_start": 156,
+      "line_end": 174,
+      "symbol": "ModbusPlugin::setup",
+      "claim": "The named Modbus example emits an incrementing counter every second; it contains no protocol read in this path.",
+      "excerpt": "156: impl ModbusPlugin {\n157:     fn setup() -> Result<Self> {\n158:         let (message_tx, mut message_rx) = mpsc::unbounded_channel();\n159:         let (broadcast_tx, _) = broadcast::channel(100);\n160: \n161:         let event_tx = broadcast_tx.clone();\n162:         let message_loop = Box::pin(async move {\n163:             log::info!(\"Entering modbus plugin message loop\");\n164:             let mut interval = tokio::time::interval(std::time::Duration::from_secs(1));\n165:             let mut cnt = 0;\n166:             loop {\n167:                 tokio::select! {\n168:                     _ = interval.tick() => {\n169:                         let event = ModbusEvent::Data(cnt);\n170:                         if let Err(event) = event_tx.send(event) {\n171:                             log::debug!(\"No subscribers, dropping event: {:?}\", event);\n172:                         }\n173:                         cnt += 1;\n174:                     }"
+    },
+    {
+      "id": "msr_fake_recorder",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr/examples/modbus-tcp-recording.rs",
+      "member_sha256": "407317d6586908c66a8bc51b52c2e3cf06f4b6fb5292d834253d83be68c9d193",
+      "line_start": 233,
+      "line_end": 246,
+      "symbol": "RecorderPlugin::setup",
+      "claim": "The example recorder only logs the received counter.",
+      "excerpt": "233: impl RecorderPlugin {\n234:     fn setup() -> Result<Self> {\n235:         let (message_tx, mut message_rx) = mpsc::unbounded_channel();\n236:         let (broadcast_tx, _) = broadcast::channel(100);\n237:         let message_loop = Box::pin(async move {\n238:             log::info!(\"Entering recorder plugin message loop\");\n239:             loop {\n240:                 match message_rx.recv().await {\n241:                     Some(msg) => {\n242:                         log::debug!(\"Received message: {:?}\", msg);\n243:                         match msg {\n244:                             RecorderMessage::Record(data) => {\n245:                                 log::debug!(\"Recording data: {}\", data);\n246:                             }"
+    },
+    {
+      "id": "msr_unimplemented_values",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/crates/msr-core/src/register/recorder/mod.rs",
+      "member_sha256": "0e78b435efba68971ed8ceed02bfe43be4413c9b549dc506817ec0305cbd0dd3",
+      "line_start": 203,
+      "line_end": 211,
+      "symbol": "From<Value> for SerdeRegisterValue",
+      "claim": "Duration and Bytes conversion calls unimplemented!, requiring a narrow supported-value contract.",
+      "excerpt": "203: impl From<Value> for SerdeRegisterValue {\n204:     fn from(from: Value) -> Self {\n205:         use Value as V;\n206:         match from {\n207:             V::Scalar(val) => Self::from(val),\n208:             V::String(val) => Self::String(val),\n209:             V::Duration(_) => unimplemented!(),\n210:             V::Bytes(_) => unimplemented!(),\n211:         }"
+    },
+    {
+      "id": "msr_ci",
+      "archive_name": "msr-main.zip",
+      "archive_sha256": "a7be4f79aed03b24c831032bbce8b0146d38baf53f24c1f3d463c4646592f744",
+      "member": "msr-main/.github/workflows/build-and-test.yaml",
+      "member_sha256": "edf670019069477ce86b99f69fd33143cda087ea965bfd9c2c4a883676612499",
+      "line_start": 78,
+      "line_end": 87,
+      "symbol": "Build/run tests",
+      "claim": "CI declares all-feature cross-target builds and runs tests on compatible targets; local audit did not execute it.",
+      "excerpt": "78:       - name: Build tests with all features enabled\n79:         run: >-\n80:           cargo test --locked --workspace --all-targets --all-features --target ${{ matrix.target }}\n81:           --no-run\n82: \n83:       - name: Run tests with all features enabled\n84:         if: matrix.run_tests\n85:         run: >-\n86:           cargo test --locked --workspace --all-targets --all-features --target ${{ matrix.target }}\n87:           -- --nocapture --quiet"
+    },
+    {
+      "id": "ua_package",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/Cargo.toml",
+      "member_sha256": "3adb5cb06b77814d034412b1a4837f5081b98c37d809af2e197f29dc1bd10458",
+      "line_start": 1,
+      "line_end": 40,
+      "symbol": "package/features/dependencies",
+      "claim": "u-analytics 0.19.1, MIT, Rust 1.85; mandatory u-numflow 0.10; optional WASM/FFI dependencies; no default WASM/FFI activation.",
+      "excerpt": "1: [package]\n2: name = \"u-analytics\"\n3: version = \"0.19.1\"\n4: rust-version = \"1.85\"\n5: edition = \"2021\"\n6: authors = [\"iyulab\"]\n7: license = \"MIT\"\n8: description = \"Statistical process control, process capability, Weibull reliability, change-point detection, measurement system analysis (Gage R&R), correlation, regression, distribution analysis, and hypothesis testing.\"\n9: repository = \"https://github.com/iyulab/u-analytics\"\n10: keywords = [\"spc\", \"statistics\", \"quality\", \"weibull\", \"reliability\"]\n11: categories = [\"science\", \"mathematics\"]\n12: readme = \"README.md\"\n13: \n14: [lib]\n15: crate-type = [\"cdylib\", \"rlib\"]\n16: \n17: [features]\n18: wasm = [\"dep:wasm-bindgen\", \"dep:js-sys\", \"dep:serde-wasm-bindgen\", \"dep:serde_json\", \"dep:serde\", \"dep:tsify\", \"dep:serde_path_to_error\"]\n19: ffi = [\"dep:serde\", \"dep:serde_json\", \"dep:libc\"]\n20: \n21: [dependencies]\n22: u-numflow = \"0.10\"\n23: serde = { version = \"1\", features = [\"derive\"], optional = true }\n24: # Derives the TypeScript declaration from the same struct serde reads, so the\n25: # published .d.ts cannot drift from the shape the binding actually returns.\n26: tsify = { version = \"0.5\", default-features = false, features = [\"js\"], optional = true }\n27: serde_json = { version = \"1.0\", optional = true, features = [\"float_roundtrip\"] }\n28: libc = { version = \"0.2\", optional = true }\n29: wasm-bindgen = { version = \"0.2\", optional = true }\n30: serde-wasm-bindgen = { version = \"0.6\", optional = true }\n31: # Names the field and array position a request stopped deserializing at.\n32: serde_path_to_error = { version = \"0.1\", optional = true }\n33: js-sys = { version = \"0.3\", optional = true }\n34: \n35: [target.'cfg(target_arch = \"wasm32\")'.dependencies]\n36: getrandom = { version = \"0.4\", features = [\"wasm_js\"] }\n37: \n38: [dev-dependencies]\n39: serde_json = { version = \"1.0\", features = [\"float_roundtrip\"] }\n40: proptest = \"1.4\""
+    },
+    {
+      "id": "ua_license",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/LICENSE",
+      "member_sha256": "16d5280c46463f25ada2a292bf61eff7e53bb6d140501d4bb5a8af51fbc07e03",
+      "line_start": 1,
+      "line_end": 21,
+      "symbol": "MIT License",
+      "claim": "Archive source permits use subject to MIT notice; u-numflow source/licenses are not included or audited here.",
+      "excerpt": "1: MIT License\n2: \n3: Copyright (c) 2026 iyulab\n4: \n5: Permission is hereby granted, free of charge, to any person obtaining a copy\n6: of this software and associated documentation files (the \"Software\"), to deal\n7: in the Software without restriction, including without limitation the rights\n8: to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n9: copies of the Software, and to permit persons to whom the Software is\n10: furnished to do so, subject to the following conditions:\n11: \n12: The above copyright notice and this permission notice shall be included in all\n13: copies or substantial portions of the Software.\n14: \n15: THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n16: IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n17: FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n18: AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n19: LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n20: OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n21: SOFTWARE."
+    },
+    {
+      "id": "ua_modules",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/lib.rs",
+      "member_sha256": "08dfdaec5864d099ea4568fbf32ceff839cb3418b749de20eae41d16900a1905",
+      "line_start": 6,
+      "line_end": 28,
+      "symbol": "module documentation",
+      "claim": "Pure raw-f64 domain-agnostic statistics; no manufacturing identity/units/qualification semantics.",
+      "excerpt": "6: //! This crate provides industrial quality analysis tools that are\n7: //! domain-agnostic — they operate on raw `f64` data without knowledge\n8: //! of manufacturing, scheduling, or any specific consumer domain.\n9: //!\n10: //! ## Modules\n11: //!\n12: //! - [`spc`] — Control charts (X̄-R, X̄-S, I-MR, P, NP, C, U) with run rules\n13: //! - [`capability`] — Process capability indices (Cp, Cpk, Pp, Ppk, Cpm)\n14: //! - [`weibull`] — Weibull parameter estimation (MLE, MRR) and reliability analysis\n15: //! - [`detection`] — Change-point detection (CUSUM, EWMA, PELT)\n16: //! - [`smoothing`] — Time series smoothing (SES, Holt, Holt-Winters)\n17: //! - [`seasonality`] — Periodogram and dominant-period estimation (AutoPeriod)\n18: //! - [`correlation`] — Correlation analysis (Pearson, Spearman, Kendall, matrices)\n19: //! - [`regression`] — Regression analysis (simple, multiple OLS, VIF)\n20: //! - [`distribution`] — Distribution analysis (ECDF, histogram bins, QQ-plot, KS test)\n21: //! - [`testing`] — Hypothesis testing (t-tests, ANOVA, chi-squared, normality)\n22: //! - [`msa`] — Measurement System Analysis (Gage R&R, ANOVA method)\n23: //!\n24: //! ## Design Philosophy\n25: //!\n26: //! - **Domain-agnostic**: No manufacturing or process-specific types\n27: //! - **Numerical stability**: Leverages `u-numflow` for stable statistics\n28: //! - **Research-backed**: All algorithms reference academic literature"
+    },
+    {
+      "id": "ua_ewma_params",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/ewma.rs",
+      "member_sha256": "94ed6e05b140736aff1bc5ef0d5d8d59fe8768295629e9b1e2f00206a8196bd6",
+      "line_start": 98,
+      "line_end": 132,
+      "symbol": "Ewma::new / with_params",
+      "claim": "Explicit target/sigma/lambda/limit factor; finite positive sigma, lambda in (0,1].",
+      "excerpt": "98:     pub fn new(target: f64, sigma: f64) -> Option<Self> {\n99:         Self::with_params(target, sigma, 0.2, 3.0)\n100:     }\n101: \n102:     /// Creates an EWMA chart with custom parameters.\n103:     ///\n104:     /// # Parameters\n105:     ///\n106:     /// - `target`: Process target mean (mu_0, must be finite)\n107:     /// - `sigma`: Process standard deviation (must be positive and finite)\n108:     /// - `lambda`: Smoothing constant (must be in (0, 1])\n109:     /// - `l_factor`: Control limit width factor (must be positive and finite)\n110:     ///\n111:     /// # Returns\n112:     ///\n113:     /// `None` if any parameter is invalid.\n114:     pub fn with_params(target: f64, sigma: f64, lambda: f64, l_factor: f64) -> Option<Self> {\n115:         if !target.is_finite() {\n116:             return None;\n117:         }\n118:         if !sigma.is_finite() || sigma <= 0.0 {\n119:             return None;\n120:         }\n121:         if !lambda.is_finite() || lambda <= 0.0 || lambda > 1.0 {\n122:             return None;\n123:         }\n124:         if !l_factor.is_finite() || l_factor <= 0.0 {\n125:             return None;\n126:         }\n127:         Some(Self {\n128:             target,\n129:             sigma,\n130:             lambda,\n131:             l_factor,\n132:         })"
+    },
+    {
+      "id": "ua_ewma_formula",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/ewma.rs",
+      "member_sha256": "94ed6e05b140736aff1bc5ef0d5d8d59fe8768295629e9b1e2f00206a8196bd6",
+      "line_start": 135,
+      "line_end": 153,
+      "symbol": "Ewma::control_limit_half_width",
+      "claim": "Time-varying Roberts EWMA limits depend on index; tiny-lambda cancellation and arithmetic overflow need wrapper tests.",
+      "excerpt": "135:     /// Computes the time-varying control limit half-width at observation index `i`.\n136:     ///\n137:     /// The exact formula is:\n138:     /// ```text\n139:     /// L * sigma * sqrt(lambda / (2 - lambda) * (1 - (1 - lambda)^(2*i)))\n140:     /// ```\n141:     ///\n142:     /// This accounts for the reduced variance of the EWMA statistic in early\n143:     /// observations, providing tighter limits initially that widen toward the\n144:     /// asymptotic value.\n145:     ///\n146:     /// # Reference\n147:     ///\n148:     /// Roberts (1959), equation for exact EWMA variance.\n149:     fn control_limit_half_width(&self, i: usize) -> f64 {\n150:         let asymptotic_var = self.lambda / (2.0 - self.lambda);\n151:         let decay = (1.0 - self.lambda).powi(2 * i as i32);\n152:         let time_varying_var = asymptotic_var * (1.0 - decay);\n153:         self.l_factor * self.sigma * time_varying_var.sqrt()"
+    },
+    {
+      "id": "ua_ewma_missing",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/ewma.rs",
+      "member_sha256": "94ed6e05b140736aff1bc5ef0d5d8d59fe8768295629e9b1e2f00206a8196bd6",
+      "line_start": 178,
+      "line_end": 213,
+      "symbol": "Ewma::analyze",
+      "claim": "Nonfinite inputs carry prior EWMA with signal:false and consume index; these cannot be presented as known-good points.",
+      "excerpt": "178:     pub fn analyze(&self, data: &[f64]) -> Vec<EwmaResult> {\n179:         let mut results = Vec::with_capacity(data.len());\n180:         let mut z = self.target;\n181: \n182:         for (i, &x) in data.iter().enumerate() {\n183:             if !x.is_finite() {\n184:                 // Non-finite observations: carry forward the previous EWMA value.\n185:                 let half_width = self.control_limit_half_width(i + 1);\n186:                 results.push(EwmaResult {\n187:                     ewma: z,\n188:                     ucl: self.target + half_width,\n189:                     lcl: self.target - half_width,\n190:                     signal: false,\n191:                     index: i,\n192:                 });\n193:                 continue;\n194:             }\n195: \n196:             z = self.lambda * x + (1.0 - self.lambda) * z;\n197: \n198:             // i is 0-based, but the control limit formula uses 1-based indexing\n199:             let half_width = self.control_limit_half_width(i + 1);\n200:             let ucl = self.target + half_width;\n201:             let lcl = self.target - half_width;\n202:             let signal = z > ucl || z < lcl;\n203: \n204:             results.push(EwmaResult {\n205:                 ewma: z,\n206:                 ucl,\n207:                 lcl,\n208:                 signal,\n209:                 index: i,\n210:             });\n211:         }\n212: \n213:         results"
+    },
+    {
+      "id": "ua_ewma_oracle",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/ewma.rs",
+      "member_sha256": "94ed6e05b140736aff1bc5ef0d5d8d59fe8768295629e9b1e2f00206a8196bd6",
+      "line_start": 469,
+      "line_end": 500,
+      "symbol": "test_ewma_numeric_reference_roberts",
+      "claim": "Exact oracle: target0/sigma1/lambda0.2, inputs[1,1,1] -> [0.2,0.36,0.488].",
+      "excerpt": "469:     /// Verifies exact numeric values from the spec.\n470:     ///\n471:     /// μ₀=0, σ=1, λ=0.2, Z₀=0, x=1.0 repeated:\n472:     /// Z₁ = 0.2·1.0 + 0.8·0.0 = 0.200\n473:     /// Z₂ = 0.2·1.0 + 0.8·0.2 = 0.360\n474:     /// Z₃ = 0.2·1.0 + 0.8·0.36 = 0.488\n475:     ///\n476:     /// Asymptotic UCL (λ=0.2, L=3, σ=1):\n477:     /// UCL_∞ = 3·√(0.2/1.8) = 3·√0.1111 ≈ 1.0000\n478:     ///\n479:     /// Reference: Roberts (1959), Technometrics 1(3).\n480:     #[test]\n481:     fn test_ewma_numeric_reference_roberts() {\n482:         let ewma = Ewma::with_params(0.0, 1.0, 0.2, 3.0).expect(\"valid params\");\n483:         let data = [1.0f64; 3];\n484:         let results = ewma.analyze(&data);\n485: \n486:         // Z_i values\n487:         assert!(\n488:             (results[0].ewma - 0.2).abs() < 1e-10,\n489:             \"Z_1 expected 0.2, got {}\",\n490:             results[0].ewma\n491:         );\n492:         assert!(\n493:             (results[1].ewma - 0.36).abs() < 1e-10,\n494:             \"Z_2 expected 0.36, got {}\",\n495:             results[1].ewma\n496:         );\n497:         assert!(\n498:             (results[2].ewma - 0.488).abs() < 1e-10,\n499:             \"Z_3 expected 0.488, got {}\",\n500:             results[2].ewma"
+    },
+    {
+      "id": "ua_cusum",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/cusum.rs",
+      "member_sha256": "c65f5edeeae327990b5047e38d0c2c8300d0c654913b11a6de464e722150d087",
+      "line_start": 147,
+      "line_end": 178,
+      "symbol": "Cusum::analyze",
+      "claim": "Standardized two-sided cumulative sum; skip/carry nonfinite input with signal:false; no auto-reset after signal.",
+      "excerpt": "147:     pub fn analyze(&self, data: &[f64]) -> Vec<CusumResult> {\n148:         let mut results = Vec::with_capacity(data.len());\n149:         let mut s_upper = 0.0_f64;\n150:         let mut s_lower = 0.0_f64;\n151: \n152:         for (i, &x) in data.iter().enumerate() {\n153:             if !x.is_finite() {\n154:                 // Non-finite observations: carry forward previous CUSUM values, no signal.\n155:                 results.push(CusumResult {\n156:                     s_upper,\n157:                     s_lower,\n158:                     signal: false,\n159:                     index: i,\n160:                 });\n161:                 continue;\n162:             }\n163: \n164:             let z = (x - self.target) / self.sigma;\n165:             s_upper = (s_upper + z - self.k).max(0.0);\n166:             s_lower = (s_lower - z - self.k).max(0.0);\n167: \n168:             let signal = s_upper > self.h || s_lower > self.h;\n169: \n170:             results.push(CusumResult {\n171:                 s_upper,\n172:                 s_lower,\n173:                 signal,\n174:                 index: i,\n175:             });\n176:         }\n177: \n178:         results"
+    },
+    {
+      "id": "ua_cusum_oracle",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/cusum.rs",
+      "member_sha256": "c65f5edeeae327990b5047e38d0c2c8300d0c654913b11a6de464e722150d087",
+      "line_start": 435,
+      "line_end": 475,
+      "symbol": "test_cusum_numeric_reference_montgomery",
+      "claim": "Oracle: target0/sigma1/k0.5/h4.77, inputs1.5x5 -> upper[1,2,3,4,5], only fifth exceeds threshold.",
+      "excerpt": "435:     fn test_cusum_numeric_reference_montgomery() {\n436:         let cusum = Cusum::with_params(0.0, 1.0, 0.5, 4.77).expect(\"valid params\");\n437:         let data = [1.5f64; 5];\n438:         let results = cusum.analyze(&data);\n439: \n440:         // Step-by-step accumulation (sigma=1, so z_i = x_i - mu0 = 1.5)\n441:         assert!(\n442:             (results[0].s_upper - 1.0).abs() < 1e-10,\n443:             \"C+_1 expected 1.0, got {}\",\n444:             results[0].s_upper\n445:         );\n446:         assert!(\n447:             (results[1].s_upper - 2.0).abs() < 1e-10,\n448:             \"C+_2 expected 2.0, got {}\",\n449:             results[1].s_upper\n450:         );\n451:         assert!(\n452:             (results[2].s_upper - 3.0).abs() < 1e-10,\n453:             \"C+_3 expected 3.0, got {}\",\n454:             results[2].s_upper\n455:         );\n456:         assert!(\n457:             (results[3].s_upper - 4.0).abs() < 1e-10,\n458:             \"C+_4 expected 4.0, got {}\",\n459:             results[3].s_upper\n460:         );\n461:         assert!(\n462:             (results[4].s_upper - 5.0).abs() < 1e-10,\n463:             \"C+_5 expected 5.0, got {}\",\n464:             results[4].s_upper\n465:         );\n466: \n467:         // Only the 5th point exceeds h=4.77\n468:         assert!(!results[0].signal, \"point 1 should not signal\");\n469:         assert!(!results[1].signal, \"point 2 should not signal\");\n470:         assert!(!results[2].signal, \"point 3 should not signal\");\n471:         assert!(!results[3].signal, \"point 4 should not signal\");\n472:         assert!(results[4].signal, \"point 5 should signal (5.0 > 4.77)\");\n473: \n474:         // Lower CUSUM should remain 0 (no downward shift)\n475:         for r in &results {"
+    },
+    {
+      "id": "ua_imr_baseline",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/spc/variables.rs",
+      "member_sha256": "c38be416df6e3b8b5a6769486dab526a1900f6e715fad0c74f0471ca6dc1e9a5",
+      "line_start": 837,
+      "line_end": 864,
+      "symbol": "IndividualMRChart::recompute",
+      "claim": "I-MR derives baseline mean and moving-range spread from all retained observations.",
+      "excerpt": "837:     fn recompute(&mut self) {\n838:         if self.observations.len() < 2 {\n839:             self.i_limits = None;\n840:             self.mr_limits = None;\n841:             self.i_points.clear();\n842:             self.mr_points.clear();\n843:             return;\n844:         }\n845: \n846:         // Compute moving ranges\n847:         let mr_values: Vec<f64> = self\n848:             .observations\n849:             .windows(2)\n850:             .map(|w| (w[1] - w[0]).abs())\n851:             .collect();\n852: \n853:         // X-bar and MR-bar\n854:         let x_bar = u_numflow::stats::mean(&self.observations)\n855:             .expect(\"observations should be non-empty with finite values\");\n856:         let mr_bar = u_numflow::stats::mean(&mr_values)\n857:             .expect(\"mr_values should be non-empty with finite values\");\n858: \n859:         // I chart limits\n860:         self.i_limits = Some(ControlLimits {\n861:             ucl: x_bar + E2 * mr_bar,\n862:             cl: x_bar,\n863:             lcl: x_bar - E2 * mr_bar,\n864:         });"
+    },
+    {
+      "id": "ua_imr_dynamic",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/spc/variables.rs",
+      "member_sha256": "c38be416df6e3b8b5a6769486dab526a1900f6e715fad0c74f0471ca6dc1e9a5",
+      "line_start": 916,
+      "line_end": 927,
+      "symbol": "IndividualMRChart::add_sample",
+      "claim": "Every new observation triggers full recomputation; use for bounded reference estimation, not automatically adaptive monitoring.",
+      "excerpt": "916: impl ControlChart for IndividualMRChart {\n917:     /// Add a single observation. The sample slice must contain exactly one element.\n918:     fn add_sample(&mut self, sample: &[f64]) -> Result<(), ControlChartError> {\n919:         check_sample(sample, 1)?;\n920:         self.observations.push(sample[0]);\n921:         self.recompute();\n922:         Ok(())\n923:     }\n924: \n925:     fn control_limits(&self) -> Option<ControlLimits> {\n926:         self.i_limits.clone()\n927:     }"
+    },
+    {
+      "id": "ua_chart_validation",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/spc/chart.rs",
+      "member_sha256": "c0ba6b67d7aaabb7a2ae1968acd8bcf0fee637f7e72838999fd72fe06e782b2b",
+      "line_start": 115,
+      "line_end": 154,
+      "symbol": "ControlChart / subgroup limits",
+      "claim": "Rejects wrong sample length/nonfinite input; subgroup sizes2..25. These limits are not adequate minimum-evidence policy by themselves.",
+      "excerpt": "115: pub trait ControlChart {\n116:     /// Add a sample (subgroup) to the chart.\n117:     ///\n118:     /// For subgroup charts (X-bar-R, X-bar-S), the slice contains the\n119:     /// individual measurements within one subgroup.\n120:     ///\n121:     /// For individual charts (I-MR), the slice contains exactly one element.\n122:     ///\n123:     /// # Errors\n124:     ///\n125:     /// [`ControlChartError::SampleLengthMismatch`] if the slice is not the\n126:     /// chart's sample length, or [`ControlChartError::NonFiniteValue`] if it\n127:     /// holds a NaN or infinity. The chart is left unchanged. A rejected sample\n128:     /// used to be dropped without a word, so every later point sat one\n129:     /// position off the input it came from.\n130:     fn add_sample(&mut self, sample: &[f64]) -> Result<(), ControlChartError>;\n131: \n132:     /// Get the computed control limits, or `None` if insufficient data.\n133:     fn control_limits(&self) -> Option<ControlLimits>;\n134: \n135:     /// Check if the process is in statistical control.\n136:     ///\n137:     /// Returns `true` if no violations have been detected across all points.\n138:     fn is_in_control(&self) -> bool;\n139: \n140:     /// Get all violations detected across all chart points.\n141:     fn violations(&self) -> Vec<Violation>;\n142: \n143:     /// Get all chart points.\n144:     fn points(&self) -> &[ChartPoint];\n145: }\n146: \n147: /// Smallest subgroup size the variables-chart factor tables cover.\n148: pub const MIN_SUBGROUP_SIZE: usize = 2;\n149: \n150: /// Largest subgroup size the variables-chart factor tables cover.\n151: ///\n152: /// The factor tables (A2, A3, D3, D4, B3, B4, d2, c4) are indexed by subgroup\n153: /// size, so this is the highest `n` for which control limits can be computed.\n154: pub const MAX_SUBGROUP_SIZE: usize = 25;"
+    },
+    {
+      "id": "ua_run_rule_count",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/spc/rules.rs",
+      "member_sha256": "7dafcd214407eefce84d7f23977496ffe88f177affbbdc880a4be66e7ab63c6a",
+      "line_start": 27,
+      "line_end": 42,
+      "symbol": "WesternElectricRules / NelsonRules",
+      "claim": "The named Western Electric preset uses nine same-side points; freeze exact count semantics rather than relying on preset names.",
+      "excerpt": "27: /// Western Electric rules (4 rules).\n28: ///\n29: /// A subset of Nelson's rules, these are the original run tests from the\n30: /// Western Electric *Statistical Quality Control Handbook* (1956):\n31: ///\n32: /// 1. Any point beyond 3 sigma (Nelson Rule 1)\n33: /// 2. 2 of 3 consecutive points beyond 2 sigma, same side (Nelson Rule 5)\n34: /// 3. 4 of 5 consecutive points beyond 1 sigma, same side (Nelson Rule 6)\n35: /// 4. 9 consecutive points on the same side of center line (Nelson Rule 2)\n36: pub struct WesternElectricRules;\n37: \n38: /// Nelson rules (8 rules, superset of Western Electric).\n39: ///\n40: /// The full set of eight tests for special causes as defined by\n41: /// Nelson (1984). Rules 1, 2, 5, and 6 correspond to the Western\n42: /// Electric rules."
+    },
+    {
+      "id": "ua_capability_semantics",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/capability/indices.rs",
+      "member_sha256": "67ef53497b369852d56b87b62d3b4e6f49548c8fa94de14bd6bc8e36843cae4a",
+      "line_start": 214,
+      "line_end": 260,
+      "symbol": "ProcessCapability::compute / compute_overall",
+      "claim": "Within sigma required for Cp/Cpk; flat-vector overall computation returns short-term indices as None.",
+      "excerpt": "214:     pub fn compute(&self, data: &[f64], sigma_within: f64) -> Option<CapabilityIndices> {\n215:         if !sigma_within.is_finite() || sigma_within <= 0.0 {\n216:             return None;\n217:         }\n218:         let x_bar = stats::mean(data)?;\n219:         let sigma_overall = stats::std_dev(data)?;\n220: \n221:         Some(self.compute_indices(data, x_bar, Some(sigma_within), sigma_overall))\n222:     }\n223: \n224:     /// Computes the long-term (performance) indices only.\n225:     ///\n226:     /// Use this when no within-subgroup sigma is available -- a flat vector\n227:     /// with no rational subgrouping. Pp/Ppk/Ppu/Ppl come from the overall\n228:     /// sample standard deviation, and Cpm from the spread about the target,\n229:     /// as in [`ProcessCapability::compute`]. The short-term quartet\n230:     /// (`cp`, `cpk`, `cpu`, `cpl`) and `std_dev_within` are `None`: filling\n231:     /// them from the overall sigma would make `cp` equal `pp` for every\n232:     /// input, a long-term number under a short-term name. To report Cp/Cpk,\n233:     /// estimate the within sigma from a control chart (R-bar/d2, S-bar/c4 or\n234:     /// MR-bar/d2) and call [`ProcessCapability::compute`].\n235:     ///\n236:     /// # Returns\n237:     ///\n238:     /// `None` if:\n239:     /// - `data` has fewer than 2 elements\n240:     /// - `data` contains NaN or infinity values\n241:     ///\n242:     /// # Examples\n243:     ///\n244:     /// ```\n245:     /// use u_analytics::capability::ProcessCapability;\n246:     ///\n247:     /// let spec = ProcessCapability::new(Some(11.0), Some(9.0)).unwrap();\n248:     /// let data = [9.5, 10.0, 10.2, 9.8, 10.1, 10.3, 9.9, 10.0];\n249:     ///\n250:     /// let indices = spec.compute_overall(&data).unwrap();\n251:     /// assert!(indices.pp.unwrap() > 0.0);\n252:     /// // No within sigma, so no short-term index is claimed.\n253:     /// assert!(indices.cp.is_none());\n254:     /// assert!(indices.std_dev_within.is_none());\n255:     /// ```\n256:     pub fn compute_overall(&self, data: &[f64]) -> Option<CapabilityIndices> {\n257:         let x_bar = stats::mean(data)?;\n258:         let sigma_overall = stats::std_dev(data)?;\n259: \n260:         Some(self.compute_indices(data, x_bar, None, sigma_overall))"
+    },
+    {
+      "id": "ua_capability_zero",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/capability/indices.rs",
+      "member_sha256": "67ef53497b369852d56b87b62d3b4e6f49548c8fa94de14bd6bc8e36843cae4a",
+      "line_start": 272,
+      "line_end": 298,
+      "symbol": "ProcessCapability::compute_indices",
+      "claim": "Overall indices divide directly by sigma_overall; explicit zero-spread and finite-output handling is needed before JSON retention.",
+      "excerpt": "272:         // Short-term indices (within-group sigma) -- only with a within sigma.\n273:         let cpu = sigma_within.and_then(|s| self.usl.map(|u| (u - x_bar) / (3.0 * s)));\n274:         let cpl = sigma_within.and_then(|s| self.lsl.map(|l| (x_bar - l) / (3.0 * s)));\n275:         let cp = match (sigma_within, self.usl, self.lsl) {\n276:             (Some(s), Some(u), Some(l)) => Some((u - l) / (6.0 * s)),\n277:             _ => None,\n278:         };\n279:         let cpk = match (cpu, cpl) {\n280:             (Some(u), Some(l)) => Some(u.min(l)),\n281:             (Some(u), None) => Some(u),\n282:             (None, Some(l)) => Some(l),\n283:             (None, None) => None,\n284:         };\n285: \n286:         // Long-term indices (overall sigma)\n287:         let ppu = self.usl.map(|u| (u - x_bar) / (3.0 * sigma_overall));\n288:         let ppl = self.lsl.map(|l| (x_bar - l) / (3.0 * sigma_overall));\n289:         let pp = match (self.usl, self.lsl) {\n290:             (Some(u), Some(l)) => Some((u - l) / (6.0 * sigma_overall)),\n291:             _ => None,\n292:         };\n293:         let ppk = match (ppu, ppl) {\n294:             (Some(u), Some(l)) => Some(u.min(l)),\n295:             (Some(u), None) => Some(u),\n296:             (None, Some(l)) => Some(l),\n297:             (None, None) => None,\n298:         };"
+    },
+    {
+      "id": "ua_capability_oracle",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/capability/indices.rs",
+      "member_sha256": "67ef53497b369852d56b87b62d3b4e6f49548c8fa94de14bd6bc8e36843cae4a",
+      "line_start": 643,
+      "line_end": 668,
+      "symbol": "cp_cpk_montgomery_2020_reference",
+      "claim": "Numerical Cp/Cpk oracle: limits73.95/74.05, mean74.001, within sigma0.0099.",
+      "excerpt": "643:     /// Exact reference from Montgomery (2020), §7.1.\n644:     ///\n645:     /// μ = 74.001, σ_within = 0.0099, USL = 74.05, LSL = 73.95\n646:     ///\n647:     /// Cp  = (74.05 - 73.95) / (6 × 0.0099) = 0.1 / 0.0594 = 1.6835\n648:     /// Cpu = (74.05 - 74.001) / (3 × 0.0099) = 0.049 / 0.0297 = 1.6499\n649:     /// Cpl = (74.001 - 73.95) / (3 × 0.0099) = 0.051 / 0.0297 = 1.7172\n650:     /// Cpk = min(1.6499, 1.7172) = 1.6499\n651:     #[test]\n652:     fn cp_cpk_montgomery_2020_reference() {\n653:         let usl = 74.05_f64;\n654:         let lsl = 73.95_f64;\n655:         let mu = 74.001_f64;\n656:         let sigma_within = 0.0099_f64;\n657: \n658:         let spec = ProcessCapability::new(Some(usl), Some(lsl)).unwrap();\n659: \n660:         // Single-point data: mean == mu, sigma_overall irrelevant for Cp/Cpk.\n661:         // Use many identical points so sample mean == mu exactly.\n662:         let data = vec![mu; 100];\n663:         let indices = spec.compute(&data, sigma_within).unwrap();\n664: \n665:         let cp = indices.cp.unwrap();\n666:         let expected_cp = (usl - lsl) / (6.0 * sigma_within); // 1.6835...\n667:         assert!(\n668:             (cp - expected_cp).abs() < 0.001,"
+    },
+    {
+      "id": "ua_wire_strict",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/wire.rs",
+      "member_sha256": "e37c8f527e7a1fd9b13c5bc668ed3708a6e53de264f338b1f6018cc78bfacf5f",
+      "line_start": 1606,
+      "line_end": 1627,
+      "symbol": "CapabilityInputDto",
+      "claim": "Feature-gated JSON uses deny_unknown_fields and carries sigma_within/target explicitly.",
+      "excerpt": "1606: pub(crate) struct CapabilityInputDto {\n1607:     pub(crate) data: Vec<f64>,\n1608:     #[serde(default)]\n1609:     #[cfg_attr(feature = \"wasm\", tsify(optional))]\n1610:     #[cfg_attr(feature = \"wasm\", tsify(type = \"number | null\"))]\n1611:     pub(crate) usl: Option<f64>,\n1612:     #[serde(default)]\n1613:     #[cfg_attr(feature = \"wasm\", tsify(optional))]\n1614:     #[cfg_attr(feature = \"wasm\", tsify(type = \"number | null\"))]\n1615:     pub(crate) lsl: Option<f64>,\n1616:     /// Short-term (within-subgroup) sigma, normally estimated from a control\n1617:     /// chart as R-bar/d2 or S-bar/c4. It cannot be recovered from `data`: the\n1618:     /// subgroup structure is not in a flat measurement vector.\n1619:     #[serde(default)]\n1620:     #[cfg_attr(feature = \"wasm\", tsify(optional))]\n1621:     #[cfg_attr(feature = \"wasm\", tsify(type = \"number | null\"))]\n1622:     pub(crate) sigma_within: Option<f64>,\n1623:     /// Process target for Cpm. Without it `cpm` is `null`.\n1624:     #[serde(default)]\n1625:     #[cfg_attr(feature = \"wasm\", tsify(optional))]\n1626:     #[cfg_attr(feature = \"wasm\", tsify(type = \"number | null\"))]\n1627:     pub(crate) target: Option<f64>,"
+    },
+    {
+      "id": "ua_wire_capability",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/wire.rs",
+      "member_sha256": "e37c8f527e7a1fd9b13c5bc668ed3708a6e53de264f338b1f6018cc78bfacf5f",
+      "line_start": 1681,
+      "line_end": 1728,
+      "symbol": "capability_dto",
+      "claim": "Carries sigma-source/null semantics through the wire; no automatic capability qualification threshold is enforced.",
+      "excerpt": "1681:     // The crate decides what a missing within sigma means: `compute_overall`\n1682:     // reports the long-term indices only, so the short-term quartet and\n1683:     // `std_dev_within` arrive as `None` and are passed through as such.\n1684:     let indices = match input.sigma_within {\n1685:         Some(sigma_within) => {\n1686:             if !sigma_within.is_finite() || sigma_within <= 0.0 {\n1687:                 return Err(WireError::out_of_range(\n1688:                     \"sigma_within\",\n1689:                     Some(0.0),\n1690:                     None,\n1691:                     sigma_within,\n1692:                     format!(\n1693:                         \"sigma_within must be a positive, finite number (R-bar/d2 or \\\n1694:                          S-bar/c4 from the control chart), got {sigma_within}\"\n1695:                     ),\n1696:                 ));\n1697:             }\n1698:             spec.compute(&data, sigma_within)\n1699:         }\n1700:         None => spec.compute_overall(&data),\n1701:     }\n1702:     .ok_or_else(|| {\n1703:         WireError::invalid_input(\"data: every value is the same, so no spread to measure against\")\n1704:             .about(\"data\")\n1705:     })?;\n1706: \n1707:     let dto = CapabilityDto {\n1708:         mean: indices.mean,\n1709:         sigma_source: if indices.std_dev_within.is_some() {\n1710:             \"within\"\n1711:         } else {\n1712:             \"overall\"\n1713:         },\n1714:         std_dev_within: indices.std_dev_within,\n1715:         std_dev_overall: indices.std_dev_overall,\n1716:         cp: indices.cp,\n1717:         cpk: indices.cpk,\n1718:         cpu: indices.cpu,\n1719:         cpl: indices.cpl,\n1720:         pp: indices.pp,\n1721:         ppk: indices.ppk,\n1722:         ppu: indices.ppu,\n1723:         ppl: indices.ppl,\n1724:         // Not a short-term index: Cpm is the spread about the target, the\n1725:         // same whichever sigma the caller could supply.\n1726:         cpm: indices.cpm,\n1727:     };\n1728:     Ok(dto)"
+    },
+    {
+      "id": "ua_msa_shape",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/msa/mod.rs",
+      "member_sha256": "57a053b9ff168bab259e43b6a0b6600d0908be8a0f6930f11241e679b346b0fd",
+      "line_start": 25,
+      "line_end": 35,
+      "symbol": "GageRRInput",
+      "claim": "Balanced measurements[part][operator][trial] plus optional tolerance.",
+      "excerpt": "25: /// Input data for a Gage R&R study.\n26: ///\n27: /// The `measurements` field is a 3D array indexed as `[part][operator][trial]`.\n28: /// All parts must have the same number of operators, and all operator×part cells\n29: /// must have the same number of trials.\n30: pub struct GageRRInput {\n31:     /// 3D measurement data: `measurements[part][operator][trial]`.\n32:     pub measurements: Vec<Vec<Vec<f64>>>,\n33:     /// Process tolerance (USL − LSL), optional for %Tolerance calculation.\n34:     pub tolerance: Option<f64>,\n35: }"
+    },
+    {
+      "id": "ua_msa_validate",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/msa/mod.rs",
+      "member_sha256": "57a053b9ff168bab259e43b6a0b6600d0908be8a0f6930f11241e679b346b0fd",
+      "line_start": 224,
+      "line_end": 255,
+      "symbol": "validate_measurements",
+      "claim": "At least2parts/2operators/2trials; balanced finite cells required.",
+      "excerpt": "224: /// Validate the 3D measurement array. Returns `(n_parts, n_operators, n_trials)`\n225: /// or an error message.\n226: fn validate_measurements(\n227:     measurements: &[Vec<Vec<f64>>],\n228: ) -> Result<(usize, usize, usize), &'static str> {\n229:     let n_parts = measurements.len();\n230:     if n_parts < 2 {\n231:         return Err(\"at least 2 parts are required\");\n232:     }\n233: \n234:     let n_operators = measurements[0].len();\n235:     if n_operators < 2 {\n236:         return Err(\"at least 2 operators are required\");\n237:     }\n238: \n239:     let n_trials = measurements[0][0].len();\n240:     if n_trials < 2 {\n241:         return Err(\"at least 2 trials are required\");\n242:     }\n243: \n244:     for part in measurements {\n245:         if part.len() != n_operators {\n246:             return Err(\"all parts must have the same number of operators\");\n247:         }\n248:         for trials in part {\n249:             if trials.len() != n_trials {\n250:                 return Err(\"all operator×part cells must have the same number of trials\");\n251:             }\n252:             for &v in trials {\n253:                 if !v.is_finite() {\n254:                     return Err(\"all measurements must be finite\");\n255:                 }"
+    },
+    {
+      "id": "ua_msa_method",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/msa/mod.rs",
+      "member_sha256": "57a053b9ff168bab259e43b6a0b6600d0908be8a0f6930f11241e679b346b0fd",
+      "line_start": 290,
+      "line_end": 301,
+      "symbol": "gage_rr_xbar_r",
+      "claim": "Average-range method further restricts trial/operator counts2..3, parts2..10.",
+      "excerpt": "290: pub fn gage_rr_xbar_r(input: &GageRRInput) -> Result<GageRRResult, &'static str> {\n291:     let (n_parts, n_operators, n_trials) = validate_measurements(&input.measurements)?;\n292: \n293:     // Validate supported ranges for K-factor tables\n294:     if !(2..=3).contains(&n_trials) {\n295:         return Err(\"X̄-R method supports 2 or 3 trials\");\n296:     }\n297:     if !(2..=3).contains(&n_operators) {\n298:         return Err(\"X̄-R method supports 2 or 3 operators\");\n299:     }\n300:     if !(2..=10).contains(&n_parts) {\n301:         return Err(\"X̄-R method supports 2 to 10 parts\");"
+    },
+    {
+      "id": "ua_pelt_cost",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/src/detection/pelt.rs",
+      "member_sha256": "e18cc4eb5d59ccc43f13fd6ee5bae9a355f9f58ff36fb626f1ea8c78b9f267e8",
+      "line_start": 23,
+      "line_end": 26,
+      "symbol": "Complexity",
+      "claim": "PELT expected linear but worst-case quadratic; keep out of first bounded online assessment.",
+      "excerpt": "23: //! # Complexity\n24: //!\n25: //! Expected O(n) under mild conditions on the cost function.\n26: //! Worst case O(n^2) (no pruning effective)."
+    },
+    {
+      "id": "ua_ci",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/.github/workflows/ci.yml",
+      "member_sha256": "f81532e0af7a429ac273ba5904412e7d52affc963a97eaefd5081f0d3cdcfddc",
+      "line_start": 97,
+      "line_end": 107,
+      "symbol": "Test job",
+      "claim": "CI declares native all-target and doc tests; this audit did not run them.",
+      "excerpt": "97:       - uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # master\n98:         with:\n99:           toolchain: stable\n100:       - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2\n101:         with:\n102:           save-if: ${{ github.ref == 'refs/heads/main' }}\n103:       - run: cargo test --all-targets\n104:       # `--all-targets` expands to lib/bins/tests/benches/examples and\n105:       # deliberately excludes doc-tests, so they need their own invocation.\n106:       # Without this step the examples in the public docs go unverified.\n107:       - run: cargo test --doc"
+    },
+    {
+      "id": "ua_release",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/CHANGELOG.md",
+      "member_sha256": "b313ee796a45313b6686adb332d0cc0a9febee113b940a1ebbb90165454cbbee",
+      "line_start": 9,
+      "line_end": 17,
+      "symbol": "0.19.1",
+      "claim": "Archive release date2026-10-07; no remote release/issue state was checked.",
+      "excerpt": "9: ## [0.19.1] - 2026-10-07\n10: \n11: Depends on u-numflow 0.10. The .NET client is `UAnalytics` 0.14.0.\n12: \n13: ### Added\n14: \n15: - `UAnalytics` carries the native library for `linux-arm64` (glibc 2.39 or later).\n16: \n17: ### Changed"
+    },
+    {
+      "id": "ua_security_drift",
+      "archive_name": "u-analytics-main (1).zip",
+      "archive_sha256": "b160fa89c84ce8cb9341bb7540bd0e8f47bea9485a14462860e7cdedbb5906c6",
+      "member": "u-analytics-main/SECURITY.md",
+      "member_sha256": "8b3e8be2e98e40925c09bc8e77ec48c6e109a1b9e839bea732f45bab0085c3c2",
+      "line_start": 3,
+      "line_end": 14,
+      "symbol": "Supported versions",
+      "claim": "Security table still calls0.7.0 latest while Cargo says0.19.1; documentation version drift is present.",
+      "excerpt": "3: ## Supported versions\n4: \n5: This project is developed in the open and releases move quickly. Security fixes\n6: are issued for the **latest published release only**; there are no long-term\n7: support branches.\n8: \n9: | Version | Supported |\n10: | ------- | --------- |\n11: | 0.7.0 (latest) | :white_check_mark: |\n12: | anything older | :x: |\n13: \n14: If you are pinned to an older version, the fix will be to upgrade."
+    }
+  ]
+}

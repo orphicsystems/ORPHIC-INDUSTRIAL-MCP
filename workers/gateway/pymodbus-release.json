@@ -1,0 +1,22 @@
+{
+  "source": "https://pypi.org/pypi/pymodbus/3.11.4/json",
+  "version": "3.11.4",
+  "requires_python": ">=3.10.0",
+  "license_expression": null,
+  "files": [
+    {
+      "filename": "pymodbus-3.11.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/02/80/84c32440949c77f2c201c38e5fa56fd8f19da31bf24df55bdbdaba67767c/pymodbus-3.11.4-py3-none-any.whl",
+      "sha256": "89865929f53bd5e32b4076dde00ee86d9b8afb1686832ed74e69d55df22729c3",
+      "size_bytes": 166002
+    },
+    {
+      "filename": "pymodbus-3.11.4.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/2a/af/bbb716301ab9c60f0702c3cdf72cc0e373286a5648fe16bc4431400489dc/pymodbus-3.11.4.tar.gz",
+      "sha256": "6910e385cb6b2f983cd457e9ecee2ff580dbb23cf3d84aefec0845e71edd606a",
+      "size_bytes": 163422
+    }
+  ],
+  "selected_extras": [],
+  "network_dependency": "Existing permitted PyPI/files.pythonhosted.org hosts; no service credentials."
+}

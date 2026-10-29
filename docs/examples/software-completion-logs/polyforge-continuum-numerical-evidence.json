@@ -1,0 +1,58 @@
+{
+  "scope": "Synthetic thin-cavity numerical controls; no physical material model validation.",
+  "solver_identity": {
+    "solver_revision": "polyforge.continuum_fv/0.1",
+    "solver_code_sha256": "6761c490aa3549fb5b994dde42967429623063bad1015a99d781cbe33c97aa76",
+    "numpy_version": "2.3.5"
+  },
+  "uniform_gate_mesh_convergence": [
+    {
+      "nx": 8,
+      "ny": 1,
+      "status": "filled",
+      "cumulative_steps": 28,
+      "computed_fill_time_s": 5.7421875,
+      "independent_fill_time_s": 5.906250000000001,
+      "relative_error": -0.027777777777777925,
+      "relative_volume_balance_error": 7.411538288475128e-16
+    },
+    {
+      "nx": 16,
+      "ny": 1,
+      "status": "filled",
+      "cumulative_steps": 60,
+      "computed_fill_time_s": 5.888671875,
+      "independent_fill_time_s": 5.976562500000002,
+      "relative_error": -0.01470588235294147,
+      "relative_volume_balance_error": 2.117582368135751e-15
+    },
+    {
+      "nx": 32,
+      "ny": 1,
+      "status": "filled",
+      "cumulative_steps": 124,
+      "computed_fill_time_s": 5.94873046875,
+      "independent_fill_time_s": 5.994140625000001,
+      "relative_error": -0.0075757575757577226,
+      "relative_volume_balance_error": 2.964615315390051e-15
+    }
+  ],
+  "transverse_gate": {
+    "nx": 12,
+    "ny": 5,
+    "gate_rows": [
+      2
+    ],
+    "steps": 20,
+    "fill_fraction": 0.2720084607477439,
+    "relative_volume_balance_error": 1.0587911840678754e-16,
+    "split_20_plus_20_equals_40": true
+  },
+  "source_sha256": {
+    "polyforge/continuum.py": "8dc29a6fb8284235ee371257b21c9cc77d619b8c8ad75aeb3b983288263b0404",
+    "workers/nvidia/polyforge_nvidia_worker/continuum.py": "6761c490aa3549fb5b994dde42967429623063bad1015a99d781cbe33c97aa76",
+    "workers/nvidia/polyforge_nvidia_worker/__main__.py": "d1825476fc4139ed1a54865ba9b2085340ed53852c5df1210038855781cdde58",
+    "tests/test_continuum.py": "e9e56eef4cfc4a8d4314d8d0a97bc628d7a70147520009af0122d09f75d47280",
+    "docs/continuum-research.md": "3387c2ecc199743603f315aa65c64174d32f8ea123b4041e4c2c1b4e3d5de7ce"
+  }
+}

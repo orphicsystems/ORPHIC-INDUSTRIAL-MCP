@@ -1,0 +1,102 @@
+test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) ... 
+  test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='screen') ... FAIL
+  test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='verify') ... FAIL
+  test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='validate_verification') ... FAIL
+
+======================================================================
+FAIL: test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='screen')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 341, in test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay
+    invoke()
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 334, in <lambda>
+    'screen': lambda: self.domain.screen(answer['result']['input_snapshot']),
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 584, in screen
+    prepared = self._prepare(data)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 385, in _prepare
+    original = self._document(candidate, plan, 'candidates', known, parents, p['purpose'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 348, in _document
+    original = _json(self.artifacts.read(artifact['id']), MAX_DOCUMENT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Artifact read occurred
+
+======================================================================
+FAIL: test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='verify')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 341, in test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay
+    invoke()
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 335, in <lambda>
+    'verify': lambda: self.domain.verify({'screening_id': answer['record']['id']}),
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 648, in verify
+    record, prepared, retained = self._reconstruct(data['screening_id'], purpose)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 604, in _reconstruct
+    prepared = self._prepare(p['input_snapshot'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 385, in _prepare
+    original = self._document(candidate, plan, 'candidates', known, parents, p['purpose'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 348, in _document
+    original = _json(self.artifacts.read(artifact['id']), MAX_DOCUMENT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Artifact read occurred
+
+======================================================================
+FAIL: test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay (test_molecular_screening.MolecularScreeningTests.test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay) (operation='validate_verification')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 341, in test_source_payload_hash_corruption_refuses_before_artifact_read_or_replay
+    invoke()
+  File "/workspace/PolyForge-Material-Engine/tests/test_molecular_screening.py", line 336, in <lambda>
+    'validate_verification': lambda: self.domain.validate_verification(proof['record']['id'])}
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 664, in validate_verification
+    screening = self.replay(verification['payload']['screening_id'], purpose)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 629, in replay
+    record, prepared, retained = self._reconstruct(screening_id, purpose)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 604, in _reconstruct
+    prepared = self._prepare(p['input_snapshot'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 385, in _prepare
+    original = self._document(candidate, plan, 'candidates', known, parents, p['purpose'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/molecular_screening.py", line 348, in _document
+    original = _json(self.artifacts.read(artifact['id']), MAX_DOCUMENT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Artifact read occurred
+
+----------------------------------------------------------------------
+Ran 1 test in 0.728s
+
+FAILED (failures=3)

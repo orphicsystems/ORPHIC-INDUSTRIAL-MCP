@@ -1,0 +1,2242 @@
+{
+  "schema": "polyforge.supplied_engineering_resource_assessment/0.1",
+  "recorded_at_utc": "2026-10-29T01:04:25.567105+00:00",
+  "firm_local_date": "2026-10-28",
+  "client_time_zone": "America/Toronto",
+  "method": "Static source/archive inspection, JSON/CSV parsing and exact member hashes; no uploaded source, notebook, script, workflow or compiled bytecode was executed.",
+  "runtime_instruction_authority": false,
+  "uploaded_code_executed": false,
+  "downloaded_model_weights": false,
+  "imported_training_labels": false,
+  "physical_qualification_established": false,
+  "machine_write_enabled": false,
+  "resources": {
+    "composites_design_guide": {
+      "filename": "composites-design-guide-master.zip",
+      "inventory": {
+        "schema": "polyforge.engineering_source_inventory/0.1",
+        "status": "audited_as_reference",
+        "archive_sha256": "a1b9e4341fecf75da1fbda15c5e9fae3f2eacd469cf962d017a819427325e1a6",
+        "archive_size_bytes": 1266622,
+        "file_count": 159,
+        "expanded_bytes": 2773859,
+        "files": [
+          {
+            "path": "composites-design-guide-master/.github/workflows/sync-to-app.yml",
+            "size_bytes": 2154,
+            "sha256": "4e9456cb81ccc1f83e90c3c3d74eb2988093dcf0d57b6caa0bb52ade28b1b2b6",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/.gitignore",
+            "size_bytes": 1066,
+            "sha256": "9614512b99837fd800e601a355fc5e63c71671c7866d848a01338f6cb63330f8",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/.replit",
+            "size_bytes": 409,
+            "sha256": "c6de1408366b0ea3badb24b05a5084ad3872646b6af998060b4965c0f5f3cc77",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/CHANGELOG.md",
+            "size_bytes": 1092,
+            "sha256": "38c4d5d513cc7ef090846df2c2acc6469af57e0d2440a36dbcc9928904f5622c",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/CLAUDE.md",
+            "size_bytes": 15759,
+            "sha256": "284d312eb96060ff2b7dfe4f439189513ce2090d0ff89cb81ff75befc18cc8f5",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/CONTRIBUTING.md",
+            "size_bytes": 5625,
+            "sha256": "33ef0f0a416ed286259f3de0ca6321e8ddce9f2b6ea829deedcf2b9c538254fa",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/HANDOVER.md",
+            "size_bytes": 15647,
+            "sha256": "c6b2cbeaf904616f20b73fe206b631b5c390a810d5010b95a1466a2a32dec87e",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/PLAN.md",
+            "size_bytes": 12130,
+            "sha256": "829191f78f15fb13e979af814aba894dfaddc689c608a9f151d295ea02ec4e50",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/PRODUCT_ROADMAP.md",
+            "size_bytes": 55455,
+            "sha256": "aa89ddcf9dd46f5db6f45292ab04820f50ddb1a4c56c07a8ca80bd680b3bd2a4",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/README.md",
+            "size_bytes": 7774,
+            "sha256": "e57ecf50faf41d6a8e3fe541cfba6bcde55614655207885fd79e53ae29ee2d68",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/SETUP_GUIDE.md",
+            "size_bytes": 6933,
+            "sha256": "c7c847913db862aad74d30624b85e4683b00b123726fd67c9f85f70af5728107",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/audit-1-homepage.jpeg",
+            "size_bytes": 120451,
+            "sha256": "cf34e6a3ce6d99f5833d6828b3eb1d7b438ca8c630cfffe597f6a61a2419f928",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/audit-2-search-results.jpeg",
+            "size_bytes": 155809,
+            "sha256": "a0e7f38441c8448f41336339d7b1327aba74adcf2312e9e305147a0e2d4f907d",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/audit-3-article-viewer.jpeg",
+            "size_bytes": 216024,
+            "sha256": "995360da159d407f149d4ace9845f7bcc178a2821412b491418aafa662191ed5",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/audit-4-materials-browser.jpeg",
+            "size_bytes": 109231,
+            "sha256": "04df03373dbb4f20f57f04896e00220664314f4b697db7e300d3ca1007201f91",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/data/materials.json",
+            "size_bytes": 24251,
+            "sha256": "a73dfc8700cb33cb25361667a86448300da181fed4e158029d78250b4baef824",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/data/processes.json",
+            "size_bytes": 39103,
+            "sha256": "804e97ca532948a2ed5d28e94b559c2b2d95e2fcabdd0b4218437aefd2a95e38",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/decision-trees/failure-criteria-selection.json",
+            "size_bytes": 84199,
+            "sha256": "b7741428f0aa881b854e92b4e54709592c044559699d8f2725f65d34eb343e29",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/decision-trees/fibre-selection.json",
+            "size_bytes": 50759,
+            "sha256": "e0dcb8a81c049db9853c91fedba00599a25a1f32026d7f726ad8f65abfd475d5",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/decision-trees/process-selection.json",
+            "size_bytes": 49084,
+            "sha256": "476632b33d189deec7c38f302af467578907e320cd0f30e87d920cf3d9212de2",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/README.md",
+            "size_bytes": 2621,
+            "sha256": "5cd7b721406cb854449ff3e6a1cbedc9ceca1631555aff83648e04ebb060c5be",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/rendered/.gitkeep",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/.gitkeep",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/afp-tow-placement.svg",
+            "size_bytes": 4572,
+            "sha256": "6b4c019249f33ea428433d3fb6ae6d0d84e277bae426158d45be30bbae53ee6a",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/failure-envelope-tsai-wu.svg",
+            "size_bytes": 4451,
+            "sha256": "c3dd8769284a02c69545b9f24f0a9ff804656264a626142ae272cef5d77114e9",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/filament-winding-patterns.svg",
+            "size_bytes": 5483,
+            "sha256": "8f25c3491ac9f2f46b760e925feaae658f11c13edc5a082d416a7b54ed0483a1",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/manufacturing-process-flowchart.svg",
+            "size_bytes": 8020,
+            "sha256": "775870ff7b70c81591fbea013d010b4c4ac1d20576a3c28719464bf29f51d1f8",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/ply-drop-off-ramp-ratio.svg",
+            "size_bytes": 4981,
+            "sha256": "8b79eebfd8c44c6c1616ce34d5bb6c86ed2fab15d202d9af93404cbb2ba76d8e",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/resin-infusion-schematic.svg",
+            "size_bytes": 7496,
+            "sha256": "807ddb16e1b0bc52b520864086b9543404306c3e29c3821a4ff94e087ff66a85",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/sandwich-structure-anatomy.svg",
+            "size_bytes": 6437,
+            "sha256": "0486128200a02e5d564e388efbce67f9de93e0b1773830f05dc184f80db18c76",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/splice-types-comparison.svg",
+            "size_bytes": 5933,
+            "sha256": "053b9b8e13dafa5c9bab18fee5f20634e9676d59dcd8ea20bf3588182a66e1d7",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/symmetric-laminate-cross-section.svg",
+            "size_bytes": 5809,
+            "sha256": "615c33837b28401bbcb79db2811ebb071f07e53f65e36c1682c7ddf9de3330ae",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/vacuum-bagging-setup.svg",
+            "size_bytes": 5818,
+            "sha256": "1772236d0d76138b19c4800af29275d8d91f50a168274e8740905029b9497209",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/diagrams/svg/zone-map-example.svg",
+            "size_bytes": 4981,
+            "sha256": "269b2fc553e0eedc5749fb5de0a344eee2b57d8ce6917f22206999e3a15b7005",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/index.json",
+            "size_bytes": 483137,
+            "sha256": "beb0f0de8b938d0f4e59f875b222c883011b1e5f0b1dcec7e4c7ed7850880a2d",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/01-fundamentals/failure-modes.md",
+            "size_bytes": 13433,
+            "sha256": "b6cd479090faf3b16c828e01f0f4705ecbe18ddb8aa71e237d1d1c90084d0a41",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/01-fundamentals/fibre-types.md",
+            "size_bytes": 16691,
+            "sha256": "c44ce9ec54e463e54ae083665e59f4ab37c7c94ecb04e548407ecfcee533ff17",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/01-fundamentals/laminate-theory.md",
+            "size_bytes": 12030,
+            "sha256": "91934c7ed81b4e693179d18895403d679cb6aff6f0dcfbe294ef92c6de36e008",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/01-fundamentals/resin-systems.md",
+            "size_bytes": 16685,
+            "sha256": "53982b292b6f680ddae6469a85aec6816604504ebc946d09675c818891425d24",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/01-fundamentals/what-are-composites.md",
+            "size_bytes": 5454,
+            "sha256": "a8ed1dae687d23b4ec16d9ee6151d418a592d96f8d2672822b2f69d664b0b6ed",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/dart-design.md",
+            "size_bytes": 6717,
+            "sha256": "22cf5ddebfe7207cca7f60252cf91e95b201e1287fc203447279329e3bd41051",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/design-for-manufacture.md",
+            "size_bytes": 11773,
+            "sha256": "001a77226812b2c9195ace2aaa48cda55d75a14d50dfe08c1ba56076014cbe5e",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/material-excess-and-boundaries.md",
+            "size_bytes": 7699,
+            "sha256": "3cc3d8b43aa037820abbca74e5141eab13826b8d505f4537423306d65f94bea2",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/non-crimp-fabrics.md",
+            "size_bytes": 6980,
+            "sha256": "be4eac5bf03ffa5a9f7283449a6279036f19c1ccdcf23a1558b7ffc734cc9eee",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/ply-drop-offs.md",
+            "size_bytes": 10481,
+            "sha256": "844aa3ae42c69d33c2894f422a150fa76db19242fb4852b8adc06f00e4a8b784",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/splices-and-joints.md",
+            "size_bytes": 10862,
+            "sha256": "fd55d4ae1bc82da9b0c50a43360aaa8a4ddf0510e79b84c177ff3a54a2d474a6",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/stacking-sequences.md",
+            "size_bytes": 9806,
+            "sha256": "a5286be19cb7f903d3622327fcd914f8ac361bd1b2464fabb22ac0e1f4b6a6aa",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/02-design-rules/zone-design.md",
+            "size_bytes": 11526,
+            "sha256": "961fd92cbcb22e35df2235a3681ba374b60b69e3f3f8f129642cd83442ce0796",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/afp-atl.md",
+            "size_bytes": 9211,
+            "sha256": "38a9da4d1bb07a7c130663058deef7a8c9b015d522ebc16472bbc3bd35d4dfe1",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/common-defects.md",
+            "size_bytes": 8922,
+            "sha256": "3d34b001a144a013e6769f8152788a2a35698065ab966ffb88f360597b29b960",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/filament-winding.md",
+            "size_bytes": 12074,
+            "sha256": "19a8bfb9122aefdb0e6149dbe805bfef00268dd9c715c23a3888817707f0fc5e",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/post-processing-and-trimming.md",
+            "size_bytes": 8497,
+            "sha256": "fa2c3cb0ca7705296e106c722bd49aedc4c5b7a8b148777514fb9aa8d6cc3fd6",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/prepreg-and-autoclave.md",
+            "size_bytes": 9107,
+            "sha256": "951526b5900b5d90ec189b87e597b16bdfa7b0c07b776bc51d4517097c00e270",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/process-selection-guide.md",
+            "size_bytes": 7282,
+            "sha256": "d98e198934a491f740015c0466457ae9f35186404237cb932e8df368e95283e2",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/pultrusion.md",
+            "size_bytes": 11620,
+            "sha256": "7b08d098dc02499d6d1dc5d8f5884d49ec464bce15d702d1c74006e887b1295a",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/resin-infusion-vartm.md",
+            "size_bytes": 9490,
+            "sha256": "8e7682074068442336c7d8484ba34cc60b309f8094061be380a11b1bd03fa6fd",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/rtm.md",
+            "size_bytes": 9282,
+            "sha256": "9fb2fa09955a9ea0e4caa3f268e37528fcd9e1c93f4ffd18f448dcfeeffe88b1",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/vacuum-bagging.md",
+            "size_bytes": 8303,
+            "sha256": "61c08eb18622b1d42112be9117cdd5ff7d6402f9b5edf0f8f3493e604daaad3d",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/03-manufacturing-processes/wet-layup.md",
+            "size_bytes": 7687,
+            "sha256": "9a5dde477b1b15c10318be77ccd9724cbf23022c5b959a63f316dc3862c6a0e0",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/bolted-joints.md",
+            "size_bytes": 6970,
+            "sha256": "c4c3e3c6c3a55981eb13f178df86c43cf0ba5f6fd2b07a9cd1d208fbd8c79bf5",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/bonded-joints.md",
+            "size_bytes": 7700,
+            "sha256": "f91bbb872335d5388bf4f62a7a02e1d352fcb4aa8ad151de798f08d931aa7ca5",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/buckling-basics.md",
+            "size_bytes": 8246,
+            "sha256": "73b4dd4cfca41873e647bd0233198c20738cf2565f83c317d30443742f2d574a",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/damage-tolerance-and-repair.md",
+            "size_bytes": 8326,
+            "sha256": "b9df4cf4dc880a5bf2da714abe9dda08eb7032de875411ba63fd8b82f352bad1",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/failure-criteria.md",
+            "size_bytes": 9987,
+            "sha256": "208f12357f4105621123a7fd3ba478cbd9a54729c717501e596d68117c86c630",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/sandwich-structures.md",
+            "size_bytes": 8587,
+            "sha256": "4c1041f0a1c7f1cb703f4678e1bb0fa4007c9ca0c2ed6d595bb631ccfec0168a",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/04-structural-analysis/sizing-a-panel.md",
+            "size_bytes": 6995,
+            "sha256": "cc592eaa6b2cde82939e87b5a193606d5388a79c8ae6d504e053896a14c1feaa",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/analysis-tools.md",
+            "size_bytes": 8766,
+            "sha256": "1de3627990e8932cd66584f2cf947b8ade2f4de0cd54838c7aef6034bb0de251",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/data-export-and-interoperability.md",
+            "size_bytes": 8506,
+            "sha256": "c6a80c13666b11a2ca249306b4402c006a3feeb3c63020bac199bc8823ac4f36",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/flat-pattern-and-flattening.md",
+            "size_bytes": 8929,
+            "sha256": "41a1e430d15e5384cb3c7ae211ba0bb406bd68b2b06b4f710ec31e084995e6da",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/grid-based-design.md",
+            "size_bytes": 8519,
+            "sha256": "58f6a858137664e282d8d23d1f269fdd31f61bfce1d58f7936cc258d66c25c9b",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/manufacturing-preparation.md",
+            "size_bytes": 7795,
+            "sha256": "78e7afee7d32d2688bf421fe854d7deb7f8bfbe0dbcab8b249994d2c6fa636c5",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/ply-book-generation.md",
+            "size_bytes": 7302,
+            "sha256": "653a791b4230aad543365cb3430d9f137294dcb52245304840270a18f7505ba5",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/ply-creation-workflow.md",
+            "size_bytes": 10020,
+            "sha256": "e96102d3d61dd121d3f6e771346ef09164637098f077a2c97f2fa8890163da4b",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/stacking-and-sequences.md",
+            "size_bytes": 7179,
+            "sha256": "c6f2019588ac2b95bce0bcc8fb18c52ce71d354626d984b2fbfd88541acb8cb6",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/05-catia-workflows/zone-and-group-management.md",
+            "size_bytes": 9127,
+            "sha256": "5804d927d60aac978f308daded660491ded5e9c652025a1e5d5840635d22b7c1",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/06-free-tools/addstack.md",
+            "size_bytes": 3633,
+            "sha256": "732430780e37403a35140765639cc03f6438d8ca232988a3cdb557b90a5ceff9",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/06-free-tools/compositesai.md",
+            "size_bytes": 4044,
+            "sha256": "64c42a115683c60acceb547fcc82a654a6ad3db7c6a9db7ede336e84f024f16c",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/06-free-tools/elamx2.md",
+            "size_bytes": 4414,
+            "sha256": "e2bbfaf8faa44c4868db70e63f51ffe6143c9ba3eb937a50a06633c7bd719767",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/06-free-tools/other-resources.md",
+            "size_bytes": 6617,
+            "sha256": "8d4ee6bd19fab612027721d771e2d4e1e397f2252d14d60e2511f896c9d82824",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/07-glossary/glossary.md",
+            "size_bytes": 16027,
+            "sha256": "ce2b7efc2d4084358ba710a2781344a1e6d6cf4286fbc850b7580b581f1fa2cc",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/08-cost-estimation/material-costs.md",
+            "size_bytes": 6981,
+            "sha256": "8c415fcf78efd2d84ef7877c62c6d3a6564bb1f524d9405fbb60224e4bb8234f",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/08-cost-estimation/process-costs.md",
+            "size_bytes": 9723,
+            "sha256": "d77c2b763be934c3bdf57e03de4c65c8dac7b076c7120577243747203261d8fc",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/08-cost-estimation/tooling-costs.md",
+            "size_bytes": 7512,
+            "sha256": "b0442f6286cf9b2efaf743ebd30940e2e323ca24a75c854fe0bd69b0eba51272",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/09-case-studies/bicycle-fork.md",
+            "size_bytes": 10488,
+            "sha256": "a4fdcd55eaa84354c5cadbadb0b0c8e99525b7b916684e157dede2017352dee0",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/09-case-studies/car-body-panel.md",
+            "size_bytes": 19301,
+            "sha256": "5b4395584a7e9a26b1889f5403a26a095d26f6f88abf1a7e999b78f71606f778",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/09-case-studies/drone-arm.md",
+            "size_bytes": 16738,
+            "sha256": "be0ca00e4edde51f80f79aa7b33f050ecef55424fa177a3e220e34260112deec",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/09-case-studies/pressure-vessel.md",
+            "size_bytes": 19424,
+            "sha256": "31a14c2516271e3038e94bfd0653704dfcc17055e818288f060292a5b8b53caa",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/10-applications/automotive-lightweighting.md",
+            "size_bytes": 22805,
+            "sha256": "e0fc4e77589d2c12b8202891d4b6acf6613ce28364f6d44c7aae8e6988e3fa40",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/10-applications/evtol-composites.md",
+            "size_bytes": 25425,
+            "sha256": "2ff44356e70e9cf3d32e7e2c5bc761aea353ee32e04cdc1eaf6679058015d7e9",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/10-applications/sporting-goods.md",
+            "size_bytes": 20065,
+            "sha256": "41c8242c999d69e33d163cf3f9fa49bb6fbdd468868c8e6343ef4361372cf5f5",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/knowledge/10-applications/wind-energy-blades.md",
+            "size_bytes": 22367,
+            "sha256": "d8aab23de4aa11b7e17899213edf362291dc5ec77fd3c1b7920726e0055b9cb3",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/llm-instructions.md",
+            "size_bytes": 13318,
+            "sha256": "a7ba9af6bc0c7aec1bfed7cb1f726ec262558bfc2a156e47398acc9715285e67",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/.npmignore",
+            "size_bytes": 80,
+            "sha256": "967f597aa5d008200153e1c98c66fb5da320171f8ac5ff190a5da5c9965e99ee",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/README.md",
+            "size_bytes": 7566,
+            "sha256": "be31f6ec16e72d04d448e90ebf68d7c3689bc13c9b5c99d6ba554857ba2dc2d0",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/package-lock.json",
+            "size_bytes": 41671,
+            "sha256": "e4515ccac548c2817cef3385fdcba6d33f3677b5ba1463344582efdd6df5e191",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/package.json",
+            "size_bytes": 1720,
+            "sha256": "f9be55f3d3bf9153dabf976a36d840d3df700727d1c7de9c09ebfd72c845f561",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/src/index.ts",
+            "size_bytes": 78535,
+            "sha256": "26dfed7ee58483d5c9683f7d52af2286f978280b14319ddfccd9453fa818346a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/mcp-server/tsconfig.json",
+            "size_bytes": 456,
+            "sha256": "5f2f07a8209a453416c68bc4756680cbec39d1cf8ed4a73b6ace5cf8dd0c2878",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/replit.nix",
+            "size_bytes": 270,
+            "sha256": "4b8f7f17215ff6b3ea3130c92b44f9a9255e354e5a2cbb723a8ca51c40070f12",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/scripts/audit_knowledge_base.py",
+            "size_bytes": 10764,
+            "sha256": "6fabc80da5782f18484054e60e41a020060be2b19deab1bba160721091438a07",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/scripts/build.sh",
+            "size_bytes": 617,
+            "sha256": "c711af4a9fc41ec68b44da8eb3d69d26061eba2e9dac99c2ddf53b46e3e1ae50",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/.env.example",
+            "size_bytes": 377,
+            "sha256": "bb810e8d247e61a937b4c66d4d0c117854618f5dd1507e9bdb4146b9d7dade41",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/__init__.py",
+            "size_bytes": 91,
+            "sha256": "376049d0f71cbc0beac47e4176c945338f9401681f8a15c9e68fc6d029e28b2a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/config.py",
+            "size_bytes": 1595,
+            "sha256": "1499376ffa8cba93751c1b3f462ebd6f2bc6ed2a1411077de54130ee5e847be7",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/main.py",
+            "size_bytes": 5287,
+            "sha256": "7d3bc6cf7073fd3103529cc74f7ecff136740a9a38df6505e06ecb06e51a0842",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/models/__init__.py",
+            "size_bytes": 57,
+            "sha256": "6ea2a8d5adbe89008173fe9e65f7b39a59638fc907b00d37c3c6c855dd513979",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/models/schemas.py",
+            "size_bytes": 29441,
+            "sha256": "3539522be2be4e972c44063c4eb0cc2cfeeb2747d7cd679da948791df0ca11fc",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/__init__.py",
+            "size_bytes": 25,
+            "sha256": "51bf83470168d705beb38744164cc071189699478cdb8ceebd28fd927f332148",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/analysis.py",
+            "size_bytes": 5389,
+            "sha256": "01767daf25a0356b334888377b7c3142bd76fb5e0a7c3c7af96f62d340309d80",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/bolted_joint.py",
+            "size_bytes": 5112,
+            "sha256": "83ee6e1d8c0f557dfdd28e00a97b32fa59729326df3be40bb5c4a086d1170d78",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/clt.py",
+            "size_bytes": 5432,
+            "sha256": "cfdd8e4a6ded661a0cafb39dbd11c10f96401d3ccf3e51b9bbb98e127d3337e3",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/cost.py",
+            "size_bytes": 1416,
+            "sha256": "f19f5ca35bc8da67bec90538ef1b905a505b38034385a2c8a9b8a14a0d7f7156",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/knowledge.py",
+            "size_bytes": 3696,
+            "sha256": "f319ec8b8730374d5a6ff25a44588fd381e1d467d1167b49330256dd41d92d4b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/materials.py",
+            "size_bytes": 1800,
+            "sha256": "6f04f0aebdbf064c9afd693449ae840041cd6ca7a10f44f7791f342a160c953e",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/processes.py",
+            "size_bytes": 2154,
+            "sha256": "e5ccafd2a55597320560f33b5877c586d4af3cb9179bc7b7b20f852f3c5dc968",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/routes/sandwich.py",
+            "size_bytes": 5573,
+            "sha256": "5fea6117481e7fc508a5da74f91c2b388693b2066183019d03cc6d09532a3fa3",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/__init__.py",
+            "size_bytes": 42,
+            "sha256": "6a278aa75a29f582c08183413a23d26406f765e25d1ec8b6baea3a4966b12149",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/bolted_joint_service.py",
+            "size_bytes": 32943,
+            "sha256": "3f0f14afcd98d4f53552b6a1af1c5df584a8117720eeb1b12dbbdf62d789252f",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/clt_service.py",
+            "size_bytes": 27759,
+            "sha256": "692f2ef8741c71831a500c1909b4f9dbfcf2850b30b6e69ce62fc6daa165fb80",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/cost_service.py",
+            "size_bytes": 5726,
+            "sha256": "725940f1cacc31d337e7404439c10e6532304bf7603810cb38de9874f99ba5d4",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/knowledge_service.py",
+            "size_bytes": 7036,
+            "sha256": "2557bc3d73e3a063c063b4f07670d33842cffceb186493be04f4c1815d956ccd",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/material_service.py",
+            "size_bytes": 4170,
+            "sha256": "746dd9cb76293d4aaef3ab219ae2a46624347bba3a58178f7535c27a6415f6da",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/process_service.py",
+            "size_bytes": 8170,
+            "sha256": "16df7385fd5ad82f08993c141d85fb1aa76ed10e1eaac9ca37f237870e188a81",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/report_service.py",
+            "size_bytes": 10309,
+            "sha256": "3bbf61c74d7815cdf67ea90f2803011be322ef9b3a5d0d8b95117365ea20abf8",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/sandwich_service.py",
+            "size_bytes": 21813,
+            "sha256": "80b2880b2f106a7a295aacb3754f498502bb10dec732382d67d941cb5102270a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/stacking_service.py",
+            "size_bytes": 8539,
+            "sha256": "ff975cecec585bfd52dd6aba557bc7cd238cb928bb7bd7174a173a88038ba0a6",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/app/services/vision_service.py",
+            "size_bytes": 8531,
+            "sha256": "cdb11900f6015212cf613ff949d43bfa39a68078dec847dbc439ccace6e69d24",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/backend/requirements.txt",
+            "size_bytes": 240,
+            "sha256": "265c3bde1ecb1dad82b7a3981189393ce5cad774bfc14d51b4cfc737f823b31c",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/eslint.config.js",
+            "size_bytes": 739,
+            "sha256": "fccf483b3159f0222a9d73f043a6de67ca0760d0a0dda3cf0bbadf0fddf01795",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/index.html",
+            "size_bytes": 826,
+            "sha256": "01bd1350a01d3ba8eb95f8cb85ba08faeacfa571e908cc4b112e8afce4e79e08",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/package-lock.json",
+            "size_bytes": 177816,
+            "sha256": "3406bbcc7d16d0cbf7b870636585c421321ae645c39ee9b703686208ade59b30",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/package.json",
+            "size_bytes": 855,
+            "sha256": "211544ebb6e8c92e9ecdd41f6342d20050c307164b532afe5e82dbfebf7c7229",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/public/favicon.svg",
+            "size_bytes": 615,
+            "sha256": "05803241282d805428f151062022c4040048283dda9fb692f9f54dfe1c45b0bb",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/public/vite.svg",
+            "size_bytes": 269,
+            "sha256": "76af84860129f17ce1249644ec58e025973ccfb9f547d253e971d2d1b3f3cc84",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/App.tsx",
+            "size_bytes": 2650,
+            "sha256": "685b0bdd4a8fbc0f600de1517d968efacbd1284b0d57dac7a148c2d48400a00c",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/api/client.ts",
+            "size_bytes": 4160,
+            "sha256": "b76eb3e8f9a1b945ceb82623d03591bf3d1d342740ad30613d137668350c8ecc",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/AnalysisForm.tsx",
+            "size_bytes": 6313,
+            "sha256": "f07e8256388caac6f6da394fca41d25d0a81d9055d76709a8644ec363069476f",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/ApiKeyInput.tsx",
+            "size_bytes": 4462,
+            "sha256": "42264af91737ce1f2488ed9d84ecf4ed4290e0c75e331ca395d0de05cd19a6ea",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/CostBreakdownChart.tsx",
+            "size_bytes": 5331,
+            "sha256": "cbdfaf0ca194b96abc0e2b23aec70a63b9a91c371316a446f0b8d5790b933a55",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/FeedbackButton.tsx",
+            "size_bytes": 4315,
+            "sha256": "a4387a25fa9ea5f1e236ea148251c9001ffb06ff06b736aa252485c801ae4a93",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/Footer.tsx",
+            "size_bytes": 2297,
+            "sha256": "362543ef1e67261e821852e7a541fb551b2578eafc2796af9db92f6fea037804",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/Header.tsx",
+            "size_bytes": 2556,
+            "sha256": "5c3f7c1cfd8520b7c36d7460ecc7d72cf9b306d38e3970ee6c55e41029c9fd51",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/MaterialCard.tsx",
+            "size_bytes": 2353,
+            "sha256": "bdf7fe9e32fb439f8f030fc6f43c01084d7fd209d435dd9783784a6fe7caaf6b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/PhotoUpload.tsx",
+            "size_bytes": 3649,
+            "sha256": "6725974a83a835063a0b848f228c95e75d45d966b417b1d3ebcbb6a6a55fd0e6",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/ProcessCard.tsx",
+            "size_bytes": 3552,
+            "sha256": "6807ef7e75d23a9bac44cad3f46560f6c0d1dedcb3ffc3f1417be1d8c13f9d0b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/ResultsDisplay.tsx",
+            "size_bytes": 17942,
+            "sha256": "09f407592f0823432922e5939c88dada0b7a4da0841c21b92cf612fcf7385e6e",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/components/StackingVisualizer.tsx",
+            "size_bytes": 4508,
+            "sha256": "e205c4f9d05e3277a8846b32f0a9260bcf36e068147ea6d5fbb8d566bf5783f0",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/index.css",
+            "size_bytes": 4127,
+            "sha256": "9dce91d9c799f4b0296d8c3bf90e82c4e91c32e7949f3bb32db84550597fafa4",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/main.tsx",
+            "size_bytes": 395,
+            "sha256": "703a1e5f2ece8bdec705338d7dc0a54aa3259180a924cbbe8995f85e1aa48649",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/pages/AnalyzePage.tsx",
+            "size_bytes": 3231,
+            "sha256": "1babe84db923bbda50996f1efdd892a0fe564af7ae03d0a054398d2ef1d6e513",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/pages/HomePage.tsx",
+            "size_bytes": 11589,
+            "sha256": "afc1c0bef8a9269f95bae32c51a483a1856d122bb9f3777db1cc5e282dbbe598",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/pages/KnowledgeBasePage.tsx",
+            "size_bytes": 29760,
+            "sha256": "79231598343acd82fbb45a8e68ba08a79c454bbaf086b500e023d2d3c51fd538",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/pages/ResultsPage.tsx",
+            "size_bytes": 2033,
+            "sha256": "240811a4b14a5858a665d0447d88e3bfe71d98be623687996df23eb27a051c63",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/types/index.ts",
+            "size_bytes": 5158,
+            "sha256": "6c605d32bcaba218cfa537a9ce9cd559c186446457359b251a7b1f374a9a921d",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/src/vite-env.d.ts",
+            "size_bytes": 157,
+            "sha256": "94dfb4eb57ffddd61c80ce4c2386cfdcbe2eeb77d05a5726321813a5a6126263",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/tsconfig.app.json",
+            "size_bytes": 622,
+            "sha256": "d5c573ef71c04b1c20b329d797e318caba9a2fb22f39102a29aece7bb9948e6e",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/tsconfig.json",
+            "size_bytes": 119,
+            "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/tsconfig.node.json",
+            "size_bytes": 550,
+            "sha256": "5712f7a868474d9a78719c81abf6a7d63a74464691ebe48495d93321f9f8ac24",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "composites-design-guide-master/web-app/frontend/vite.config.ts",
+            "size_bytes": 366,
+            "sha256": "1130a3e9e62e75736fd855a131bc7cc6e0949c8bbfd603b258d598424b08128b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          }
+        ],
+        "license_declarations": [],
+        "instruction_reference_paths": [
+          "composites-design-guide-master/.github/workflows/sync-to-app.yml",
+          "composites-design-guide-master/CLAUDE.md",
+          "composites-design-guide-master/HANDOVER.md",
+          "composites-design-guide-master/PLAN.md",
+          "composites-design-guide-master/PRODUCT_ROADMAP.md"
+        ],
+        "license_resolution": "not_established_by_inventory",
+        "original_archive_preserved": true,
+        "runtime_instruction_authority": false,
+        "code_executed": false,
+        "imported_training_labels": false,
+        "procurement_authorized": false,
+        "production_authorized": false,
+        "physical_execution_authorized": false,
+        "machine_write_enabled": false,
+        "physical_qualification_established": false
+      },
+      "source_revision": "not_supplied_as_commit_id",
+      "upstream_accessed": false,
+      "declared_identity": "OpenComposites",
+      "upstream_url_as_declared": "https://github.com/addcomposites/composites-design-guide",
+      "licence_evidence": {
+        "readme_content_claim": "CC BY 4.0",
+        "root_LICENSE_member_present": false,
+        "mcp_package_claim": "MIT",
+        "backend_specific_code_licence": "not_resolved_from_archive",
+        "conclusion": "Preserve distinct content/package declarations and attribution; do not infer an archive-wide code licence from the MCP package field."
+      },
+      "source_facts": {
+        "knowledge_index_entries": 56,
+        "material_systems": 15,
+        "material_forms": {
+          "NCF": 1,
+          "UD": 12,
+          "Woven": 2
+        },
+        "processes": 10,
+        "process_ids": [
+          "wet-layup",
+          "vacuum-bagging",
+          "resin-infusion-vartm",
+          "rtm",
+          "prepreg-hand-layup-oven",
+          "prepreg-autoclave",
+          "afp",
+          "atl",
+          "filament-winding",
+          "pultrusion"
+        ],
+        "material_data_description": "Common composite material systems with typical mechanical properties from published datasheets. NOT proprietary allowables. Always verify against specific product datasheets for design use.",
+        "test_members": [],
+        "analysis_methods": [
+          "Laminate ABD/effective moduli and ply stress/failure calculations",
+          "Sandwich-panel and bolted-joint reference checks",
+          "Stacking rules, knowledge retrieval and indicative cost calculations"
+        ],
+        "vision_external_provider": "Optional Anthropic API call; no call made and no key requested"
+      },
+      "fit": "Laminate/composite reference knowledge and separately scoped structural screening; not short-fibre injection/blow moulding or LSR qualification.",
+      "adopt_now": [
+        "Retain source identity, member hashes and licence declarations as research references.",
+        "Use attributed, source-linked knowledge snippets in bounded retrieval with instructions treated as quoted source data.",
+        "Keep typical laminate values out of qualified-grade/formulation/process/ageing labels."
+      ],
+      "later_slices": [
+        "A separate laminate ABD/ply-failure module with explicit axes, units, layup, source properties and independent analytic oracles.",
+        "Use application-specific constituent, short-fibre orientation, process and ageing evidence for the firm's injection-moulded composites."
+      ],
+      "not_adopted": [
+        "No duplicate FastAPI/React/MCP application or automatic external AI call was installed.",
+        "No typical material value became an allowable, a measured grade property or a procurement release."
+      ]
+    },
+    "moldgen": {
+      "filename": "moldgen-main.zip",
+      "inventory": {
+        "schema": "polyforge.engineering_source_inventory/0.1",
+        "status": "audited_as_reference",
+        "archive_sha256": "6502fe1e5cfe6cadb8f23de38b27958c653cb7cda31b1876d63b711306c995b3",
+        "archive_size_bytes": 140041,
+        "file_count": 52,
+        "expanded_bytes": 365224,
+        "files": [
+          {
+            "path": "moldgen-main/.claude/skills/verify/SKILL.md",
+            "size_bytes": 3458,
+            "sha256": "28dd254ff7fdb6fd4e4199cd1a5d0416a0d2cce3f8d9ae324e985ae9b81da7e9",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.github/ISSUE_TEMPLATE/bug_report.yml",
+            "size_bytes": 2286,
+            "sha256": "29614219ceaa87b73bac9166a87cd24aef8c6296ead24ac5be5c8452b137be0d",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.github/ISSUE_TEMPLATE/config.yml",
+            "size_bytes": 230,
+            "sha256": "c39c842a416ed958b26999df50aff0261247bd275847d714658a7e433ffc1edf",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.github/ISSUE_TEMPLATE/feature_request.yml",
+            "size_bytes": 1006,
+            "sha256": "5ba019be248f561294a3bd2882330177299f61d16ac7f94232aca71fff1f14d8",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.github/workflows/ci.yml",
+            "size_bytes": 1686,
+            "sha256": "98f5adab6b8e6364325df0826a8a4eb8909221ec79b566d472515db5a783b878",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.github/workflows/release.yml",
+            "size_bytes": 4233,
+            "sha256": "f3f1ac9c2ed0d36998ab5bf0cd0ff5a5ecc802d6dfd2c42a2501e15261536b81",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/.gitignore",
+            "size_bytes": 100,
+            "sha256": "c34b161e9d5b3875e6aa7bad9d1071aa38e2efc8aafdaf4ee34830cdff527d7a",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/CHANGELOG.md",
+            "size_bytes": 4369,
+            "sha256": "5a815b61a1e33f18bfc16bd94dde881bc723bb1f0e1fadc6efc548c619a043fb",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/CLAUDE.md",
+            "size_bytes": 13207,
+            "sha256": "c924c9f20baf2260238aff7849760aad59f3b84748d7d1bfb849689f95768122",
+            "category": "instruction_reference",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/LICENSE",
+            "size_bytes": 1069,
+            "sha256": "652059cf0e6dc354ee3eb0fbee80df5e11528a5d573a927d14f4bbd1f8e94629",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/Makefile",
+            "size_bytes": 489,
+            "sha256": "ffc8cd2dd96176d43b7a5e75f77b3c5dfd152cf2630e311e2da0de9e3501bb67",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/README.md",
+            "size_bytes": 11908,
+            "sha256": "0f2aab83bfe08ed7439c7a5515c98c8d23a61f70839c4441f6631b6f4ebe1635",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/__init__.py",
+            "size_bytes": 88,
+            "sha256": "880cd325a4539d3ad2f443c65b6f521a2e53dae32401d41c806c0eed8329b874",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/__main__.py",
+            "size_bytes": 121,
+            "sha256": "2feb31a1929b1765e8f861eb6ffc73636f0e8312d7886f62b696d254a23f8502",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/cli.py",
+            "size_bytes": 9252,
+            "sha256": "8d0cd765c8c6c7d5f987f5640ae5201e74975f204fe64322f0f74c0756b73352",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/__init__.py",
+            "size_bytes": 558,
+            "sha256": "0653325cefc4a21462fabaeec50cdf7f03e910c3623ae8244844079507ba35ba",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/engine.py",
+            "size_bytes": 18234,
+            "sha256": "4fbc9c971802cada50f2ea84f6f0eac1449f74c6136766707689091f7bfdc237",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/forged.py",
+            "size_bytes": 14258,
+            "sha256": "2b24f743768b4bf68a53ac13a07a8c967bd89764b24bd741bb66edf2a1f4db1a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/hardware.py",
+            "size_bytes": 27771,
+            "sha256": "0927aa78c9a669d58789aa9746b5563385bb51e2ab2b41f924d901a740833db4",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/io.py",
+            "size_bytes": 1753,
+            "sha256": "581b38051faf239135a98446cc7150d051f1bcfa07ec1d1add1071cbbdd40a99",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/mfld.py",
+            "size_bytes": 6131,
+            "sha256": "04b7eafd6ab1ac30e00793c6ab0488e6f91a37cb47f7ca57fa81b5a5f6c980de",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/offset.py",
+            "size_bytes": 2824,
+            "sha256": "6ad117255632f9145ccfc0e61736375ca7c833adab44604756ff5731df36ff33",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/prepreg.py",
+            "size_bytes": 6575,
+            "sha256": "c9c4f5999b8d9e92eeab73a939ffff5dcace7aa3245e478584cf779e31dee17b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/rays.py",
+            "size_bytes": 10048,
+            "sha256": "999bd696ea91f8eea6c30733eeb920509dee2c24e01b2f26bbb3bb1225b2d394",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/report.py",
+            "size_bytes": 3377,
+            "sha256": "ef83068ef7ad678738afd6f78e75eae0768fa5da544ee685fa41ecd5c2fb8261",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/step_io.py",
+            "size_bytes": 2907,
+            "sha256": "b06afae348d850d61f1045bb9ecb79d6995da4b0803a1542fe6c49209f0aa3a0",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/types.py",
+            "size_bytes": 9298,
+            "sha256": "e97306990beae5c05f7c454b8eef7acedb93f838157fe754ae60164c50b5d07a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/undercuts.py",
+            "size_bytes": 19165,
+            "sha256": "b099625dce62c06c69206cbc7b04e5631f1cd012532dcad50de2a430923e2d5c",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/core/validate.py",
+            "size_bytes": 1768,
+            "sha256": "13d0ebc3720a1d76bfb640959e92dafcbf6595f42f9af5d268591126faf91397",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/desktop.py",
+            "size_bytes": 2919,
+            "sha256": "66345d236485e72452df91586649a9e8e84323419d92694adc3e795b420c5478",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/frontend/index.html",
+            "size_bytes": 21502,
+            "sha256": "df45913ed3f810eacf337f1d51898d71e8147f31c364854306289a9eb932a8bc",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/frontend/logo.svg",
+            "size_bytes": 402,
+            "sha256": "86e13339b8e892cecb7d91f81930675b2d462e640388cc08b253f35bce1cb73d",
+            "category": "asset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/frontend/main.js",
+            "size_bytes": 37485,
+            "sha256": "2f02a3a77eee52403357ad10ba235803ab5ac7b59d31ee71e9bb1a0983fc9f66",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/frontend/style.css",
+            "size_bytes": 13480,
+            "sha256": "5c26ab5e64a5c8e949110e6df6012973607557d30b51a4bb5887ad92f318f090",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/moldgen/main.py",
+            "size_bytes": 18888,
+            "sha256": "992f36d188a13fa78678cf57344026488b47fedb5af3db525f825954f54e4b73",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/packaging/build_app.py",
+            "size_bytes": 7557,
+            "sha256": "4ac415de7cf78602830f02c66c2e09c21790638a8e6be518f977787c6f1b6d81",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/packaging/release_notes.py",
+            "size_bytes": 2719,
+            "sha256": "387919607bbdeb7b33579809ceabb7eb3488a012a793ed3e730408c8c84b296a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/packaging/smoke_test.py",
+            "size_bytes": 4285,
+            "sha256": "123de51e87738098cc20fff17218bbd3dca792f73d50eac2cac8395b2959bcd5",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/pyproject.toml",
+            "size_bytes": 2129,
+            "sha256": "eb45abd73530906bd77776487ae19297225b0720b1e192873f169d2143a37604",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_api.py",
+            "size_bytes": 13389,
+            "sha256": "45c01de18b8ece2bb7282ca2432af27eb4da2fd916f24a030b7b02a89e6bf8de",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_cli.py",
+            "size_bytes": 4548,
+            "sha256": "0fee7893671ad6abdf66ebe28991e5f89ac7577278874a69e7682bf8d74d76fc",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_contour.py",
+            "size_bytes": 4879,
+            "sha256": "e4de5c9060ca1c2ee99e2edc6a41e7a35119a682cbca84ba8c73833260e3ef48",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_core.py",
+            "size_bytes": 9013,
+            "sha256": "b6c3ef44fd0d5a2f01cc2aa65827456d736038291e35fc6a29b021bb50a6d87d",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_desktop.py",
+            "size_bytes": 689,
+            "sha256": "64e1d7b684ce2f1500fa048b9b4324c13d512a439e4a335e9fc9062a2f9bf55e",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_export_integrity.py",
+            "size_bytes": 2750,
+            "sha256": "0e1a872451e206857dc553d7fd941f830ef22bcf25dfb31aa2e9f1d794c27d46",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_hardware.py",
+            "size_bytes": 14294,
+            "sha256": "267bcb07044764445cc3677807d3ccfbee3a41a7d14651bc017c2a5bad4ee1ce",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_health.py",
+            "size_bytes": 1165,
+            "sha256": "eca0c42e1f2bf2b5bf5b37dfe94cfeafeea9092e8b4c623b93ad100215928e72",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_prepreg.py",
+            "size_bytes": 6891,
+            "sha256": "47ca1f78f8d794c1ee979db26863d3afe848bc06759989e75764afcc04a2b3fd",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_shells_and_analysis.py",
+            "size_bytes": 12756,
+            "sha256": "48d25e210cc799d005580e3b07b40ecf764db7b8e4fb9870a46f7beff4a485aa",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_step.py",
+            "size_bytes": 1450,
+            "sha256": "3fe3fdf455465357f87c49de2f37a8afa6fec4f2776e9fc8a6884b087d4b515b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/tests/test_undercuts.py",
+            "size_bytes": 3865,
+            "sha256": "cba31ba3441e9c620f64b3a5a0fb0095924890809710fe504968632521e0291b",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "moldgen-main/workdir/.gitkeep",
+            "size_bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "category": "other",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          }
+        ],
+        "license_declarations": [
+          {
+            "path": "moldgen-main/LICENSE",
+            "sha256": "652059cf0e6dc354ee3eb0fbee80df5e11528a5d573a927d14f4bbd1f8e94629",
+            "text": "MIT License\n\nCopyright (c) 2026 Peter Horvat\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "text_prefix_bytes": 1069,
+            "text_truncated": false,
+            "interpretation": "source_declaration_only"
+          }
+        ],
+        "instruction_reference_paths": [
+          "moldgen-main/.claude/skills/verify/SKILL.md",
+          "moldgen-main/.github/workflows/ci.yml",
+          "moldgen-main/.github/workflows/release.yml",
+          "moldgen-main/CLAUDE.md"
+        ],
+        "license_resolution": "not_established_by_inventory",
+        "original_archive_preserved": true,
+        "runtime_instruction_authority": false,
+        "code_executed": false,
+        "imported_training_labels": false,
+        "procurement_authorized": false,
+        "production_authorized": false,
+        "physical_execution_authorized": false,
+        "machine_write_enabled": false,
+        "physical_qualification_established": false
+      },
+      "source_revision": "not_supplied_as_commit_id",
+      "upstream_accessed": false,
+      "declared_identity": "moldgen 0.2.1",
+      "upstream_url_as_declared": "https://github.com/cauliflowermossgrape/moldgen",
+      "licence_evidence": {
+        "member": "moldgen-main/LICENSE",
+        "declaration": "MIT",
+        "copyright": "2026 Peter Horvat",
+        "interpretation": "source_declaration_only"
+      },
+      "source_facts": {
+        "modes": [
+          "forged-carbon compression",
+          "prepreg/laminating tool",
+          "open layup"
+        ],
+        "geometry_pipeline": "Trimesh validation/repair and analysis; manifold3d mesh/solid Boolean tooling; optional CadQuery STEP/IGES input is tessellated.",
+        "parting_basis": "Horizontal plane with vertical +/-Z pull-path analysis.",
+        "undercut_methods": [
+          "Face-normal/draft tests",
+          "Vertical ray obstruction",
+          "Cross-section/core connectivity",
+          "Candidate parting-height scans"
+        ],
+        "offset_method": "Area-weighted least-squares incident-plane displacement, rank filtering and a 3x-offset displacement cap; source documents self-intersection limits.",
+        "hardware_scope": "Registration pins, bolts, pry/jack/ejector/overflow/flange geometry; not a PLC, GPIO or robot driver.",
+        "charge_density_assumption_g_cm3": 1.5,
+        "charge_density_scope": "Fixed forged-carbon chopped-tow/epoxy estimate in source, not the firm's measured formulation density.",
+        "shrinkage_parameter": "shrink_comp_pct",
+        "shrinkage_scale_formula": "factor = 1 + p/100 (uniform expansion about selected pivot)",
+        "POLYFORGE_scale_formula": "factor_axis = 1/(1-s_axis), s relative to tool dimension",
+        "example_nominal_dimension_mm": 60,
+        "source_one_percent_expansion_mm": 60.6,
+        "polyforge_one_percent_tool_relative_shrinkage_mm": 60.60606060606061,
+        "default_or_omitted_hardware": "Source can shrink or skip hardware that does not fit and retain warnings; a required feature would need an explicit failed disposition in POLYFORGE.",
+        "test_members": [
+          "moldgen-main/tests/test_api.py",
+          "moldgen-main/tests/test_cli.py",
+          "moldgen-main/tests/test_contour.py",
+          "moldgen-main/tests/test_core.py",
+          "moldgen-main/tests/test_desktop.py",
+          "moldgen-main/tests/test_export_integrity.py",
+          "moldgen-main/tests/test_hardware.py",
+          "moldgen-main/tests/test_health.py",
+          "moldgen-main/tests/test_prepreg.py",
+          "moldgen-main/tests/test_shells_and_analysis.py",
+          "moldgen-main/tests/test_step.py",
+          "moldgen-main/tests/test_undercuts.py"
+        ]
+      },
+      "fit": "Useful next-stage mesh/demoulding and composite-tooling reference; not a substitute for precision injection-tool engineering, CAM or press-retrofit control.",
+      "adopt_now": [
+        "Preserve exact source/parameter/export identities and original-vs-repaired geometry distinctions.",
+        "Retain process-specific draft/undercut, scale/offset conventions and explicit feature dispositions.",
+        "Keep existing POLYFORGE analytic BRep/STEP path and exported-mesh checks authoritative."
+      ],
+      "later_slices": [
+        "A bounded imported-mesh draft/pull-path report with original units, source tolerances, independent adversarial geometry fixtures and per-half limitations.",
+        "Separate compression/prepreg/layup templates whose process assumptions never silently modify the injection template.",
+        "Source-backed functional hardware with fit/load/tool-access review rather than automatic required-feature omission."
+      ],
+      "not_adopted": [
+        "No uploaded moldgen code, desktop/server app or cleanup task was executed or installed.",
+        "No source heuristic or watertight mesh became a certified mould, calibrated shrinkage model, CNC toolpath or cutting release."
+      ]
+    },
+    "openpoly": {
+      "filename": "Openpoly_benchmark-main.zip",
+      "inventory": {
+        "schema": "polyforge.engineering_source_inventory/0.1",
+        "status": "audited_as_reference",
+        "archive_sha256": "83926d504ae5de19a4d186c4c86723cf21c9547deba5ea90e67100a1f416d986",
+        "archive_size_bytes": 395597,
+        "file_count": 26,
+        "expanded_bytes": 2240567,
+        "files": [
+          {
+            "path": "Openpoly_benchmark-main/LICENSE",
+            "size_bytes": 1069,
+            "sha256": "29594199ad4920fcd9d41f0d5ca2def6fcc302d3363cca6767f973f52666a670",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/README.md",
+            "size_bytes": 2221,
+            "sha256": "0e326640dfeed2169cf3997a4270d6142c3246826bfbdc57fed8d865d76a4989",
+            "category": "document",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/data/final_polymer_properties_fromliterature.csv",
+            "size_bytes": 178587,
+            "sha256": "8de5baf76f79610fe9173e63c65b824714aeb8445f9d670e1767956ea9db5eb3",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/data/final_polymer_property_counts_fromliterature.csv",
+            "size_bytes": 849,
+            "sha256": "9d6c34c0c1fc0b6a757a5917f6c8617c374f16d0f2a1d5c3dd95c2941f640108",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/GAT/GATModel.py",
+            "size_bytes": 1169,
+            "sha256": "3fdfa5500ae9adb1d1ad348390a4e811aa78214f5c9fb1fe75f53bb893a9b77f",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/GCN/GCNModel.py",
+            "size_bytes": 1898,
+            "sha256": "7fe648333de4f066d8f90879fd388693f0cd05af87b7b06bc1bd77362b82010a",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/GCN/__pycache__/GCNModel.cpython-311.pyc",
+            "size_bytes": 4895,
+            "sha256": "500ecf102c70a148b54c8a1e4eac42ee84ee081dfadd68a0f3d570de8c8238d1",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/MLP/MLPModel.py",
+            "size_bytes": 850,
+            "sha256": "f6bbbe8a7e3616edff9cf66be76b354372320cc53805659d9e1af0c8cbb11cdb",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/MLP/__pycache__/MLPModel.cpython-311.pyc",
+            "size_bytes": 3014,
+            "sha256": "9491fe820eedaa6ff8c61a9a9276d262c6b67d2fb7e17492eaaba7ccce495c53",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/PolyBERT/MLP_regression_head_model_without_QCdescriptor.py",
+            "size_bytes": 531,
+            "sha256": "1c950adfc75b7673dd07627fdf96a3f16a2a64ab72ad05d9ee3b26729f7ac06f",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model.cpython-311.pyc",
+            "size_bytes": 2133,
+            "sha256": "009b47a9146dff6c314a00a3dd662dbe5065b8803f8b96ac7749639ebaeaca17",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model_with_QCdescriptor.cpython-311.pyc",
+            "size_bytes": 3783,
+            "sha256": "49d4523c2eb23bc42150ff0d9a56592ab5e2fb37a2491cb7c20d9e3d005d5730",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model_without_QCdescriptor.cpython-311.pyc",
+            "size_bytes": 2507,
+            "sha256": "89ba0f920a6d688a2aeaf2e7f55a30b7762b6997257d2a9de742b8e643d55ed7",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/Spherenet.py",
+            "size_bytes": 14326,
+            "sha256": "fbd5d9a6921c25fc427358b71ff65eb0823fb5168a6b85f5db03924cc8fa9f02",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/__pycache__/Spherenet.cpython-311.pyc",
+            "size_bytes": 24675,
+            "sha256": "7c2d5c05f4bd28c2af1e4136cb7f026880eac4055e4aae7fb2379f0983263a71",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/__pycache__/spherenet_utils.cpython-311.pyc",
+            "size_bytes": 19981,
+            "sha256": "79d1db691a35a251c02306763ef799b03d2e0d67c509744c5cf1a6e927d41fd3",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/__pycache__/xyz_to_dat.cpython-311.pyc",
+            "size_bytes": 4792,
+            "sha256": "a200fc679a7b28e48d15ef5f415f164140f0419916261cc9dfbd6b1b333453a0",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/spherenet_utils.py",
+            "size_bytes": 9353,
+            "sha256": "2f1812cbf209bd77274d82e70811436ce65e41555a0b311fa17a015cab24c1c6",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/model/Spherenet/xyz_to_dat.py",
+            "size_bytes": 3324,
+            "sha256": "c3ff1b8f7afd12bea0b618a0e1d26c0892cb611e871794773a6e775c78ddf8ea",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/results/filtered_20250526final_model_test_performance_summary.csv",
+            "size_bytes": 7898,
+            "sha256": "578abb37218f8b34981d5ac7bbdbe42a5aa532b40e1bed1242291af793442211",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/results/filtered_20250526model_evaluation.csv",
+            "size_bytes": 411,
+            "sha256": "f186c62d5e3950025653dae0fe88046380a8e17c20a138373569d69cc427cb0e",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/results/final_model_test_performance_summary.csv",
+            "size_bytes": 26964,
+            "sha256": "ddb3953b132fb7472afc283ce2bb7684df1aaadd2be9ab9ffe7ec75dd9f56b0f",
+            "category": "dataset",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/train_and_test_code/evaluate_model_on_single_properties.ipynb",
+            "size_bytes": 18872,
+            "sha256": "06e13eb2fe5a72ea9f918bb43e70b3047528825ba12d8e1b90b0607b5abb130e",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/train_and_test_code/train_multi_TabPFN_model.ipynb",
+            "size_bytes": 718955,
+            "sha256": "d65afd3b2bef312c1861a91d510b23343baa6c5ccbfa99155f3f3f68c95f49ed",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/train_and_test_code/train_multi_XGBoost_model.ipynb",
+            "size_bytes": 1164462,
+            "sha256": "6f3d4312bda69c2575547a3fce92dc1b2c721ebabd0ecb827013ddfc59e0f6cd",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          },
+          {
+            "path": "Openpoly_benchmark-main/train_and_test_code/train_multi_deep_learning_model.ipynb",
+            "size_bytes": 23048,
+            "sha256": "5a056ac28bbc13809d7a8c92e01c3b2f32459fc8262845036feb19f59b362c9d",
+            "category": "code",
+            "runtime_instruction_authority": false,
+            "code_executed": false
+          }
+        ],
+        "license_declarations": [
+          {
+            "path": "Openpoly_benchmark-main/LICENSE",
+            "sha256": "29594199ad4920fcd9d41f0d5ca2def6fcc302d3363cca6767f973f52666a670",
+            "text": "MIT License\n\nCopyright (c) 2025 WangGroupFDU\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+            "text_prefix_bytes": 1069,
+            "text_truncated": false,
+            "interpretation": "source_declaration_only"
+          }
+        ],
+        "instruction_reference_paths": [],
+        "license_resolution": "not_established_by_inventory",
+        "original_archive_preserved": true,
+        "runtime_instruction_authority": false,
+        "code_executed": false,
+        "imported_training_labels": false,
+        "procurement_authorized": false,
+        "production_authorized": false,
+        "physical_execution_authorized": false,
+        "machine_write_enabled": false,
+        "physical_qualification_established": false
+      },
+      "source_revision": "not_supplied_as_commit_id",
+      "upstream_accessed": false,
+      "declared_identity": "OpenPoly benchmark",
+      "upstream_url_as_declared": "Not inferred from filename; README declares Wang et al. and external model/Zenodo references.",
+      "licence_evidence": {
+        "member": "Openpoly_benchmark-main/LICENSE",
+        "declaration": "MIT",
+        "copyright": "2025 WangGroupFDU",
+        "weights_scope": "Weights absent; external repository/model/weight rights are separate source references."
+      },
+      "source_facts": {
+        "data_member": "Openpoly_benchmark-main/data/final_polymer_properties_fromliterature.csv",
+        "data_sha256": "8de5baf76f79610fe9173e63c65b824714aeb8445f9d670e1767956ea9db5eb3",
+        "rows": 741,
+        "columns": 32,
+        "property_columns": 28,
+        "nonmissing_property_cells": 3985,
+        "literal_PSMILES_unique": 656,
+        "literal_Name_unique": 720,
+        "property_nonmissing_counts": {
+          "Bandgap (eV)": 111,
+          "CO2 Permeability (Barrer)": 62,
+          "Compressive Strength (MPa)": 114,
+          "Crystallization Temperature (K)": 115,
+          "Elongation at Break (%)": 151,
+          "Flexural Strength (MPa)": 101,
+          "Tg (K)": 443,
+          "H2 Permeability (Barrer)": 57,
+          "Hardness (MPa)": 85,
+          "Impact Strength (kJ/m2)": 89,
+          "Ion Exchange Capacity (meq/g)": 71,
+          "Limiting Oxygen Index (%)": 95,
+          "Lower Critical Solution Temperature (K)": 107,
+          "Tm (K)": 168,
+          "Methanol Permeability (cm2/s)": 30,
+          "O2 Permeability (Barrer)": 62,
+          "Refractive Index": 148,
+          "Swelling Degree (%)": 87,
+          "Thermal Conductivity (W/m K)": 131,
+          "Tensile Strength (MPa)": 167,
+          "Td (K)": 173,
+          "Upper Critical Solution Temperature (K)": 57,
+          "Water Contact Angle (deg)": 175,
+          "Water Uptake (%)": 130,
+          "Young's Modulus (MPa)": 171,
+          "Dielectric Constant Electronic": 295,
+          "Dielectric Constant Ionic": 295,
+          "Dielectric Constant Total": 295
+        },
+        "identical_numeric_and_missingness_columns": [
+          [
+            "CO2 Permeability (Barrer)",
+            "O2 Permeability (Barrer)"
+          ]
+        ],
+        "per_row_source_or_DOI_column_present": false,
+        "per_row_method_column_present": false,
+        "per_row_measurement_condition_columns": [],
+        "weights_members": [],
+        "compiled_bytecode_members": [
+          "Openpoly_benchmark-main/model/GCN/__pycache__/GCNModel.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/MLP/__pycache__/MLPModel.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model_with_QCdescriptor.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/PolyBERT/__pycache__/MLP_regression_head_model_without_QCdescriptor.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/Spherenet/__pycache__/Spherenet.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/Spherenet/__pycache__/spherenet_utils.cpython-311.pyc",
+          "Openpoly_benchmark-main/model/Spherenet/__pycache__/xyz_to_dat.cpython-311.pyc"
+        ],
+        "readme_entry_claim": "3,985 polymer entries/up to 26 properties; delivered CSV instead has 741 rows, 28 property columns and 3,985 nonmissing label cells.",
+        "counts_table_example": {
+          "property": "Bandgap (eV)",
+          "counts_file_value": 11146,
+          "delivered_nonmissing_rows": 111
+        }
+      },
+      "reuse": {
+        "exact_prior_archive": true,
+        "previous_archive_artifact_id": "evidence_artifact:04786862-7005-4a08-b28a-b2e2fd05526f",
+        "previous_table_artifact_id": "evidence_artifact:0ce5ad2a-54ac-436e-8e14-750a7b84f194",
+        "previous_dataset_id": "benchmark_dataset:e3023996-a069-4abd-aea9-051de14d2564",
+        "previous_split_id": "benchmark_split:02dac030-25da-4f67-8a50-eecd2dc7be32",
+        "prior_table_hash_matches": true,
+        "retained_previous_summary": {
+          "rows": 741,
+          "canonical_repeat_graphs": 585,
+          "grouping_aliases": 571,
+          "quarantined_identity_rows": 1,
+          "unknown_condition_rows": 741,
+          "unknown_source_rows": 741,
+          "unresolved_boundary_grouping_rows": 34
+        },
+        "decision": "Reuse the existing immutable archive/table/dataset/review/split history; do not duplicate labels or reset quarantines."
+      },
+      "fit": "Existing polymer informatics external-screening benchmark with unknown measurement/application context; not outdoor-grade, formulation, process-window or ageing qualification.",
+      "adopt_now": [
+        "Audit the supplied archive without running notebooks, compiled bytecode or downloaded weights.",
+        "Reuse existing identity reconciliation, fixed grouped splits, masked missing labels, baselines and exact-condition residual contracts."
+      ],
+      "later_slices": [
+        "Only add another model or embedding after fixed grouped baseline comparisons, explicit model/weight provenance and pretraining-overlap review.",
+        "Collect exact grade/formulation/process/conditioning/ageing lab evidence for the firm's outdoor moulded part pilot."
+      ],
+      "not_adopted": [
+        "No duplicate dataset import, notebook execution, model download or automatic retraining.",
+        "Published model summary scores were not treated as independent application or source-held-out validation."
+      ]
+    }
+  }
+}

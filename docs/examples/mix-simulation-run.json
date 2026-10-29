@@ -1,0 +1,912 @@
+{
+  "schema": "polyforge.mix_execution_report/0.1",
+  "recorded_at_utc": "2026-10-28T23:59:35.180391+00:00",
+  "firm_local_date": "2026-10-28",
+  "scope": "Synthetic composition, declared coarse-grained mixture and separate SI reference inputs; no physical grade calibration, PLC connection, lab test or order occurred.",
+  "program_id": "computational_program:a96c700e-5d0e-45e0-84e3-01ebb6bc5376",
+  "run_id": "workflow_run:40684e42-985c-4c40-a9cb-72f5f25e20cd",
+  "run_status": "succeeded",
+  "stage_count": 10,
+  "workflow_node_count": 20,
+  "outputs": {
+    "compile_mix": {
+      "record_id": "mix_simulation_compilation:fce94224-f432-4214-9d23-96020c87f17c",
+      "kind": "mix_simulation_compilation",
+      "hash": "c9cb0342460518c30979d99f22d2fcdf66abdb8cb8b22eee7e0fd46f65c3acc9"
+    },
+    "process_screen": {
+      "record_id": "mix_process_screen:98bbcef8-1b62-490d-ad1f-34af107a9351",
+      "kind": "mix_process_screen",
+      "hash": "3467438a290cab0dffc635eba5403e5b2891f3c754ff06a6bc10e8608c2275be"
+    },
+    "confirmation": {
+      "record_id": "development_model_validation:e5d3646c-9bda-4b07-abbd-74ff71f158e6",
+      "kind": "development_model_validation",
+      "hash": "109c5bb72dd1636626a4f8e9db9d3b37341266b9713664be4fbdabc2b716a92d"
+    },
+    "lab_assessment": {
+      "record_id": "external_service_assessment:86bb307e-c130-4c2f-a143-d3ee4dff909a",
+      "kind": "external_service_assessment",
+      "hash": "faa2ba2a63569cc561ea391beb84ec8e2a55971ea716d349e197ee1a27190ae3"
+    },
+    "mixture": {
+      "record_id": "mixture_simulation:fa987da0-9851-4514-9442-c7fe473f7507",
+      "kind": "mixture_simulation",
+      "hash": "9c680973a64521172c3dab201fd3bfc620e9604f2f233f7b6724437ffa067932"
+    },
+    "trajectory": {
+      "record_id": "mixture_analysis:c7f8821b-6e51-49e1-9186-ef0e1371745c",
+      "kind": "mixture_analysis",
+      "hash": "73b84e56dec5e58ff355ea610563475fe79ae1b434f40e3265efeacd3d98dca7"
+    },
+    "mix_screen": {
+      "record_id": "mix_screen_assessment:43c77026-46ad-4455-8c73-52bd566ef298",
+      "kind": "mix_screen_assessment",
+      "hash": "9099730d3813ad776a88af167b70e006117f047936664d4d39f33aaa992bca34"
+    },
+    "procurement_gate": {
+      "record_id": "procurement_gate_assessment:cba39050-0aa8-4f22-9169-1d36367b4521",
+      "kind": "procurement_gate_assessment",
+      "hash": "de0171c6f740b31cabb273686999386e3a37cdf0da1e0b4b55e89fe483d67c7b"
+    },
+    "gate_review": {
+      "record_id": "procurement_gate_review:df8b7314-6761-44fb-9b2c-4ddc47d727d3",
+      "kind": "procurement_gate_review",
+      "hash": "20ec3dc06f3e27b916e075edd62cc4f79c6687847a530675dd0a45a294a2554d"
+    },
+    "package": {
+      "record_id": "package_export:f5a7b774-ae6f-41a6-b741-677001d1be8c",
+      "kind": "package_export",
+      "hash": "0a607fd63b94c98b776d42e9fdfe1ed6a0a80d9b80e24b738ef0fda9956c6682"
+    }
+  },
+  "molecular": {
+    "backend": "LAMMPS",
+    "backend_version": 20250722,
+    "atom_count": 14,
+    "input_snapshot": {
+      "device": "cpu",
+      "dt_tau": 0.002,
+      "interactions": [
+        {
+          "epsilon_reduced": 1.0,
+          "sigma_reduced": 1.0,
+          "species_a": "matrix_short",
+          "species_b": "matrix_short"
+        },
+        {
+          "epsilon_reduced": 1.0,
+          "sigma_reduced": 1.0,
+          "species_a": "matrix_short",
+          "species_b": "matrix_long"
+        },
+        {
+          "epsilon_reduced": 0.8,
+          "sigma_reduced": 1.0,
+          "species_a": "matrix_short",
+          "species_b": "filler"
+        },
+        {
+          "epsilon_reduced": 1.0,
+          "sigma_reduced": 1.0,
+          "species_a": "matrix_long",
+          "species_b": "matrix_long"
+        },
+        {
+          "epsilon_reduced": 0.8,
+          "sigma_reduced": 1.0,
+          "species_a": "matrix_long",
+          "species_b": "filler"
+        },
+        {
+          "epsilon_reduced": 1.0,
+          "sigma_reduced": 1.0,
+          "species_a": "filler",
+          "species_b": "filler"
+        }
+      ],
+      "save_every": 10,
+      "seed": 42,
+      "species": [
+        {
+          "beads_per_chain": 8,
+          "chains": 1,
+          "id": "matrix_short",
+          "mass_reduced": 1.0,
+          "role": "polymer"
+        },
+        {
+          "beads_per_chain": 4,
+          "chains": 1,
+          "id": "matrix_long",
+          "mass_reduced": 1.0,
+          "role": "polymer"
+        },
+        {
+          "count": 2,
+          "id": "filler",
+          "mass_reduced": 1.0588235294117647,
+          "role": "filler"
+        }
+      ],
+      "steps": 100,
+      "temperature_reduced": 0.5
+    },
+    "units": {
+      "energy": "LJ_epsilon",
+      "mass": "LJ_mass",
+      "position": "LJ_sigma",
+      "pressure": "LJ_epsilon/sigma3",
+      "temperature": "LJ_epsilon/kB",
+      "time": "LJ_tau"
+    },
+    "validation": {
+      "equilibration_test_performed": false,
+      "finite": true,
+      "max_saved_bond_length_sigma": 1.020280713640729,
+      "max_saved_fene_extension_ratio": 0.6801871424271527,
+      "scaled_timestep_screen": 0.002,
+      "unwrapped_basis": "actual_lammps_image_flags"
+    },
+    "equilibration_established": false,
+    "engineering_property_inference": false,
+    "elapsed_s": 0.03208587699919008,
+    "worker_code_sha256": "f17b5598bd8d843f7746812c3f17c34d74ab7083dae66f10cc8ae4aa48e13db7"
+  },
+  "analysis": {
+    "record_id": "mixture_analysis:c7f8821b-6e51-49e1-9186-ef0e1371745c",
+    "simulation_sha256": "ceee79df977c359a39a8e4521f9fbc764380c0352b03584e996eba393926b9b2",
+    "retained_steps": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "retained_frame_count": 9,
+    "contacts": {
+      "cutoff_sigma": 1.2,
+      "denominator": "All possible unordered non-self pairs for the species pair, excluding directly bonded pairs.",
+      "includes_directly_bonded_pairs": false,
+      "pairs": [
+        {
+          "contact_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 21,
+          "species_a": "matrix_short",
+          "species_b": "matrix_short"
+        },
+        {
+          "contact_counts": [
+            4,
+            4,
+            4,
+            4,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.125,
+            0.125,
+            0.125,
+            0.125,
+            0.09375,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 32,
+          "species_a": "matrix_short",
+          "species_b": "matrix_long"
+        },
+        {
+          "contact_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 16,
+          "species_a": "matrix_short",
+          "species_b": "filler"
+        },
+        {
+          "contact_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 3,
+          "species_a": "matrix_long",
+          "species_b": "matrix_long"
+        },
+        {
+          "contact_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 8,
+          "species_a": "matrix_long",
+          "species_b": "filler"
+        },
+        {
+          "contact_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "contact_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "possible_pair_count": 1,
+          "species_a": "filler",
+          "species_b": "filler"
+        }
+      ],
+      "self_pairs_included": false
+    },
+    "shear_stress": {
+      "acf_unit": "(LJ_epsilon/sigma3)^2",
+      "components": {
+        "pxy": {
+          "acf": [
+            3.97276059135454e-06,
+            1.8292834112638415e-06,
+            -1.1266316297987775e-06,
+            -2.0269462436100684e-06,
+            -1.1552907645289256e-06
+          ],
+          "mean_pressure": 0.0024286117302579923,
+          "normalized_acf": [
+            1.0,
+            0.4604564934631852,
+            -0.28358910734528925,
+            -0.5102110225370936,
+            -0.2908030166839279
+          ]
+        },
+        "pxz": {
+          "acf": [
+            9.006224233806638e-07,
+            3.7677015708810635e-07,
+            -1.014601818614381e-07,
+            -1.6859305253727772e-07,
+            -4.589650872514082e-07
+          ],
+          "mean_pressure": -0.0004906031294738888,
+          "normalized_acf": [
+            1.0,
+            0.41834418875984153,
+            -0.1126556248517412,
+            -0.18719615252797112,
+            -0.5096087720407763
+          ]
+        },
+        "pyz": {
+          "acf": [
+            1.9793146794919084e-07,
+            3.813712401033521e-08,
+            -1.1843457630672291e-07,
+            -1.013818218135118e-07,
+            3.9007334718862873e-08
+          ],
+          "mean_pressure": -0.001553629505650348,
+          "normalized_acf": [
+            1.0,
+            0.19267842756627784,
+            -0.5983615315636681,
+            -0.5122066888299772,
+            0.19707495287649807
+          ]
+        }
+      },
+      "demeaned": true,
+      "frame_count": 9,
+      "integral_unit": "(LJ_epsilon/sigma3)^2*LJ_tau",
+      "lag_tau": [
+        0.0,
+        0.019999999999999997,
+        0.039999999999999994,
+        0.05999999999999999,
+        0.07999999999999999
+      ],
+      "mean_shear_acf": [
+        1.6904381608947983e-06,
+        7.48063564120761e-07,
+        -4.4884212932231285e-07,
+        -7.656403726536193e-07,
+        -5.250828390204903e-07
+      ],
+      "running_reduced_stress_integral": [
+        0.0,
+        2.438501725015559e-08,
+        2.737723159814007e-08,
+        1.523240657838075e-08,
+        2.3251744616396533e-09
+      ],
+      "status": "provisional_numerical_diagnostic",
+      "time_origin_counts": [
+        9,
+        8,
+        7,
+        6,
+        5
+      ],
+      "viscosity_inferred": false,
+      "volume_or_temperature_prefactor_applied": false
+    },
+    "viscosity_inferred": false,
+    "diffusion_coefficient_inferred": false
+  },
+  "process_screen": {
+    "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+    "input_digest": "9f2383d0f35ce45cdcc555d6975ac49436f02b68dbc3b1b49145d28e732f05b1",
+    "input_snapshot": {
+      "plan_id": "moulding_screen_plan:51eae7b7-ae0f-4610-b13d-5399f3a4f68c"
+    },
+    "machine_fit_id": "candidate_machine_fit:a8f90fa9-ec08-415f-ac26-9f16ec8a2a71",
+    "machine_write_enabled": false,
+    "material_parameter_binding": "source_declared_unvalidated",
+    "molecular_to_SI_mapping_established": false,
+    "nature": "synthetic",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "pipeline_revision": "polyforge.mix_simulation/0.1",
+    "plan_hash": "1413831ac90cdc2733c06885369eccb91e5df45aa018eb60c85895948bdfe809",
+    "plan_id": "moulding_screen_plan:51eae7b7-ae0f-4610-b13d-5399f3a4f68c",
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "production_window_established": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.nvidia_research/0.1",
+    "schema": "polyforge.mix_process_screen/0.1",
+    "screen": {
+      "assumptions": [
+        "Constant rectangular slit; full gap h, width w and streamwise length L.",
+        "Isothermal, fully developed creeping flow of an incompressible Newtonian-equivalent fluid with constant supplied viscosity.",
+        "Hydraulic diameter convention Dh=2*h, the wide-slit approximation; Reynolds=rho*mean_velocity*(2*h)/viscosity.",
+        "Pressure applicability requires width/gap>=10 and Reynolds<=0.1; supplied shot volume/fill time prescribe Q.",
+        "Cooling uses the infinite plane slab centre temperature with full thickness equal to gap and constant mould-wall temperature/diffusivity.",
+        "First cooling eigenmode is a late-time approximation; Fo=alpha*time/gap^2 must be at least 0.1.",
+        "Pressure and cooling checks are separate approximations, without coupled temperature/viscosity feedback."
+      ],
+      "certified_filling_established": false,
+      "checks": {
+        "cooling_approximation": {
+          "applicable": true,
+          "minimum": 0.1,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 0.13578829601221687
+        },
+        "cooling_time": {
+          "allowance": 30.0,
+          "applicable": true,
+          "reasons": [],
+          "status": "within",
+          "unit": "s",
+          "value": 1.357882960122169
+        },
+        "creeping_flow": {
+          "applicable": true,
+          "maximum": 0.1,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 0.007499999999999999
+        },
+        "pressure_allowance": {
+          "allowance": 50000000.0,
+          "applicable": true,
+          "reasons": [],
+          "status": "within",
+          "unit": "Pa",
+          "value": 35999999.99999999
+        },
+        "slit_geometry": {
+          "applicable": true,
+          "minimum": 10.0,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 20.0
+        }
+      },
+      "diagnostics": {
+        "cooling_time_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "flow_rate_m3_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "fourier_number": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "mean_velocity_m_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "pressure_drop_Pa": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "reynolds_number": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "wall_shear_rate_s1": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "width_to_gap_ratio": {
+          "reasons": [],
+          "status": "computed"
+        }
+      },
+      "fill_solver_executed": false,
+      "inputs_si": {
+        "density_kg_m3": 1000.0,
+        "ejection_temperature_K": 360.0,
+        "fill_time_s": 2.0,
+        "gap_m": 0.001,
+        "length_m": 0.02,
+        "max_cooling_time_s": 30.0,
+        "melt_temperature_K": 440.0,
+        "mould_temperature_K": 320.0,
+        "pressure_allowance_Pa": 50000000.0,
+        "shot_volume_m3": 2.9999999999999997e-05,
+        "thermal_diffusivity_m2_s": 1e-07,
+        "viscosity_Pa_s": 200.0,
+        "width_m": 0.02
+      },
+      "limitations": [
+        "Screening only: no moving melt front, free surface, entrance/gate losses, packing, solidification coupling, crystallization or warpage solution.",
+        "No viscoelasticity, shear/temperature-dependent constitutive integration, fibre orientation, slip, compressibility or tooling deformation.",
+        "A passing declared pressure/time bound does not establish complete filling, flash resistance, part quality or machine compatibility.",
+        "SI inputs are caller supplied; no reduced-unit molecular conversion or material/machine calibration is inferred."
+      ],
+      "machine_write_enabled": false,
+      "material_calibration_established": false,
+      "metric_units": {
+        "cooling_time_s": "s",
+        "flow_rate_m3_s": "m3/s",
+        "fourier_number": "1",
+        "mean_velocity_m_s": "m/s",
+        "pressure_drop_Pa": "Pa",
+        "reynolds_number": "1",
+        "wall_shear_rate_s1": "1/s",
+        "width_to_gap_ratio": "1"
+      },
+      "metrics": {
+        "cooling_time_s": 1.357882960122169,
+        "flow_rate_m3_s": 1.5e-05,
+        "fourier_number": 0.13578829601221687,
+        "mean_velocity_m_s": 0.7499999999999999,
+        "pressure_drop_Pa": 35999999.99999999,
+        "reynolds_number": 0.007499999999999999,
+        "wall_shear_rate_s1": 4499.999999999999,
+        "width_to_gap_ratio": 20.0
+      },
+      "packing_or_warpage_established": false,
+      "production_authorized": false,
+      "schema": "polyforge.moulding_screen/0.1",
+      "status": "within_declared_screen"
+    },
+    "shot_matches_declared_complete_shot": true,
+    "status": "within_declared_screen",
+    "temperature_inside_declared_window": true,
+    "viscosity_calculation": null
+  },
+  "mixed_scale_gate": {
+    "reference_screen_passed": true,
+    "status": "hold_for_engineering_evidence",
+    "blocked_reasons": [
+      "engineering_parameterization",
+      "equilibrium_and_sampling",
+      "molecular_to_process_mapping",
+      "no_synthetic_ancestry"
+    ],
+    "ready_for_toll_review": false
+  },
+  "procurement_gate": {
+    "status": "hold_for_evidence",
+    "blocked_reasons": [
+      "evidence_fidelity",
+      "validation_elongation_at_break",
+      "validation_tensile_strength",
+      "prospective_model_evidence",
+      "minimal_external_verification",
+      "molecular_and_process_simulation",
+      "no_synthetic_ancestry"
+    ],
+    "simulation_requirement": "required",
+    "procurement_authorized": false
+  },
+  "rust_core": {
+    "binary_sha256": "58c7baaa20c8564cabf9c42980f8de3e2aad64719bd421516949ba9146186ca6",
+    "cargo_lock_sha256": "deb82ba8f302b9ec06ed9b036211413ad0fbc74e2ca4d5d1a9f609bb34b47f12",
+    "computational_success": true,
+    "gate_decisions": [
+      {
+        "kind": "mix_screen_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": false,
+        "record_id": "mix_screen_assessment:43c77026-46ad-4455-8c73-52bd566ef298",
+        "reference_screen_passed": true,
+        "status": "hold_for_engineering_evidence"
+      },
+      {
+        "kind": "procurement_gate_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": false,
+        "record_id": "procurement_gate_assessment:cba39050-0aa8-4f22-9169-1d36367b4521",
+        "reference_screen_passed": null,
+        "status": "hold_for_evidence"
+      },
+      {
+        "kind": "procurement_gate_review",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "procurement_gate_review:df8b7314-6761-44fb-9b2c-4ddc47d727d3",
+        "reference_screen_passed": null,
+        "status": "held"
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "artifact_id": "evidence_artifact:17757d48-83de-42f8-a567-5f87b77ec8a6",
+        "sha256": "754de61c1fb2ddc112436a733325167cb9acb4e4f28cd7cb62b90078d84f428b",
+        "size_bytes": 1958,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:8a3eea6d-80c4-4318-b6eb-5f0a497d41bb",
+        "sha256": "ece04cf99d6384a6b7eef32575986dee45690e755255771bb1088db497d4ecff",
+        "size_bytes": 10032,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:c01faf12-4c54-412f-ba2b-bd238e30fd2e",
+        "sha256": "ceee79df977c359a39a8e4521f9fbc764380c0352b03584e996eba393926b9b2",
+        "size_bytes": 38739,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:dd727eeb-ac8b-405b-82eb-684e93ab747c",
+        "sha256": "43c8746211606d252fe85fd7e29325d1c3077ec58541eead138ec02c9544295e",
+        "size_bytes": 69794,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:ff10438d-29ea-4b54-9ce9-5ae81751f93f",
+        "sha256": "803ac9a757f28f9fbc8a30a19ac3d849d44c2e49c2c431660a897f063cd5bebe",
+        "size_bytes": 67,
+        "verified": true
+      }
+    ],
+    "request_key_recovered_same_run": true,
+    "retry_added_records": false
+  },
+  "package": {
+    "record_id": "package_export:8b275cf0-41c1-4e2c-9344-bf91ea802aca",
+    "artifact_id": "evidence_artifact:e00a3266-8181-44ea-b425-f57fdbf516c2",
+    "record_count": 181,
+    "artifact_files": 9,
+    "sha256": "8fc09308a5b502349d25ba643f07be2e54c3609fa3c6b3a1599f5c42fa1f0c51"
+  },
+  "ledger_integrity": {
+    "valid": true,
+    "records": 1521
+  },
+  "ledger_records": 1521,
+  "preserved_record_hashes": 1369,
+  "physical_observations": 0,
+  "operations": 111,
+  "record_kinds": 85,
+  "domains": 34,
+  "program_statuses": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+      "name": "POLYFORGE \u00b7 evidence before outsourced development",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:a96c700e-5d0e-45e0-84e3-01ebb6bc5376",
+      "name": "POLYFORGE \u00b7 mixture simulation and process evidence",
+      "status": "succeeded"
+    }
+  ],
+  "governance": {
+    "tracks": 47,
+    "status_counts": {
+      "available": 38,
+      "superseded": 1,
+      "awaiting_evidence": 1,
+      "awaiting_binding": 3,
+      "not_selected": 4
+    }
+  },
+  "python_verification": {
+    "status": "passed",
+    "unique_python_tests": 914,
+    "skips": 0,
+    "failures": 0,
+    "errors": 0,
+    "source_snapshot_sha256": "583f94ccf86d48e0ccbe3980595465f7cf8c42e79518fe43d37307228746f63f",
+    "batches": {
+      "01_foundation": {
+        "tests_run": 61,
+        "seconds": 120.392305966001,
+        "status": "passed",
+        "skips": 0
+      },
+      "02_development": {
+        "tests_run": 264,
+        "seconds": 100.85426475699933,
+        "status": "passed",
+        "skips": 0
+      },
+      "03_models": {
+        "tests_run": 264,
+        "seconds": 95.66587406898907,
+        "status": "passed",
+        "skips": 0
+      },
+      "04_nvidia_physics": {
+        "tests_run": 40,
+        "seconds": 190.60624533399823,
+        "status": "passed",
+        "skips": 0
+      },
+      "05_thermal_models": {
+        "tests_run": 30,
+        "seconds": 154.70889911700215,
+        "status": "passed",
+        "skips": 0
+      },
+      "06_platform": {
+        "tests_run": 229,
+        "seconds": 86.32446773600532,
+        "status": "passed",
+        "skips": 0
+      },
+      "07_thermal_workflows": {
+        "tests_run": 26,
+        "seconds": 22.06009130399616,
+        "status": "passed",
+        "skips": 0
+      }
+    }
+  },
+  "wheel_verification": {
+    "module_path": "/tmp/polyforge-mix-wheel-env/lib/python3.12/site-packages/polyforge/mix_simulation.py",
+    "status": "succeeded",
+    "stage_count": 10,
+    "gate_decisions": [
+      {
+        "kind": "procurement_gate_review",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "procurement_gate_review:f6b81b1b-231e-4ad1-bb87-d06d8f538195",
+        "reference_screen_passed": null,
+        "status": "held"
+      },
+      {
+        "kind": "mix_screen_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": false,
+        "record_id": "mix_screen_assessment:5996c839-124e-4a54-89cb-e3abebdf6738",
+        "reference_screen_passed": true,
+        "status": "hold_for_engineering_evidence"
+      },
+      {
+        "kind": "procurement_gate_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": false,
+        "record_id": "procurement_gate_assessment:a8060608-b197-4921-9639-673a2a1cc6ea",
+        "reference_screen_passed": null,
+        "status": "hold_for_evidence"
+      }
+    ],
+    "verified_artifact_count": 5,
+    "integrity": {
+      "valid": true,
+      "records": 331
+    },
+    "operations": 111,
+    "checkout_on_python_path": false
+  },
+  "core_wheel": {
+    "sha256": "24f7a92c4d45f2460318045fd8d5c24325e8160a96beb56e23b7dffd54ac8065",
+    "matched_package_files": 68
+  },
+  "runtime_probe": {
+    "record_id": "nvidia_runtime_probe:8082874d-3a32-413c-8b96-128357766d47",
+    "payload": {
+      "machine_write_enabled": false,
+      "nature": "reported",
+      "operations": [
+        "probe",
+        "warp_thermal",
+        "newton_reference",
+        "export_usd",
+        "train_thermal",
+        "predict_thermal",
+        "run_polymer_md",
+        "analyze_atomistic_neighbors",
+        "run_mixture_md",
+        "analyze_mixture_md",
+        "train_rheology",
+        "predict_rheology",
+        "inspect_materialx",
+        "check_rheology_channel"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "revision": "polyforge.nvidia_research/0.1",
+      "schema": "polyforge.nvidia_runtime/0.1",
+      "status": "probed",
+      "torch_cuda_available": false,
+      "torch_cuda_runtime": null,
+      "usd_version": [
+        0,
+        25,
+        11
+      ],
+      "versions": {
+        "MaterialX": "1.39.5",
+        "lammps": "2025.7.22.4.0",
+        "mpich": "5.0.2",
+        "newton": "1.7.0",
+        "numpy": "2.3.5",
+        "nvalchemi-toolkit-ops": "0.5.0",
+        "nvidia-physicsnemo": "2.2.2",
+        "polyforge-nvidia-worker": "0.1.0",
+        "torch": "2.10.0+cpu",
+        "torchvision": "0.25.0+cpu",
+        "usd-core": "25.11",
+        "warp-lang": "1.18.0"
+      },
+      "warp_cuda_available": false,
+      "warp_devices": [
+        {
+          "is_cuda": false,
+          "name": "cpu"
+        }
+      ],
+      "worker_code_sha256": "f17b5598bd8d843f7746812c3f17c34d74ab7083dae66f10cc8ae4aa48e13db7",
+      "worker_revision": "polyforge.nvidia_worker/0.1",
+      "worker_stderr": "Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.\nWarp 1.18.0 initialized:\n   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)\n   Devices:\n     \"cpu\"      : \"CPU\"\n   Kernel cache:\n     /workspace/.cache/polyforge-nvidia/warp/1.18.0\n"
+    }
+  },
+  "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895"
+}

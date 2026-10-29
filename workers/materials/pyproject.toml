@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyforge-materials-worker"
+version = "0.1.0"
+description = "POLYFORGE isolated polymer representation and baseline learning worker"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.5", "scipy==1.16.3", "scikit-learn==1.7.2", "rdkit==2025.9.6"]
+
+[tool.setuptools]
+py-modules = ["polyforge_materials_worker", "polyforge_molecular_screening"]

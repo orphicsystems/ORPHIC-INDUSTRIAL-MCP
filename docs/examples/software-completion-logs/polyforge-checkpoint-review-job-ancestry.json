@@ -1,0 +1,13 @@
+{
+  "checkpoint_accepted_detached_terminal_job_event": true,
+  "source_result_id": "simulation:9ce2dfbc-fcbf-46a7-ae97-0f5bbbaec85f",
+  "replaced_result_id": "simulation:1415b0de-d547-4758-b6d3-a2ec60166cad",
+  "job_root_id": "job:e197094a-399f-4712-aba1-096542e1aef2",
+  "terminal_job_event_parents": [
+    "simulation:1415b0de-d547-4758-b6d3-a2ec60166cad"
+  ],
+  "job_root_in_checkpoint_hashes": true,
+  "checkpoint_completed_result_id": "simulation:1415b0de-d547-4758-b6d3-a2ec60166cad",
+  "chain_valid": true,
+  "boundary": "Requires internal ledger.append of job_event/workflow_event; normal HTTP rejects those record kinds."
+}

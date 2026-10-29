@@ -1,0 +1,457 @@
+{
+  "schema": "polyforge.development_os_execution_report/0.1",
+  "recorded_at_utc": "2026-10-28T22:51:39Z",
+  "inputs": "Explicit synthetic software controls; no vendor offer, accredited test, physical batch or machine connection established.",
+  "program_id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+  "workflow_plan_id": "workflow_plan:b39251ac-3280-449d-8955-d1555dc8ebae",
+  "run_id": "workflow_run:afbdc87a-7bf9-4244-9905-669ba5d2f6f5",
+  "run_status": "succeeded",
+  "stage_count": 12,
+  "workflow_node_count": 24,
+  "outputs": {
+    "machine_fit": {
+      "record_id": "candidate_machine_fit:b7b239a2-48e0-4d96-bbfc-d2a97047ea06",
+      "kind": "candidate_machine_fit",
+      "hash": "27d9adadc101ee15cd0da85bd806711ba5b5f85c92ba7bfe47b25c70e5b4d2a2"
+    },
+    "confirmation": {
+      "record_id": "development_model_validation:9358ce35-e541-4f3d-a25d-afa34fe0511f",
+      "kind": "development_model_validation",
+      "hash": "85be25a3c7c0db74c588746dfb97bb6a374ea65291ea7d983d6e0acad50f0d54"
+    },
+    "supplier_packet": {
+      "record_id": "external_service_packet:ed829d92-a548-4975-9aca-c0f37b3f7385",
+      "kind": "external_service_packet",
+      "hash": "798bd60f98bf856d5d29146c995d5b42bbeeedb163845be73033b497282f58e9"
+    },
+    "lab_intake": {
+      "record_id": "external_service_report:c1044797-5d40-46da-a016-85b0a3045813",
+      "kind": "external_service_report",
+      "hash": "e4176e21d1a2a3f2a8f1a57cf3213df4d1cce35317c51b8c235cbe960bf23384"
+    },
+    "edge_retain": {
+      "record_id": "edge_packet:7d2d4a79-72f1-42d6-afa9-fa238c1a80b4",
+      "kind": "edge_packet",
+      "hash": "80238bbfa51cabe8c349d1cc46d7b7d0931c12fbe2038f0437700bb55ce236d8"
+    },
+    "lab_assessment": {
+      "record_id": "external_service_assessment:210792b2-4204-4c77-862c-59e3cd8417ad",
+      "kind": "external_service_assessment",
+      "hash": "7dd7d373dd729e9cc95a6f9187cd1ecc46c53ca2d68dfe0827f634e51e74b8ec"
+    },
+    "edge_replay": {
+      "record_id": "edge_packet_ack:59ca68e5-7302-4cbb-beae-f74ddf643c93",
+      "kind": "edge_packet_ack",
+      "hash": "368a32f3714217ddd67862c71d077e96b7c3a2cfa7b364b122e576dff0a0f30a"
+    },
+    "procurement_gate": {
+      "record_id": "procurement_gate_assessment:7b437301-a45d-441b-adad-e6139858a412",
+      "kind": "procurement_gate_assessment",
+      "hash": "586dee4b17b450d7ae7c054ab43817e80fc4735406c866a2ddcc0c625372037c"
+    },
+    "edge_retry": {
+      "record_id": "edge_packet_ack:59ca68e5-7302-4cbb-beae-f74ddf643c93",
+      "kind": "edge_packet_ack",
+      "hash": "368a32f3714217ddd67862c71d077e96b7c3a2cfa7b364b122e576dff0a0f30a"
+    },
+    "gate_review": {
+      "record_id": "procurement_gate_review:0a7563c3-55a5-4882-9dc5-3f65140b2ef0",
+      "kind": "procurement_gate_review",
+      "hash": "0390cbeaf8673eac274fd8919235bba92a332eae4dc59fc2a0e5490fac47384e"
+    },
+    "capacity": {
+      "record_id": "cell_capacity_plan:83f75f5a-a285-4869-ac26-8f74f14d5d8c",
+      "kind": "cell_capacity_plan",
+      "hash": "f9cb4794441006898d5232c60402eae02821dd1308167f1f0002e808c9f154a2"
+    },
+    "review_package": {
+      "record_id": "package_export:73267cec-0ebd-4529-a364-8094338f82ec",
+      "kind": "package_export",
+      "hash": "df729a3ac34f3e6d441986c7a1dff7a6a8075a4568421641a5397536d7e2b6a8"
+    }
+  },
+  "procurement": {
+    "status": "hold_for_evidence",
+    "blocked_reasons": [
+      "evidence_fidelity",
+      "validation_elongation_at_break",
+      "validation_tensile_strength",
+      "prospective_model_evidence",
+      "minimal_external_verification",
+      "no_synthetic_ancestry"
+    ],
+    "conservative_conditional_target_probability": 0.9192057940309798,
+    "procurement_authorized": false
+  },
+  "confirmation": {
+    "elongation_at_break": {
+      "count": 3,
+      "coverage_95": 1.0,
+      "coverage_wilson_95_lower": 0.4385029682449545,
+      "covered_group_count": 3,
+      "known_group_count": 3,
+      "planned_group_count": 3,
+      "points": [
+        {
+          "actual": 4.27,
+          "comparison_std": 0.25292726393927145,
+          "covered_95": true,
+          "definition_id": "material_definition:505dad13-5aa7-4cb3-9420-153f361f2306",
+          "evidence_id": "observation:b0fd7b6c-a956-4b16-ad29-e3645df44c01",
+          "group_id": "lot:42200718-c688-4a73-bee7-f5ecc4619293",
+          "predicted": 4.356557139610338,
+          "residual": -0.0865571396103384,
+          "status": "evaluated",
+          "uncertainty": 0.05,
+          "unit": "fraction"
+        },
+        {
+          "actual": 3.77,
+          "comparison_std": 0.3096366809599593,
+          "covered_95": true,
+          "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+          "evidence_id": "observation:9a3a7446-c2b3-479b-9b0b-d1d8b7986e51",
+          "group_id": "lot:fe62e5d3-c1b4-4d7e-8eda-7dfaf5b64b13",
+          "predicted": 3.6557354779257194,
+          "residual": 0.11426452207428062,
+          "status": "evaluated",
+          "uncertainty": 0.05,
+          "unit": "fraction"
+        },
+        {
+          "actual": 3.27,
+          "comparison_std": 0.3499252524435548,
+          "covered_95": true,
+          "definition_id": "material_definition:ab29d70a-b613-4a50-bbf8-fc9ad0ce5c07",
+          "evidence_id": "observation:ee6eb80a-f9fa-4223-b7ec-b3693fef832b",
+          "group_id": "lot:6632d80f-d505-463a-a02e-843b382bcca8",
+          "predicted": 3.0840090527282813,
+          "residual": 0.18599094727171872,
+          "status": "evaluated",
+          "uncertainty": 0.05,
+          "unit": "fraction"
+        }
+      ],
+      "rmse": 0.13557427470998895,
+      "unit": "fraction"
+    },
+    "tensile_strength": {
+      "count": 3,
+      "coverage_95": 1.0,
+      "coverage_wilson_95_lower": 0.4385029682449545,
+      "covered_group_count": 3,
+      "known_group_count": 3,
+      "planned_group_count": 3,
+      "points": [
+        {
+          "actual": 23.7,
+          "comparison_std": 2.0547975271826138,
+          "covered_95": true,
+          "definition_id": "material_definition:505dad13-5aa7-4cb3-9420-153f361f2306",
+          "evidence_id": "observation:6711423f-cd77-4607-a1c9-a9d2c28c779f",
+          "group_id": "lot:42200718-c688-4a73-bee7-f5ecc4619293",
+          "predicted": 22.94769954003126,
+          "residual": 0.7523004599687404,
+          "status": "evaluated",
+          "uncertainty": 0.5,
+          "unit": "MPa"
+        },
+        {
+          "actual": 27.7,
+          "comparison_std": 2.5126530806567327,
+          "covered_95": true,
+          "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+          "evidence_id": "observation:3e6a01a5-e43d-4380-8b09-1e182f8246c8",
+          "group_id": "lot:fe62e5d3-c1b4-4d7e-8eda-7dfaf5b64b13",
+          "predicted": 28.518674933452218,
+          "residual": -0.8186749334522183,
+          "status": "evaluated",
+          "uncertainty": 0.5,
+          "unit": "MPa"
+        },
+        {
+          "actual": 31.7,
+          "comparison_std": 2.8255662814008873,
+          "covered_95": true,
+          "definition_id": "material_definition:ab29d70a-b613-4a50-bbf8-fc9ad0ce5c07",
+          "evidence_id": "observation:3e0ec54a-851a-454d-9944-009948daaffd",
+          "group_id": "lot:6632d80f-d505-463a-a02e-843b382bcca8",
+          "predicted": 33.11634315395366,
+          "residual": -1.4163431539536582,
+          "status": "evaluated",
+          "uncertainty": 0.5,
+          "unit": "MPa"
+        }
+      ],
+      "rmse": 1.0395852632153473,
+      "unit": "MPa"
+    }
+  },
+  "external_report": {
+    "batch_id": "development_batch:ceffdc6d-c872-4702-a52b-d7033917e503",
+    "report_id": "external_service_report:c1044797-5d40-46da-a016-85b0a3045813",
+    "eligible_research_label_count": 2,
+    "measurement_statuses": [
+      {
+        "claimed_accreditation_coverage": {
+          "authenticated": false,
+          "scope_artifact_ids": [
+            "evidence_artifact:ff10438d-29ea-4b54-9ce9-5ae81751f93f"
+          ],
+          "status": "source_claim_covers_method_scope_date"
+        },
+        "criterion_id": "tensile_strength",
+        "eligible_research_label": true,
+        "measurement_id": "external_report_measurement:cbd8caa4-99a0-4fd5-b214-e6bdc56f02fa",
+        "numeric_status": "pass",
+        "qualifier": "=",
+        "reasons": [],
+        "reported_bound": null,
+        "sample_id": "bar-A",
+        "uncertainty": 0.5,
+        "unit": "MPa",
+        "value": 27.7
+      },
+      {
+        "claimed_accreditation_coverage": {
+          "authenticated": false,
+          "scope_artifact_ids": [
+            "evidence_artifact:ff10438d-29ea-4b54-9ce9-5ae81751f93f"
+          ],
+          "status": "source_claim_covers_method_scope_date"
+        },
+        "criterion_id": "elongation_at_break",
+        "eligible_research_label": true,
+        "measurement_id": "external_report_measurement:4ea02ce2-6d85-43e9-82d9-870d9c72b31d",
+        "numeric_status": "pass",
+        "qualifier": "=",
+        "reasons": [],
+        "reported_bound": null,
+        "sample_id": "bar-A",
+        "uncertainty": 0.05,
+        "unit": "fraction",
+        "value": 3.7
+      },
+      {
+        "claimed_accreditation_coverage": {
+          "authenticated": false,
+          "scope_artifact_ids": [
+            "evidence_artifact:ff10438d-29ea-4b54-9ce9-5ae81751f93f"
+          ],
+          "status": "source_claim_covers_method_scope_date"
+        },
+        "criterion_id": "tensile_strength",
+        "eligible_research_label": false,
+        "measurement_id": "external_report_measurement:c87b927a-9852-4954-9ca3-663ac36b7f2b",
+        "numeric_status": "inconclusive",
+        "qualifier": "<",
+        "reasons": [
+          "censored_or_missing_point_value"
+        ],
+        "reported_bound": 24.0,
+        "sample_id": "bar-A",
+        "uncertainty": null,
+        "unit": "MPa",
+        "value": null
+      }
+    ],
+    "physical_observation_created": false
+  },
+  "capacity": {
+    "status": "proposed_no_commitment",
+    "scheduled_count": 1,
+    "unplanned_count": 1,
+    "scheduled": [
+      {
+        "category": "paid_production",
+        "commitment_source_id": "source:9ff5f6de-37a4-4ba4-9e1e-f395abb42cd0",
+        "depends_on_ids": [],
+        "duration_minutes": 180,
+        "end": "2026-10-30T01:00:00+00:00",
+        "protected": true,
+        "resource_requirements": [
+          {
+            "resource_id": "cell_resource:c704d988-ed2f-4cc2-9beb-a80b32373d5d",
+            "units": 1
+          },
+          {
+            "resource_id": "cell_resource:3b79c581-ad42-435e-bde6-9356800c818c",
+            "units": 1
+          }
+        ],
+        "scope": {
+          "assembly_id": "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "part_id": "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "recipe_id": "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "tool_id": "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+        },
+        "start": "2026-10-29T22:00:00+00:00",
+        "task_id": "cell_task:847eeb5f-a247-4fcc-b98a-d98fc038839c"
+      }
+    ],
+    "unplanned": [
+      {
+        "category": "development",
+        "reasons": [
+          "no_feasible_contiguous_window"
+        ],
+        "scope": {
+          "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+          "formulation_id": "formulation_revision:320ea302-30bc-489f-aadf-2417b5ab8303",
+          "grade_id": "grade:64729081-f910-4aa2-8a84-354dd8784aa8",
+          "material_id": "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4"
+        },
+        "task_id": "cell_task:eeaead21-c0d4-4bc4-8f63-a03c2a2f7789"
+      }
+    ],
+    "reservation_created": false
+  },
+  "offline_edge": {
+    "packet_id": "edge_packet:7d2d4a79-72f1-42d6-afa9-fa238c1a80b4",
+    "acknowledgement_id": "edge_packet_ack:59ca68e5-7302-4cbb-beae-f74ddf643c93",
+    "cycle_ids": [
+      "cycle:bed18a3e-d2ab-475f-b48a-9086be723784"
+    ],
+    "capture_is_current": false,
+    "source_captured_at": "2026-10-28T22:44:56.530939+00:00",
+    "unknown_signal_count": 1,
+    "outbox_status": "acknowledged",
+    "pending_messages": 0,
+    "machine_write_enabled": false
+  },
+  "package": {
+    "record_id": "package_export:e3c1d238-a06d-4c08-99cf-7d6bec9655fb",
+    "artifact_id": "evidence_artifact:9414154b-02b3-4761-a952-61f766106d33",
+    "sha256": "67c230ef52db028fe8890985fc3a8504e99610c2107c4c0da09780eee90d028e",
+    "record_count": 204,
+    "artifact_files": 11
+  },
+  "preserved_record_hashes": 1162,
+  "ledger_records": 1369,
+  "ledger_integrity": {
+    "valid": true,
+    "records": 1369
+  },
+  "physical_observations": 0,
+  "operations": 106,
+  "record_kinds": 82,
+  "domains": 33,
+  "program_statuses": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+      "name": "POLYFORGE \u00b7 evidence before outsourced development",
+      "status": "succeeded"
+    }
+  ],
+  "source_sha256": {
+    "polyforge/development_gate.py": "2034a2fe6d25095ff60b278f4492d80644304df95e1f33f57b9e46ff27760e58",
+    "polyforge/external_services.py": "a2721b82114d85d03d8463084019ad1058344eb9054b370925481e0bdf294302",
+    "polyforge/cell_planning.py": "6255ca3c4b4f44b4b194fea153cfe910d9c2a7cee968d61f4a8756844f3abcd1",
+    "polyforge/edge_buffer.py": "52a6654be529a0d79e40ca80e985aa598db84f5f7e85cdced8d5e441ffa88418",
+    "polyforge/gateway.py": "7e64d068a62ddc553d940387a3923acf963b20022420e3cf75528553b6a7790a",
+    "polyforge/development_os_demo.py": "4c8ec41c3157453aa1b1d7beeb6d8c149df971cd81f8097eb52a9b61d7a1d99c",
+    "polyforge/mcp.py": "46e715b3d6f9d5640eef458a81a3d519c26df354e41af5657dab6e7c3d588c33"
+  },
+  "core_wheel_sha256": "9373a1f476b608cfcf2b5aea186730947984a8f064c5cf255c450595127e1c18",
+  "original_architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895",
+  "governance": {
+    "tracks": 45,
+    "status_counts": {
+      "available": 36,
+      "superseded": 1,
+      "awaiting_evidence": 1,
+      "awaiting_binding": 3,
+      "not_selected": 4
+    }
+  },
+  "wheel_validation": {
+    "module_path": "/tmp/polyforge-development-wheel-env/lib/python3.12/site-packages/polyforge/development_gate.py",
+    "status": "succeeded",
+    "nodes": 24,
+    "operations": 106,
+    "source_checkout_on_path": false,
+    "integrity": {
+      "valid": true,
+      "records": 341
+    },
+    "program_id": "computational_program:06a28418-b531-4686-a18a-5c8b264944f1",
+    "run_id": "workflow_run:0945ab73-0d51-4d51-9435-bd787cdcc148"
+  },
+  "environment_startup_draft": {
+    "revision": 8,
+    "status": "saved",
+    "read_back_confirmed": true,
+    "requires_publish": true,
+    "install_script_changed": false,
+    "network_or_credentials_changed": false
+  },
+  "browser_workflows": {
+    "passed": 9,
+    "errors": 0,
+    "log": "/tmp/polyforge-development-browser-verified.log"
+  },
+  "wheel_source_match": {
+    "matched_package_files": 65,
+    "exact_bytes": true
+  },
+  "verification": {
+    "status": "passed",
+    "total_unique_tests": 857,
+    "completed_before_interruption": 573,
+    "resumed_tests": 284,
+    "resumed_seconds": 268.22963510800037,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_unchanged_during_resumed_checks": true,
+    "primary_outcome": "Interrupted by SIGKILL before completion; no assertion failure and no OOM event was reported.",
+    "rust_tests": 38,
+    "browser_workflows": 9,
+    "desktop_build": "passed",
+    "javascript_syntax": "passed",
+    "rust_format": "passed",
+    "bevy_runtime_smoke": "passed"
+  },
+  "native_bevy": {
+    "runtime": "Bevy 0.16.1",
+    "display": ":98",
+    "renderer": "Lavapipe software rendering",
+    "retained_program_displayed": true,
+    "held_gate_and_exact_lineage_inspected": true,
+    "screenshots": [
+      "docs/screenshots/development-os-bevy.png",
+      "docs/screenshots/development-gate-bevy.png"
+    ],
+    "headless_projection_verified": true
+  }
+}

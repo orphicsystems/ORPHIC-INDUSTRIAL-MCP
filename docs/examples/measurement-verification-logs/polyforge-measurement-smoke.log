@@ -1,0 +1,1 @@
+PASS: Bevy ECS projection, backend job dispatch, retained success/result, failure propagation

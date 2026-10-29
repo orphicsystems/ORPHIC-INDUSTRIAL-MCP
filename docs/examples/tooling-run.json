@@ -1,0 +1,1436 @@
+{
+  "schema": "polyforge.tooling_execution_report/0.1",
+  "recorded_at_utc": "2026-10-29T00:43:22.621616+00:00",
+  "firm_local_date": "2026-10-28",
+  "scope": "Actual fixed-template CAD computation with synthetic material/shrinkage, equipment envelopes and dimensional controls. No CMM, press/CNC, CAM, supplier or physical tooling execution occurred.",
+  "program_id": "computational_program:c5d47ce6-7ff9-488a-a43c-99122c5daca1",
+  "run_id": "workflow_run:24a25531-6dc7-4a4d-94e9-c38eb4c1a13e",
+  "run_status": "succeeded",
+  "stage_count": 8,
+  "workflow_node_count": 16,
+  "outputs": {
+    "runtime": {
+      "record_id": "tooling_runtime_probe:cdbffa9d-8863-4bc1-97b8-749f01780284",
+      "kind": "tooling_runtime_probe",
+      "hash": "0c6b6c9350f45e9004af9085e6548d4d92111d7212b6e7c54cf903d620ac0fb6"
+    },
+    "compile": {
+      "record_id": "tooling_compilation:77a6eba9-ba7d-4f74-8bff-10939a0686ed",
+      "kind": "tooling_compilation",
+      "hash": "cbde65d837f50a16f9e23790e9e14df10ebcdb4e275e9e9ad2b09cbb5d6db408"
+    },
+    "geometry": {
+      "record_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+      "kind": "tooling_geometry",
+      "hash": "d4e1d71fe98910d475d7380fdeb18beda92b66f897c499435ff28bcd84752b4e"
+    },
+    "cell_fit": {
+      "record_id": "tooling_fit_assessment:34bb907c-df6d-44fe-abc3-3e41eecce318",
+      "kind": "tooling_fit_assessment",
+      "hash": "67c93d5a9bb0a827fc6306acaa758e57fb0d3409c75fd5fae6525f491be23360"
+    },
+    "dimensions": {
+      "record_id": "tooling_inspection_assessment:1e315e7d-af98-4e3c-8d7e-b7b0b9f01d57",
+      "kind": "tooling_inspection_assessment",
+      "hash": "cb6f5e817f77ddbdfb53b5ea9be6470682cb60252ad0cc21dd64e183b7b66b24"
+    },
+    "feedback": {
+      "record_id": "tooling_revision_proposal:01436bd3-09f3-4a6b-afe7-c61100e452c3",
+      "kind": "tooling_revision_proposal",
+      "hash": "d9ec5d6a263042b28e16e649e5d534e67fec95f4eb19f39f30551d861d311234"
+    },
+    "review_package": {
+      "record_id": "tooling_review_package:9a1ce574-ac1f-4b47-9c1d-d6e557db648b",
+      "kind": "tooling_review_package",
+      "hash": "e9306d6a9bc70aa5a7ccec5bff338d4a24557ff4524da130a5183d123318fd8b"
+    },
+    "export": {
+      "record_id": "package_export:a86b8b03-a29e-4925-806c-6868860d09aa",
+      "kind": "package_export",
+      "hash": "9f8f6efec643e49cb361f609e7e772f7b2b519cba539a284c92ae4441859c74a"
+    }
+  },
+  "design_id": "tooling_design:a86e7914-e8cc-4bd3-94bb-bbac9422eac5",
+  "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+  "machine_fit_id": "candidate_machine_fit:265c5af7-493d-4e53-aaa9-7707af288d4e",
+  "cad": {
+    "backend": "CadQuery/OpenCASCADE",
+    "input_snapshot": {
+      "mesh": {
+        "angular_tolerance_rad": 0.1,
+        "linear_tolerance_mm": 0.05
+      },
+      "part": {
+        "draft_deg": 1.5,
+        "floor_mm": 2.0,
+        "height_mm": 18.0,
+        "length_mm": 60.0,
+        "wall_mm": 2.0,
+        "width_mm": 40.0
+      },
+      "shrinkage_fraction": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "stock": {
+        "cavity_backing_mm": 10.0,
+        "core_backing_mm": 10.0,
+        "length_mm": 100.0,
+        "material": "aluminium",
+        "width_mm": 80.0
+      }
+    },
+    "units": {
+      "angle": "deg",
+      "area": "mm2",
+      "length": "mm",
+      "volume": "mm3"
+    },
+    "coordinate_system": {
+      "insert_export_space": "compensated_insert_assembly",
+      "nominal_part_opening_z_mm": 18.0,
+      "origin": "nominal_part_floor_outer_centre",
+      "part_export_space": "nominal_finished_part",
+      "parting_plane_z_mm": 18.181818181818183,
+      "pull_direction": "+Z"
+    },
+    "shrinkage_convention": "fraction_of_tool_dimension: tool_dimension=nominal_part_dimension/(1-shrinkage_fraction)",
+    "scale_factors_xyz": [
+      1.0101010101010102,
+      1.0101010101010102,
+      1.0101010101010102
+    ],
+    "nominal_draft_deg": 1.5,
+    "compensated_draft_deg": {
+      "x": 1.5000000000000002,
+      "y": 1.5000000000000002
+    },
+    "feature_nominals_mm": {
+      "assembled_insert_height_mm": 38.18181818181819,
+      "cavity_depth_mm": 18.181818181818183,
+      "cavity_insert_height_mm": 28.181818181818183,
+      "cavity_insert_length_mm": 100.0,
+      "cavity_insert_width_mm": 80.0,
+      "cavity_length_top_mm": 60.60606060606061,
+      "cavity_width_top_mm": 40.40404040404041,
+      "core_insert_height_mm": 26.161616161616163,
+      "core_insert_length_mm": 100.0,
+      "core_insert_width_mm": 80.0,
+      "core_length_top_mm": 56.56565656565657,
+      "core_projection_mm": 16.161616161616163,
+      "core_width_top_mm": 36.36363636363637,
+      "part_floor_mm": 2.0,
+      "part_height_mm": 18.0,
+      "part_length_top_mm": 60.0,
+      "part_wall_top_x_mm": 2.0,
+      "part_wall_top_y_mm": 2.0,
+      "part_width_top_mm": 40.0,
+      "tool_floor_mm": 2.0202020202020203,
+      "tool_wall_top_x_mm": 2.0202020202020203,
+      "tool_wall_top_y_mm": 2.0202020202020203
+    },
+    "projected_area_mm2": 2448.7297214569944,
+    "nominal_part_volume_mm3": 10713.894138649053,
+    "compensated_part_volume_mm3": 11041.84806812029,
+    "shapes": {
+      "cavity": {
+        "bounds_mm": {
+          "max": [
+            50.0,
+            40.0,
+            18.181818281818185
+          ],
+          "min": [
+            -50.0,
+            -40.0,
+            -10.0
+          ],
+          "size": [
+            100.0,
+            80.0,
+            28.181818281818185
+          ]
+        },
+        "brep_valid": true,
+        "edge_count": 24,
+        "face_count": 11,
+        "geometry_space": "compensated_insert_assembly",
+        "saved_mesh": {
+          "bounds_mm": {
+            "max": [
+              50.0,
+              40.0,
+              18.18181800842285
+            ],
+            "min": [
+              -50.0,
+              -40.0,
+              -10.0
+            ]
+          },
+          "closed_manifold": true,
+          "oriented_volume_mm3": 181801.08459590515,
+          "point_count": 16,
+          "relative_volume_error": 7.108613434074561e-09,
+          "triangle_count": 28
+        },
+        "solid_count": 1,
+        "surface_area_mm2": 29689.893702740817,
+        "volume_mm3": 181801.0858882588
+      },
+      "core": {
+        "bounds_mm": {
+          "max": [
+            50.0,
+            40.0,
+            28.181818181818183
+          ],
+          "min": [
+            -50.0,
+            -40.0,
+            2.0202019202020205
+          ],
+          "size": [
+            100.0,
+            80.0,
+            26.161616261616164
+          ]
+        },
+        "brep_valid": true,
+        "edge_count": 24,
+        "face_count": 11,
+        "geometry_space": "compensated_insert_assembly",
+        "saved_mesh": {
+          "bounds_mm": {
+            "max": [
+              50.0,
+              40.0,
+              28.18181800842285
+            ],
+            "min": [
+              -50.0,
+              -40.0,
+              2.0202019214630127
+            ]
+          },
+          "closed_manifold": true,
+          "oriented_volume_mm3": 112611.61069884864,
+          "point_count": 16,
+          "relative_volume_error": 7.098004523359019e-09,
+          "triangle_count": 28
+        },
+        "solid_count": 1,
+        "surface_area_mm2": 22499.496390047294,
+        "volume_mm3": 112611.61149816637
+      },
+      "part": {
+        "bounds_mm": {
+          "max": [
+            30.0000001,
+            20.0000001,
+            18.0000001
+          ],
+          "min": [
+            -30.0000001,
+            -20.0000001,
+            -1e-07
+          ],
+          "size": [
+            60.0000002,
+            40.0000002,
+            18.000000200000002
+          ]
+        },
+        "brep_valid": true,
+        "edge_count": 24,
+        "face_count": 11,
+        "geometry_space": "nominal_finished_part",
+        "saved_mesh": {
+          "bounds_mm": {
+            "max": [
+              30.0,
+              20.0,
+              18.0
+            ],
+            "min": [
+              -30.0,
+              -20.0,
+              0.0
+            ]
+          },
+          "closed_manifold": true,
+          "oriented_volume_mm3": 10713.894163433783,
+          "point_count": 16,
+          "relative_volume_error": 2.3133259417868413e-09,
+          "triangle_count": 28
+        },
+        "solid_count": 1,
+        "surface_area_mm2": 11115.70122994163,
+        "volume_mm3": 10713.894138649053
+      }
+    },
+    "complementarity": {
+      "metal_intersection_volume_mm3": 0.0,
+      "passed": true,
+      "polymer_gap": {
+        "bounds_mm": {
+          "max": [
+            30.303030403030306,
+            20.202020302020205,
+            18.181818281818185
+          ],
+          "min": [
+            -30.303030403030306,
+            -20.202020302020205,
+            -1e-07
+          ],
+          "size": [
+            60.60606080606061,
+            40.40404060404041,
+            18.181818381818186
+          ]
+        },
+        "brep_valid": true,
+        "edge_count": 24,
+        "face_count": 11,
+        "geometry_space": "compensated_polymer_gap",
+        "solid_count": 1,
+        "surface_area_mm2": 11341.394990247558,
+        "volume_mm3": 11041.84806812029
+      },
+      "symmetric_gap_error_mm3": 0.0,
+      "volume_tolerance_mm3": 0.00011041848068120289
+    },
+    "warnings": [
+      "source_declared_shrinkage_not_grade_calibration",
+      "sharp_corner_research_concept",
+      "no_gates_runners_vents_cooling_ejectors_fasteners_alignment_or_mould_base",
+      "no_tool_access_fixtures_surface_finish_or_cutting_parameters_established"
+    ],
+    "versions": {
+      "cadquery": "2.6.1",
+      "cadquery-ocp": "7.8.1.1.post1",
+      "numpy": "2.3.5",
+      "polyforge-tooling-worker": "0.1.0",
+      "vtk": "9.3.1"
+    },
+    "worker_revision": "polyforge.tooling_worker/0.1",
+    "worker_code_sha256": "4e8510972498d50885521d42e526252fe43d9b6fa4fdce878bf91a3eb2d8d6bf"
+  },
+  "cad_files": {
+    "cavity.step": {
+      "artifact_id": "evidence_artifact:6bb1d694-5cd3-47af-adab-7b90738842f5",
+      "sha256": "82a0832ebb70d0b063df25ea9baf2d5459cb1c297012ce3000cc51be5a2baf3b",
+      "size_bytes": 32303
+    },
+    "cavity.stl": {
+      "artifact_id": "evidence_artifact:4993270a-1ff2-4109-bfdb-72e375722f15",
+      "sha256": "067016fd81ecd36c2355471cd37484004a2d693cf097e3898a63fa30833525c2",
+      "size_bytes": 1484
+    },
+    "core.step": {
+      "artifact_id": "evidence_artifact:f40dcb1f-a5b6-464c-975e-6f6325000bde",
+      "sha256": "e5f9480bba2c36f857776e4939859dd64d1b27d73d3a6f40d0ce4c17b62fdfc5",
+      "size_bytes": 32821
+    },
+    "core.stl": {
+      "artifact_id": "evidence_artifact:297275c8-0325-4ddf-8f78-9801a808457c",
+      "sha256": "79389ccd70bc3d63a44009529b73ea6940d6a2303eb05057e11f146ad0a52ee9",
+      "size_bytes": 1484
+    },
+    "manifest.json": {
+      "artifact_id": "evidence_artifact:7617a5e7-6323-4321-a42e-3d2a79502289",
+      "sha256": "7046a19c18b526760558b7999168642a0eb567e7cfe4ffc9af158ac81b26d700",
+      "size_bytes": 5943
+    },
+    "part.step": {
+      "artifact_id": "evidence_artifact:67ac35d6-1bbe-40b4-8a6c-c612b41bfafa",
+      "sha256": "b612c38001dc998d20d616c7f4c38cdb7338799471ade668766a7f964f4278fc",
+      "size_bytes": 33369
+    },
+    "part.stl": {
+      "artifact_id": "evidence_artifact:27f07e6b-2734-451b-b861-27be4cd43594",
+      "sha256": "98fd9113ff5101f7fb2c91a8054e5486789898df8d7ae45a0ce2df4179bd1fe9",
+      "size_bytes": 1484
+    }
+  },
+  "scene_ids": {
+    "cavity": "scene_geometry:5d8529b9-3e76-4385-8b0d-3e8468c6cd22",
+    "core": "scene_geometry:5fc76024-1f73-48e5-bf49-dd478dd1f6a6",
+    "part": "scene_geometry:48d5a4b3-a115-453e-9bd9-64375088d3ef"
+  },
+  "process_screen": {
+    "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+    "input_digest": "b5dc318d096151709010b6877512bfddc344522df42a0172f70569c014de8730",
+    "input_snapshot": {
+      "plan_id": "moulding_screen_plan:6831ae8d-f0ee-4349-8424-25e05a2e34fc"
+    },
+    "machine_fit_id": "candidate_machine_fit:265c5af7-493d-4e53-aaa9-7707af288d4e",
+    "machine_write_enabled": false,
+    "material_parameter_binding": "source_declared_unvalidated",
+    "molecular_to_SI_mapping_established": false,
+    "nature": "synthetic",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "pipeline_revision": "polyforge.mix_simulation/0.1",
+    "plan_hash": "1e18a39ed992f3a1def0f539709dd38da8f31ffeac6194824498750c77b875cf",
+    "plan_id": "moulding_screen_plan:6831ae8d-f0ee-4349-8424-25e05a2e34fc",
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "production_window_established": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.nvidia_research/0.1",
+    "schema": "polyforge.mix_process_screen/0.1",
+    "screen": {
+      "assumptions": [
+        "Constant rectangular slit; full gap h, width w and streamwise length L.",
+        "Isothermal, fully developed creeping flow of an incompressible Newtonian-equivalent fluid with constant supplied viscosity.",
+        "Hydraulic diameter convention Dh=2*h, the wide-slit approximation; Reynolds=rho*mean_velocity*(2*h)/viscosity.",
+        "Pressure applicability requires width/gap>=10 and Reynolds<=0.1; supplied shot volume/fill time prescribe Q.",
+        "Cooling uses the infinite plane slab centre temperature with full thickness equal to gap and constant mould-wall temperature/diffusivity.",
+        "First cooling eigenmode is a late-time approximation; Fo=alpha*time/gap^2 must be at least 0.1.",
+        "Pressure and cooling checks are separate approximations, without coupled temperature/viscosity feedback."
+      ],
+      "certified_filling_established": false,
+      "checks": {
+        "cooling_approximation": {
+          "applicable": true,
+          "minimum": 0.1,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 0.13578829601221687
+        },
+        "cooling_time": {
+          "allowance": 30.0,
+          "applicable": true,
+          "reasons": [],
+          "status": "within",
+          "unit": "s",
+          "value": 5.431531840488676
+        },
+        "creeping_flow": {
+          "applicable": true,
+          "maximum": 0.1,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 0.0016302310085150365
+        },
+        "pressure_allowance": {
+          "allowance": 50000000.0,
+          "applicable": true,
+          "reasons": [],
+          "status": "within",
+          "unit": "Pa",
+          "value": 2934415.8153270655
+        },
+        "slit_geometry": {
+          "applicable": true,
+          "minimum": 10.0,
+          "reasons": [],
+          "status": "within",
+          "unit": "1",
+          "value": 20.0
+        }
+      },
+      "diagnostics": {
+        "cooling_time_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "flow_rate_m3_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "fourier_number": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "mean_velocity_m_s": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "pressure_drop_Pa": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "reynolds_number": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "wall_shear_rate_s1": {
+          "reasons": [],
+          "status": "computed"
+        },
+        "width_to_gap_ratio": {
+          "reasons": [],
+          "status": "computed"
+        }
+      },
+      "fill_solver_executed": false,
+      "inputs_si": {
+        "density_kg_m3": 1000.0,
+        "ejection_temperature_K": 360.0,
+        "fill_time_s": 2.0,
+        "gap_m": 0.002,
+        "length_m": 0.06,
+        "max_cooling_time_s": 30.0,
+        "melt_temperature_K": 440.0,
+        "mould_temperature_K": 320.0,
+        "pressure_allowance_Pa": 50000000.0,
+        "shot_volume_m3": 1.3041848068120293e-05,
+        "thermal_diffusivity_m2_s": 1e-07,
+        "viscosity_Pa_s": 200.0,
+        "width_m": 0.04
+      },
+      "limitations": [
+        "Screening only: no moving melt front, free surface, entrance/gate losses, packing, solidification coupling, crystallization or warpage solution.",
+        "No viscoelasticity, shear/temperature-dependent constitutive integration, fibre orientation, slip, compressibility or tooling deformation.",
+        "A passing declared pressure/time bound does not establish complete filling, flash resistance, part quality or machine compatibility.",
+        "SI inputs are caller supplied; no reduced-unit molecular conversion or material/machine calibration is inferred."
+      ],
+      "machine_write_enabled": false,
+      "material_calibration_established": false,
+      "metric_units": {
+        "cooling_time_s": "s",
+        "flow_rate_m3_s": "m3/s",
+        "fourier_number": "1",
+        "mean_velocity_m_s": "m/s",
+        "pressure_drop_Pa": "Pa",
+        "reynolds_number": "1",
+        "wall_shear_rate_s1": "1/s",
+        "width_to_gap_ratio": "1"
+      },
+      "metrics": {
+        "cooling_time_s": 5.431531840488676,
+        "flow_rate_m3_s": 6.520924034060146e-06,
+        "fourier_number": 0.13578829601221687,
+        "mean_velocity_m_s": 0.08151155042575182,
+        "pressure_drop_Pa": 2934415.8153270655,
+        "reynolds_number": 0.0016302310085150365,
+        "wall_shear_rate_s1": 244.53465127725548,
+        "width_to_gap_ratio": 20.0
+      },
+      "packing_or_warpage_established": false,
+      "production_authorized": false,
+      "schema": "polyforge.moulding_screen/0.1",
+      "status": "within_declared_screen"
+    },
+    "shot_matches_declared_complete_shot": true,
+    "status": "within_declared_screen",
+    "temperature_inside_declared_window": true,
+    "viscosity_calculation": null
+  },
+  "cell_fit": {
+    "cell_profile_id": "tooling_cell_profile:fec1a83d-5f74-4a8d-bd89-7f3d7eba264d",
+    "checks": [
+      {
+        "code": "insert_inside_declared_mould_x",
+        "comparison": ">=",
+        "limit": 100.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 160.0
+      },
+      {
+        "code": "platen_x",
+        "comparison": "<=",
+        "limit": 400.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 160.0
+      },
+      {
+        "code": "insert_inside_declared_mould_y",
+        "comparison": ">=",
+        "limit": 80.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 120.0
+      },
+      {
+        "code": "platen_y",
+        "comparison": "<=",
+        "limit": 350.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 120.0
+      },
+      {
+        "code": "insert_inside_declared_mould_z",
+        "comparison": ">=",
+        "limit": 38.18181818181819,
+        "status": "within",
+        "unit": "mm",
+        "value": 120.0
+      },
+      {
+        "code": "tie_bar_x",
+        "reason": "source-declared tie-bar-less press",
+        "status": "not_applicable"
+      },
+      {
+        "code": "tie_bar_y",
+        "reason": "source-declared tie-bar-less press",
+        "status": "not_applicable"
+      },
+      {
+        "code": "minimum_mould_height",
+        "comparison": ">=",
+        "limit": 80.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 120.0
+      },
+      {
+        "code": "maximum_mould_height",
+        "comparison": "<=",
+        "limit": 300.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 120.0
+      },
+      {
+        "code": "opening_stroke",
+        "comparison": "<=",
+        "limit": 250.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 60.0
+      },
+      {
+        "code": "minimum_core_clearance",
+        "comparison": ">=",
+        "limit": 16.161616161616163,
+        "status": "within",
+        "unit": "mm",
+        "value": 60.0
+      },
+      {
+        "code": "cavity_cnc_travel_x",
+        "comparison": "<=",
+        "limit": 300.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 100.0
+      },
+      {
+        "code": "cavity_cnc_stock_x",
+        "comparison": "<=",
+        "limit": 250.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 100.0
+      },
+      {
+        "code": "cavity_cnc_travel_y",
+        "comparison": "<=",
+        "limit": 250.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 80.0
+      },
+      {
+        "code": "cavity_cnc_stock_y",
+        "comparison": "<=",
+        "limit": 200.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 80.0
+      },
+      {
+        "code": "cavity_cnc_travel_z",
+        "comparison": "<=",
+        "limit": 150.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 28.181818181818183
+      },
+      {
+        "code": "cavity_cnc_stock_z",
+        "comparison": "<=",
+        "limit": 100.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 28.181818181818183
+      },
+      {
+        "code": "core_cnc_travel_x",
+        "comparison": "<=",
+        "limit": 300.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 100.0
+      },
+      {
+        "code": "core_cnc_stock_x",
+        "comparison": "<=",
+        "limit": 250.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 100.0
+      },
+      {
+        "code": "core_cnc_travel_y",
+        "comparison": "<=",
+        "limit": 250.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 80.0
+      },
+      {
+        "code": "core_cnc_stock_y",
+        "comparison": "<=",
+        "limit": 200.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 80.0
+      },
+      {
+        "code": "core_cnc_travel_z",
+        "comparison": "<=",
+        "limit": 150.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 26.161616161616163
+      },
+      {
+        "code": "core_cnc_stock_z",
+        "comparison": "<=",
+        "limit": 100.0,
+        "status": "within",
+        "unit": "mm",
+        "value": 26.161616161616163
+      },
+      {
+        "code": "stock_material",
+        "status": "within",
+        "supported": [
+          "aluminium"
+        ],
+        "value": "aluminium"
+      },
+      {
+        "code": "material_machine_envelope",
+        "source_status": "within_declared_machine_envelope",
+        "status": "within"
+      },
+      {
+        "code": "material_process_screen",
+        "source_status": "within_declared_screen",
+        "status": "within"
+      }
+    ],
+    "definition_id": "material_definition:13685340-76ef-4b25-b6ed-1a958a73fb6f",
+    "design_id": "tooling_design:a86e7914-e8cc-4bd3-94bb-bbac9422eac5",
+    "engineering_gaps": [
+      "Complete mould-base, mounting, nozzle and ejector interfaces are not generated or verified.",
+      "Gates/runners, vents, cooling, fasteners, ejection and toolholder/fixture accessibility require engineering review.",
+      "No CAM/postprocessor, cutter collision analysis, authenticated equipment limits or qualified material/process evidence is bound."
+    ],
+    "engineering_status": "hold_for_tooling_engineering",
+    "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+    "input_digest": "c1496c5ce9b42e20fe2d5f1cabdd3b16e1829cbb28f66635d265a435d49f19d1",
+    "input_snapshot": {
+      "cell_profile_id": "tooling_cell_profile:fec1a83d-5f74-4a8d-bd89-7f3d7eba264d",
+      "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232"
+    },
+    "machine_fit_id": "candidate_machine_fit:265c5af7-493d-4e53-aaa9-7707af288d4e",
+    "machine_write_enabled": false,
+    "machining_orientation": "Source-declared fixed XY stock orientation; CNC Z compares full stock height only.",
+    "nature": "synthetic",
+    "parameter_binding": "source_declared_unvalidated",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.tooling/0.1",
+    "schema": "polyforge.tooling_fit_assessment/0.1",
+    "status": "within_declared_envelope",
+    "tool_cutting_authorized": false
+  },
+  "dimensional_inspection": {
+    "calibrated_metrology_established": false,
+    "design_hash": "43d6de33fced0c161c49464cbe936ebf0e046b46a077ece076decb3d0a0f928c",
+    "design_id": "tooling_design:a86e7914-e8cc-4bd3-94bb-bbac9422eac5",
+    "features": [
+      {
+        "feature_id": "part_length_top_mm",
+        "limits_mm": [
+          59.9,
+          60.1
+        ],
+        "nominal_mm": 60.0,
+        "reasons": [],
+        "replicate_count": 1,
+        "row_numbers": [
+          2
+        ],
+        "status": "within"
+      },
+      {
+        "feature_id": "part_width_top_mm",
+        "limits_mm": [
+          39.9,
+          40.1
+        ],
+        "nominal_mm": 40.0,
+        "reasons": [],
+        "replicate_count": 1,
+        "row_numbers": [
+          3
+        ],
+        "status": "outside"
+      },
+      {
+        "feature_id": "part_floor_mm",
+        "limits_mm": [
+          1.9,
+          2.1
+        ],
+        "nominal_mm": 2.0,
+        "reasons": [],
+        "replicate_count": 1,
+        "row_numbers": [
+          4
+        ],
+        "status": "unresolved"
+      }
+    ],
+    "feedback": {
+      "basis": "opposite_observed_dimension_delta_only",
+      "cad_revision_applied": false,
+      "deviations": [
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": 0.02,
+          "feature_id": "part_length_top_mm",
+          "measurement_status": "within",
+          "review_correction_mm": -0.02,
+          "row_number": 2,
+          "uncertainty_interval_mm": [
+            60.01,
+            60.03
+          ]
+        },
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": 0.14,
+          "feature_id": "part_width_top_mm",
+          "measurement_status": "outside",
+          "review_correction_mm": -0.14,
+          "row_number": 3,
+          "uncertainty_interval_mm": [
+            40.12,
+            40.16
+          ]
+        },
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": null,
+          "feature_id": "part_floor_mm",
+          "measurement_status": "unresolved",
+          "review_correction_mm": null,
+          "row_number": 4,
+          "uncertainty_interval_mm": null
+        }
+      ],
+      "review_only": true,
+      "shrinkage_inferred": false
+    },
+    "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+    "input_digest": "c0d8c727ac054cb4d4fd86fbfc9f4e5f7efecbf9a716ad9a0e7cce10443b8a02",
+    "input_snapshot": {
+      "artifact_id": "evidence_artifact:8f6a6ce9-deaf-4b36-817a-a40ab5a16cee",
+      "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+      "plan_id": "tooling_inspection_plan:29b9432c-8bd1-4359-9859-fe06a2b5fcd7"
+    },
+    "limitations": [
+      "Method/instrument identities and expanded uncertainty are source declarations; calibration and traceability are not established.",
+      "All requested source replicates are retained and compared individually; no averaging or population-capability inference is performed.",
+      "Temperature must be known and within the frozen declared context; no thermal-expansion correction is invented.",
+      "Review correction is only the negative observed dimension delta, not a CNC offset, compensated CAD dimension or shrinkage estimate.",
+      "Dimensional conformity does not establish process capability, service durability, physical qualification or production release."
+    ],
+    "machine_write_enabled": false,
+    "measurement_artifact_id": "evidence_artifact:8f6a6ce9-deaf-4b36-817a-a40ab5a16cee",
+    "measurement_count": 3,
+    "measurement_sha256": "7d968d009c5069433b65977a0aaad60b9878cf904ced1979c9227f11677b8999",
+    "measurements": [
+      {
+        "captured_at": "2026-10-28T10:00:00-04:00",
+        "context_status": "complete_as_declared",
+        "delta_mm": 0.02,
+        "expanded_uncertainty_mm": 0.01,
+        "feature_id": "part_length_top_mm",
+        "instrument_id": "fictional-CMM",
+        "limits_mm": [
+          59.9,
+          60.1
+        ],
+        "method_revision": "synthetic-dimensional/1",
+        "nominal_mm": 60.0,
+        "point_outside_declared_tolerance": false,
+        "raw_values": {
+          "captured_at": "2026-10-28T10:00:00-04:00",
+          "expanded_uncertainty_mm": "0.01",
+          "feature_id": "part_length_top_mm",
+          "instrument_id": "fictional-CMM",
+          "method_revision": "synthetic-dimensional/1",
+          "temperature_K": "293.15",
+          "value_mm": "60.02"
+        },
+        "reasons": [],
+        "review_correction_mm": -0.02,
+        "row_number": 2,
+        "source_line_number": 2,
+        "status": "within",
+        "temperature_K": 293.15,
+        "temperature_delta_K": 0.0,
+        "uncertainty_interval_mm": [
+          60.01,
+          60.03
+        ],
+        "value_mm": 60.02
+      },
+      {
+        "captured_at": "2026-10-28T10:01:00-04:00",
+        "context_status": "complete_as_declared",
+        "delta_mm": 0.14,
+        "expanded_uncertainty_mm": 0.02,
+        "feature_id": "part_width_top_mm",
+        "instrument_id": "fictional-CMM",
+        "limits_mm": [
+          39.9,
+          40.1
+        ],
+        "method_revision": "synthetic-dimensional/1",
+        "nominal_mm": 40.0,
+        "point_outside_declared_tolerance": true,
+        "raw_values": {
+          "captured_at": "2026-10-28T10:01:00-04:00",
+          "expanded_uncertainty_mm": "0.02",
+          "feature_id": "part_width_top_mm",
+          "instrument_id": "fictional-CMM",
+          "method_revision": "synthetic-dimensional/1",
+          "temperature_K": "293.15",
+          "value_mm": "40.14"
+        },
+        "reasons": [
+          "uncertainty_interval_outside_declared_limits"
+        ],
+        "review_correction_mm": -0.14,
+        "row_number": 3,
+        "source_line_number": 3,
+        "status": "outside",
+        "temperature_K": 293.15,
+        "temperature_delta_K": 0.0,
+        "uncertainty_interval_mm": [
+          40.12,
+          40.16
+        ],
+        "value_mm": 40.14
+      },
+      {
+        "captured_at": "2026-10-28T10:02:00-04:00",
+        "context_status": "complete_as_declared",
+        "delta_mm": null,
+        "expanded_uncertainty_mm": null,
+        "feature_id": "part_floor_mm",
+        "instrument_id": "fictional-CMM",
+        "limits_mm": [
+          1.9,
+          2.1
+        ],
+        "method_revision": "synthetic-dimensional/1",
+        "nominal_mm": 2.0,
+        "point_outside_declared_tolerance": null,
+        "raw_values": {
+          "captured_at": "2026-10-28T10:02:00-04:00",
+          "expanded_uncertainty_mm": "",
+          "feature_id": "part_floor_mm",
+          "instrument_id": "fictional-CMM",
+          "method_revision": "synthetic-dimensional/1",
+          "temperature_K": "293.15",
+          "value_mm": ""
+        },
+        "reasons": [
+          "unknown_value_mm",
+          "unknown_expanded_uncertainty_mm"
+        ],
+        "review_correction_mm": null,
+        "row_number": 4,
+        "source_line_number": 4,
+        "status": "unresolved",
+        "temperature_K": 293.15,
+        "temperature_delta_K": 0.0,
+        "uncertainty_interval_mm": null,
+        "value_mm": null
+      }
+    ],
+    "nature": "synthetic",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "plan_id": "tooling_inspection_plan:29b9432c-8bd1-4359-9859-fe06a2b5fcd7",
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.tooling/0.1",
+    "schema": "polyforge.tooling_inspection_assessment/0.1",
+    "source_authenticity_established": false,
+    "stage": "moulded_part",
+    "status": "outside_declared_tolerance",
+    "tool_cutting_authorized": false,
+    "unit": "mm"
+  },
+  "feedback": {
+    "assessment_id": "tooling_inspection_assessment:1e315e7d-af98-4e3c-8d7e-b7b0b9f01d57",
+    "automatic_geometry_update": false,
+    "design_id": "tooling_design:a86e7914-e8cc-4bd3-94bb-bbac9422eac5",
+    "dimensional_status": "outside_declared_tolerance",
+    "feedback": {
+      "basis": "opposite_observed_dimension_delta_only",
+      "cad_revision_applied": false,
+      "deviations": [
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": 0.02,
+          "feature_id": "part_length_top_mm",
+          "measurement_status": "within",
+          "review_correction_mm": -0.02,
+          "row_number": 2,
+          "uncertainty_interval_mm": [
+            60.01,
+            60.03
+          ]
+        },
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": 0.14,
+          "feature_id": "part_width_top_mm",
+          "measurement_status": "outside",
+          "review_correction_mm": -0.14,
+          "row_number": 3,
+          "uncertainty_interval_mm": [
+            40.12,
+            40.16
+          ]
+        },
+        {
+          "context_status": "complete_as_declared",
+          "delta_mm": null,
+          "feature_id": "part_floor_mm",
+          "measurement_status": "unresolved",
+          "review_correction_mm": null,
+          "row_number": 4,
+          "uncertainty_interval_mm": null
+        }
+      ],
+      "review_only": true,
+      "shrinkage_inferred": false
+    },
+    "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+    "input_digest": "1d933fee224805c10042b7c0fba665f38d1850da8d476946646d23643b5be533",
+    "input_snapshot": {
+      "assessment_id": "tooling_inspection_assessment:1e315e7d-af98-4e3c-8d7e-b7b0b9f01d57"
+    },
+    "machine_write_enabled": false,
+    "nature": "synthetic",
+    "new_design_id": null,
+    "next_step": "Review the original dimension/context evidence. Register an explicit tooling_design revision with supersedes_id, feedback_assessment_id, actor and reason; recompute material/machine/process bindings when geometry changes.",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.tooling/0.1",
+    "schema": "polyforge.tooling_revision_proposal/0.1",
+    "shrinkage_inferred": false,
+    "status": "review_required",
+    "tool_cutting_authorized": false
+  },
+  "review_package": {
+    "cam_status": "not_generated",
+    "design_id": "tooling_design:a86e7914-e8cc-4bd3-94bb-bbac9422eac5",
+    "drawing_artifact_id": "evidence_artifact:47dc2a8d-da01-404c-a504-45a8426704fb",
+    "engineering_status": "hold_for_tooling_engineering",
+    "feedback_proposal_id": "tooling_revision_proposal:01436bd3-09f3-4a6b-afe7-c61100e452c3",
+    "file_artifacts": {
+      "cavity.step": {
+        "artifact_id": "evidence_artifact:6bb1d694-5cd3-47af-adab-7b90738842f5",
+        "sha256": "82a0832ebb70d0b063df25ea9baf2d5459cb1c297012ce3000cc51be5a2baf3b",
+        "size_bytes": 32303
+      },
+      "cavity.stl": {
+        "artifact_id": "evidence_artifact:4993270a-1ff2-4109-bfdb-72e375722f15",
+        "sha256": "067016fd81ecd36c2355471cd37484004a2d693cf097e3898a63fa30833525c2",
+        "size_bytes": 1484
+      },
+      "core.step": {
+        "artifact_id": "evidence_artifact:f40dcb1f-a5b6-464c-975e-6f6325000bde",
+        "sha256": "e5f9480bba2c36f857776e4939859dd64d1b27d73d3a6f40d0ce4c17b62fdfc5",
+        "size_bytes": 32821
+      },
+      "core.stl": {
+        "artifact_id": "evidence_artifact:297275c8-0325-4ddf-8f78-9801a808457c",
+        "sha256": "79389ccd70bc3d63a44009529b73ea6940d6a2303eb05057e11f146ad0a52ee9",
+        "size_bytes": 1484
+      },
+      "manifest.json": {
+        "artifact_id": "evidence_artifact:7617a5e7-6323-4321-a42e-3d2a79502289",
+        "sha256": "7046a19c18b526760558b7999168642a0eb567e7cfe4ffc9af158ac81b26d700",
+        "size_bytes": 5943
+      },
+      "part.step": {
+        "artifact_id": "evidence_artifact:67ac35d6-1bbe-40b4-8a6c-c612b41bfafa",
+        "sha256": "b612c38001dc998d20d616c7f4c38cdb7338799471ade668766a7f964f4278fc",
+        "size_bytes": 33369
+      },
+      "part.stl": {
+        "artifact_id": "evidence_artifact:27f07e6b-2734-451b-b861-27be4cd43594",
+        "sha256": "98fd9113ff5101f7fb2c91a8054e5486789898df8d7ae45a0ce2df4179bd1fe9",
+        "size_bytes": 1484
+      }
+    },
+    "fit_assessment_id": "tooling_fit_assessment:34bb907c-df6d-44fe-abc3-3e41eecce318",
+    "geometry_id": "tooling_geometry:f574ea9d-0f0b-48e3-a91f-6a6d447e7232",
+    "input_digest": "1d42977089f2d3937d5b20e0985d519d9e187d1f08e22084f8d710898e708ff1",
+    "inspection_assessment_id": "tooling_inspection_assessment:1e315e7d-af98-4e3c-8d7e-b7b0b9f01d57",
+    "machine_write_enabled": false,
+    "nature": "synthetic",
+    "permitted_uses": [
+      "research"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "procurement_authorized": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "review_sheet_artifact_id": "evidence_artifact:cbb4e144-b316-4cb5-86bb-35bb9ee73ae1",
+    "revision": "polyforge.tooling/0.1",
+    "schema": "polyforge.tooling_review_package/0.1",
+    "status": "prepared_for_internal_review",
+    "tool_cutting_authorized": false
+  },
+  "rust_core": {
+    "binary_sha256": "eb92b1fd2a79ab33308870bf15e981051c48e9088cccade5f30dc65faf844633",
+    "cargo_lock_sha256": "deb82ba8f302b9ec06ed9b036211413ad0fbc74e2ca4d5d1a9f609bb34b47f12",
+    "computational_success": true,
+    "gate_decisions": [
+      {
+        "engineering_status": "hold_for_tooling_engineering",
+        "kind": "tooling_review_package",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_review_package:9a1ce574-ac1f-4b47-9c1d-d6e557db648b",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": false
+      },
+      {
+        "engineering_status": "hold_for_tooling_engineering",
+        "kind": "tooling_fit_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_fit_assessment:34bb907c-df6d-44fe-abc3-3e41eecce318",
+        "reference_screen_passed": null,
+        "status": "within_declared_envelope",
+        "tool_cutting_authorized": false
+      },
+      {
+        "engineering_status": null,
+        "kind": "tooling_inspection_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_inspection_assessment:1e315e7d-af98-4e3c-8d7e-b7b0b9f01d57",
+        "reference_screen_passed": null,
+        "status": "outside_declared_tolerance",
+        "tool_cutting_authorized": false
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "artifact_id": "evidence_artifact:2346067b-387d-4b72-812e-39b859c0533d",
+        "sha256": "79303d1afb1e1f1fa28adaeff0c487d5d5aaf2e2bee9cd22aac80dbaed97dc04",
+        "size_bytes": 151468,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:27f07e6b-2734-451b-b861-27be4cd43594",
+        "sha256": "98fd9113ff5101f7fb2c91a8054e5486789898df8d7ae45a0ce2df4179bd1fe9",
+        "size_bytes": 1484,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:297275c8-0325-4ddf-8f78-9801a808457c",
+        "sha256": "79389ccd70bc3d63a44009529b73ea6940d6a2303eb05057e11f146ad0a52ee9",
+        "size_bytes": 1484,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:47dc2a8d-da01-404c-a504-45a8426704fb",
+        "sha256": "c657463af419d9c35c693a693fbbb3a71cd480e9524b072ec8bd1878d2aa139f",
+        "size_bytes": 1065,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:4993270a-1ff2-4109-bfdb-72e375722f15",
+        "sha256": "067016fd81ecd36c2355471cd37484004a2d693cf097e3898a63fa30833525c2",
+        "size_bytes": 1484,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:5d969e36-3417-40db-a4b6-2ad41ab4cdc3",
+        "sha256": "4d3804246d6743de622b9461594ea253142df294fc42090eb8b94c37d76a0801",
+        "size_bytes": 81302,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:67ac35d6-1bbe-40b4-8a6c-c612b41bfafa",
+        "sha256": "b612c38001dc998d20d616c7f4c38cdb7338799471ade668766a7f964f4278fc",
+        "size_bytes": 33369,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:6bb1d694-5cd3-47af-adab-7b90738842f5",
+        "sha256": "82a0832ebb70d0b063df25ea9baf2d5459cb1c297012ce3000cc51be5a2baf3b",
+        "size_bytes": 32303,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:7617a5e7-6323-4321-a42e-3d2a79502289",
+        "sha256": "7046a19c18b526760558b7999168642a0eb567e7cfe4ffc9af158ac81b26d700",
+        "size_bytes": 5943,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:8f6a6ce9-deaf-4b36-817a-a40ab5a16cee",
+        "sha256": "7d968d009c5069433b65977a0aaad60b9878cf904ced1979c9227f11677b8999",
+        "size_bytes": 388,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:cbb4e144-b316-4cb5-86bb-35bb9ee73ae1",
+        "sha256": "9f2e01f96b9df316b9b67352dd163c5d820fe09bd03aa90a7cc47f3d703d8d5d",
+        "size_bytes": 21855,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:f40dcb1f-a5b6-464c-975e-6f6325000bde",
+        "sha256": "e5f9480bba2c36f857776e4939859dd64d1b27d73d3a6f40d0ce4c17b62fdfc5",
+        "size_bytes": 32821,
+        "verified": true
+      }
+    ],
+    "request_key_recovered_same_run": true,
+    "retry_added_records": false
+  },
+  "package": {
+    "record_id": "package_export:873664d5-d47f-4c7f-9268-dbcc0a24325c",
+    "artifact_id": "evidence_artifact:ebf27cf3-c1fa-4c5e-a697-b6990dc52861",
+    "record_count": 100,
+    "artifact_files": 12,
+    "sha256": "e42c7e06f0f1f91eaa7c474f5b3414b137e5629318934ddcfc5a72d371b3e668",
+    "local_path": "docs/examples/tooling-run-evidence.zip",
+    "every_stage_output_and_check_included": true
+  },
+  "ledger_integrity": {
+    "valid": true,
+    "records": 1665
+  },
+  "ledger_records": 1665,
+  "preserved_record_hashes": 1521,
+  "physical_observations": 0,
+  "operations": 118,
+  "record_kinds": 88,
+  "domains": 35,
+  "program_statuses": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+      "name": "POLYFORGE \u00b7 evidence before outsourced development",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:a96c700e-5d0e-45e0-84e3-01ebb6bc5376",
+      "name": "POLYFORGE \u00b7 mixture simulation and process evidence",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:c5d47ce6-7ff9-488a-a43c-99122c5daca1",
+      "name": "POLYFORGE \u00b7 prototype tooling and dimensional feedback",
+      "status": "succeeded"
+    }
+  ],
+  "governance": {
+    "tracks": 49,
+    "status_counts": {
+      "available": 40,
+      "superseded": 1,
+      "awaiting_evidence": 1,
+      "awaiting_binding": 3,
+      "not_selected": 4
+    }
+  },
+  "python_verification": {
+    "status": "passed",
+    "unique_python_tests": 987,
+    "skips": 0,
+    "failures": 0,
+    "errors": 0,
+    "source_snapshot_sha256": "1f1f0d418950af3a38a1dcfc698d6f7af46f12b0ec0fc86eba461477e95507b3",
+    "batches": {
+      "01_foundation": {
+        "tests_run": 61,
+        "seconds": 132.18474181200145,
+        "status": "passed",
+        "skips": 0
+      },
+      "02_development": {
+        "tests_run": 264,
+        "seconds": 115.42519490999985,
+        "status": "passed",
+        "skips": 0
+      },
+      "03_models": {
+        "tests_run": 264,
+        "seconds": 90.26652875599393,
+        "status": "passed",
+        "skips": 0
+      },
+      "04_nvidia_physics": {
+        "tests_run": 40,
+        "seconds": 172.73048708100396,
+        "status": "passed",
+        "skips": 0
+      },
+      "05_thermal_models": {
+        "tests_run": 30,
+        "seconds": 130.2484356789937,
+        "status": "passed",
+        "skips": 0
+      },
+      "06_platform": {
+        "tests_run": 229,
+        "seconds": 75.61605256798794,
+        "status": "passed",
+        "skips": 0
+      },
+      "07_thermal_workflows": {
+        "tests_run": 99,
+        "seconds": 80.78644219700072,
+        "status": "passed",
+        "skips": 0
+      }
+    }
+  },
+  "rust_tests_passed": 66,
+  "browser_workflows_passed": 11,
+  "wheel_verification": {
+    "module_path": "/tmp/polyforge-tooling-release-env/lib/python3.12/site-packages/polyforge/tooling.py",
+    "checkout_on_python_path": false,
+    "run_status": "succeeded",
+    "stage_count": 8,
+    "geometry_files": [
+      "cavity.step",
+      "cavity.stl",
+      "core.step",
+      "core.stl",
+      "manifest.json",
+      "part.step",
+      "part.stl"
+    ],
+    "cell_fit_status": "within_declared_envelope",
+    "dimensional_status": "outside_declared_tolerance",
+    "engineering_status": "hold_for_tooling_engineering",
+    "tool_cutting_authorized": false,
+    "gate_decisions": [
+      {
+        "engineering_status": "hold_for_tooling_engineering",
+        "kind": "tooling_review_package",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_review_package:3bbc2164-a519-4df1-b94a-7c673c632123",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": false
+      },
+      {
+        "engineering_status": "hold_for_tooling_engineering",
+        "kind": "tooling_fit_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_fit_assessment:c3be5bce-176a-47e2-9762-b4d67b365d4d",
+        "reference_screen_passed": null,
+        "status": "within_declared_envelope",
+        "tool_cutting_authorized": false
+      },
+      {
+        "engineering_status": null,
+        "kind": "tooling_inspection_assessment",
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "tooling_inspection_assessment:13a6b5d2-f61f-4b32-9883-d9e2feef776c",
+        "reference_screen_passed": null,
+        "status": "outside_declared_tolerance",
+        "tool_cutting_authorized": false
+      }
+    ],
+    "verified_artifact_count": 12,
+    "integrity": {
+      "valid": true,
+      "records": 321
+    },
+    "operations": 118,
+    "database_path": "/tmp/polyforge-tooling-wheel-run-of_0wqf1/ledger.sqlite3"
+  },
+  "core_wheel": {
+    "sha256": "ef69e6431b15ce830ac30fbb76dfd0984ce38594df3e2c49a29579379816691d",
+    "matched_package_files": 73
+  },
+  "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895"
+}

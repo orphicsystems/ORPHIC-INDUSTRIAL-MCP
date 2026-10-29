@@ -1,0 +1,7 @@
+Processing /tmp/polyforge-candidate-wheel/polyforge_material_engine-0.3.0-py3-none-any.whl
+Installing collected packages: polyforge-material-engine
+  Attempting uninstall: polyforge-material-engine
+    Found existing installation: polyforge-material-engine 0.3.0
+    Uninstalling polyforge-material-engine-0.3.0:
+      Successfully uninstalled polyforge-material-engine-0.3.0
+Successfully installed polyforge-material-engine-0.3.0

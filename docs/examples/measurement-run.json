@@ -1,0 +1,1606 @@
+{
+  "schema": "polyforge.measurement_execution_report/0.1",
+  "recorded_at_utc": "2026-10-29T04:33:07.582580+00:00",
+  "firm_local_date": "2026-10-29",
+  "scope": "Synthetic measurement evidence and conformance in the existing OS; pinned NCP source audit, independently implemented standard mathematics, no physical qualification or controller/procurement action.",
+  "source_commit": "861e29fa8f78e3f953991ca7f5f62790a3088df7",
+  "uploaded_archive_identity": "unconfirmed",
+  "audited_tracked_files": 5425,
+  "audit_artifacts": [
+    {
+      "path": "docs/examples/ncp-audit/audit-all-files.json",
+      "artifact_id": "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720",
+      "sha256": "d103f2dfdf3da368e5b41a8a485c6bca1d3ee1970ac1f6ccd00910c36f4ec0c4",
+      "size_bytes": 4686970
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-all-files.py",
+      "artifact_id": "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d",
+      "sha256": "33bc7da77b3497b2a2cc7d7b35544b8df85cfc7f2ac08b055c3fd4f9e16a2c89",
+      "size_bytes": 6495
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-core.json",
+      "artifact_id": "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8",
+      "sha256": "9d8e9dd38a3b971feecc31b1bdb4fd950c78bd6ae27163bd75e6f1ab9a187f15",
+      "size_bytes": 1473386
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-core.md",
+      "artifact_id": "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe",
+      "sha256": "9509c63ff5f8b7f3682d8da424b105138d39a296a57c4d462a7abb64934f2f28",
+      "size_bytes": 10842
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-embedded.json",
+      "artifact_id": "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130",
+      "sha256": "00189a01db69d893bceaad12ca659191a3314dc718d084d7cdcd79245b376007",
+      "size_bytes": 2518099
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-embedded.md",
+      "artifact_id": "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9",
+      "sha256": "3f0a988400722e0bad4a5f208ae1141d6f71fe71ed4cfe97f4493f8ce0ba48b5",
+      "size_bytes": 15857
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-instruments.json",
+      "artifact_id": "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5",
+      "sha256": "9ff738a6144c7fc3bcffc1b4e0e76714a063c223b68e053f36ffb38d9aae7a2b",
+      "size_bytes": 1409354
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-instruments.md",
+      "artifact_id": "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73",
+      "sha256": "d57e7fa4d296e1606eaa101281ea59355c0cf11571ecd597dae274bf0439f3ba",
+      "size_bytes": 13867
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-operations.json",
+      "artifact_id": "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a",
+      "sha256": "505fa726d2b0e2a0c30975854cf60aae1832a5518fcb1081fe732f3c889e9f6d",
+      "size_bytes": 3352162
+    },
+    {
+      "path": "docs/examples/ncp-audit/audit-operations.md",
+      "artifact_id": "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61",
+      "sha256": "ffd5241365c3261147337262a80033d08980e0b8cbf19cc13c727594aca2b357",
+      "size_bytes": 18717
+    },
+    {
+      "path": "docs/examples/ncp-audit/coverage.json",
+      "artifact_id": "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7",
+      "sha256": "e5740249e1081ed4e26dddb5da8403e7232685551d1d77df0720f9bf2912e088",
+      "size_bytes": 842242
+    },
+    {
+      "path": "docs/examples/ncp-audit/metrology-reproductions.json",
+      "artifact_id": "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed",
+      "sha256": "b7f839a84a74d16d0daef6ccdf66230d64216bded9c56fbce05329416e777530",
+      "size_bytes": 1722
+    },
+    {
+      "path": "docs/examples/ncp-audit/reproduce-metrology-findings.py",
+      "artifact_id": "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6",
+      "sha256": "2ea54b821fc755bc2828642b5d4c15a889ed04855da39290d08c8d418a0693e2",
+      "size_bytes": 2930
+    }
+  ],
+  "program_id": "computational_program:ed7c14f1-6222-4228-86d2-ba3f5e02b2f7",
+  "run_id": "workflow_run:89418b70-1adb-4955-bf32-b33abe8cd2e6",
+  "run_status": "succeeded",
+  "stage_count": 12,
+  "workflow_node_count": 24,
+  "scope_ids": {
+    "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+    "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+    "formulation_id": null,
+    "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+    "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+    "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+    "specimen_id": null
+  },
+  "as_of": "2026-10-28T12:00:10+00:00",
+  "cases": {
+    "pressure": {
+      "model_id": "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+      "artifact_id": "evidence_artifact:ff667d9d-458f-4807-93a4-1553c6a322fe",
+      "limits_id": "measurement_limits:1d781b38-0887-4065-a9cc-287e5ad76a83",
+      "expected_status": "within_declared_limits",
+      "analysis": {
+        "created_at": "2026-10-29T04:31:44.091546+00:00",
+        "hash": "4b90d90d2bb815c23e9e97222d30601ee800fb56639c297e1c599bda7d9c5f5b",
+        "id": "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d",
+        "kind": "measurement_analysis",
+        "parents": [
+          "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+          "evidence_artifact:ff667d9d-458f-4807-93a4-1553c6a322fe",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+          "source:09625414-6df4-4d36-b942-2694532d66e3",
+          "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720",
+          "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d",
+          "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8",
+          "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe",
+          "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130",
+          "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9",
+          "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5",
+          "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73",
+          "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a",
+          "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61",
+          "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7",
+          "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed",
+          "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "part:f8e4714d-8c92-4699-b61f-66b76f55b782",
+          "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:ff667d9d-458f-4807-93a4-1553c6a322fe",
+          "artifact_sha256": "b4ec061655da824c5c72ea17fac67515b17e224ec167d8f2f8794e660b5fded0",
+          "as_of": "2026-10-28T12:00:10+00:00",
+          "bound_record_hashes": {
+            "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c": "4886034bcff6f81efaf34bc14a5efa82e92f4f4c0e7fa5a1d0660b85e6fd5a69",
+            "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61": "47027e86fac3e0c6473c6c77b2a4c01f97a5551eb31a1bba5c27ce36c32e7f16",
+            "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a": "ffff9d7242819253178dc262c714f6d9c7ba7c21a31c27dd5214b0474425f222",
+            "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9": "11cfd61d84383cb0ddec19f2cb32cba80b35bf76a0f2207501e46034d9b4dedd",
+            "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6": "6ba79e69b0f1439aa022851b5d6a016921697580581efb63c127f3cae9557454",
+            "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720": "d8e7cdb1cd4f43fac94efbe97f5d0ec1b30499e023df6f667823cfa605278ea8",
+            "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7": "2d2e7b4347004d6a992834c06dd56d71380a98af04d2ef0b3e8926a75dff0c23",
+            "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8": "6b4c2006026c68e3c3f7e62125df1afe49a9b14dda7875c21845dfdb1277b54d",
+            "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5": "6b04b8d1a82c43463d327119af19e148f8c57700a96702ae6ac9e55fe16916f2",
+            "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d": "aecb3ca600b0ffb0117bf8dff36b9cded3a05aa017754e753ffac3393f5b63f6",
+            "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed": "400e51961093a6f03f6561a1c7c5fa4c3c94b84c883c5c22de0f1142a6889769",
+            "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe": "e27202256f2b3791da33df5d0812fe97dda11de00b7f9c4cc7c1b0cfb8ace03c",
+            "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130": "e1f9a489887ef84266a35d21e04790ddd17a523d27acee288135527df095cf40",
+            "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73": "1b156035ea51c8b1a59c3bc1c4179597d9e8e777ea4bbf43887354a5c51c5d02",
+            "evidence_artifact:ff667d9d-458f-4807-93a4-1553c6a322fe": "8c72bb577b46d02493b54940dabc5c534492f1244f0c1e30dbcb660abc14097e",
+            "grade:c9048550-d929-444b-9d68-72965c8e0531": "8e992e33d33c4709a86343103a5d175e7c123b5eb8e29e5a5484ec01425b4e28",
+            "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927": "fbd57a73ac08a5c50dc85fa90d7fa50604d384c99d5cc4fcf9e8bcf8fc46ee5b",
+            "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b": "220a229a0c74a0a31fe2fb21e9818bb9d9867d3d700f3f5af71de3c0f9f84ac5",
+            "machine:7f9d485f-2edf-47f2-93f9-05500309da3e": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+            "material:6d7db0f5-b451-4753-934d-83138a509758": "8fd7d966e88f065205bfe763b3fd3455a801eeadaa89d79b28de1d98ab82803a",
+            "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173": "e7a8e4d44e5e3e011090f76e46501218e3a156fc1e12e064f93119803e620f86",
+            "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3": "ee90502c668cea97fea39af8ec398256a937f342539ae9d86d210b33d7704336",
+            "part:9a973705-4101-4ed4-812b-2de4f05989fa": "b19911fec44179fd2d41349e8b6990edc873eab15f08a9a3f4a75a14e2027539",
+            "part:f8e4714d-8c92-4699-b61f-66b76f55b782": "aaf62d6e3a36cc2e8843cca7c37319b7bc572fee10573520540b72f86635663e",
+            "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db": "f5a8e284f59f183b3b1753cece3828b750089470cbfc7ba0088bac0269be3340",
+            "source:09625414-6df4-4d36-b942-2694532d66e3": "863b4601a5e4410a974e162a34355006e91fd354d292c38ca675fad68ac7d8e0",
+            "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1": "6b2087a557470461b676e49edc9c25b2b8be58da2506d04ef8843f30c6b6f58d",
+            "work_order:9b5951ab-7297-4785-b7b3-01818c136703": "5b04a415c91a44b7484fd2289008568a33e80035b424ea8373e1a0ea735202cf"
+          },
+          "budgets": [
+            {
+              "cross_terms": [
+                {
+                  "i": 0,
+                  "j": 1,
+                  "value": 0.16
+                },
+                {
+                  "i": 0,
+                  "j": 2,
+                  "value": 0.0
+                },
+                {
+                  "i": 1,
+                  "j": 2,
+                  "value": -0.2
+                }
+              ],
+              "diagonal_terms": [
+                0.16,
+                1.0,
+                0.09
+              ],
+              "total_variance": 1.21
+            }
+          ],
+          "checks": [],
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "covariance": [
+            [
+              1.21
+            ]
+          ],
+          "external_message_sent": false,
+          "frame_id": "synthetic_cell_reference",
+          "input_axes": [
+            {
+              "axis_id": "raw",
+              "quantity": "voltage",
+              "unit": "mV"
+            },
+            {
+              "axis_id": "gain",
+              "quantity": "pressure_per_voltage",
+              "unit": "MPa/mV"
+            },
+            {
+              "axis_id": "offset",
+              "quantity": "pressure",
+              "unit": "MPa"
+            }
+          ],
+          "input_digest": "a6605227ab481badf56244cc81fbda6bbe8c23a1cba3fa51bca553bb1d51ade9",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:ff667d9d-458f-4807-93a4-1553c6a322fe",
+            "as_of": "2026-10-28T12:00:10+00:00",
+            "model_id": "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+            "purpose": "research"
+          },
+          "jacobian": [
+            [
+              2.0,
+              20.0,
+              1
+            ]
+          ],
+          "machine_write_enabled": false,
+          "measurement_input": {
+            "axis_context": [
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              },
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              },
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              }
+            ],
+            "axis_ids": [
+              "raw",
+              "gain",
+              "offset"
+            ],
+            "capture_timestamp": "2026-10-28T12:00:01+00:00",
+            "covariance": [
+              [
+                0.04,
+                0.002,
+                0.0
+              ],
+              [
+                0.002,
+                0.0025,
+                -0.005
+              ],
+              [
+                0.0,
+                -0.005,
+                0.09
+              ]
+            ],
+            "covariance_basis": "full_joint_source_declared",
+            "frame_id": "synthetic_cell_reference",
+            "method_revision": "synthetic-measurement/1",
+            "model_hash": "ee90502c668cea97fea39af8ec398256a937f342539ae9d86d210b33d7704336",
+            "model_id": "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+              "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+              "specimen_id": null,
+              "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            },
+            "source_timestamp": "2026-10-28T12:00:00+00:00",
+            "units": [
+              "mV",
+              "MPa/mV",
+              "MPa"
+            ],
+            "values": [
+              20.0,
+              2.0,
+              1.0
+            ]
+          },
+          "method_revision": "synthetic-measurement/1",
+          "model_hash": "ee90502c668cea97fea39af8ec398256a937f342539ae9d86d210b33d7704336",
+          "model_id": "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "output_axes": [
+            {
+              "axis_id": "pressure",
+              "quantity": "pressure",
+              "unit": "MPa"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "affine_calibration",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "standard_uncertainties": [
+            1.1
+          ],
+          "status": "computed",
+          "uncertainty_method": "first_order_supplied_joint_covariance",
+          "uncertainty_scope": "declared_joint_covariance_not_empirical_validation",
+          "values": [
+            41.0
+          ]
+        },
+        "previous_hash": "7bff7e8b45a3be26f46b61697314a9bffc3ff09e5cf9b375484967d17b5a69c0"
+      },
+      "verification": {
+        "created_at": "2026-10-29T04:31:52.435184+00:00",
+        "hash": "c1f8b5576402fdc310f5160dab56dd165345346f4c5e71ea433483443dd1f987",
+        "id": "measurement_verification:54abd2fb-64a1-4635-b2ef-6914b122f0e5",
+        "kind": "measurement_verification",
+        "parents": [
+          "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d"
+        ],
+        "payload": {
+          "analysis_hash": "4b90d90d2bb815c23e9e97222d30601ee800fb56639c297e1c599bda7d9c5f5b",
+          "analysis_id": "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d",
+          "bound_record_hashes": {
+            "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d": "4b90d90d2bb815c23e9e97222d30601ee800fb56639c297e1c599bda7d9c5f5b"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_verification/0.1",
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_retained_input_and_context_no_source_authenticity",
+          "verified_result_digest": "c5e6dc138842f742a01b4be2ec4aab8d78a31cade844995c1f17fd139af7abe4"
+        },
+        "previous_hash": "7ac393f8378ac50c3f93838f4a7489e3984e0762ebddd561f562287dcbb296e6"
+      },
+      "conformance": {
+        "created_at": "2026-10-29T04:32:00.514934+00:00",
+        "hash": "f7e85b762b21b25b8542f78cd938965ef8624273a961098274e71984dd5c8579",
+        "id": "measurement_conformance:5732dee4-bce0-4d8f-90a1-ab0ed4da750d",
+        "kind": "measurement_conformance",
+        "parents": [
+          "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d",
+          "measurement_limits:1d781b38-0887-4065-a9cc-287e5ad76a83"
+        ],
+        "payload": {
+          "analysis_hash": "4b90d90d2bb815c23e9e97222d30601ee800fb56639c297e1c599bda7d9c5f5b",
+          "analysis_id": "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d",
+          "bound_record_hashes": {
+            "measurement_analysis:0cc6aacd-87ee-4e08-8160-d1a4a353485d": "4b90d90d2bb815c23e9e97222d30601ee800fb56639c297e1c599bda7d9c5f5b",
+            "measurement_limits:1d781b38-0887-4065-a9cc-287e5ad76a83": "aff9daf477fee38cfe3060cd11d7b11238256d42b825d9628487dc7bd7ae9f5d"
+          },
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "coverage_factor": 2.0,
+          "coverage_semantics": "declared_multiplier_not_estimated_confidence_probability",
+          "external_message_sent": false,
+          "limits_hash": "aff9daf477fee38cfe3060cd11d7b11238256d42b825d9628487dc7bd7ae9f5d",
+          "limits_id": "measurement_limits:1d781b38-0887-4065-a9cc-287e5ad76a83",
+          "machine_write_enabled": false,
+          "model_id": "measurement_model:e9a00779-74c0-4683-9ada-6baccb2e31e3",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "rows": [
+            {
+              "axis_id": "pressure",
+              "interval": [
+                38.8,
+                43.2
+              ],
+              "interval_display_rounded": false,
+              "interval_exact": [
+                {
+                  "denominator": "5",
+                  "numerator": "194"
+                },
+                {
+                  "denominator": "5",
+                  "numerator": "216"
+                }
+              ],
+              "lower": 38.0,
+              "quantity": "pressure",
+              "reasons": [],
+              "standard_uncertainty": 1.1,
+              "status": "within",
+              "unit": "MPa",
+              "upper": 44.0,
+              "value": 41.0
+            }
+          ],
+          "schema": "polyforge.measurement_conformance/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "status": "within_declared_limits"
+        },
+        "previous_hash": "01fc383bb939aea4d8ffabc9a479a268f5dec1be76ddd9b6fb3cd6b321f86261"
+      }
+    },
+    "width": {
+      "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+      "artifact_id": "evidence_artifact:dc840d78-8b15-4d6c-b1e0-2d30796c2466",
+      "limits_id": "measurement_limits:eeb19b41-e49a-4151-969d-37564dc20a3b",
+      "expected_status": "unresolved",
+      "analysis": {
+        "created_at": "2026-10-29T04:31:45.128781+00:00",
+        "hash": "7a6f8f72ac125e7b2259e9dd5457bd641bea896b39f1b18759f34bdf832c2ed5",
+        "id": "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72",
+        "kind": "measurement_analysis",
+        "parents": [
+          "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "evidence_artifact:dc840d78-8b15-4d6c-b1e0-2d30796c2466",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+          "source:09625414-6df4-4d36-b942-2694532d66e3",
+          "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720",
+          "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d",
+          "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8",
+          "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe",
+          "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130",
+          "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9",
+          "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5",
+          "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73",
+          "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a",
+          "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61",
+          "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7",
+          "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed",
+          "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "part:f8e4714d-8c92-4699-b61f-66b76f55b782",
+          "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:dc840d78-8b15-4d6c-b1e0-2d30796c2466",
+          "artifact_sha256": "15d37cd63bb33593858162f6ebc418b65ac62d017ab32b705b3bd0bec4e9ac84",
+          "as_of": "2026-10-28T12:00:10+00:00",
+          "bound_record_hashes": {
+            "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c": "4886034bcff6f81efaf34bc14a5efa82e92f4f4c0e7fa5a1d0660b85e6fd5a69",
+            "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61": "47027e86fac3e0c6473c6c77b2a4c01f97a5551eb31a1bba5c27ce36c32e7f16",
+            "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a": "ffff9d7242819253178dc262c714f6d9c7ba7c21a31c27dd5214b0474425f222",
+            "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9": "11cfd61d84383cb0ddec19f2cb32cba80b35bf76a0f2207501e46034d9b4dedd",
+            "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6": "6ba79e69b0f1439aa022851b5d6a016921697580581efb63c127f3cae9557454",
+            "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720": "d8e7cdb1cd4f43fac94efbe97f5d0ec1b30499e023df6f667823cfa605278ea8",
+            "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7": "2d2e7b4347004d6a992834c06dd56d71380a98af04d2ef0b3e8926a75dff0c23",
+            "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8": "6b4c2006026c68e3c3f7e62125df1afe49a9b14dda7875c21845dfdb1277b54d",
+            "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5": "6b04b8d1a82c43463d327119af19e148f8c57700a96702ae6ac9e55fe16916f2",
+            "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d": "aecb3ca600b0ffb0117bf8dff36b9cded3a05aa017754e753ffac3393f5b63f6",
+            "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed": "400e51961093a6f03f6561a1c7c5fa4c3c94b84c883c5c22de0f1142a6889769",
+            "evidence_artifact:dc840d78-8b15-4d6c-b1e0-2d30796c2466": "34308ac0d900813d401a960380d0d143dcbe7db7cd9a4b5be67fd59787894a13",
+            "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe": "e27202256f2b3791da33df5d0812fe97dda11de00b7f9c4cc7c1b0cfb8ace03c",
+            "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130": "e1f9a489887ef84266a35d21e04790ddd17a523d27acee288135527df095cf40",
+            "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73": "1b156035ea51c8b1a59c3bc1c4179597d9e8e777ea4bbf43887354a5c51c5d02",
+            "grade:c9048550-d929-444b-9d68-72965c8e0531": "8e992e33d33c4709a86343103a5d175e7c123b5eb8e29e5a5484ec01425b4e28",
+            "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927": "fbd57a73ac08a5c50dc85fa90d7fa50604d384c99d5cc4fcf9e8bcf8fc46ee5b",
+            "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b": "220a229a0c74a0a31fe2fb21e9818bb9d9867d3d700f3f5af71de3c0f9f84ac5",
+            "machine:7f9d485f-2edf-47f2-93f9-05500309da3e": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+            "material:6d7db0f5-b451-4753-934d-83138a509758": "8fd7d966e88f065205bfe763b3fd3455a801eeadaa89d79b28de1d98ab82803a",
+            "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173": "e7a8e4d44e5e3e011090f76e46501218e3a156fc1e12e064f93119803e620f86",
+            "measurement_model:02489db6-b469-4c96-b914-be2df2953095": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+            "part:9a973705-4101-4ed4-812b-2de4f05989fa": "b19911fec44179fd2d41349e8b6990edc873eab15f08a9a3f4a75a14e2027539",
+            "part:f8e4714d-8c92-4699-b61f-66b76f55b782": "aaf62d6e3a36cc2e8843cca7c37319b7bc572fee10573520540b72f86635663e",
+            "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db": "f5a8e284f59f183b3b1753cece3828b750089470cbfc7ba0088bac0269be3340",
+            "source:09625414-6df4-4d36-b942-2694532d66e3": "863b4601a5e4410a974e162a34355006e91fd354d292c38ca675fad68ac7d8e0",
+            "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1": "6b2087a557470461b676e49edc9c25b2b8be58da2506d04ef8843f30c6b6f58d",
+            "work_order:9b5951ab-7297-4785-b7b3-01818c136703": "5b04a415c91a44b7484fd2289008568a33e80035b424ea8373e1a0ea735202cf"
+          },
+          "budgets": [
+            {
+              "cross_terms": [
+                {
+                  "i": 0,
+                  "j": 1,
+                  "value": 0.004
+                }
+              ],
+              "diagonal_terms": [
+                0.0025,
+                0.0025
+              ],
+              "total_variance": 0.009
+            }
+          ],
+          "checks": [],
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "covariance": [
+            [
+              0.009
+            ]
+          ],
+          "external_message_sent": false,
+          "frame_id": "synthetic_cell_reference",
+          "input_axes": [
+            {
+              "axis_id": "width_a",
+              "quantity": "length",
+              "unit": "mm"
+            },
+            {
+              "axis_id": "width_b",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "input_digest": "ebc74da7d0219454eb587d595b6f2d3d8d305195eeb77ec2b41b5ad66bc5ed1b",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:dc840d78-8b15-4d6c-b1e0-2d30796c2466",
+            "as_of": "2026-10-28T12:00:10+00:00",
+            "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+            "purpose": "research"
+          },
+          "jacobian": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "machine_write_enabled": false,
+          "measurement_input": {
+            "axis_context": [
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              },
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              }
+            ],
+            "axis_ids": [
+              "width_a",
+              "width_b"
+            ],
+            "capture_timestamp": "2026-10-28T12:00:01+00:00",
+            "covariance": [
+              [
+                0.01,
+                0.008
+              ],
+              [
+                0.008,
+                0.01
+              ]
+            ],
+            "covariance_basis": "full_joint_source_declared",
+            "frame_id": "synthetic_cell_reference",
+            "method_revision": "synthetic-measurement/1",
+            "model_hash": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+            "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+              "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+              "specimen_id": null,
+              "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            },
+            "source_timestamp": "2026-10-28T12:00:00+00:00",
+            "units": [
+              "mm",
+              "mm"
+            ],
+            "values": [
+              59.98,
+              60.02
+            ]
+          },
+          "method_revision": "synthetic-measurement/1",
+          "model_hash": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+          "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "output_axes": [
+            {
+              "axis_id": "mean_width",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "linear_combination",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "standard_uncertainties": [
+            0.09486832980505136
+          ],
+          "status": "computed",
+          "uncertainty_scope": "declared_joint_covariance_not_empirical_validation",
+          "values": [
+            60.0
+          ]
+        },
+        "previous_hash": "286abb4b4862ae3ac9a04f7355bb65f0df939910f90a6686c309480645b5dc30"
+      },
+      "verification": {
+        "created_at": "2026-10-29T04:31:53.150174+00:00",
+        "hash": "922229fecffed1213fcfe1d37d6de71fd294986c8b7483718b037aeb783cc432",
+        "id": "measurement_verification:6323e5df-c43a-4038-a067-9896c1760663",
+        "kind": "measurement_verification",
+        "parents": [
+          "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72"
+        ],
+        "payload": {
+          "analysis_hash": "7a6f8f72ac125e7b2259e9dd5457bd641bea896b39f1b18759f34bdf832c2ed5",
+          "analysis_id": "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72",
+          "bound_record_hashes": {
+            "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72": "7a6f8f72ac125e7b2259e9dd5457bd641bea896b39f1b18759f34bdf832c2ed5"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_verification/0.1",
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_retained_input_and_context_no_source_authenticity",
+          "verified_result_digest": "4282a4a6d9d77cf6013d115189dd3c90d21ecc2b8fd85b0f831316580e4c9ec6"
+        },
+        "previous_hash": "64d7246a2d4c8f902e6eb04f5d3158f9d1bbb8c7611bd7a1c7f530a7f18e1ab9"
+      },
+      "conformance": {
+        "created_at": "2026-10-29T04:32:01.084571+00:00",
+        "hash": "f4679726b0913d3dd09eb77a6118ee4098bcc3711bf414e71cf28d5a1da086b8",
+        "id": "measurement_conformance:7c38d9dc-ff6f-4c5a-bc29-858f3f5f7e0b",
+        "kind": "measurement_conformance",
+        "parents": [
+          "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72",
+          "measurement_limits:eeb19b41-e49a-4151-969d-37564dc20a3b"
+        ],
+        "payload": {
+          "analysis_hash": "7a6f8f72ac125e7b2259e9dd5457bd641bea896b39f1b18759f34bdf832c2ed5",
+          "analysis_id": "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72",
+          "bound_record_hashes": {
+            "measurement_analysis:0b8094db-51e5-447f-b548-45155d1d5a72": "7a6f8f72ac125e7b2259e9dd5457bd641bea896b39f1b18759f34bdf832c2ed5",
+            "measurement_limits:eeb19b41-e49a-4151-969d-37564dc20a3b": "031db8080b77a5b5cf1e25e9d338589c3641a5515e009af5d9900f288e7f7552"
+          },
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "coverage_factor": 2.0,
+          "coverage_semantics": "declared_multiplier_not_estimated_confidence_probability",
+          "external_message_sent": false,
+          "limits_hash": "031db8080b77a5b5cf1e25e9d338589c3641a5515e009af5d9900f288e7f7552",
+          "limits_id": "measurement_limits:eeb19b41-e49a-4151-969d-37564dc20a3b",
+          "machine_write_enabled": false,
+          "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "rows": [
+            {
+              "axis_id": "mean_width",
+              "interval": [
+                59.810263340389895,
+                60.189736659610105
+              ],
+              "interval_display_rounded": true,
+              "interval_exact": [
+                {
+                  "denominator": "50000000000000000",
+                  "numerator": "2990513167019494863"
+                },
+                {
+                  "denominator": "50000000000000000",
+                  "numerator": "3009486832980505137"
+                }
+              ],
+              "lower": 59.85,
+              "quantity": "length",
+              "reasons": [
+                "uncertainty_interval_overlaps_declared_limit"
+              ],
+              "standard_uncertainty": 0.09486832980505136,
+              "status": "unresolved",
+              "unit": "mm",
+              "upper": 60.15,
+              "value": 60.0
+            }
+          ],
+          "schema": "polyforge.measurement_conformance/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "status": "unresolved"
+        },
+        "previous_hash": "93096c42ae010bd2faabced6b595cfbbcb5c23f3fa004dd35245474072fa28f5"
+      }
+    },
+    "residual": {
+      "model_id": "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+      "artifact_id": "evidence_artifact:78389b74-6018-48f3-8f76-0b02507d5280",
+      "limits_id": "measurement_limits:abde63ed-1d58-4408-a4b6-d77e7dfb6b2a",
+      "expected_status": "outside_declared_limits",
+      "analysis": {
+        "created_at": "2026-10-29T04:31:45.885997+00:00",
+        "hash": "5abb0bf9bb1d7f15568f7948778f999e8e72ad6ca6024a259c2ca80f368397ba",
+        "id": "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648",
+        "kind": "measurement_analysis",
+        "parents": [
+          "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+          "evidence_artifact:78389b74-6018-48f3-8f76-0b02507d5280",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+          "source:09625414-6df4-4d36-b942-2694532d66e3",
+          "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720",
+          "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d",
+          "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8",
+          "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe",
+          "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130",
+          "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9",
+          "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5",
+          "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73",
+          "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a",
+          "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61",
+          "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7",
+          "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed",
+          "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "part:f8e4714d-8c92-4699-b61f-66b76f55b782",
+          "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:78389b74-6018-48f3-8f76-0b02507d5280",
+          "artifact_sha256": "6964f2914afd95f3d1566de9643429e00f85ef4139b5c5abbe2b54dd598f9609",
+          "as_of": "2026-10-28T12:00:10+00:00",
+          "bound_record_hashes": {
+            "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c": "4886034bcff6f81efaf34bc14a5efa82e92f4f4c0e7fa5a1d0660b85e6fd5a69",
+            "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61": "47027e86fac3e0c6473c6c77b2a4c01f97a5551eb31a1bba5c27ce36c32e7f16",
+            "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a": "ffff9d7242819253178dc262c714f6d9c7ba7c21a31c27dd5214b0474425f222",
+            "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9": "11cfd61d84383cb0ddec19f2cb32cba80b35bf76a0f2207501e46034d9b4dedd",
+            "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6": "6ba79e69b0f1439aa022851b5d6a016921697580581efb63c127f3cae9557454",
+            "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720": "d8e7cdb1cd4f43fac94efbe97f5d0ec1b30499e023df6f667823cfa605278ea8",
+            "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7": "2d2e7b4347004d6a992834c06dd56d71380a98af04d2ef0b3e8926a75dff0c23",
+            "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8": "6b4c2006026c68e3c3f7e62125df1afe49a9b14dda7875c21845dfdb1277b54d",
+            "evidence_artifact:78389b74-6018-48f3-8f76-0b02507d5280": "d0267da11c354763da13db0251213ea29c3f28947b2189e92d3a019d47bc2941",
+            "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5": "6b04b8d1a82c43463d327119af19e148f8c57700a96702ae6ac9e55fe16916f2",
+            "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d": "aecb3ca600b0ffb0117bf8dff36b9cded3a05aa017754e753ffac3393f5b63f6",
+            "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed": "400e51961093a6f03f6561a1c7c5fa4c3c94b84c883c5c22de0f1142a6889769",
+            "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe": "e27202256f2b3791da33df5d0812fe97dda11de00b7f9c4cc7c1b0cfb8ace03c",
+            "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130": "e1f9a489887ef84266a35d21e04790ddd17a523d27acee288135527df095cf40",
+            "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73": "1b156035ea51c8b1a59c3bc1c4179597d9e8e777ea4bbf43887354a5c51c5d02",
+            "grade:c9048550-d929-444b-9d68-72965c8e0531": "8e992e33d33c4709a86343103a5d175e7c123b5eb8e29e5a5484ec01425b4e28",
+            "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927": "fbd57a73ac08a5c50dc85fa90d7fa50604d384c99d5cc4fcf9e8bcf8fc46ee5b",
+            "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b": "220a229a0c74a0a31fe2fb21e9818bb9d9867d3d700f3f5af71de3c0f9f84ac5",
+            "machine:7f9d485f-2edf-47f2-93f9-05500309da3e": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+            "material:6d7db0f5-b451-4753-934d-83138a509758": "8fd7d966e88f065205bfe763b3fd3455a801eeadaa89d79b28de1d98ab82803a",
+            "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173": "e7a8e4d44e5e3e011090f76e46501218e3a156fc1e12e064f93119803e620f86",
+            "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f": "0b55e3f987d0031db52f5d2995a1430ce57a5d11ed6c48e9380d335be39e9886",
+            "part:9a973705-4101-4ed4-812b-2de4f05989fa": "b19911fec44179fd2d41349e8b6990edc873eab15f08a9a3f4a75a14e2027539",
+            "part:f8e4714d-8c92-4699-b61f-66b76f55b782": "aaf62d6e3a36cc2e8843cca7c37319b7bc572fee10573520540b72f86635663e",
+            "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db": "f5a8e284f59f183b3b1753cece3828b750089470cbfc7ba0088bac0269be3340",
+            "source:09625414-6df4-4d36-b942-2694532d66e3": "863b4601a5e4410a974e162a34355006e91fd354d292c38ca675fad68ac7d8e0",
+            "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1": "6b2087a557470461b676e49edc9c25b2b8be58da2506d04ef8843f30c6b6f58d",
+            "work_order:9b5951ab-7297-4785-b7b3-01818c136703": "5b04a415c91a44b7484fd2289008568a33e80035b424ea8373e1a0ea735202cf"
+          },
+          "budgets": [
+            {
+              "cross_terms": [
+                {
+                  "i": 0,
+                  "j": 1,
+                  "value": -0.016
+                }
+              ],
+              "diagonal_terms": [
+                0.01,
+                0.01
+              ],
+              "total_variance": 0.004
+            }
+          ],
+          "checks": [],
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "covariance": [
+            [
+              0.004
+            ]
+          ],
+          "external_message_sent": false,
+          "frame_id": "synthetic_cell_reference",
+          "input_axes": [
+            {
+              "axis_id": "observed_width",
+              "quantity": "length",
+              "unit": "mm"
+            },
+            {
+              "axis_id": "predicted_width",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "input_digest": "7aa06d59cb28d66c6a99bc7ee011435e54b30d9df753555908d26e6730e1b875",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:78389b74-6018-48f3-8f76-0b02507d5280",
+            "as_of": "2026-10-28T12:00:10+00:00",
+            "model_id": "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+            "purpose": "research"
+          },
+          "jacobian": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "machine_write_enabled": false,
+          "measurement_input": {
+            "axis_context": [
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              },
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              }
+            ],
+            "axis_ids": [
+              "observed_width",
+              "predicted_width"
+            ],
+            "capture_timestamp": "2026-10-28T12:00:01+00:00",
+            "covariance": [
+              [
+                0.01,
+                0.008
+              ],
+              [
+                0.008,
+                0.01
+              ]
+            ],
+            "covariance_basis": "full_joint_source_declared",
+            "frame_id": "synthetic_cell_reference",
+            "method_revision": "synthetic-measurement/1",
+            "model_hash": "0b55e3f987d0031db52f5d2995a1430ce57a5d11ed6c48e9380d335be39e9886",
+            "model_id": "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+              "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+              "specimen_id": null,
+              "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            },
+            "source_timestamp": "2026-10-28T12:00:00+00:00",
+            "units": [
+              "mm",
+              "mm"
+            ],
+            "values": [
+              60.2,
+              60.0
+            ]
+          },
+          "method_revision": "synthetic-measurement/1",
+          "model_hash": "0b55e3f987d0031db52f5d2995a1430ce57a5d11ed6c48e9380d335be39e9886",
+          "model_id": "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "output_axes": [
+            {
+              "axis_id": "width_residual",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "paired_residual",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "standard_uncertainties": [
+            0.06324555320336758
+          ],
+          "status": "computed",
+          "uncertainty_scope": "declared_joint_covariance_not_empirical_validation",
+          "values": [
+            0.2
+          ]
+        },
+        "previous_hash": "ee5328b5073161daa6a5a4f00e14fe0ce75c6974b360a7226c8bcf3584d38777"
+      },
+      "verification": {
+        "created_at": "2026-10-29T04:31:54.785501+00:00",
+        "hash": "a1973256768fa5a5c511c198094569809aa9753f1bd36d50100f131f90d9987f",
+        "id": "measurement_verification:a176d8b4-7222-4b29-9bc4-6219963b22aa",
+        "kind": "measurement_verification",
+        "parents": [
+          "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648"
+        ],
+        "payload": {
+          "analysis_hash": "5abb0bf9bb1d7f15568f7948778f999e8e72ad6ca6024a259c2ca80f368397ba",
+          "analysis_id": "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648",
+          "bound_record_hashes": {
+            "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648": "5abb0bf9bb1d7f15568f7948778f999e8e72ad6ca6024a259c2ca80f368397ba"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_verification/0.1",
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_retained_input_and_context_no_source_authenticity",
+          "verified_result_digest": "dba703218d753810c2aa6f7dcac96f5b597dd3e795dbb266abe6a4301ee75f7e"
+        },
+        "previous_hash": "9c8cb5031361cc0422219aa191fef6e8efb0f05b67ff9dba919ef0ece4b04717"
+      },
+      "conformance": {
+        "created_at": "2026-10-29T04:32:04.455909+00:00",
+        "hash": "07b66a13fd73b9e76c64f6203ad5b3cfbd636cccc9133c5b01561fc905c6e7d8",
+        "id": "measurement_conformance:5c609655-9a04-4e3e-99ca-6492868a7221",
+        "kind": "measurement_conformance",
+        "parents": [
+          "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648",
+          "measurement_limits:abde63ed-1d58-4408-a4b6-d77e7dfb6b2a"
+        ],
+        "payload": {
+          "analysis_hash": "5abb0bf9bb1d7f15568f7948778f999e8e72ad6ca6024a259c2ca80f368397ba",
+          "analysis_id": "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648",
+          "bound_record_hashes": {
+            "measurement_analysis:c184c7fc-b077-4371-add2-8c7c4b3ca648": "5abb0bf9bb1d7f15568f7948778f999e8e72ad6ca6024a259c2ca80f368397ba",
+            "measurement_limits:abde63ed-1d58-4408-a4b6-d77e7dfb6b2a": "789114dda31c2c04d758d23a9636392e90d515f0858cc7140ffae847b0406e1c"
+          },
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "coverage_factor": 2.0,
+          "coverage_semantics": "declared_multiplier_not_estimated_confidence_probability",
+          "external_message_sent": false,
+          "limits_hash": "789114dda31c2c04d758d23a9636392e90d515f0858cc7140ffae847b0406e1c",
+          "limits_id": "measurement_limits:abde63ed-1d58-4408-a4b6-d77e7dfb6b2a",
+          "machine_write_enabled": false,
+          "model_id": "measurement_model:3e475799-1c0a-481e-b7e6-d6da6765404f",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "rows": [
+            {
+              "axis_id": "width_residual",
+              "interval": [
+                0.07350889359326485,
+                0.3264911064067352
+              ],
+              "interval_display_rounded": true,
+              "interval_exact": [
+                {
+                  "denominator": "25000000000000000",
+                  "numerator": "1837722339831621"
+                },
+                {
+                  "denominator": "25000000000000000",
+                  "numerator": "8162277660168379"
+                }
+              ],
+              "lower": -0.05,
+              "quantity": "length",
+              "reasons": [],
+              "standard_uncertainty": 0.06324555320336758,
+              "status": "outside",
+              "unit": "mm",
+              "upper": 0.05,
+              "value": 0.2
+            }
+          ],
+          "schema": "polyforge.measurement_conformance/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "status": "outside_declared_limits"
+        },
+        "previous_hash": "044c8a1081b3a976329cb784f4d504abd97eb4338c1fc1576cf2246753114237"
+      }
+    },
+    "unknown": {
+      "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+      "artifact_id": "evidence_artifact:606072bb-66ba-4f73-b02b-11691a3becb4",
+      "limits_id": "measurement_limits:ff7f3301-8bb1-4eac-b7f9-cf358f06095f",
+      "expected_status": "unresolved",
+      "analysis": {
+        "created_at": "2026-10-29T04:31:47.725894+00:00",
+        "hash": "a691e557784104c32ff0a4d3b00d17751bae4c649a6da88701ce82289823ce80",
+        "id": "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c",
+        "kind": "measurement_analysis",
+        "parents": [
+          "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "evidence_artifact:606072bb-66ba-4f73-b02b-11691a3becb4",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+          "source:09625414-6df4-4d36-b942-2694532d66e3",
+          "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720",
+          "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d",
+          "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8",
+          "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe",
+          "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130",
+          "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9",
+          "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5",
+          "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73",
+          "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a",
+          "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61",
+          "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7",
+          "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed",
+          "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "part:f8e4714d-8c92-4699-b61f-66b76f55b782",
+          "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:606072bb-66ba-4f73-b02b-11691a3becb4",
+          "artifact_sha256": "d757c47aedb5a576dd7d77f4e9d0bdb4240288a1093916278ee4b19e02135188",
+          "as_of": "2026-10-28T12:00:10+00:00",
+          "bound_record_hashes": {
+            "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c": "4886034bcff6f81efaf34bc14a5efa82e92f4f4c0e7fa5a1d0660b85e6fd5a69",
+            "evidence_artifact:05df80bd-62a4-406f-a42a-cb780a80be61": "47027e86fac3e0c6473c6c77b2a4c01f97a5551eb31a1bba5c27ce36c32e7f16",
+            "evidence_artifact:0e21c4d5-8969-4fde-85e7-37e940c06d1a": "ffff9d7242819253178dc262c714f6d9c7ba7c21a31c27dd5214b0474425f222",
+            "evidence_artifact:1d7638f9-9170-4281-be14-c4d5171310f9": "11cfd61d84383cb0ddec19f2cb32cba80b35bf76a0f2207501e46034d9b4dedd",
+            "evidence_artifact:1dd176f3-dc1e-46b1-8e72-8f6bc58d66e6": "6ba79e69b0f1439aa022851b5d6a016921697580581efb63c127f3cae9557454",
+            "evidence_artifact:3e522de1-e98b-4132-93fd-173e5cd50720": "d8e7cdb1cd4f43fac94efbe97f5d0ec1b30499e023df6f667823cfa605278ea8",
+            "evidence_artifact:4c1ca500-b8aa-4603-88f1-700ac59cffa7": "2d2e7b4347004d6a992834c06dd56d71380a98af04d2ef0b3e8926a75dff0c23",
+            "evidence_artifact:606072bb-66ba-4f73-b02b-11691a3becb4": "ff47ea593f4991413440e3f63513aeb62defd2ed73ba551fb133b52fcffb4bd8",
+            "evidence_artifact:6adc419d-a556-4b92-bc70-eb69338f02d8": "6b4c2006026c68e3c3f7e62125df1afe49a9b14dda7875c21845dfdb1277b54d",
+            "evidence_artifact:8a026e85-f53d-4f63-8035-9becfba0dcb5": "6b04b8d1a82c43463d327119af19e148f8c57700a96702ae6ac9e55fe16916f2",
+            "evidence_artifact:ab86f128-172b-4182-9b60-1f61502b314d": "aecb3ca600b0ffb0117bf8dff36b9cded3a05aa017754e753ffac3393f5b63f6",
+            "evidence_artifact:b34ee769-69ab-4df5-91f7-89c06bd532ed": "400e51961093a6f03f6561a1c7c5fa4c3c94b84c883c5c22de0f1142a6889769",
+            "evidence_artifact:e10d9a5b-e49f-4c24-8789-c90e6716ecbe": "e27202256f2b3791da33df5d0812fe97dda11de00b7f9c4cc7c1b0cfb8ace03c",
+            "evidence_artifact:e780be43-1417-4d0e-9a36-c669a7035130": "e1f9a489887ef84266a35d21e04790ddd17a523d27acee288135527df095cf40",
+            "evidence_artifact:ed80d3da-f1aa-4726-98ac-015d2de76d73": "1b156035ea51c8b1a59c3bc1c4179597d9e8e777ea4bbf43887354a5c51c5d02",
+            "grade:c9048550-d929-444b-9d68-72965c8e0531": "8e992e33d33c4709a86343103a5d175e7c123b5eb8e29e5a5484ec01425b4e28",
+            "grade:e2e2c39a-87ff-40c0-b9d0-9bb9057e2927": "fbd57a73ac08a5c50dc85fa90d7fa50604d384c99d5cc4fcf9e8bcf8fc46ee5b",
+            "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b": "220a229a0c74a0a31fe2fb21e9818bb9d9867d3d700f3f5af71de3c0f9f84ac5",
+            "machine:7f9d485f-2edf-47f2-93f9-05500309da3e": "6b2a673644b1f3c414c1324c184dde91a20d8039474690fe2ddbd37bfc50c9c2",
+            "material:6d7db0f5-b451-4753-934d-83138a509758": "8fd7d966e88f065205bfe763b3fd3455a801eeadaa89d79b28de1d98ab82803a",
+            "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173": "e7a8e4d44e5e3e011090f76e46501218e3a156fc1e12e064f93119803e620f86",
+            "measurement_model:02489db6-b469-4c96-b914-be2df2953095": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+            "part:9a973705-4101-4ed4-812b-2de4f05989fa": "b19911fec44179fd2d41349e8b6990edc873eab15f08a9a3f4a75a14e2027539",
+            "part:f8e4714d-8c92-4699-b61f-66b76f55b782": "aaf62d6e3a36cc2e8843cca7c37319b7bc572fee10573520540b72f86635663e",
+            "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db": "f5a8e284f59f183b3b1753cece3828b750089470cbfc7ba0088bac0269be3340",
+            "source:09625414-6df4-4d36-b942-2694532d66e3": "863b4601a5e4410a974e162a34355006e91fd354d292c38ca675fad68ac7d8e0",
+            "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1": "6b2087a557470461b676e49edc9c25b2b8be58da2506d04ef8843f30c6b6f58d",
+            "work_order:9b5951ab-7297-4785-b7b3-01818c136703": "5b04a415c91a44b7484fd2289008568a33e80035b424ea8373e1a0ea735202cf"
+          },
+          "budgets": null,
+          "checks": [],
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "covariance": null,
+          "external_message_sent": false,
+          "frame_id": "synthetic_cell_reference",
+          "input_axes": [
+            {
+              "axis_id": "width_a",
+              "quantity": "length",
+              "unit": "mm"
+            },
+            {
+              "axis_id": "width_b",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "input_digest": "c9c8331153d7990a52b52d5017212197bc30be3b4c54e23256301568c1eb35ad",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:606072bb-66ba-4f73-b02b-11691a3becb4",
+            "as_of": "2026-10-28T12:00:10+00:00",
+            "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+            "purpose": "research"
+          },
+          "jacobian": [
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "machine_write_enabled": false,
+          "measurement_input": {
+            "axis_context": [
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              },
+              {
+                "calibration_ref": null,
+                "calibration_status": "not_applicable",
+                "quality": "good",
+                "semantics": "declared"
+              }
+            ],
+            "axis_ids": [
+              "width_a",
+              "width_b"
+            ],
+            "capture_timestamp": "2026-10-28T12:00:01+00:00",
+            "covariance": null,
+            "covariance_basis": "unknown",
+            "frame_id": "synthetic_cell_reference",
+            "method_revision": "synthetic-measurement/1",
+            "model_hash": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+            "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+              "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+              "specimen_id": null,
+              "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            },
+            "source_timestamp": "2026-10-28T12:00:00+00:00",
+            "units": [
+              "mm",
+              "mm"
+            ],
+            "values": [
+              59.98,
+              60.02
+            ]
+          },
+          "method_revision": "synthetic-measurement/1",
+          "model_hash": "69b81e213052f60fb9f06f4b7d9f2e7fdb7eb71af9e6ccbadaff68fe9d6ec814",
+          "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "output_axes": [
+            {
+              "axis_id": "mean_width",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "linear_combination",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "standard_uncertainties": null,
+          "status": "unresolved",
+          "uncertainty_scope": "declared_joint_covariance_not_empirical_validation",
+          "values": [
+            60.0
+          ]
+        },
+        "previous_hash": "41bcd1e44656f332a7c37640d281d681de38f8edf70e7c5edf9cce3d04e1c0c4"
+      },
+      "verification": {
+        "created_at": "2026-10-29T04:31:55.423765+00:00",
+        "hash": "93e5b0549c77f9b8a28ea1c8acd5168cc34e04a5aae054ab187f8efa251421b3",
+        "id": "measurement_verification:261ee987-fa08-480c-9a3d-0f8ec98a143c",
+        "kind": "measurement_verification",
+        "parents": [
+          "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c"
+        ],
+        "payload": {
+          "analysis_hash": "a691e557784104c32ff0a4d3b00d17751bae4c649a6da88701ce82289823ce80",
+          "analysis_id": "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c",
+          "bound_record_hashes": {
+            "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c": "a691e557784104c32ff0a4d3b00d17751bae4c649a6da88701ce82289823ce80"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "schema": "polyforge.measurement_verification/0.1",
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_retained_input_and_context_no_source_authenticity",
+          "verified_result_digest": "4961515fea69f013c370d3034ec60b977be035ad669cb8fc75b493e699e9b521"
+        },
+        "previous_hash": "3e4f6be3077dafdf4c54660f7296a706395f8ac3092202fc665f76cee1692985"
+      },
+      "conformance": {
+        "created_at": "2026-10-29T04:32:04.183090+00:00",
+        "hash": "6b645c16ff755fbb7e00ae5bd9fefd003b73cd4b521f7cc1a8cc99ed353d53d1",
+        "id": "measurement_conformance:62bc7a27-e9c9-4f1b-a042-cd939b30e7ab",
+        "kind": "measurement_conformance",
+        "parents": [
+          "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c",
+          "measurement_limits:ff7f3301-8bb1-4eac-b7f9-cf358f06095f"
+        ],
+        "payload": {
+          "analysis_hash": "a691e557784104c32ff0a4d3b00d17751bae4c649a6da88701ce82289823ce80",
+          "analysis_id": "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c",
+          "bound_record_hashes": {
+            "measurement_analysis:62fe0528-fa89-441f-807a-ce4fe252012c": "a691e557784104c32ff0a4d3b00d17751bae4c649a6da88701ce82289823ce80",
+            "measurement_limits:ff7f3301-8bb1-4eac-b7f9-cf358f06095f": "ee2a8ba1857aff927f75daee1f1e5bf54114d5eee98fab58e62b3f431afc6ead"
+          },
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "coverage_factor": 2.0,
+          "coverage_semantics": "declared_multiplier_not_estimated_confidence_probability",
+          "external_message_sent": false,
+          "limits_hash": "ee2a8ba1857aff927f75daee1f1e5bf54114d5eee98fab58e62b3f431afc6ead",
+          "limits_id": "measurement_limits:ff7f3301-8bb1-4eac-b7f9-cf358f06095f",
+          "machine_write_enabled": false,
+          "model_id": "measurement_model:02489db6-b469-4c96-b914-be2df2953095",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_evidence/0.1",
+          "rows": [
+            {
+              "axis_id": "mean_width",
+              "interval": null,
+              "interval_display_rounded": false,
+              "interval_exact": null,
+              "lower": 59.85,
+              "quantity": "length",
+              "reasons": [
+                "unknown_standard_uncertainty"
+              ],
+              "standard_uncertainty": null,
+              "status": "unresolved",
+              "unit": "mm",
+              "upper": 60.15,
+              "value": 60.0
+            }
+          ],
+          "schema": "polyforge.measurement_conformance/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+            "material_id": "material:6d7db0f5-b451-4753-934d-83138a509758",
+            "specimen_id": null,
+            "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+          },
+          "source_authenticity_established": false,
+          "status": "unresolved"
+        },
+        "previous_hash": "6b2f47f36a68a49d5a3cb3cb7eca6d0176fccc07af41d29098f8af3e68f45f70"
+      }
+    }
+  },
+  "gate_decisions": [
+    {
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_conformance",
+      "motion_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "ready_for_toll_review": null,
+      "record_id": "measurement_conformance:7c38d9dc-ff6f-4c5a-bc29-858f3f5f7e0b",
+      "reference_screen_passed": null,
+      "status": "unresolved",
+      "tool_cutting_authorized": null
+    },
+    {
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_conformance",
+      "motion_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "ready_for_toll_review": null,
+      "record_id": "measurement_conformance:62bc7a27-e9c9-4f1b-a042-cd939b30e7ab",
+      "reference_screen_passed": null,
+      "status": "unresolved",
+      "tool_cutting_authorized": null
+    },
+    {
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_conformance",
+      "motion_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "ready_for_toll_review": null,
+      "record_id": "measurement_conformance:5c609655-9a04-4e3e-99ca-6492868a7221",
+      "reference_screen_passed": null,
+      "status": "outside_declared_limits",
+      "tool_cutting_authorized": null
+    },
+    {
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_conformance",
+      "motion_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "ready_for_toll_review": null,
+      "record_id": "measurement_conformance:5732dee4-bce0-4d8f-90a1-ab0ed4da750d",
+      "reference_screen_passed": null,
+      "status": "within_declared_limits",
+      "tool_cutting_authorized": null
+    }
+  ],
+  "retry_recovered_same_run": true,
+  "retry_added_records": false,
+  "export": {
+    "artifact_count": 17,
+    "download_path": "/api/artifacts/evidence_artifact:871b218b-f9ea-497b-aa9c-704da594f1af/content",
+    "package_artifact_id": "evidence_artifact:871b218b-f9ea-497b-aa9c-704da594f1af",
+    "permitted_uses": [
+      "research"
+    ],
+    "qualification": "NOT_QUALIFIED",
+    "record_count": 110,
+    "root": "workflow_event:4b534cb4-811e-42d2-a2ea-cca1b340ac73",
+    "local_path": "docs/examples/measurement-run-evidence.zip",
+    "sha256": "93b47cc3f5b7f8e85694cff2f21b8b76fc11a6cb271cb12882177b6b5837b71d",
+    "size_bytes": 1640812,
+    "all_artifact_hashes_verified": true,
+    "all_stage_outputs_included": true
+  },
+  "integrity": {
+    "valid": true,
+    "records": 2175
+  },
+  "ledger_records": 2175,
+  "original_records_preserved": 1999,
+  "physical_observations": 0,
+  "rust_binary_sha256": "8bc3eecb57792f7f81ca6da7f9df40b8ed9d973271634a56a1502419f42e5e0e"
+}

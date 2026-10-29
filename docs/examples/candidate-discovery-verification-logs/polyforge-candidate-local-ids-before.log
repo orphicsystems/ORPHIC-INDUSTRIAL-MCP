@@ -1,0 +1,24 @@
+test_candidate_row_labels_are_local_only_to_brief_compilation (test_candidate_discovery_program.CandidateDiscoveryProgramTests.test_candidate_row_labels_are_local_only_to_brief_compilation) ... FAIL
+test_public_registry_places_discovery_tools_in_material_development (test_candidate_discovery_program.CandidateDiscoveryProgramTests.test_public_registry_places_discovery_tools_in_material_development) ... ok
+
+======================================================================
+FAIL: test_candidate_row_labels_are_local_only_to_brief_compilation (test_candidate_discovery_program.CandidateDiscoveryProgramTests.test_candidate_row_labels_are_local_only_to_brief_compilation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_candidate_discovery_program.py", line 14, in test_candidate_row_labels_are_local_only_to_brief_compilation
+    self.assertEqual(input_record_ids('compile_discovery_brief', data),
+AssertionError: Lists differ: ['question-record', 'hypothesis-record', 'screen-record', 'phenol', 'row-2'] != ['question-record', 'hypothesis-record', 'screen-record']
+
+First list contains 2 additional elements.
+First extra element 3:
+'phenol'
+
+- ['question-record', 'hypothesis-record', 'screen-record', 'phenol', 'row-2']
+?                                                         -------------------
+
++ ['question-record', 'hypothesis-record', 'screen-record']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.006s
+
+FAILED (failures=1)

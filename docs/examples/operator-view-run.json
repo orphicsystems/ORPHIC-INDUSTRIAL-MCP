@@ -1,0 +1,371 @@
+{
+  "binary_sha256": "8abf2522b3e57eebdcaf1d987fb26ca59812830cc5ddb2d3681600d9048a5f18",
+  "environment_draft": {
+    "fresh_task_restoration_tested": false,
+    "install_network_secrets_repositories": "unchanged",
+    "published": false,
+    "revision": 13,
+    "startup_readback": "exact"
+  },
+  "inspection_only": true,
+  "ledger_records_preserved": 1999,
+  "ledger_writes": 0,
+  "native_review": {
+    "ewma_and_cusum_segment_indices": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "excluded_index": 7,
+    "insufficient_index": 10,
+    "machine_interface_declarations": "displayed",
+    "renderer": "Xvfb / Lavapipe software rendering",
+    "replay_review_time": "2026-10-28T12:00:10+00:00",
+    "replay_thresholds": [
+      "within",
+      "breach",
+      "unknown"
+    ],
+    "replay_values_mpa": [
+      45,
+      53,
+      null
+    ],
+    "scene_id": "scene_geometry:a6bf6098-15d2-4e78-af8b-cd43d4c51dc5",
+    "scene_navigation": "opened_exact_retained_scene",
+    "scene_origin": "synthetic",
+    "scene_positions": 8,
+    "scene_triangles": 12,
+    "scene_unit": "m",
+    "screenshots": {
+      "cusum": {
+        "path": "docs/screenshots/operator-bevy-cusum.png",
+        "sha256": "3c1e762da838b6df3447380863ac1b946edd6bc9c6c4966f4e4701869b180fe2"
+      },
+      "ewma": {
+        "path": "docs/screenshots/operator-bevy-ewma.png",
+        "sha256": "b2231231bb3eb3a88e8bc803468096e544089a58abca8d5d8f825ffcbd788884"
+      },
+      "geometry": {
+        "path": "docs/screenshots/operator-bevy-geometry.png",
+        "sha256": "99baaa6c68afc9098c18c8eaeb3708a8acaba0cdce48e1a838c0a70a92a02b22"
+      },
+      "overview": {
+        "path": "docs/screenshots/operator-bevy-overview.png",
+        "sha256": "17c28f94f69efaa7002ca68902a3bbd7a06bab3dcbbb8e6261594c75c78ae4f9"
+      },
+      "signals": {
+        "path": "docs/screenshots/operator-bevy-signals.png",
+        "sha256": "3643d2124a97a9bbb3239cef341f3f72134fb1dcb93b84de114698dbc6eb072b"
+      }
+    },
+    "source_capture_calibration_columns": "readable",
+    "window_pixels": [
+      1440,
+      960
+    ]
+  },
+  "operator_view": {
+    "data_mode": "retained_evidence",
+    "drift_count": 2,
+    "drifts": [
+      {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "evaluated_sample_count": 8,
+        "excluded_count": 1,
+        "id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+        "insufficient_sample_count": 1,
+        "issues": [],
+        "plotted_segment_indices": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "plotted_segments": 2,
+        "sample_count": 10,
+        "status": "threshold_breach",
+        "unit": "mm"
+      },
+      {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "evaluated_sample_count": 0,
+        "excluded_count": 3,
+        "id": "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d",
+        "insufficient_sample_count": 0,
+        "issues": [],
+        "plotted_segment_indices": [],
+        "plotted_segments": 0,
+        "sample_count": 3,
+        "status": "unresolved",
+        "unit": "mm"
+      }
+    ],
+    "geometry_count": 12,
+    "integrity_confirmed": true,
+    "interface_count": 3,
+    "issues": [],
+    "machine_count": 2,
+    "machine_write_enabled": false,
+    "machines": [
+      {
+        "declared_connection_status": "not_connected",
+        "id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+        "interface_count": 3,
+        "nature": "synthetic"
+      },
+      {
+        "declared_connection_status": "not_connected",
+        "id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+        "interface_count": 0,
+        "nature": "synthetic"
+      }
+    ],
+    "motion_authorized": false,
+    "physical_connection_established": false,
+    "physical_qualification_established": false,
+    "procurement_authorized": false,
+    "replay_count": 1,
+    "replays": [
+      {
+        "as_of": "2026-10-28T12:00:10+00:00",
+        "id": "twin_telemetry_replay:d6b0ecd4-967c-4acc-80ee-175e8c933b49",
+        "incomplete_context_count": 1,
+        "issues": [],
+        "machine_ids": [
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e"
+        ],
+        "mode": "recorded_replay",
+        "replay_value_count": 2,
+        "row_count": 3,
+        "synchronization_status": "not_live",
+        "unknown_source_clock_count": 0
+      }
+    ],
+    "schema": "polyforge.operator_projection/0.1",
+    "window_count": 1
+  },
+  "physical_observations": 0,
+  "preservation": {
+    "all_record_hashes_unchanged_after_native_review": true,
+    "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895",
+    "architecture_unchanged": true,
+    "backend_scientific_worker_browser_sources_unchanged": true,
+    "cargo_lock_sha256": "54aaf813dfcc0b871a1d0d6386c985a3e9c9b2c8447f67b14caa08623368b7bc",
+    "cargo_lock_unchanged": true,
+    "changed_prior_runtime_manifest_files": [
+      "runner/src/desktop.rs",
+      "runner/src/lib.rs",
+      "scripts/smoke-runner.py"
+    ],
+    "physical_observations": 0,
+    "record_count": 1999
+  },
+  "recorded_at_utc": "2026-10-29T03:19:43.650291+00:00",
+  "review_completed_at_utc": "2026-10-29T03:28:09.831942+00:00",
+  "schema": "polyforge.operator_view_verification/0.1",
+  "selection": {
+    "godot": "optional_future_client_not_installed",
+    "ledger_domain_scientific_owner": "existing_Python_services",
+    "new_dependencies": false,
+    "primary_client": "Bevy"
+  },
+  "source_sha256": {
+    "runner/Cargo.lock": "54aaf813dfcc0b871a1d0d6386c985a3e9c9b2c8447f67b14caa08623368b7bc",
+    "runner/Cargo.toml": "2289eef29201b288c45bf2dd8bbfb8b6dc518b5deaf5fa9ac4b22f5cf0252a6f",
+    "runner/src/bin/polyforge-core.rs": "7fe00dff3c42b2fae33c890bd2d8e32308aa614d1a62badf1645ab80db56b08f",
+    "runner/src/bin/polyforge-signal-worker.rs": "e2ca56a2bb49b241efc44a0353ebebcdaca5f783d1cb3f0fe5f4fffbea32147f",
+    "runner/src/client.rs": "40e5335d4af3d7ef16ea019f99a2552ddde8d4c41c3608d03fdb7ac64412e3c8",
+    "runner/src/core.rs": "a4081f46a69f5ff2c9bb67f521e6ba23145ce60355e9ebf0a9a4387fcb63b07b",
+    "runner/src/desktop.rs": "8695ea5c57e421859a20a065686627497e36311fceb9e261656c2ae32a5ab84d",
+    "runner/src/geometry.rs": "187613a097a593e90a4d6ef10ad19e298881068ccfc2d4c3ee492d42dacb6ed1",
+    "runner/src/lib.rs": "b08cd58f2e3979e7e13b2b84b92967fbcac08ee0d50ee7f451fbab07f71429e0",
+    "runner/src/main.rs": "a103ba44954d692139a87afe34157671362328a6afea479323f7698a05b42d6e",
+    "runner/src/operator.rs": "f067db02cc7e9ff35523276fbcf85c443e85c3ad3ddf2dc19a56e688628b4ffc",
+    "runner/src/operator_ui.rs": "2f9fdf6441da66a873dfcf9b52365c6ae36e159e0f97da69c724e70ad8da77c6",
+    "runner/src/programs.rs": "1668f23e78c3d995ae503268aaadef18b99a35eeb35a25538e8c8bd20d6404b2",
+    "runner/src/scene.rs": "0f5ce268f1fa9c92819ba5f8465f90bbcb1619370a432d95988bb973e11dd551",
+    "runner/src/signal_analysis.rs": "203a954a678818e9876c85f6e5767891fdbd4530bf6b5173372de7359705caf4",
+    "runner/src/telemetry.rs": "30f847470462b318d049dce1b35571de5a70dc84a5897ece269d81e898d136ef",
+    "runner/tests/core.rs": "fb13f297fa3e29bf6d49de54c8b15331a91985fa3b45b338afc5f7cbaf5171ef",
+    "runner/tests/ecs_projection.rs": "3fa3372be4c815c7bb52825886ad8014a3cfc5103fa6cb599d49749f3c73acdd",
+    "runner/tests/fixtures/openusd_projection.json": "85e32e01b932c3068f115e9fb7049ddc1a60c30b4f6a6a700da327e9747138fa",
+    "runner/tests/geometry.rs": "5b3fc2e9e57bb32e196704d65120181996f72ce4aa6a7ad8edc2ffab9d866535",
+    "runner/tests/http_client.rs": "968d94ba17403bb082e25e6240028fa9d6799ee38f3feefbfc2933ba2e26bc20",
+    "runner/tests/operator.rs": "bf01e7b6c55dfee17a803a02ddf9b875119fe8d04f7c2155cdedc190da9853c3",
+    "runner/tests/programs.rs": "dccaab2edca9fbfcd9fbe3fd8fc577a6fc760585fb0cee53d98fa0daeed1eea3",
+    "runner/tests/signal_analysis.rs": "6c18089b2f75d688f3d4e3914ab254522b08d6486c12432f8ff9c46347708dfc",
+    "runner/tests/telemetry.rs": "3670b14aa636a50f1be6bc68d380c706e80d5b8f22fd1a5f130cec8c93f52f06",
+    "scripts/check-operator-view.py": "f7559cf664d13b0af63ef59d806e857d48ba1b5eff6bf4ff14dbca1c0003c3ec",
+    "scripts/smoke-runner.py": "91132d60b06a8a4c4b1abe601b088233cbe31b59845df12059164328653b24e9"
+  },
+  "status": "passed",
+  "verification": {
+    "browser_suite_rerun": false,
+    "cargo_fmt": "passed",
+    "isolated_backend_bevy_smoke": "passed",
+    "locked_offline_desktop_build": "passed",
+    "logs": {
+      "build": {
+        "path": "docs/examples/operator-verification/build.log",
+        "sha256": "661da8b8caaccac419f4800ccb28357681229cf3c42cda4aa5176b9e56497a3f"
+      },
+      "calibration-before": {
+        "path": "docs/examples/operator-verification/calibration-before.log",
+        "sha256": "5db2eb90245140971b684c989fad55cb67129a6b363d766022ea917d0896d111"
+      },
+      "headless-check": {
+        "path": "docs/examples/operator-verification/headless-check.log",
+        "sha256": "1572445eeadb1144408eb644ef8eba7bbaf7df73679212b06e23911471ddf94c"
+      },
+      "live": {
+        "path": "docs/examples/operator-verification/live.log",
+        "sha256": "029160c1e662f0332f2306c8776db86b488705126c7683b1f36658d936fe7e14"
+      },
+      "rust-full": {
+        "path": "docs/examples/operator-verification/rust-full.log",
+        "sha256": "6e8aff0907ed3f7a8ae8e319585e66bbbd917d1b68c1bfb47a8287b312a62c2e"
+      },
+      "smoke": {
+        "path": "docs/examples/operator-verification/smoke.log",
+        "sha256": "0fa7454ce0cc9bbee933bd34b16606fb713fabbb815a0b1bc153f78ab16cb896"
+      }
+    },
+    "new_projection_tests": 12,
+    "no_default_features_binary_check": "passed",
+    "prepared_workspace_operator_check": "passed",
+    "python_full_suite_rerun": false,
+    "rust_profile": "desktop,diagnostics",
+    "rust_test_ids": [
+      "accepts_a_bounded_source_timed_packet_and_retains_unknown_signal_quality",
+      "artifact_corruption_fails_even_when_http_succeeds",
+      "artifact_bytes_are_checked_against_verified_identity_size_and_digest",
+      "canonical_record_corruption_or_missing_digest_fails_closed",
+      "canonical_record_identity_and_duplicate_keys_are_validated_after_hash",
+      "explicit_null_quality_or_calibration_is_rejected_before_upload",
+      "endpoint_policy_accepts_only_loopback_origins_without_proxy_credentials_or_paths",
+      "gate_accepts_exact_mix_assessment_binding_and_preserves_the_hold",
+      "gate_input_rejects_extra_authority_flags_and_invalid_time_without_api_writes",
+      "failed_workflow_returns_verified_partial_evidence_instead_of_success",
+      "gateway_errors_keep_status_and_retained_failure_reference",
+      "gate_rejects_an_incorrect_record_kind_for_mix_assessment_before_writing",
+      "held_gate_is_returned_as_held_without_procurement_authority",
+      "completed_program_surfaces_engineering_procurement_and_tooling_holds",
+      "modbus_packet_cannot_promote_write_capability_or_an_unselected_motion_protocol",
+      "packet_timestamp_bounds_require_valid_calendar_and_timezone",
+      "parser_preserves_numbers_unicode_and_accepts_utf8_bom_without_hash_reencoding",
+      "program_deadlines_and_request_keys_are_bounded_before_network",
+      "completed_retrofit_program_retains_binding_motion_and_message_holds_separately",
+      "modbus_read_only_packet_passes_preflight_before_the_owned_upload_boundary",
+      "record_ids_are_encoded_as_a_single_url_segment",
+      "rejects_duplicate_json_keys_at_every_level_and_after_unescaping",
+      "rejects_packet_unknown_fields_wrong_identity_and_unsupported_numeric_values",
+      "redirects_are_rejected_without_following_another_endpoint",
+      "sha256_known_vectors",
+      "rejects_credentials_and_write_fields_at_any_packet_depth",
+      "strict_json_rejects_nonfinite_trailing_and_oversized_input",
+      "stdio_correlates_valid_id_on_a_bounded_tool_error",
+      "verifies_the_exact_python_canonical_bytes_without_rust_float_serialization",
+      "stdio_exposes_only_fixed_tools_and_denies_unknown_or_duplicate_fields",
+      "packet_row_count_and_size_are_bounded_before_network",
+      "backend_job_statuses_are_recognized_as_terminal",
+      "corrupt_ledger_snapshot_is_not_presented_as_healthy_workspace",
+      "duplicate_persistent_ids_are_rejected_before_projection",
+      "missing_registry_does_not_advertise_locally_invented_operations",
+      "operation_registry_uses_only_advertised_available_capabilities",
+      "changes_to_immutable_identity_are_rejected_without_partial_insert",
+      "authoritative_snapshot_prunes_only_absent_entities",
+      "repeat_snapshots_keep_persistent_id_entity_mapping",
+      "canonical_trajectory_json_and_unassigned_elements_are_preserved",
+      "element_labels_cannot_reorder_or_drop_source_points",
+      "degenerate_single_point_is_a_supported_display_not_fake_extent",
+      "arbitrary_units_are_not_silently_assumed",
+      "femtosecond_source_time_remains_visible_in_operator_label",
+      "frame_times_must_be_ordered_and_units_consistent",
+      "only_explicit_retained_times_enable_playback",
+      "retained_frames_preserve_vertex_identity_count",
+      "retained_openusd_projection_preserves_declared_geometry_and_validation",
+      "source_bounds_and_numeric_values_are_checked_before_rendering",
+      "source_coordinates_and_units_survive_camera_normalization",
+      "triangle_indices_must_address_retained_vertices",
+      "huge_preview_is_rejected_without_allocating_render_entities",
+      "invalid_endpoints_are_rejected",
+      "reads_real_http_workspace_response",
+      "malformed_gateway_data_is_an_error",
+      "preserves_gateway_error_instead_of_treating_failure_as_empty_workspace",
+      "absent_baseline_or_unevaluated_record_produces_no_invented_plot",
+      "geometry_and_all_retained_revisions_keep_original_units_and_identity",
+      "chart_points_preserve_original_indices_and_independent_segments",
+      "missing_false_or_duplicate_integrity_cannot_produce_operator_values",
+      "claimed_complete_replay_cannot_override_unknown_calibration",
+      "replay_retains_frozen_clock_units_and_unknowns_without_wall_clock_refresh",
+      "same_names_do_not_merge_machines_or_invent_a_live_connection",
+      "replay_definition_hash_signal_scope_unit_or_geometry_mismatch_stays_unbound",
+      "windows_bind_exact_order_recipe_and_machine_without_zero_defaults",
+      "malformed_chart_never_draws_partial_or_bridged_lines_but_record_stays_visible",
+      "unsupported_live_mode_or_incomplete_quality_cannot_supply_replay_values",
+      "oversized_replay_or_chart_is_not_silently_displayed_as_a_selected_subset",
+      "current_revision_is_preferred_without_mutating_historical_programs",
+      "draft_blocked_and_active_programs_do_not_offer_another_execution",
+      "duplicate_identity_and_malformed_projection_are_errors",
+      "older_workspace_without_program_projection_is_not_faked",
+      "projection_preserves_exact_stage_outputs_and_domain_capabilities",
+      "rejected_workflow_is_preserved_as_an_error",
+      "job_cancellation_uses_one_encoded_path_segment_without_an_empty_prefix",
+      "routine_polling_keeps_actions_available_but_pending_actions_are_deduplicated",
+      "run_workflow_uses_the_existing_http_runtime_and_preserves_its_run_identity",
+      "workflow_cancellation_encodes_the_entire_id_as_one_path_segment",
+      "run_workflow_and_submit_are_mutually_exclusive",
+      "headless_runner_waits_for_the_workflow_and_retained_result_projection",
+      "headless_runner_propagates_failed_and_rejected_workflows_as_nonzero_exit",
+      "affine_unit_change_preserves_signals_and_standardized_cusum",
+      "accepts_exact_budgets_and_finite_numeric_extremes",
+      "empty_or_mismatched_segments_and_global_reordering_are_rejected",
+      "ewma_matches_independent_finite_sample_oracle",
+      "limits_and_cusum_threshold_use_strict_inequalities",
+      "input_byte_bound_and_compile_time_source_identity_are_verified",
+      "policy_numeric_domains_and_nonfinite_typed_values_are_enforced",
+      "positive_variance_underflow_is_a_typed_error",
+      "sample_and_segment_budgets_fail_before_any_result",
+      "segment_gaps_reset_all_state_and_preserve_original_indices",
+      "small_lambda_matches_geometric_sum_and_single_point_limit",
+      "two_sided_cusum_matches_oracle_and_does_not_reset_after_signal",
+      "strict_json_denies_duplicates_unknown_fields_nonfinite_and_wrong_types",
+      "actual_binary_accepts_one_request_and_emits_only_computational_metadata",
+      "actual_binary_fails_closed_without_echoing_input_or_interpreting_arguments",
+      "enabled::actual_sdk_emits_private_root_spans_and_explicit_resource",
+      "enabled::busy_sink_reports_failure_without_blocking_or_overwriting",
+      "enabled::default_cli_has_no_diagnostic_file_and_keeps_json_stdio",
+      "enabled::append_preserves_original_bytes_and_does_not_truncate",
+      "enabled::malformed_existing_log_is_never_modified",
+      "enabled::stdio_diagnostics_do_not_leak_requests_environment_or_pollute_stdout",
+      "enabled::local_input_errors_emit_only_fixed_codes_for_both_file_commands",
+      "enabled::run_program_cli_emits_a_fixed_error_without_request_or_program_ids",
+      "enabled::symlinks_special_files_and_changed_names_are_rejected_without_writes",
+      "enabled::successful_authoritative_cli_emits_an_actual_sdk_success_span",
+      "enabled::file_and_record_limits_preserve_existing_bytes_and_report_failure",
+      "enabled::unsafe_sink_does_not_change_a_successful_authoritative_gate_result"
+    ],
+    "rust_tests_failed": 0,
+    "rust_tests_ignored": 0,
+    "rust_tests_passed": 108,
+    "unknown_calibration_regression": "failed_before_fix_passed_after_fix"
+  }
+}

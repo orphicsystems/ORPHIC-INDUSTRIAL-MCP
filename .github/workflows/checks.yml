@@ -1,0 +1,62 @@
+name: Verify POLYFORGE
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  integrated-cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    # The retained GROMACS binary needs Debian13/glibc2.41. The Python
+    # scientific locks target CPython3.12, including the CPU Torch wheel.
+    container: python:3.12-slim-trixie
+    env:
+      POLYFORGE_CACHE_DIR: ${{ github.workspace }}/.cache
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native build and reference-display dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git curl ca-certificates build-essential pkg-config cmake clang nodejs libgl1 libglu1-mesa libxrender1 libxext6 libx11-6 libxi6 libxrandr2 libxcursor1 libxinerama1 libxkbcommon0 libvulkan1 mesa-vulkan-drivers
+      - name: Install the core with locked dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --require-hashes -r requirements.lock
+          .venv/bin/python -m pip install --no-deps -e .
+      - name: Install every isolated CPU worker before discovering integration tests
+        shell: bash
+        run: |
+          source scripts/env.sh
+          bash scripts/setup-scientific.sh
+          bash scripts/setup-gateway.sh
+          bash scripts/setup-materials.sh
+          bash scripts/setup-nvidia.sh
+          bash scripts/setup-tooling.sh
+      - name: Build actual Rust clients, signal worker and Bevy runner
+        shell: bash
+        run: |
+          bash scripts/setup-runner.sh --desktop
+          source scripts/env.sh
+          cargo +1.91.0 build --manifest-path runner/Cargo.toml --locked --features desktop,diagnostics --bins -j2
+      - name: Run complete Python coverage in frozen bounded batches
+        shell: bash
+        run: |
+          source scripts/env.sh
+          python scripts/verify-python.py --output-dir /tmp/polyforge-python-verification
+      - name: Check Rust, JavaScript and the actual retained-service runner
+        shell: bash
+        run: |
+          source scripts/env.sh
+          cargo +1.91.0 fmt --manifest-path runner/Cargo.toml -- --check
+          cargo +1.91.0 check --manifest-path runner/Cargo.toml --locked --no-default-features -j2
+          cargo +1.91.0 test --manifest-path runner/Cargo.toml --locked --features desktop,diagnostics -j2
+          for POLYFORGE_JAVASCRIPT in polyforge/static/*.js; do node --check "$POLYFORGE_JAVASCRIPT"; done
+          python scripts/smoke-runner.py
+      - name: Retain verification reports even when a check fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: polyforge-cpu-verification
+          path: /tmp/polyforge-python-verification/
+          if-no-files-found: ignore

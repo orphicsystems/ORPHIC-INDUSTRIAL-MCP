@@ -1,0 +1,1 @@
+{"status": "passed", "matched_package_files": 87, "conformance": {"pressure": "within_declared_limits", "width": "unresolved", "residual": "outside_declared_limits", "unknown": "unresolved"}, "stage_count": 12, "retry_added_records": false}

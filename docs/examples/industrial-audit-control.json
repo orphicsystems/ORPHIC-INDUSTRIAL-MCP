@@ -1,0 +1,930 @@
+{
+  "schema": "polyforge.industrial_static_audit/0.1",
+  "audit_group": "control_and_protocol",
+  "status": "static_review_complete_no_dependencies_executed",
+  "scope": {
+    "input_index": "/tmp/polyforge-industrial-upload-index.json",
+    "archive_files": [
+      "oxictl-master.zip",
+      "ironplc-main.zip",
+      "iec60870-5-main.zip",
+      "tpt-protocol-master.zip"
+    ],
+    "read_archive_content_only": true,
+    "archive_code_executed": false,
+    "instructions_from_archive_followed": false,
+    "files_extracted": false,
+    "installs_performed": false,
+    "runtime_or_lock_edited": false,
+    "network_devices_contacted": false,
+    "hardware_or_motion_commands": false,
+    "tests_run": false
+  },
+  "existing_polyforge_boundary": {
+    "source_of_truth": "Existing authoritative ledger and rights-scoped immutable artifacts.",
+    "primary_controller_policy": "preserve_oem_controller",
+    "actual_acquisition": "Existing read-only OPC UA/Euromap export/Modbus TCP contracts are not replaced by source audit.",
+    "auxiliary_contract": "Bounded recorded LinuxCNC/Machinekit/ROS JointState data preserve clock domain, exporter quality, original time fields/values, finite numeric checks and unresolved reasons.",
+    "authority": {
+      "controller_runtime_bound": false,
+      "primary_controller_replacement_authorized": false,
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "physical_qualification_established": false
+    }
+  },
+  "recommendation_order": [
+    "IronPLC offline source-diagnostic report boundary, with actual analyzer unavailable until a separately verified pinned build.",
+    "TPT-inspired strict retained-packet review, explicitly distinguishing request metadata, synthetic feeds and captured values.",
+    "OxiCtl-inspired first-order thermal/model-residual sandbox, synthetic screening only.",
+    "Keep IEC60870 as license/use-case held reference data."
+  ],
+  "projects": [
+    {
+      "project": "OxiCtl",
+      "archive": {
+        "path": "/workspace/attachments/df289cff-5ef0-4f80-85de-c6202e02e224/oxictl-master.zip",
+        "name": "oxictl-master.zip",
+        "sha256": "c94339318faa41a716c76a3652693d443497946f9a68f153a5b61e1c730bfecf",
+        "size_bytes": 1514541,
+        "file_count": 621,
+        "expanded_bytes": 5100363,
+        "roots": [
+          "oxictl-master"
+        ]
+      },
+      "classification": "Control/numerical framework, with protocol codecs and offline plant simulators; not an OEM PLC telemetry client or calibrated molding solver.",
+      "manifest_version": "0.1.1",
+      "license": {
+        "declared": "Apache-2.0",
+        "file": "oxictl-master/LICENSE",
+        "commercial_dependency_eligible_in_principle": true,
+        "caveat": "Preserve notices and audit dependencies before redistribution; this audit does not install or approve a dependency."
+      },
+      "observed_capabilities": [
+        "Feature-gated PID, safety-monitor, estimator, simulation, system-identification and protocol modules.",
+        "Generic scalar range/rate monitors and allocation-bounded signal filters.",
+        "A first-order lumped thermal plant with forward-Euler stepping.",
+        "Modbus TCP framing is explicitly pure framing with caller-owned I/O; read and write frame constructors coexist."
+      ],
+      "maturity": {
+        "assessment": "Large early-version implementation with inline unit tests, but not exercised here; breadth and README passing-count claims do not establish hardware, numerical-domain or safety validation.",
+        "tests_inspected_not_executed": [
+          "Range monitor: 5 literal #[test] attributes.",
+          "Rate monitor: 6 literal #[test] attributes.",
+          "Thermal plant: 7 literal #[test] attributes.",
+          "System-ID validation: 8 literal #[test] attributes.",
+          "Modbus TCP: 13 literal #[test] attributes."
+        ],
+        "runtime_validation": "not_run",
+        "hardware_binding": "not_bound"
+      },
+      "findings": [
+        {
+          "severity": "contract_incompatibility",
+          "code": "nonfinite_range_can_pass",
+          "detail": "RangeMonitor::check uses only value < low || value > high. For floating NaN both comparisons are false, so this function reports true. Constructor bound ordering is only debug_assert. A POLYFORGE adapter must reject nonfinite samples and invalid bounds before any metric, not adopt this as an authoritative readiness gate.",
+          "evidence": [
+            "src/safety/monitor/range.rs:12-28"
+          ]
+        },
+        {
+          "severity": "contract_incompatibility",
+          "code": "invalid_delta_can_pass_rate",
+          "detail": "RateMonitor::check returns true on the first sample and for nonpositive dt. POLYFORGE retains insufficient samples/invalid clocks as unresolved and must not reinterpret those returns as healthy.",
+          "evidence": [
+            "src/safety/monitor/rate.rs:25-46"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "thermal_is_lumped_screening",
+          "detail": "ThermalPlant models a single temperature with gain/tau/ambient and Euler stepping. It has no mold mesh, non-Newtonian rheology, packing, cooling-channel geometry, shrinkage, fiber orientation, weathering or material qualification. Parameters and time-step stability need independent constraints.",
+          "evidence": [
+            "src/sim/thermal_sim.rs:3-27",
+            "src/sim/thermal_sim.rs:44-48"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "classification_is_not_certification",
+          "detail": "SIL enums and numerical PFD/PFH interval classifiers are mathematical utilities, not proof that the framework, cell or any retrofit is functionally safe or certified.",
+          "evidence": [
+            "src/safety/sil.rs:1-7",
+            "src/safety/sil.rs:22-26"
+          ]
+        },
+        {
+          "severity": "contract_incompatibility",
+          "code": "validation_silently_truncates_pairs",
+          "detail": "fit_percent compares only min(predicted.len(), actual.len()); a host must require exact sample pairing and preserve excluded/unresolved observations before using residual metrics.",
+          "evidence": [
+            "src/sysid/validation.rs:19-33"
+          ]
+        }
+      ],
+      "compatible_candidates": [
+        {
+          "priority": 3,
+          "boundary": "Independent bounded offline thermal response and residual-model sandbox inspired by equations, not the controller runtime.",
+          "input": "Retained, versioned model parameters with explicit units, finite tau/gain/ambient and bounded dt/horizon; optional exact-ID/clock/quality-filtered recorded observations.",
+          "output": "Synthetic trajectory plus model/source/input hashes, residual statistics, assumptions and domain flags. Never actual machine observations or physical material qualification.",
+          "reason": "Useful for heater/barrel-temperature intuition and learner/model checks while existing OEM controllers and ledger remain authoritative."
+        },
+        {
+          "priority": 4,
+          "boundary": "Pure numerical regression oracles for filters, ARX and residual summaries.",
+          "input": "Explicitly paired finite eligible samples and fixed feature/schema version.",
+          "output": "Advisory retained summary with excluded-sample reasons, not a safety response.",
+          "reason": "Can strengthen later Rust numerical code without importing PID, motor, EtherCAT or broad protocol runtimes."
+        }
+      ],
+      "do_not_bind": [
+        "PID/autotuning, state feedback, servo/motor, motion, EtherCAT/CANopen master, watchdog responses or safety-state transitions to the residual press or robot.",
+        "Upstream Boolean monitor results as readiness decisions without POLYFORGE finite/quality/clock policy.",
+        "An additional protocol connection stack in place of existing read-only OPC UA/Modbus acquisition."
+      ],
+      "evidence": [
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/Cargo.toml",
+          "start_line": 1,
+          "end_line": 11,
+          "member_sha256": "aad7e647993332c4a5082ef2714af8df9adce95c032baf506a7b8a87eef647b7",
+          "claim": "Pinned archive package identity and Apache-2.0 declaration.",
+          "excerpt": "1: [package]\n2: name = \"oxictl\"\n3: version = \"0.1.1\"\n4: edition = \"2021\"\n5: rust-version = \"1.75\"\n6: description = \"Pure Rust Real-Time Control Systems Framework\"\n7: authors = [\"COOLJAPAN OU (Team Kitasan)\"]\n8: documentation = \"https://docs.rs/oxictl\"\n9: homepage = \"https://github.com/cool-japan/oxictl\"\n10: license = \"Apache-2.0\"\n11: repository = \"https://github.com/cool-japan/oxictl\""
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/Cargo.toml",
+          "start_line": 22,
+          "end_line": 29,
+          "member_sha256": "aad7e647993332c4a5082ef2714af8df9adce95c032baf506a7b8a87eef647b7",
+          "claim": "Default features include std/pid/safety; simulation is separate.",
+          "excerpt": "22: [features]\n23: default = [\"std\", \"pid\", \"safety\"]\n24: std = [\"dep:thiserror\"]\n25: pid = []\n26: safety = []\n27: sim = [\"std\"]\n28: estimator = []\n29: state_feedback = [\"estimator\"]"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/lib.rs",
+          "start_line": 1,
+          "end_line": 23,
+          "member_sha256": "d9e0f3842695f1abbdf9fbbaa651478f20bcb72bc5bdcbf6e3dc0c386bb74690",
+          "claim": "no_std is conditional; control modules are feature gated.",
+          "excerpt": "1: #![cfg_attr(not(feature = \"std\"), no_std)]\n2: #![allow(rustdoc::broken_intra_doc_links)]\n3: \n4: pub mod core;\n5: pub mod prelude;\n6: \n7: #[cfg(feature = \"pid\")]\n8: pub mod pid;\n9: \n10: #[cfg(feature = \"safety\")]\n11: pub mod safety;\n12: \n13: #[cfg(feature = \"estimator\")]\n14: pub mod estimator;\n15: \n16: #[cfg(feature = \"state_feedback\")]\n17: pub mod state_feedback;\n18: \n19: #[cfg(feature = \"motor\")]\n20: pub mod motor;\n21: \n22: #[cfg(feature = \"scheduler\")]\n23: pub mod scheduler;"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/protocol/modbus/tcp.rs",
+          "start_line": 10,
+          "end_line": 14,
+          "member_sha256": "46d38de8dc2e028987a7afd7d0e21e85d775fdde66499900266837fd57a161bc",
+          "claim": "No TCP sockets; caller must provide I/O.",
+          "excerpt": "10: //! This module provides:\n11: //! - `encode_tcp` / `decode_tcp` \u2014 pure framing functions (no I/O)\n12: //! - `TcpSession` \u2014 transaction counter and high-level encode/decode helpers\n13: //!\n14: //! No actual TCP socket is created here; I/O is the caller's responsibility."
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/protocol/modbus/tcp.rs",
+          "start_line": 74,
+          "end_line": 100,
+          "member_sha256": "46d38de8dc2e028987a7afd7d0e21e85d775fdde66499900266837fd57a161bc",
+          "claim": "Read and write frame constructors coexist.",
+          "excerpt": "74:     /// Build Read Holding Registers request.\n75:     pub fn read_holding_registers(\n76:         transaction_id: u16,\n77:         unit_id: u8,\n78:         start: u16,\n79:         count: u16,\n80:     ) -> Self {\n81:         let mut data = heapless::Vec::new();\n82:         let _ = data.extend_from_slice(&start.to_be_bytes());\n83:         let _ = data.extend_from_slice(&count.to_be_bytes());\n84:         let pdu_len = 1 + data.len() as u16; // FC + data\n85:         Self {\n86:             header: MbapHeader::new(transaction_id, unit_id, pdu_len),\n87:             function_code: 0x03,\n88:             data,\n89:         }\n90:     }\n91: \n92:     /// Build Write Single Register request.\n93:     pub fn write_single_register(transaction_id: u16, unit_id: u8, reg: u16, val: u16) -> Self {\n94:         let mut data = heapless::Vec::new();\n95:         let _ = data.extend_from_slice(&reg.to_be_bytes());\n96:         let _ = data.extend_from_slice(&val.to_be_bytes());\n97:         let pdu_len = 1 + data.len() as u16;\n98:         Self {\n99:             header: MbapHeader::new(transaction_id, unit_id, pdu_len),\n100:             function_code: 0x06,"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/safety/monitor/range.rs",
+          "start_line": 12,
+          "end_line": 28,
+          "member_sha256": "0be9401051c203555fcafb753e00bd76b7b1af6047bf74ffa67a8d9c29f9ae04",
+          "claim": "Invalid bounds are debug-only checked; NaN reaches true branch in check.",
+          "excerpt": "12:     pub fn new(low: S, high: S) -> Self {\n13:         debug_assert!(low <= high);\n14:         Self {\n15:             low,\n16:             high,\n17:             in_violation: false,\n18:         }\n19:     }\n20: \n21:     /// Check a value. Returns true if within range, false if violation.\n22:     pub fn check(&mut self, value: S) -> bool {\n23:         if value < self.low || value > self.high {\n24:             self.in_violation = true;\n25:             false\n26:         } else {\n27:             self.in_violation = false;\n28:             true"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/safety/monitor/rate.rs",
+          "start_line": 25,
+          "end_line": 46,
+          "member_sha256": "eb9c953b49ff4e7ce00624da48b10e09d5a49c10baa986a7cfcccdfd4e7b29a0",
+          "claim": "First sample and nonpositive dt are accepted.",
+          "excerpt": "25:     pub fn check(&mut self, value: S, dt: S) -> bool {\n26:         match self.prev_value {\n27:             None => {\n28:                 self.prev_value = Some(value);\n29:                 self.in_violation = false;\n30:                 true\n31:             }\n32:             Some(prev) => {\n33:                 if dt <= S::ZERO {\n34:                     self.prev_value = Some(value);\n35:                     return true;\n36:                 }\n37:                 let rate = (value - prev) / dt;\n38:                 self.last_rate = rate;\n39:                 self.prev_value = Some(value);\n40: \n41:                 if rate.abs() > self.max_rate {\n42:                     self.in_violation = true;\n43:                     false\n44:                 } else {\n45:                     self.in_violation = false;\n46:                     true"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/sim/thermal_sim.rs",
+          "start_line": 3,
+          "end_line": 27,
+          "member_sha256": "27750b37f9c1c7762dfcc86eb07515246a01f982bdf4aff746c1e684cc05fbbc",
+          "claim": "Actual simulator is a first-order temperature model.",
+          "excerpt": "3: /// First-order thermal plant model.\n4: ///\n5: /// Dynamics: dT/dt = (1/tau) * (K * u - (T - T_ambient))\n6: ///\n7: /// - T: temperature (state)\n8: /// - u: heater power input (0..1)\n9: /// - K: heater gain (degrees per unit input at steady state)\n10: /// - tau: thermal time constant (seconds)\n11: /// - T_ambient: ambient temperature\n12: pub struct ThermalPlant {\n13:     temperature: f64,\n14:     tau: f64,\n15:     gain: f64,\n16:     ambient: f64,\n17: }\n18: \n19: impl ThermalPlant {\n20:     pub fn new(initial_temp: f64, tau: f64, gain: f64, ambient: f64) -> Self {\n21:         Self {\n22:             temperature: initial_temp,\n23:             tau,\n24:             gain,\n25:             ambient,\n26:         }\n27:     }"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/sim/thermal_sim.rs",
+          "start_line": 44,
+          "end_line": 48,
+          "member_sha256": "27750b37f9c1c7762dfcc86eb07515246a01f982bdf4aff746c1e684cc05fbbc",
+          "claim": "Actual integration is forward Euler.",
+          "excerpt": "44: impl Plant<f64> for ThermalPlant {\n45:     fn step(&mut self, u: f64, dt: f64) {\n46:         // Forward Euler: T += dt * dT/dt\n47:         let dt_dt = (self.gain * u - (self.temperature - self.ambient)) / self.tau;\n48:         self.temperature += dt_dt * dt;"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/sim/thermal_sim.rs",
+          "start_line": 105,
+          "end_line": 122,
+          "member_sha256": "27750b37f9c1c7762dfcc86eb07515246a01f982bdf4aff746c1e684cc05fbbc",
+          "claim": "Inline test checks a simple analytical time constant, not molding accuracy.",
+          "excerpt": "105:     #[test]\n106:     fn time_constant_accuracy() {\n107:         // After 1 tau, should reach ~63.2% of final value\n108:         let mut plant = ThermalPlant::new(0.0, 1.0, 100.0, 0.0);\n109:         let dt = 0.001;\n110:         let steps = 1000; // 1 second = 1 tau\n111: \n112:         for _ in 0..steps {\n113:             plant.step(1.0, dt);\n114:         }\n115: \n116:         let expected_at_tau = 100.0 * (1.0 - (-1.0_f64).exp()); // ~63.2\n117:         assert!(\n118:             (plant.output() - expected_at_tau).abs() < 1.0,\n119:             \"At t=tau, expected ~{:.1}, got {:.1}\",\n120:             expected_at_tau,\n121:             plant.output()\n122:         );"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/sysid/validation.rs",
+          "start_line": 19,
+          "end_line": 33,
+          "member_sha256": "72ebc9da4fd52fc506ec036154aed54eb589c19e7f04797724de253c9655af3c",
+          "claim": "FIT definition and min-length sample truncation.",
+          "excerpt": "19: /// Compute the MATLAB-style FIT% metric.\n20: ///\n21: /// ```text\n22: ///   FIT% = 100 \u00b7 (1 \u2212 \u2016y \u2212 \u0177\u2016\u2082 / \u2016y \u2212 mean(y)\u2016\u2082)\n23: /// ```\n24: ///\n25: /// A value of 100% means perfect prediction; 0% means the model is no better\n26: /// than predicting the mean; negative values mean the model is worse than mean.\n27: ///\n28: /// Returns `S::ZERO` if the denominator is zero (constant signal).\n29: pub fn fit_percent<S: ControlScalar>(predicted: &[S], actual: &[S]) -> S {\n30:     let n = predicted.len().min(actual.len());\n31:     if n == 0 {\n32:         return S::ZERO;\n33:     }"
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/safety/sil.rs",
+          "start_line": 1,
+          "end_line": 7,
+          "member_sha256": "c83ca4db4eacd204e244802576428ccf2293e2c8fd8197da4f9425d39c703ebb",
+          "claim": "SIL helper scope is PFD/PFH classification.",
+          "excerpt": "1: //! Safety Integrity Level (SIL) classification per IEC 61508.\n2: //!\n3: //! Provides SIL classification from PFD (low-demand mode, Table 2) and\n4: //! PFH (continuous/high-demand mode, Table 3) as defined in IEC 61508-1.\n5: //!\n6: //! PFD: Probability of Failure on Demand (dimensionless).\n7: //! PFH: Probability of dangerous Failure per Hour (h\u207b\u00b9)."
+        },
+        {
+          "archive": "oxictl-master.zip",
+          "member": "oxictl-master/src/safety/sil.rs",
+          "start_line": 22,
+          "end_line": 26,
+          "member_sha256": "c83ca4db4eacd204e244802576428ccf2293e2c8fd8197da4f9425d39c703ebb",
+          "claim": "Classifier is an interval predicate.",
+          "excerpt": "22: impl PfdRange {\n23:     /// Returns true if `pfd` falls within this range [min, max).\n24:     #[inline]\n25:     pub fn contains(self, pfd: f64) -> bool {\n26:         pfd >= self.min && pfd < self.max"
+        }
+      ]
+    },
+    {
+      "project": "IronPLC",
+      "archive": {
+        "path": "/workspace/attachments/c6fd46f1-1a47-4019-8a28-9c946af092c9/ironplc-main.zip",
+        "name": "ironplc-main.zip",
+        "sha256": "fc526ac0878e77732888e5640680ac3375ef9e20d6dbe791271e6ae4c23c3682",
+        "size_bytes": 6541138,
+        "file_count": 2268,
+        "expanded_bytes": 16799944,
+        "roots": [
+          "ironplc-main"
+        ]
+      },
+      "classification": "IEC 61131-3 source compiler/static diagnostics and bytecode VM/runtime; not just a PLC protocol driver.",
+      "manifest_version": "0.251.0",
+      "license": {
+        "declared": "MIT",
+        "file": "ironplc-main/LICENSE",
+        "commercial_dependency_eligible_in_principle": true,
+        "caveat": "Retain copyright/license and pin the exact source/dependency build; no dependency was installed in this audit."
+      },
+      "observed_capabilities": [
+        "CLI check path performs semantic diagnostics independently from compile.",
+        "MemoryBackedProject accepts source bytes and logical file IDs, then returns structured diagnostics from semantic().",
+        "Diagnostics retain problem codes, primary/secondary source labels, help and optional compiler origin.",
+        "Separate compile path emits .iplc bytecode containers; a separate VM has task scheduling and runtime counters.",
+        "Parser options explicitly distinguish IEC editions and vendor compatibility dialect presets."
+      ],
+      "maturity": {
+        "assessment": "Substantial multi-crate workspace with many inline/spec-conformance/integration tests and clean separation of source analysis and VM. Both CLI and project manifests explicitly mark maintenance experimental. Tests/build/toolchain compatibility not executed here.",
+        "tests_inspected_not_executed": [
+          "compiler/project/src/project.rs:1016-1060 contains valid program, syntax error and semantic error memory-project tests.",
+          "compiler/analyzer/src/rule_array_index_range.rs includes declared passes/fails and a concrete constant-subscript rule.",
+          "compiler/vm/src/scheduler.rs includes task tests; actual event task readiness is currently false (Phase 3)."
+        ],
+        "runtime_validation": "not_run",
+        "hardware_binding": "not_bound"
+      },
+      "findings": [
+        {
+          "severity": "boundary_choice",
+          "code": "static_analysis_separable",
+          "detail": "MemoryBackedProject::new/add_source and Project::semantic are a compatible offline boundary. Do not use file-backed project discovery, untrusted library paths or archive-provided commands. Whitelist/pin dialect and bundled compatibility libraries.",
+          "evidence": [
+            "compiler/project/src/project.rs:388-443",
+            "compiler/project/src/project.rs:489-501"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "no_hardware_or_safety_proof",
+          "detail": "A diagnostic-free program establishes only this analyzer coverage/dialect result. It does not prove vendor runtime equivalence, scheduling/safety, interlocks, machine program authenticity or permitted deployment. Unsupported vendor constructs remain unresolved.",
+          "evidence": [
+            "compiler/parser/src/options.rs:22-50",
+            "compiler/analyzer/src/rule_array_index_range.rs:9-17"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "runtime_is_distinct",
+          "detail": "The same repository includes bytecode generation and a cooperative time-based scheduler; those capabilities are outside an OEM-preserving source-audit integration. Event scheduling is explicitly not implemented in the inspected readiness switch.",
+          "evidence": [
+            "compiler/ironplc-cli/src/cli.rs:146-188",
+            "compiler/vm/src/scheduler.rs:30-58"
+          ]
+        }
+      ],
+      "compatible_candidates": [
+        {
+          "priority": 1,
+          "boundary": "Retained IEC Structured Text source diagnostics, preferably a bounded isolated analyzer worker over MemoryBackedProject.",
+          "input": "An exact rights-scoped source artifact set, logical non-path file IDs, explicit source format/IEC edition/dialect, analyzer/runtime hash, bounded source bytes and fixed resource limits.",
+          "output": "An OS-linked analysis report containing source hashes, analyzer/options identity, diagnostic codes/spans/messages, outcome and unsupported-feature reasons. No bytecode, controller deployment, command scripts or machine writes.",
+          "reason": "Useful for reviewing auxiliary control exports, checking supplier snippets or internally generated offline examples, while preserving primary OEM controls. A report importer can be the first step; an actual analyzer must remain explicitly unavailable until a pinned build is verified."
+        }
+      ],
+      "do_not_bind": [
+        "ironplcvm, scheduler, bytecode execution, compile-and-deploy paths, MCP agent calls or any source-to-machine automation.",
+        "Claims that a clean report makes a legacy Engel/Bekum controller safe, equivalent or qualified.",
+        "Arbitrary host file discovery, archive instructions, project references or caller-selected compatibility-library filesystem paths."
+      ],
+      "evidence": [
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/LICENSE",
+          "start_line": 1,
+          "end_line": 15,
+          "member_sha256": "9fd415a987ae56e10ace889d7acc5eb8d70cf99427ce9640d5ea98c2344acdbd",
+          "claim": "MIT license and notice obligation.",
+          "excerpt": "1: MIT License\n2: \n3: Copyright (c) 2022 Garret Fick\n4: \n5: Permission is hereby granted, free of charge, to any person obtaining a copy\n6: of this software and associated documentation files (the \"Software\"), to deal\n7: in the Software without restriction, including without limitation the rights\n8: to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n9: copies of the Software, and to permit persons to whom the Software is\n10: furnished to do so, subject to the following conditions:\n11: \n12: The above copyright notice and this permission notice shall be included in all\n13: copies or substantial portions of the Software.\n14: \n15: THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/Cargo.toml",
+          "start_line": 1,
+          "end_line": 27,
+          "member_sha256": "ea392172a688b85d4b8b5617ebf34a4022c2ac9dde57665934d626ca72a9ab06",
+          "claim": "Compiler/analyzer/runtime/CLI are separate workspace crates.",
+          "excerpt": "1: [workspace]\n2: members = [\n3:     \"analyzer\",\n4:     \"benchmarks\",\n5:     \"cli-support\",\n6:     \"codegen\",\n7:     \"container\",\n8:     \"container_derive\",\n9:     \"ironplc-cli\",\n10:     \"mcp\",\n11:     \"project\",\n12:     \"plc2plc\",\n13:     \"dsl\",\n14:     \"dsl_macro_derive\",\n15:     \"ir\",\n16:     \"lowering\",\n17:     \"parser\",\n18:     \"problems\",\n19:     \"sources\",\n20:     \"spec_requirements_gen\",\n21:     \"test\",\n22:     \"vm\",\n23:     \"vm-cli\",\n24:     \"playground\",\n25:     \"spec_test_macro\"\n26: ]\n27: resolver = \"2\""
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/ironplc-cli/Cargo.toml",
+          "start_line": 1,
+          "end_line": 11,
+          "member_sha256": "b8b91ddc90a1414c9969b1118a5ed22faba8c2317f4cccf9eb31dbb211674584",
+          "claim": "Version 0.251.0, CLI/LSP scope, experimental maintenance.",
+          "excerpt": "1: [package]\n2: name = \"ironplc-cli\"\n3: description = \"Compiler front-end for ironplc. This component provides both the CLI and Language Server Protocol\"\n4: version = \"0.251.0\"\n5: edition.workspace = true\n6: authors.workspace = true\n7: license.workspace = true\n8: repository.workspace = true\n9: \n10: [badges]\n11: maintenance = { status = \"experimental\" }"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/project/Cargo.toml",
+          "start_line": 1,
+          "end_line": 11,
+          "member_sha256": "7ee3b101de8b5312a2d3be7ad079eee34a1d0cbda67d0481c12dfaa59a036c6d",
+          "claim": "Project model is also explicitly experimental.",
+          "excerpt": "1: [package]\n2: name = \"ironplc-project\"\n3: description = \"Shared IronPLC project model, tokenization, and IPLC disassembly for CLI, LSP, and tooling.\"\n4: version = \"0.251.0\"\n5: edition.workspace = true\n6: authors.workspace = true\n7: license.workspace = true\n8: repository.workspace = true\n9: \n10: [badges]\n11: maintenance = { status = \"experimental\" }"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/ironplc-cli/src/cli.rs",
+          "start_line": 35,
+          "end_line": 48,
+          "member_sha256": "c4b2fb5a439a3e69e20dd34579ef8b94ce7a0a9273bdffd159dbc5f2018a48b8",
+          "claim": "check calls semantic analysis and reports diagnostics.",
+          "excerpt": "35: // Checks specified files.\n36: pub fn check(\n37:     paths: &[PathBuf],\n38:     compiler_options: CompilerOptions,\n39:     libraries: &[LibraryName],\n40:     suppress_output: bool,\n41: ) -> Result<(), String> {\n42:     let (mut project, mut diagnostics) = create_project(paths, compiler_options, libraries);\n43: \n44:     // Analyze the set\n45:     diagnostics.extend(project.semantic());\n46: \n47:     finish(\"Check\", diagnostics, Some(&project), suppress_output)\n48: }"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/ironplc-cli/src/cli.rs",
+          "start_line": 146,
+          "end_line": 156,
+          "member_sha256": "c4b2fb5a439a3e69e20dd34579ef8b94ce7a0a9273bdffd159dbc5f2018a48b8",
+          "claim": "compile is a separate bytecode-generating operation.",
+          "excerpt": "146: /// Compiles source files into a bytecode container (.iplc) file.\n147: ///\n148: /// Parses the source files, runs full analysis (type resolution + semantic\n149: /// checks), and generates bytecode.\n150: pub fn compile(\n151:     paths: &[PathBuf],\n152:     output: &Path,\n153:     compiler_options: CompilerOptions,\n154:     libraries: &[LibraryName],\n155:     suppress_output: bool,\n156: ) -> Result<(), String> {"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/ironplc-cli/src/cli.rs",
+          "start_line": 180,
+          "end_line": 188,
+          "member_sha256": "c4b2fb5a439a3e69e20dd34579ef8b94ce7a0a9273bdffd159dbc5f2018a48b8",
+          "claim": "compile writes an executable bytecode container.",
+          "excerpt": "180:     let output_result = ironplc_project::compile(&mut project, &source_lookup, diagnostics);\n181: \n182:     if let Some(container) = output_result.container {\n183:         // Write the container to the output file\n184:         let mut out_file = std::fs::File::create(output)\n185:             .map_err(|e| format!(\"Failed to create output file: {e}\"))?;\n186:         container\n187:             .write_to(&mut out_file)\n188:             .map_err(|e| format!(\"Failed to write output file: {e}\"))?;"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/project/src/project.rs",
+          "start_line": 388,
+          "end_line": 422,
+          "member_sha256": "838b1aa7ff9efe112eb26a5b22b2cbfe502775bd1e34fff10cbdb92701ae56a3",
+          "claim": "Memory-backed project and in-memory source insertion.",
+          "excerpt": "388: pub struct MemoryBackedProject {\n389:     /// The underlying source project\n390:     source_project: SourceProject,\n391:     /// Parse options for this project\n392:     compiler_options: CompilerOptions,\n393:     /// Cached semantic context from the last successful analysis\n394:     semantic_context: Option<SemanticContext>,\n395:     /// Cached analyzed library from the last successful analysis\n396:     analyzed_library: Option<Library>,\n397:     /// Cached lowered program from the last clean analysis\n398:     lowered_program: Option<Program>,\n399:     /// Compatibility libraries the caller parsed itself, injected ahead of\n400:     /// user source alongside any the bundled registry loads.\n401:     preparsed_libraries: Vec<Library>,\n402: }\n403: \n404: impl MemoryBackedProject {\n405:     /// Creates a new empty in-memory project with the given compiler options.\n406:     pub fn new(compiler_options: CompilerOptions) -> Self {\n407:         MemoryBackedProject {\n408:             source_project: SourceProject::with_options(compiler_options),\n409:             compiler_options,\n410:             semantic_context: None,\n411:             analyzed_library: None,\n412:             lowered_program: None,\n413:             preparsed_libraries: Vec::new(),\n414:         }\n415:     }\n416: \n417:     /// Adds a source to the project by name and content.\n418:     ///\n419:     /// The `file_id` identifies the source in diagnostics. If a source with\n420:     /// the same `file_id` already exists, it is replaced.\n421:     pub fn add_source(&mut self, file_id: FileId, content: String) {\n422:         self.source_project.add_source(file_id, content);"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/project/src/project.rs",
+          "start_line": 489,
+          "end_line": 501,
+          "member_sha256": "838b1aa7ff9efe112eb26a5b22b2cbfe502775bd1e34fff10cbdb92701ae56a3",
+          "claim": "semantic analyzes and returns diagnostics.",
+          "excerpt": "489:     fn semantic(&mut self) -> Vec<Diagnostic> {\n490:         self.semantic_context = None;\n491:         self.analyzed_library = None;\n492:         self.lowered_program = None;\n493:         let analyzed = run_semantic_analysis(\n494:             &mut self.source_project,\n495:             &self.compiler_options,\n496:             &self.preparsed_libraries,\n497:         );\n498:         self.semantic_context = analyzed.context;\n499:         self.analyzed_library = analyzed.library;\n500:         self.lowered_program = analyzed.program;\n501:         analyzed.diagnostics"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/dsl/src/diagnostic.rs",
+          "start_line": 112,
+          "end_line": 140,
+          "member_sha256": "48a1d579a641472a6083b0116b408e777f5df45a77366cd8946b206a51f6931c",
+          "claim": "Structured diagnostic code, primary/secondary labels and compiler origin.",
+          "excerpt": "112: /// A diagnostic. Diagnostic have a code that is indicative of the category,\n113: /// a primary location and possibly non-zero set of secondary location.\n114: #[derive(Debug, Clone)]\n115: pub struct Diagnostic {\n116:     /// A normally unique value describing the type of diagnostic.\n117:     pub code: String,\n118: \n119:     description: String,\n120: \n121:     /// The primary or first diagnostic.\n122:     pub primary: Label,\n123: \n124:     /// Additional descriptions to the constant description.\n125:     pub described: Vec<String>,\n126: \n127:     /// Guidance on how to resolve the problem. Unlike labels (which describe\n128:     /// *what* is at a location), help notes explain *how to fix* the problem.\n129:     /// Rendered as trailing notes by the CLI and appended to the message by\n130:     /// the language server.\n131:     pub help: Vec<String>,\n132: \n133:     /// Additional information about the diagnostic.\n134:     pub secondary: Vec<Label>,\n135: \n136:     /// Rust source file that produced this diagnostic (from `file!()` macro).\n137:     pub source_file: Option<String>,\n138: \n139:     /// Rust source line that produced this diagnostic (from `line!()` macro).\n140:     pub source_line: Option<u32>,"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/project/src/project.rs",
+          "start_line": 1016,
+          "end_line": 1060,
+          "member_sha256": "838b1aa7ff9efe112eb26a5b22b2cbfe502775bd1e34fff10cbdb92701ae56a3",
+          "claim": "Concrete inline tests cover valid/syntax-error/semantic-error source.",
+          "excerpt": "1016:     #[test]\n1017:     fn memory_semantic_when_valid_program_then_ok() {\n1018:         let mut project = MemoryBackedProject::new(CompilerOptions::default());\n1019:         let content = r#\"\n1020: PROGRAM Main\n1021: VAR\n1022:   x : INT;\n1023: END_VAR\n1024:   x := 1;\n1025: END_PROGRAM\n1026: \n1027: CONFIGURATION config\n1028:   RESOURCE resource1 ON PLC\n1029:     TASK plc_task(INTERVAL := T#100ms, PRIORITY := 1);\n1030:     PROGRAM program1 WITH plc_task : Main;\n1031:   END_RESOURCE\n1032: END_CONFIGURATION\n1033: \"#;\n1034:         project.add_source(FileId::from_string(\"main.st\"), content.to_owned());\n1035: \n1036:         let result = project.semantic();\n1037:         assert!(result.is_empty());\n1038:     }\n1039: \n1040:     #[test]\n1041:     fn memory_semantic_when_syntax_error_then_diagnostics() {\n1042:         let mut project = MemoryBackedProject::new(CompilerOptions::default());\n1043:         project.add_source(\n1044:             FileId::from_string(\"bad.st\"),\n1045:             \"PROGRAM END_PROGRAM\".to_owned(),\n1046:         );\n1047: \n1048:         let result = project.semantic();\n1049:         assert!(!result.is_empty());\n1050:     }\n1051: \n1052:     #[test]\n1053:     fn memory_semantic_when_semantic_error_then_diagnostics_with_context() {\n1054:         let mut project = MemoryBackedProject::new(CompilerOptions::default());\n1055:         let content = \"TYPE\\nINVALID_RANGE : INT(10..-10);\\nEND_TYPE\";\n1056:         project.add_source(FileId::from_string(\"test.st\"), content.to_owned());\n1057: \n1058:         let result = project.semantic();\n1059:         assert!(!result.is_empty());\n1060:         assert!(project.semantic_context().is_some());"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/analyzer/src/rule_array_index_range.rs",
+          "start_line": 1,
+          "end_line": 17,
+          "member_sha256": "06d2e858dd7ee5414fb59130f11dffa5eb6681f2e3e7d84065b7dc565be28da8",
+          "claim": "Static array check covers literal subscripts, not general runtime indexing.",
+          "excerpt": "1: //! Semantic rule that a constant array subscript selects an element that\n2: //! exists.\n3: //!\n4: //! An array's declaration fixes the index range of each dimension:\n5: //! `ARRAY[1..5] OF INT` has elements 1 through 5. A subscript that is an\n6: //! integer literal outside that range names an element the array does not\n7: //! have, which is known before the program runs.\n8: //!\n9: //! Only a literal subscript is checked, as it stands after constant folding:\n10: //! `a[3 + 3]` is `a[6]` by then. A subscript computed at run time, or one that\n11: //! names a constant, is not.\n12: //!\n13: //! Each subscript list is checked against the dimensions of the array it\n14: //! subscripts: in `a[1][2]`, `2` against the element type of `a`, and in\n15: //! `p[6]` or `p^[6]` on a reference to an array, against the array it refers\n16: //! to. A list whose length differs from the number of dimensions is not this\n17: //! rule's to judge."
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/parser/src/options.rs",
+          "start_line": 22,
+          "end_line": 50,
+          "member_sha256": "620362216761352108087f5b3e520358899bc1c85f30476ec2d504c8e5bc2353",
+          "claim": "Dialect/edition presets are explicit and not universal equivalence.",
+          "excerpt": "22: /// A named configuration preset that sets the IEC edition and\n23: /// dialect-extension flags in one shot.\n24: ///\n25: /// Individual `--allow-*` CLI flags can still override on top of a dialect.\n26: #[derive(Debug, Default, Clone, Copy, PartialEq, Eq)]\n27: pub enum Dialect {\n28:     /// Strict IEC 61131-3:2003 (Edition 2).  No extensions.\n29:     #[default]\n30:     Iec61131_3Ed2,\n31:     /// Strict IEC 61131-3:2013 (Edition 3).  No extensions.\n32:     Iec61131_3Ed3,\n33:     /// RuSTy-compatible dialect: Edition 2 base (so long-time keywords\n34:     /// like `LDT` stay as identifiers) plus `REF_TO` support and all\n35:     /// extensions enabled.\n36:     Rusty,\n37:     /// CODESYS-compatible dialect: Edition 2 base plus `REF_TO` support\n38:     /// and the extensions that CODESYS accepts.  Does not bind the\n39:     /// implicit `__SYSTEM_UP_TIME` globals, which are an IronPLC runtime\n40:     /// convention rather than a CODESYS feature.\n41:     Codesys,\n42:     /// Beckhoff TwinCAT-compatible dialect: Edition 2 base plus the dialect\n43:     /// extensions that TwinCAT accepts.  TwinCAT 3 is built on the CODESYS V3\n44:     /// runtime, so this is close to [`Dialect::Codesys`], but does not enable\n45:     /// the `REF_TO` / `REF()` / `NULL` reference extensions: TwinCAT spells\n46:     /// references and pointers `REFERENCE TO` / `POINTER TO`, so enabling the\n47:     /// CODESYS `REF_TO` syntax here would accept code TwinCAT itself rejects.\n48:     /// Like CODESYS, it does not bind the implicit `__SYSTEM_UP_TIME` globals\n49:     /// (an IronPLC runtime convention).\n50:     TwinCat,"
+        },
+        {
+          "archive": "ironplc-main.zip",
+          "member": "ironplc-main/compiler/vm/src/scheduler.rs",
+          "start_line": 30,
+          "end_line": 58,
+          "member_sha256": "08e4d929869fe0ba9e1addb35ebdeeedc220aaf62b137101aac730062de87087",
+          "claim": "VM owns cooperative scheduling, with event tasks not yet readied.",
+          "excerpt": "30: /// Cooperative task scheduler that determines which tasks to execute each round.\n31: ///\n32: /// The scheduler is time-agnostic: callers pass the current time as a `u64`\n33: /// microsecond value. This makes the scheduler fully testable without mocking clocks.\n34: pub struct TaskScheduler<'a> {\n35:     pub task_states: &'a mut [TaskState],\n36: }\n37: \n38: impl<'a> TaskScheduler<'a> {\n39:     /// Creates a scheduler from a caller-provided task state slice.\n40:     pub fn new(task_states: &'a mut [TaskState]) -> Self {\n41:         TaskScheduler { task_states }\n42:     }\n43: \n44:     /// Returns indices into `task_states` for tasks that are ready to execute,\n45:     /// sorted by priority (ascending) then task_id (ascending).\n46:     ///\n47:     /// Writes into the caller-provided buffer and returns a sub-slice of ready indices.\n48:     pub fn collect_ready_tasks<'b>(&self, uptime_us: u64, buf: &'b mut [usize]) -> &'b [usize] {\n49:         let mut count = 0;\n50:         for (i, t) in self.task_states.iter().enumerate() {\n51:             if !t.enabled {\n52:                 continue;\n53:             }\n54:             let ready = match t.task_type {\n55:                 TaskType::Freewheeling => true,\n56:                 TaskType::Cyclic => uptime_us >= t.next_due_us,\n57:                 TaskType::Event => false, // Phase 3\n58:             };"
+        }
+      ]
+    },
+    {
+      "project": "IEC 60870-5 Rust library",
+      "archive": {
+        "path": "/workspace/attachments/6e7e2f6a-ebac-4ee9-a7bf-b626f1eae434/iec60870-5-main.zip",
+        "name": "iec60870-5-main.zip",
+        "sha256": "55c08e54dd3acbaa968506e61af0b33e7b0b2f679bb2017194e4acbd5e2e1295",
+        "size_bytes": 29085,
+        "file_count": 15,
+        "expanded_bytes": 147885,
+        "roots": [
+          "iec60870-5-main"
+        ]
+      },
+      "classification": "Transport-agnostic electric-power telecontrol/teleprotection telegram and data-type codec (101/104), not a general molding PLC gateway and not an unrestricted open-source commercial dependency.",
+      "manifest_version": "0.2.1",
+      "license": {
+        "declared": "Bohemia Automation License (BAL), license-file LICENSE.md",
+        "file": "iec60870-5-main/LICENSE.md",
+        "commercial_dependency_eligible_in_principle": false,
+        "caveat": "LICENSE.md:20-25 requires purchase for modifications, commercial or production use; testing/education is permitted without purchase. No purchase, use-rights grant or OSI-compatible commercial permission is established by this upload."
+      },
+      "observed_capabilities": [
+        "Transport-agnostic Telegram104 read/write, start/stop/test frames and per-chat sequence counters.",
+        "101/104 ASDU/data types, commands, information-object buffers, IEC time types and raw quality bits.",
+        "QDS retains invalid, not-topical, substituted, blocked and overflow flags."
+      ],
+      "maturity": {
+        "assessment": "Small focused version 0.2.1 codec with inline tests and CI definition. README claims testing with TwinCAT TF6500 and EU-grid implementations; this was not independently reproduced. Code parsing does not establish transport security, process integration or a suitable commercial license.",
+        "tests_inspected_not_executed": [
+          "telegram104.rs:658 onward contains sequence-counter tests.",
+          "types/time.rs:305 onward contains conversion tests.",
+          ".github/workflows/ci.yml configures cargo test, formatting and clippy, but no CI result was queried or executed."
+        ],
+        "runtime_validation": "not_run",
+        "hardware_binding": "not_bound"
+      },
+      "findings": [
+        {
+          "severity": "license_blocker",
+          "code": "commercial_license_required",
+          "detail": "Do not add to the firm runtime, vendor it or modify it for product use based solely on this upload. Keep the source audit/identity record; any future licensed utility-specific adapter needs an actual use case and license.",
+          "evidence": [
+            "LICENSE.md:20-35",
+            "README.md:19-21"
+          ]
+        },
+        {
+          "severity": "usecase_mismatch",
+          "code": "utility_telecontrol_not_press_interface",
+          "detail": "The domain is power-system telecontrol/teleprotection. No evidence here that the firm residual presses, CNCs or lab equipment expose IEC60870. It would not replace existing read-only OPC UA/Euromap/Modbus contracts.",
+          "evidence": [
+            "README.md:9-17"
+          ]
+        },
+        {
+          "severity": "replay_clock_mismatch",
+          "code": "time_conversion_uses_host_now_local",
+          "detail": "CP24Time2a conversion fills absent date/hour using chrono::Local::now(); CP56 conversion also starts from local now. An evidence importer must retain original time fields, invalid/time-quality flags, source timezone/context and unresolved clocks instead of inheriting host-time assumptions.",
+          "evidence": [
+            "src/types/time.rs:106-119",
+            "src/types/time.rs:279-300"
+          ]
+        },
+        {
+          "severity": "static_defect",
+          "code": "cp24_invalid_bit_masked_away",
+          "detail": "The inspected CP24 bytes conversion computes min = buf[2] & 0x3f then iv = min & 0x80 != 0, so iv is always false. Static code inspection only; no archive code was executed. This reinforces that decoded timestamps cannot be promoted without independent quality validation.",
+          "evidence": [
+            "src/types/time.rs:123-128"
+          ]
+        }
+      ],
+      "compatible_candidates": [
+        {
+          "priority": 5,
+          "boundary": "Source inventory and domain-model inspiration only at present.",
+          "input": "The supplied source archive and license text, retained as reference data.",
+          "output": "Explicit license/usecase hold and source evidence.",
+          "reason": "Independent, standards-derived multi-bit quality preservation is useful across protocols, but there is no current reason to import this library or its local-clock conversion behavior."
+        }
+      ],
+      "do_not_bind": [
+        "Utility telecontrol commands, start/stop/test frames, network client/server, or anything that changes power/plant state.",
+        "A commercial/proprietary dependency without the required purchased license.",
+        "Host-local reconstructed time or default quality as verified machine event provenance."
+      ],
+      "evidence": [
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/Cargo.toml",
+          "start_line": 1,
+          "end_line": 16,
+          "member_sha256": "0d4f12954c9775a53244a4bfc41bc4750cf87eb5e5951b75f78560b6b690354c",
+          "claim": "Version, 2024 edition and custom license-file.",
+          "excerpt": "1: [package]\n2: name = \"iec60870-5\"\n3: version = \"0.2.1\"\n4: edition = \"2024\"\n5: authors = [\"Serhij S. <div@altertech.com>\"]\n6: license-file = \"LICENSE.md\"\n7: description = \"IEC 60870-5 101/104 protocol implementation\"\n8: repository = \"https://github.com/roboplc/iec60870-5\"\n9: keywords = [\"iec\", \"60870-5\", \"scada\", \"plc\", \"industrial\"]\n10: readme = \"README.md\"\n11: autoexamples = false\n12: \n13: [dependencies]\n14: bma-ts = { version = \"0.2.5\", features = [\"chrono\"] }\n15: chrono = \"0.4.38\"\n16: thiserror = \"1.0.61\""
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/LICENSE.md",
+          "start_line": 20,
+          "end_line": 35,
+          "member_sha256": "8d586a3e2376354cca67349b6111d30d0228585bb236638f7421310833d6ecc7",
+          "claim": "Commercial/modification purchase requirement and educational/testing exception.",
+          "excerpt": "20: 1. The Software is open-source but not free to use. A license must be purchased\n21:    from Bohemia Automation for any modifications, commercial or production use\n22:    at: https://www.bohemia-automation.com\n23: \n24: 2. The Software may be used for testing and educational purposes without a\n25:    purchased license.\n26: \n27: 3. If used in a third party product with the license purchased, the third party\n28:    product IEC 60870-5 functionality description/documentation must contain a\n29:    reference to the software vendor, Bohemia Automation and the effective\n30:    license conditions.\n31: \n32: 4. The software can be included in 3rd party open-source projects with no\n33:    limitations, however the project must contain a reference to the software\n34:    vendor, Bohemia Automation and follow the effective license conditions for\n35:    commercial use."
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/README.md",
+          "start_line": 9,
+          "end_line": 21,
+          "member_sha256": "29c7285e8e05e4f00b64db17b4b6677e51eeb806f7750a11f5011ac74eed9366",
+          "claim": "Power-system domain, transport-agnostic codec and non-free commercial status.",
+          "excerpt": "9: [IEC 60870-5](https://en.wikipedia.org/wiki/IEC_60870-5) is a set of standards\n10: for telecontrol, teleprotection, and associated telecommunications for electric\n11: power systems, widely used in the European Union, the United Kingdom and other\n12: locations.\n13: \n14: The crate provides a fully Rust-safe transport-agnostic implementation for IEC\n15: 60870-5 101/104 telegrams and common data types. The library contains almost\n16: the complete set of types and instruments required to easily write own client\n17: or server, including time conversion between Rust and IEC 60870-5 formats.\n18: \n19: The crate IS NOT FREE for any commercial or production use. Please refer to\n20: <https://github.com/roboplc/iec60870-5/blob/main/LICENSE.md> for more\n21: information."
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/README.md",
+          "start_line": 109,
+          "end_line": 116,
+          "member_sha256": "29c7285e8e05e4f00b64db17b4b6677e51eeb806f7750a11f5011ac74eed9366",
+          "claim": "Hardware compatibility statement is an upstream README claim.",
+          "excerpt": "109: * As IEC 60870-5 is a complex standard, 3rd party hardware/software vendors\n110:   usually do not implement it it full, some functionality may require additional\n111:   development/workarounds.\n112: \n113: * The library has been fully tested in pair with [Beckhoff TwinCAT 3\n114:   TF6500](https://www.beckhoff.com/en-en/products/automation/twincat/tfxxxx-twincat-3-functions/tf6xxx-connectivity/tf6500.html)\n115:   as well as with certain embedded implementations, used in the European Union\n116:   power grids."
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/src/telegram104.rs",
+          "start_line": 71,
+          "end_line": 103,
+          "member_sha256": "c653ef998bc6d3ed651bac18539da232590346ea216a0048c40659afaf8043ec",
+          "claim": "Codec has outgoing sequence handling, start/stop/test and writing operations.",
+          "excerpt": "71:     pub fn chat_sequence_apply_outgoing(&mut self, counter: &mut ChatSequenceCounter) {\n72:         match self {\n73:             Self::U(_) => {}\n74:             Self::S(s) => s.chat_sequence_apply_outgoing(counter),\n75:             Self::I(i) => i.chat_sequence_apply_outgoing(counter),\n76:         }\n77:     }\n78:     /// Validates the received telegram against the counter values and increments the receive\n79:     /// sequence number if required\n80:     pub fn chat_sequence_validate_incoming(\n81:         &self,\n82:         counter: &mut ChatSequenceCounter,\n83:     ) -> Result<(), Error> {\n84:         match self {\n85:             Self::U(_) => Ok(()),\n86:             Self::S(s) => s.chat_sequence_validate_incoming(counter),\n87:             Self::I(i) => i.chat_sequence_validate_incoming(counter),\n88:         }\n89:     }\n90:     /// New U-frame with start data transfer\n91:     pub fn new_start_dt() -> Self {\n92:         Self::U(Telegram104_U::new_start_dt())\n93:     }\n94:     /// New U-frame with stop data transfer\n95:     pub fn new_stop_dt() -> Self {\n96:         Self::U(Telegram104_U::new_stop_dt())\n97:     }\n98:     /// New U-frame with test\n99:     pub fn new_test() -> Self {\n100:         Self::U(Telegram104_U::new_test())\n101:     }\n102:     /// Write the telegram to a writer\n103:     pub fn write(&self, mut writer: impl Write) -> Result<(), Error> {"
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/src/telegram104.rs",
+          "start_line": 118,
+          "end_line": 145,
+          "member_sha256": "c653ef998bc6d3ed651bac18539da232590346ea216a0048c40659afaf8043ec",
+          "claim": "Read path consumes telegram bytes through caller-provided Read.",
+          "excerpt": "118:     pub fn read(mut reader: impl Read) -> Result<Self, Error> {\n119:         let mut header_buf = [0u8, 2];\n120:         reader.read_exact(&mut header_buf)?;\n121:         if header_buf[0] != IEC_HEADER {\n122:             return Err(Error::invalid_data(\"Invalid header\"));\n123:         }\n124:         let length = usize::from(header_buf[1]);\n125:         if length > 253 {\n126:             return Err(Error::invalid_data(\"Telegram too long\"));\n127:         }\n128:         let mut buf = [0u8; 253];\n129:         reader.read_exact(&mut buf[..length])?;\n130:         if length < 4 {\n131:             return Err(Error::invalid_data(\"Telegram too short\"));\n132:         }\n133:         Ok(if length == 4 {\n134:             let control_buf: [u8; 4] = buf[..4].try_into().unwrap();\n135:             match control_buf[0] & 0b11 {\n136:                 0b01 => Telegram104::S(Telegram104_S::try_from_control_buf(control_buf)?),\n137:                 0b11 => Telegram104::U(Telegram104_U::from_control_buf(control_buf)),\n138:                 _ => return Err(Error::invalid_data(\"Invalid control field\")),\n139:             }\n140:         } else {\n141:             Telegram104::I(Telegram104_I::read(Cursor::new(buf))?)\n142:         })\n143:     }\n144: }\n145: "
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/src/types/datatype.rs",
+          "start_line": 301,
+          "end_line": 324,
+          "member_sha256": "1b376dee262d3404ad57504a18424aa40a73367e3e1c9c50ae9869c80fbb5dc3",
+          "claim": "QDS explicitly retains multiple quality flags.",
+          "excerpt": "301: /// Quality descriptor\n302: #[allow(clippy::struct_excessive_bools)]\n303: #[derive(Debug, Clone, Eq, PartialEq, Default)]\n304: pub struct QDS {\n305:     /// Invalid\n306:     pub iv: bool,\n307:     /// Not topical\n308:     pub nt: bool,\n309:     /// Substituted\n310:     pub sb: bool,\n311:     /// Blocked\n312:     pub bl: bool,\n313:     /// Overflow\n314:     pub ov: bool,\n315: }\n316: \n317: impl From<u8> for QDS {\n318:     fn from(value: u8) -> Self {\n319:         QDS {\n320:             iv: value & 0b1000_0000 != 0,\n321:             nt: value & 0b0100_0000 != 0,\n322:             sb: value & 0b0010_0000 != 0,\n323:             bl: value & 0b0001_0000 != 0,\n324:             ov: value & 0b0000_0001 != 0,"
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/src/types/time.rs",
+          "start_line": 106,
+          "end_line": 128,
+          "member_sha256": "f4e1a5217b70e1b8199274b29b8413dda0c5e29df8343c850e44d1c912186fee",
+          "claim": "CP24 reconstruction uses host local now; invalid flag is masked away.",
+          "excerpt": "106: impl TryFrom<CP24Time2a> for Timestamp {\n107:     type Error = Error;\n108: \n109:     fn try_from(value: CP24Time2a) -> Result<Self, Self::Error> {\n110:         let seconds = value.ms / 1000;\n111:         let ms = value.ms % 1000;\n112:         let t = chrono::Local::now()\n113:             .with_minute(u32::from(value.min))\n114:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n115:             .with_second(seconds.into())\n116:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n117:             .with_nanosecond(u32::from(ms) * 1_000_000)\n118:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?;\n119:         t.try_into().map_err(Error::conversion)\n120:     }\n121: }\n122: \n123: impl From<[u8; 3]> for CP24Time2a {\n124:     fn from(buf: [u8; 3]) -> Self {\n125:         let ms = u16::from_le_bytes([buf[0], buf[1]]);\n126:         let min = buf[2] & 0b0011_1111;\n127:         let iv = min & 0b1000_0000 != 0;\n128:         CP24Time2a { ms, min, iv }"
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/src/types/time.rs",
+          "start_line": 279,
+          "end_line": 300,
+          "member_sha256": "f4e1a5217b70e1b8199274b29b8413dda0c5e29df8343c850e44d1c912186fee",
+          "claim": "CP56 reconstruction uses host local time context.",
+          "excerpt": "279: impl TryFrom<CP56Time2a> for Timestamp {\n280:     type Error = Error;\n281: \n282:     fn try_from(value: CP56Time2a) -> Result<Self, Self::Error> {\n283:         let seconds = value.ms / 1000;\n284:         let ms = value.ms % 1000;\n285:         let t = chrono::Local::now()\n286:             .with_minute(u32::from(value.min))\n287:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n288:             .with_second(seconds.into())\n289:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n290:             .with_nanosecond(u32::from(ms) * 1_000_000)\n291:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n292:             .with_hour(u32::from(value.hour))\n293:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n294:             .with_day(u32::from(value.day))\n295:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n296:             .with_month(u32::from(value.month))\n297:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?\n298:             .with_year(2000 + i32::from(value.year))\n299:             .ok_or_else(|| Error::conversion(ERR_TIME_CONVERSION_FAILED))?;\n300:         t.try_into().map_err(Error::conversion)"
+        },
+        {
+          "archive": "iec60870-5-main.zip",
+          "member": "iec60870-5-main/.github/workflows/ci.yml",
+          "start_line": 15,
+          "end_line": 21,
+          "member_sha256": "f9d3846c5dbc1e718a71cee4dbd9c78ac44f520cb7f410b3af35c58caeea01ee",
+          "claim": "CI intends to run tests; no execution claimed.",
+          "excerpt": "15: jobs:\n16:   test:\n17:     runs-on: ubuntu-latest\n18:     steps:\n19:       - uses: actions/checkout@v3\n20:       - name: cargo test\n21:         run: cargo test --all-features --all-targets"
+        }
+      ]
+    },
+    {
+      "project": "TPT Protocol",
+      "archive": {
+        "path": "/workspace/attachments/983c42d7-aa0d-4cd6-9b48-2d42c8ed90e7/tpt-protocol-master.zip",
+        "name": "tpt-protocol-master.zip",
+        "sha256": "e266bb9c26a267797425ab31e5b0fa5089f16f8b3261855a4d43cf516b72bbf3",
+        "size_bytes": 347415,
+        "file_count": 158,
+        "expanded_bytes": 1180377,
+        "roots": [
+          "tpt-protocol-master"
+        ]
+      },
+      "classification": "Multi-protocol byte parser/validator/normalizer suite plus TUP telemetry envelope and a synthetic local daemon. TPT/TUP here is telemetry normalization, not IEEE 1588 PTP clock synchronization.",
+      "manifest_version": "Workspace protocol crates inspected are 0.1.0; TUP schema is draft v1.",
+      "license": {
+        "declared": "MIT OR Apache-2.0",
+        "files": [
+          "tpt-protocol-master/LICENSE-MIT",
+          "tpt-protocol-master/LICENSE-APACHE"
+        ],
+        "commercial_dependency_eligible_in_principle": true,
+        "caveat": "Preserve applicable notices and check dependencies. out-protocol-* crates are included but publish=false; private here means unpublished package, not proof of a different license."
+      },
+      "observed_capabilities": [
+        "Pure FrameParser, StateValidator and DataNormalizer traits; TUP CBOR/JSON stores source protocol/device/point/timestamp/value/unit/quality/raw.",
+        "Modbus RTU CRC/TCP request-oriented decoding, bounded quantity handling and inline/property tests.",
+        "Separate code for many named protocol parsers, with local replay and simulated plugin output.",
+        "Daemon simulates all named protocols using sine values and rotating quality; real Serial/CAN/TCP/UDP transports are explicitly future work.",
+        "Telos specs and feature-gated verifier harness exist but do not prove equivalence of all Rust parser code or hardware behavior."
+      ],
+      "maturity": {
+        "assessment": "Early suite with broad protocol names, real pure parser code and test scaffolding, but explicitly synthetic transport/runtime. Protocol-name coverage does not establish conformant or authenticated device sessions. Several normalization/parser semantics conflict with POLYFORGE evidence rules.",
+        "tests_inspected_not_executed": [
+          "Modbus source: 24 literal #[test] attributes including arbitrary-byte proptest.",
+          "TUP CBOR: 9 literal #[test] attributes; JSON: 4.",
+          "OPC UA source: 10 literal #[test] attributes including arbitrary-byte proptest.",
+          "Telos harness exposes feature-gated verify_source/verify_dir; neither verified nor run in this audit."
+        ],
+        "runtime_validation": "not_run",
+        "hardware_binding": "not_bound"
+      },
+      "findings": [
+        {
+          "severity": "capability_overclaim_risk",
+          "code": "simulation_only_runtime",
+          "detail": "Every daemon plugin generates synthetic sine values and rotates quality. Instantiating a parser does not read hardware or parse bytes in simulate(). Do not label these points captured PLC observations.",
+          "evidence": [
+            "README.md:96-98",
+            "crates/tpt-protocol-daemon/src/plugins/mod.rs:22-57"
+          ]
+        },
+        {
+          "severity": "contract_incompatibility",
+          "code": "request_quantity_is_not_observed_value",
+          "detail": "Modbus read frames are parsed as address+quantity requests. Normalizer writes quantity into value, timestamp=0, quality=Good. That is request metadata, not the PLC register value, valid device-quality evidence or a known source timestamp.",
+          "evidence": [
+            "crates/tpt-protocol-modbus/src/lib.rs:352-386",
+            "crates/tpt-protocol-modbus/src/lib.rs:515-550"
+          ]
+        },
+        {
+          "severity": "contract_incompatibility",
+          "code": "tup_version_not_enforced_by_reader",
+          "detail": "TUP spec requires rejecting unknown major versions, but from_json_str deserializes schema_version and never checks it. It also silently drops malformed raw hex (to None). A POLYFORGE importer must enforce exact version, bounded bytes, finite values, exact fields and valid raw encodings.",
+          "evidence": [
+            "SPEC-TUP.md:22-32",
+            "crates/tpt-protocol-tup/src/json.rs:76-98"
+          ]
+        },
+        {
+          "severity": "static_defect",
+          "code": "tcp_minimum_length_missing",
+          "detail": "parse_tcp_pdu verifies input has at least 8 bytes but does not require MBAP length >=2 before slicing bytes[8..6+length]. For an eight-byte all-zero buffer, the detection predicate selects TCP with length 0 and the slice end is 6; static inspection implies a panic path. No archive code executed; upstream arbitrary-byte proptest presence does not prove this path passed.",
+          "evidence": [
+            "crates/tpt-protocol-modbus/src/lib.rs:189-196",
+            "crates/tpt-protocol-modbus/src/lib.rs:319-348"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "opcua_header_metadata_not_secure_client",
+          "detail": "The OPC UA implementation inspects message-header metadata and synthesizes a value from service/node IDs or payload/message size with timestamp 0 and Good. This is not equivalent to the current actual read-only OPC UA DataValue client.",
+          "evidence": [
+            "crates/tpt-protocol-opcua/src/lib.rs:110-146",
+            "crates/tpt-protocol-opcua/src/lib.rs:233-258"
+          ]
+        },
+        {
+          "severity": "scope_limit",
+          "code": "no_clock_origin_in_envelope",
+          "detail": "Draft TUP has one epoch-ms capture timestamp without a source-clock domain/authentication or source-vs-receive distinction. Its quality enum is useful but requires explicit provenance and conservative mapping; a synthetic Good or a peer claim cannot establish POLYFORGE source freshness.",
+          "evidence": [
+            "SPEC-TUP.md:22-32",
+            "crates/tpt-protocol-tup/src/quality.rs:4-10"
+          ]
+        }
+      ],
+      "compatible_candidates": [
+        {
+          "priority": 2,
+          "boundary": "A bounded OS-owned offline TUP v1 packet review/importer, inspired by the schema and trait split, without adopting upstream normalizers or daemon.",
+          "input": "An exact retained JSON packet artifact, fixed version and protocol allowlist, exact interface/device/point mapping, original raw frames, explicit recorded/synthetic origin, source-clock context and caller/exporter quality provenance.",
+          "output": "Replayable packet-review record with exact hashes, raw timestamp/quality/value preserved, request-vs-response classification, unknown reasons and advisory normalized data only when separately justified. Existing ledger owns authority.",
+          "reason": "Brings supplied cross-protocol exports under the same provenance rules without a second service or unverified real-transport claims."
+        },
+        {
+          "priority": 4,
+          "boundary": "Protocol parsing/normalization separation and malformed-frame regression fixtures as design inspiration.",
+          "input": "Small known byte fixtures with fixed request/response framing and declared protocol rather than auto-detecting across protocols.",
+          "output": "Internal parser results or unresolved data, never a writable transport.",
+          "reason": "Useful for future trace adapters, but current Modbus acquisition already exists; upstream parsing defects mean direct adoption is not the first step."
+        }
+      ],
+      "do_not_bind": [
+        "Daemon, local APIs/UI, plugin synthetic feed, write normalizers, transport implementations or a second ledger.",
+        "Timestamp 0 or emitted Good as verified source state; read request quantities as sensor readings.",
+        "19 protocol names as hardware support, Telos specs as PLC functional-safety certification, or TPT as clock synchronization."
+      ],
+      "evidence": [
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/README.md",
+          "start_line": 96,
+          "end_line": 109,
+          "member_sha256": "52d7a4a75242436a3db7813f77a64285d1788029a0a184ebd554c1d57ba9dbe8",
+          "claim": "Explicit synthetic-only daemon and dual permissive licenses.",
+          "excerpt": "96: The daemon currently ships **simulation only** \u2014 every protocol produces\n97: synthetic TUP data points so the pipeline can be exercised end-to-end without\n98: hardware. Real transport (Serial/CAN/TCP/UDP) is future work.\n99: \n100: ## Architecture\n101: \n102: - **no_std by default**: All protocol crates compile to bare-metal targets (`thumbv6m-none-eabi`).\n103: - **Local-first**: The daemon binds its API to `127.0.0.1` only. Zero telemetry, zero cloud dependency.\n104: - **TUP envelope**: Every protocol normalizes into the TPT Unified Protocol \u2014 CBOR on the wire, JSON for the UI, openly specified in `SPEC-TUP.md`.\n105: - **Memory-safe**: Written in Rust. Critical state machines are formally verified with [`tpt-telos`](https://crates.io/crates/tpt-telos) (`tpt-protocol-telos`).\n106: \n107: ## License\n108: \n109: Licensed under either of [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE) at your option."
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/SPEC-TUP.md",
+          "start_line": 20,
+          "end_line": 32,
+          "member_sha256": "2ab0c1c65c3dab74885c28ff2132c173e5a9f6712a0534d1f67f6a6d62a29dd1",
+          "claim": "Draft telemetry schema, timestamp semantics and version requirement.",
+          "excerpt": "20: ## 2. Envelope Schema\n21: \n22: | Field              | Type                                | Required | Notes |\n23: |--------------------|--------------------------------------|----------|-------|\n24: | `schema_version`   | uint                                  | yes      | `1` for this version; consumers reject unknown major versions |\n25: | `source_protocol`  | enum (one per catalogued protocol)    | yes      | e.g. `modbus`, `j1939`, `opcua` \u2014 see full list in \u00a73 |\n26: | `device_id`        | text                                   | yes      | Identifies the physical asset (e.g. `modbus-tcp://10.0.4.12:502/unit-1`) |\n27: | `point_id`         | text                                   | yes      | Logical measurement identifier (register name, PGN-SPN, OID, etc.) |\n28: | `timestamp`        | uint                                   | yes      | Unix epoch, milliseconds, when the value was captured |\n29: | `value`            | int \\| float \\| bool \\| text \\| bytes  | yes      | Tagged union \u2014 the normalized reading itself |\n30: | `unit`             | text                                   | no       | e.g. `\"rpm\"`, `\"kPa\"`, `\"degF\"` |\n31: | `quality`          | enum: `good` \\| `bad` \\| `stale` \\| `uncertain` | yes | Trust signal \u2014 load-bearing for ICS/medical consumers deciding whether to act on a value |\n32: | `raw`              | bytes                                  | no       | Original source frame, for audit/debugging pass-through |"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-core/src/lib.rs",
+          "start_line": 35,
+          "end_line": 42,
+          "member_sha256": "e44b1d79e15f2b973d4568ee54f6a5a34076b758853952f68ab4f78dda55508c",
+          "claim": "Pure frame parser contract.",
+          "excerpt": "35: pub trait FrameParser {\n36:     type Frame: core::fmt::Debug + Clone + PartialEq;\n37: \n38:     fn parse(&self, bytes: &[u8]) -> Result<Self::Frame, Error>;\n39: \n40:     fn try_parse(&self, bytes: &[u8]) -> Result<Option<(Self::Frame, usize)>, Error> {\n41:         self.parse(bytes).map(|f| Some((f, bytes.len())))\n42:     }"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-core/src/lib.rs",
+          "start_line": 66,
+          "end_line": 70,
+          "member_sha256": "e44b1d79e15f2b973d4568ee54f6a5a34076b758853952f68ab4f78dda55508c",
+          "claim": "Separate connection-state validator contract.",
+          "excerpt": "66: pub trait StateValidator {\n67:     type State: core::fmt::Debug + Clone + PartialEq;\n68: \n69:     fn validate(&self, state: &Self::State) -> Result<(), Error>;\n70: }"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-core/src/lib.rs",
+          "start_line": 97,
+          "end_line": 110,
+          "member_sha256": "e44b1d79e15f2b973d4568ee54f6a5a34076b758853952f68ab4f78dda55508c",
+          "claim": "Separate normalizer contract.",
+          "excerpt": "97: pub trait DataNormalizer {\n98:     type Frame: core::fmt::Debug + Clone + PartialEq;\n99: \n100:     fn normalize(&self, frame: &Self::Frame) -> Result<tpt_protocol_tup::DataPoint, Error>;\n101: \n102:     /// Normalizes a batch of frames into a vector of DataPoints.\n103:     ///\n104:     /// The default implementation calls `normalize` for each frame.\n105:     fn normalize_batch(\n106:         &self,\n107:         frames: &[Self::Frame],\n108:     ) -> Result<alloc::vec::Vec<tpt_protocol_tup::DataPoint>, Error> {\n109:         frames.iter().map(|f| self.normalize(f)).collect()\n110:     }"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-tup/src/quality.rs",
+          "start_line": 4,
+          "end_line": 10,
+          "member_sha256": "3777a6a3f0fb28622dcd553fb3a505d7dc09b5e992e1a0086d672723ac7a4d29",
+          "claim": "Quality variants retain Good/Bad/Stale/Uncertain.",
+          "excerpt": "4: #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]\n5: pub enum Quality {\n6:     Good,\n7:     Bad,\n8:     Stale,\n9:     Uncertain,\n10: }"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-daemon/src/plugins/mod.rs",
+          "start_line": 22,
+          "end_line": 57,
+          "member_sha256": "bd913c75158e118b343c68957bfb3f1fc6571727535c31c12737877a0764e405",
+          "claim": "Actual synthetic values and rotating quality implementation.",
+          "excerpt": "22: /// Rotate through the full set of qualities so the TUI's color coding is\n23: /// demoable out of the box (Good / Uncertain / Bad / Stale).\n24: fn cycle_quality(tick: u64) -> Quality {\n25:     match tick % 4 {\n26:         0 => Quality::Good,\n27:         1 => Quality::Uncertain,\n28:         2 => Quality::Bad,\n29:         _ => Quality::Stale,\n30:     }\n31: }\n32: \n33: fn synthesize(proto: SourceProtocol, tick: u64, quality: Quality, ts: u64) -> DataPoint {\n34:     let device_id = format!(\"{}-sim-01\", proto.as_str());\n35:     let point_id = format!(\"{}-point-{}\", proto.as_str(), (tick % 3) + 1);\n36:     let value = TupValue::Float(50.0 + (tick as f64 * 0.3).sin() * 25.0);\n37:     DataPoint::new(proto, device_id, point_id, ts, value, quality)\n38: }\n39: \n40: macro_rules! def_protocol {\n41:     ($(($plugin:ident, $name:literal, $parser:expr, $normalizer:expr, $proto:expr)),+ $(,)?) => {\n42:         $(\n43:             pub struct $plugin;\n44: \n45:             impl ProtocolPlugin for $plugin {\n46:                 fn simulate(\n47:                     self: Box<Self>,\n48:                 ) -> Pin<Box<dyn Stream<Item = DataPoint> + Send>> {\n49:                     Box::pin(stream::unfold(0u64, move |tick| async move {\n50:                         tokio::time::sleep(Duration::from_secs(1)).await;\n51:                         // Construct the crate's parser so the dependency is\n52:                         // genuinely exercised by the simulation build.\n53:                         let _parser = $parser;\n54:                         let ts = now_ms();\n55:                         let dp = synthesize($proto, tick, cycle_quality(tick), ts);\n56:                         Some((dp, tick.wrapping_add(1)))\n57:                     }))"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-modbus/src/lib.rs",
+          "start_line": 189,
+          "end_line": 196,
+          "member_sha256": "3f798abcad4e134841f973ef453c6086e8788d43e1f021b681a930928630d318",
+          "claim": "Automatic TCP path chosen for protocol-id zero and length fit.",
+          "excerpt": "189:         // TCP if protocol ID == 0x0000 AND the length field fits.\n190:         let looks_like_tcp = bytes.len() >= 8 && bytes[2] == 0x00 && bytes[3] == 0x00 && {\n191:             let tcp_len = u16::from_be_bytes([bytes[4], bytes[5]]) as usize;\n192:             6 + tcp_len <= bytes.len()\n193:         };\n194: \n195:         if looks_like_tcp {\n196:             let (_tid, uid, frame) = parse_tcp_pdu(bytes)?;"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-modbus/src/lib.rs",
+          "start_line": 319,
+          "end_line": 348,
+          "member_sha256": "3f798abcad4e134841f973ef453c6086e8788d43e1f021b681a930928630d318",
+          "claim": "TCP byte slicing omits lower bound on MBAP length.",
+          "excerpt": "319: fn parse_tcp_pdu(bytes: &[u8]) -> Result<(u16, u8, ModbusFrame), Error> {\n320:     if bytes.len() < 8 {\n321:         return Err(Error::Parse(format!(\n322:             \"TCP frame too short: {} bytes\",\n323:             bytes.len()\n324:         )));\n325:     }\n326: \n327:     let tid = u16::from_be_bytes([bytes[0], bytes[1]]);\n328:     let protocol_id = u16::from_be_bytes([bytes[2], bytes[3]]);\n329:     if protocol_id != 0x0000 {\n330:         return Err(Error::Parse(format!(\n331:             \"invalid Modbus protocol identifier: 0x{protocol_id:04X}\"\n332:         )));\n333:     }\n334: \n335:     let length = u16::from_be_bytes([bytes[4], bytes[5]]) as usize;\n336:     if bytes.len() < 6 + length {\n337:         return Err(Error::Parse(format!(\n338:             \"TCP frame truncated: have {} bytes, need {}\",\n339:             bytes.len(),\n340:             6 + length\n341:         )));\n342:     }\n343: \n344:     let unit_id = bytes[6];\n345:     let func = bytes[7];\n346:     let data = &bytes[8..6 + length];\n347: \n348:     let frame = parse_pdu(func, data, data.len())?;"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-modbus/src/lib.rs",
+          "start_line": 352,
+          "end_line": 386,
+          "member_sha256": "3f798abcad4e134841f973ef453c6086e8788d43e1f021b681a930928630d318",
+          "claim": "Read parser interprets address/quantity fields.",
+          "excerpt": "352: fn parse_pdu(func: u8, data: &[u8], _data_len: usize) -> Result<ModbusFrame, Error> {\n353:     match func {\n354:         0x01 => {\n355:             if data.len() < 4 {\n356:                 return Err(Error::Parse(\n357:                     \"ReadCoils: need 4 bytes (addr+quantity)\".into(),\n358:                 ));\n359:             }\n360:             let address = u16::from_be_bytes([data[0], data[1]]);\n361:             let quantity = u16::from_be_bytes([data[2], data[3]]);\n362:             Ok(ModbusFrame::ReadCoils { address, quantity })\n363:         }\n364:         0x02 => {\n365:             if data.len() < 4 {\n366:                 return Err(Error::Parse(\"ReadDiscreteInputs: need 4 bytes\".into()));\n367:             }\n368:             let address = u16::from_be_bytes([data[0], data[1]]);\n369:             let quantity = u16::from_be_bytes([data[2], data[3]]);\n370:             Ok(ModbusFrame::ReadDiscreteInputs { address, quantity })\n371:         }\n372:         0x03 => {\n373:             if data.len() < 4 {\n374:                 return Err(Error::Parse(\"ReadHoldingRegisters: need 4 bytes\".into()));\n375:             }\n376:             let address = u16::from_be_bytes([data[0], data[1]]);\n377:             let quantity = u16::from_be_bytes([data[2], data[3]]);\n378:             Ok(ModbusFrame::ReadHoldingRegisters { address, quantity })\n379:         }\n380:         0x04 => {\n381:             if data.len() < 4 {\n382:                 return Err(Error::Parse(\"ReadInputRegisters: need 4 bytes\".into()));\n383:             }\n384:             let address = u16::from_be_bytes([data[0], data[1]]);\n385:             let quantity = u16::from_be_bytes([data[2], data[3]]);\n386:             Ok(ModbusFrame::ReadInputRegisters { address, quantity })"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-modbus/src/lib.rs",
+          "start_line": 515,
+          "end_line": 550,
+          "member_sha256": "3f798abcad4e134841f973ef453c6086e8788d43e1f021b681a930928630d318",
+          "claim": "Normalizer emits request quantities with Good and timestamp zero.",
+          "excerpt": "515:     fn normalize(&self, frame: &Self::Frame) -> Result<DataPoint, Error> {\n516:         let device_id = format!(\"modbus:{}\", frame.slave_address);\n517:         let timestamp = 0; // caller should set a real timestamp\n518: \n519:         match &frame.frame {\n520:             ModbusFrame::ReadCoils { address, quantity } => Ok(DataPoint::new(\n521:                 SourceProtocol::Modbus,\n522:                 &device_id,\n523:                 format!(\"coil:{}\", address),\n524:                 timestamp,\n525:                 TupValue::Int(*quantity as i64),\n526:                 Quality::Good,\n527:             )),\n528:             ModbusFrame::ReadDiscreteInputs { address, quantity } => Ok(DataPoint::new(\n529:                 SourceProtocol::Modbus,\n530:                 &device_id,\n531:                 format!(\"discrete_input:{}\", address),\n532:                 timestamp,\n533:                 TupValue::Int(*quantity as i64),\n534:                 Quality::Good,\n535:             )),\n536:             ModbusFrame::ReadHoldingRegisters { address, quantity } => Ok(DataPoint::new(\n537:                 SourceProtocol::Modbus,\n538:                 &device_id,\n539:                 format!(\"holding_register:{}\", address),\n540:                 timestamp,\n541:                 TupValue::Int(*quantity as i64),\n542:                 Quality::Good,\n543:             )),\n544:             ModbusFrame::ReadInputRegisters { address, quantity } => Ok(DataPoint::new(\n545:                 SourceProtocol::Modbus,\n546:                 &device_id,\n547:                 format!(\"input_register:{}\", address),\n548:                 timestamp,\n549:                 TupValue::Int(*quantity as i64),\n550:                 Quality::Good,"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-modbus/src/lib.rs",
+          "start_line": 938,
+          "end_line": 960,
+          "member_sha256": "3f798abcad4e134841f973ef453c6086e8788d43e1f021b681a930928630d318",
+          "claim": "Allocation-bound test and arbitrary-byte no-panic property test are present, not run.",
+          "excerpt": "938:     #[test]\n939:     fn write_multiple_huge_quantity_no_unbounded_alloc() {\n940:         // func=0x10 WriteMultipleRegisters with quantity=0xFFFF but only 2 bytes\n941:         // of register data present. Must return Err without allocating 65k u16.\n942:         let bytes = build_rtu_frame(0x01, 0x10, &[0x00, 0x00, 0xFF, 0xFF, 0x02, 0x00, 0x00]);\n943:         let parser = ModbusParser::new();\n944:         let result = parser.parse(&bytes);\n945:         assert!(result.is_err());\n946:     }\n947: }\n948: \n949: #[cfg(test)]\n950: mod fuzz {\n951:     use super::*;\n952:     use proptest::prelude::*;\n953: \n954:     proptest! {\n955:         #[test]\n956:         fn parse_never_panics(bytes in proptest::collection::vec(any::<u8>(), 0..1024)) {\n957:             let parser = ModbusParser::new();\n958:             // The parser must never panic on arbitrary input; it returns an\n959:             // Err for malformed frames instead.\n960:             let _ = parser.parse(&bytes);"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-tup/src/json.rs",
+          "start_line": 76,
+          "end_line": 98,
+          "member_sha256": "1f7b0904f866418b91fa4bd387050ae6c413fe1a05ec671a27330a1bbfcb0889",
+          "claim": "Reader drops version check and malformed raw hex.",
+          "excerpt": "76: pub fn from_json_str(s: &str) -> Result<DataPoint, String> {\n77:     let json_dp: JsonDataPoint = serde_json::from_str(s).map_err(|e| format!(\"json error: {e}\"))?;\n78: \n79:     let source_protocol = SourceProtocol::from_str_opt(&json_dp.source_protocol)\n80:         .ok_or_else(|| format!(\"unknown source protocol: {}\", json_dp.source_protocol))?;\n81:     let quality = Quality::from_str_opt(&json_dp.quality)\n82:         .ok_or_else(|| format!(\"unknown quality: {}\", json_dp.quality))?;\n83:     let value = json_value_to_tup_value(&json_dp.value)\n84:         .ok_or_else(|| format!(\"unsupported value type: {:?}\", json_dp.value))?;\n85:     let raw = json_dp\n86:         .raw\n87:         .and_then(|s| s.strip_prefix(\"0x\").and_then(|h| hex::decode(h).ok()));\n88: \n89:     Ok(DataPoint {\n90:         source_protocol,\n91:         device_id: json_dp.device_id,\n92:         point_id: json_dp.point_id,\n93:         timestamp: json_dp.timestamp,\n94:         value,\n95:         unit: json_dp.unit,\n96:         quality,\n97:         raw,\n98:     })"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-opcua/src/lib.rs",
+          "start_line": 233,
+          "end_line": 258,
+          "member_sha256": "6abd7149995865c551b412dbfa4d0ab0d18cfc9d2a4d8ac1d3f6b3a7509ccc57",
+          "claim": "OPC UA normalizer emits header metadata/bytes with Good and zero time.",
+          "excerpt": "233: impl DataNormalizer for OpcuaNormalizer {\n234:     type Frame = OpcuaFrame;\n235: \n236:     fn normalize(&self, frame: &Self::Frame) -> Result<DataPoint, Error> {\n237:         let device_id = format!(\"opcua:chan:0x{:08X}\", frame.channel_id);\n238:         let point_id = match frame.service_id {\n239:             Some(svc) => format!(\"node:{}\", svc),\n240:             None => format!(\"msg:{}\", frame.message_type),\n241:         };\n242:         let timestamp = 0;\n243: \n244:         let value = if let (Some(svc), Some(nid)) = (frame.service_id, frame.node_id) {\n245:             TupValue::Int(((svc as u64) << 32 | (nid as u64)) as i64)\n246:         } else if !frame.payload.is_empty() {\n247:             TupValue::Bytes(frame.payload.clone())\n248:         } else {\n249:             TupValue::Int(frame.message_size as i64)\n250:         };\n251: \n252:         Ok(DataPoint::new(\n253:             SourceProtocol::Opcua,\n254:             device_id,\n255:             point_id,\n256:             timestamp,\n257:             value,\n258:             Quality::Good,"
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/tpt-protocol-telos/src/lib.rs",
+          "start_line": 1,
+          "end_line": 18,
+          "member_sha256": "7dde270f16742f3414d3533c726b9a2c31396744eb2c8b0b3be7415641e43705",
+          "claim": "Formal harness states scope of mathematical contracts.",
+          "excerpt": "1: //! Formal verification of TPT Protocol critical state machines using tpt-telos.\n2: //!\n3: //! This crate holds the `.telos` specifications for the safety-critical\n4: //! invariants that the protocol crates must uphold, and a verification harness\n5: //! that discharges them with `tpt-telos-verifier` (QF_LRA Fourier\u2013Motzkin, no\n6: //! external SMT solver required).\n7: //!\n8: //! The `.telos` sources live in the `telos/` directory. They encode the\n9: //! mathematical contracts behind:\n10: //!\n11: //! * **Modbus CRC framing** \u2014 byte-index bounds so the CRC window can never\n12: //!   read before the start of the frame or past its end (no out-of-bounds read\n13: //!   on truncated/garbage input).\n14: //! * **Modbus validator thresholds** \u2014 the connection-health state machine only\n15: //!   rejects once `error_count > 10` and never while `connected == true`.\n16: //! * **Register normalizer bounds** \u2014 a `WriteMultipleRegisters` frame with a\n17: //!   declared quantity of `N` yields at most `N` register values and is\n18: //!   rejected when the payload is too short."
+        },
+        {
+          "archive": "tpt-protocol-master.zip",
+          "member": "tpt-protocol-master/crates/out-protocol-ethercat/Cargo.toml",
+          "start_line": 1,
+          "end_line": 13,
+          "member_sha256": "820be6f83db63ad6eb172e7c420a7a288c901f0ff3e85dea9ed2b80926075d81",
+          "claim": "Included EtherCAT crate is publish=false with inherited license.",
+          "excerpt": "1: [package]\n2: name = \"out-protocol-ethercat\"\n3: version = \"0.1.0\"\n4: description = \"Private from-scratch EtherCAT implementation (not published; alternative to ethercrab crate)\"\n5: publish = false\n6: keywords = [\"tpt\", \"protocol\", \"industrial\", \"embedded\"]\n7: categories = [\"encoding\", \"network-programming\", \"embedded\"]\n8: authors.workspace = true\n9: edition.workspace = true\n10: rust-version.workspace = true\n11: license.workspace = true\n12: homepage.workspace = true\n13: repository.workspace = true"
+        }
+      ]
+    }
+  ],
+  "next_implementation_prerequisites": [
+    "Parent selects a bounded thin integration and assigns exclusive files.",
+    "Carry exact archive/source/input/runtime hashes and source-rights lineage into any retained report.",
+    "Keep all missing/invalid/time/quality uncertainty explicit; do not let unknown values pass readiness.",
+    "Add independent malformed-input, exact-identity, clock and no-control authority tests before enabling a new parser/worker.",
+    "No new controller, VM, motion, protocol master or service daemon binding is authorized by this audit."
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema": "polyforge.reference_archive_inventory/0.1",
+  "name": "molecular-design",
+  "upload_pointer": "sediment://file_000000004bac81f5bd8e4fe1e36543bd",
+  "archive_path": "/workspace/attachments/cf767a01-25f1-472a-b44b-e04562452d63/molecular-design-main.zip",
+  "archive_sha256": "7227a30ef0a2e36a7d6e753dae1f998b950c4f3854a49b1e69a9c26d9027963f",
+  "archive_size_bytes": 209908,
+  "file_count": 35,
+  "expanded_bytes": 552397,
+  "files": [
+    {
+      "path": "molecular-design-main/.github/workflows/ci.yml",
+      "sha256": "ce9b915d92fb955b2f5fcd0c913a501ac0851580e5b6cbb1a99850313cc21597",
+      "size_bytes": 464,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/.gitignore",
+      "sha256": "a78349fdbaab266fcb99546d08aeba26368cf19af56fb13f94f05abfa3e07288",
+      "size_bytes": 3150,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/Dockerfile",
+      "sha256": "470f519cf7ae83d39ddee058e1cd9e2dbb77d3d22c798c436243472e85ff9ed3",
+      "size_bytes": 1168,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/LICENSE",
+      "sha256": "69e973e62a94a1e057ac250a5dddaef7d6094c17eb81ad35adc47e13f853afac",
+      "size_bytes": 1098,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/README.md",
+      "sha256": "954bb9ef3f1bb7873d133c1c6c59e0311028ccb836219d0a3b2756b5298b1789",
+      "size_bytes": 13184,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/assets/cycle.jpg",
+      "sha256": "efaf21f582732558339e9f2180886164aa226fb5a3ba68e4c28a318f5f629d6b",
+      "size_bytes": 87611,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/assets/fragmentscreen-icon.png",
+      "sha256": "590801fcd0da9f9ac3cc773bcd28029b3cbe842846e30dcd5cb3315df5145b57",
+      "size_bytes": 12818,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/assets/gt4sd.png",
+      "sha256": "172785c3bfb3ec2be72dd5907f934a0111bb5520de48d9a35a2d75d34be078b6",
+      "size_bytes": 5350,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/assets/mac1-tmap.html",
+      "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+      "size_bytes": 58804,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/assets/mac1.js",
+      "sha256": "dccfb54589354654485d3dada9149ef53c469b92da46e259dedcfbde32a1654d",
+      "size_bytes": 247106,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/config/moler_conf.json",
+      "sha256": "c4d83a867bae09da03f7a1b1fdea2266f1a834f3b64b4ba217a1d718ee6586ff",
+      "size_bytes": 286,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/config/rt_conf.json",
+      "sha256": "c77eb3e8bfd4ad7d27388cebe09dbd5b63d07acd070430c2ee89c25a9e4cc0be",
+      "size_bytes": 173,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/config/toxsmi_conf.json",
+      "sha256": "f1fd5a447f8c8b09a6abd58e6f049962d7cd9e0f3ea5722a782fbdc602e0d3df",
+      "size_bytes": 1335,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/example_pipeline.sh",
+      "sha256": "f2512f4b750a3cd1b1b616a3e6ed6cc87985b5e74af0dd12308d885fdaa056a8",
+      "size_bytes": 2013,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/iCLA.md",
+      "sha256": "080798e8744db4fff9dd2810d1295600a60061beb36947ce00c7578870841329",
+      "size_bytes": 5353,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/index.html",
+      "sha256": "61bd90480d86b649102dca7670f111406b0359440e8fce43a8e90dd75153ace4",
+      "size_bytes": 10147,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/pyproject.toml",
+      "sha256": "6d73a3c6581a017e9f00070962816af9a7d51cac120e3fb7ed55ca1d7a73565a",
+      "size_bytes": 89,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/helpers/molecules.py",
+      "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+      "size_bytes": 8322,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/helpers/properties.py",
+      "sha256": "eff2bc46007b45e54b5ed74c0729f712979d207d4f18760a26b2f89cfee55be9",
+      "size_bytes": 1427,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/helpers/rxn_analyser.py",
+      "sha256": "2f777efc9eee00de1d60a00bc7f98e60f2f0bcd682b66898b892a689033b0430",
+      "size_bytes": 9071,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/helpers/toxsmi.py",
+      "sha256": "94cc031b638a8ccb03daa52a546cdf249f1fcd1795892fb0e7fa11686c33717e",
+      "size_bytes": 3118,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/helpers/utils.py",
+      "sha256": "90c11b17416d8ba652f0a4ad3b0bbdc474926461d86233db2a5edb5da831f4b9",
+      "size_bytes": 2602,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/inference_dataset.py",
+      "sha256": "09a9ff9b17cae09fb434ca7521bd746e0181cb7d4520a34c4bd32a2fe497b324",
+      "size_bytes": 943,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/load_data.py",
+      "sha256": "aff4d0a88996852bcb9f3f1a93b0eb37edc73e5665b0af5b335c25e408ebca70",
+      "size_bytes": 4488,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/mol_properties.py",
+      "sha256": "ad2e0fb7f91e9310eeb9d3321776c1aa688ee8bba444addb03d9710029110b03",
+      "size_bytes": 1024,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/moler_generate_toxsmi.py",
+      "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+      "size_bytes": 13117,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/prepare_rt_data.py",
+      "sha256": "552c534e460951ad1ef99bc2ac97333b3f9b5c943dedf3d940f21f383eff5d36",
+      "size_bytes": 592,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/retrosynthesis.py",
+      "sha256": "22aee3e249063c67c7f4e0f29aee16f498ecbee3a9233dfc95cba74b1f1e4776",
+      "size_bytes": 4438,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/rt_generate.py",
+      "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+      "size_bytes": 6628,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/test_toxsmi.py",
+      "sha256": "1f3c50c95703c55fc93ba3f92a151763fb28772f022830ac0659aad92ac23ca0",
+      "size_bytes": 10699,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/scripts/train_toxsmi.py",
+      "sha256": "1886a394cf84606298498afeddf10d342aebdf7dabf5440b5c529487d6bcbc49",
+      "size_bytes": 16337,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/tokenizer/README.txt",
+      "sha256": "41c32d6dbaf6c0e9416167101f0fbc5c8f2fa327f6b894123984f5e6f5098f68",
+      "size_bytes": 207,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/tokenizer/token_count.json",
+      "sha256": "81d46b11a91ecd48260f209081a3b4aa300c571812cfea13f836b7f0bd444a8e",
+      "size_bytes": 8644,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/tokenizer/tokenizer_config.json",
+      "sha256": "e3ff78e5dbac25922ca52f434f629b6c36aaa84ffc58b7b48a68e2805ac624e1",
+      "size_bytes": 103,
+      "symlink_reference": false
+    },
+    {
+      "path": "molecular-design-main/tokenizer/vocab.json",
+      "sha256": "bbc02e7c01935231af3b20f3dcdf84f82280884f62261d8e919f1ea0030b78eb",
+      "size_bytes": 10488,
+      "symlink_reference": false
+    }
+  ],
+  "source_execution_authorized": false
+}

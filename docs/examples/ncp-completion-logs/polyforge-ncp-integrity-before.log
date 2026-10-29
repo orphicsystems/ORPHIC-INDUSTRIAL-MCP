@@ -1,0 +1,160 @@
+test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) ... 
+  test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='analyze_measurement_evidence') ... FAIL
+  test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='verify_measurement_analysis') ... FAIL
+  test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='assess_measurement_conformance') ... FAIL
+test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) ... 
+  test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='material') ... FAIL
+  test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_model') ... FAIL
+  test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='evidence_artifact') ... FAIL
+  test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_analysis') ... FAIL
+  test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_limits') ... FAIL
+test_corrupt_calibration_source_cannot_support_a_new_result (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_calibration_source_cannot_support_a_new_result) ... FAIL
+
+======================================================================
+FAIL: test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='analyze_measurement_evidence')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 147, in test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay
+    self.service.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/service.py", line 208, in operate
+    return module.operate(operation,data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 553, in operate
+    return {'analyze_measurement_evidence': self.analyze,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 471, in analyze
+    payload, parents = self._analysis(data)
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 375, in _analysis
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Corrupted source reached original bytes
+
+======================================================================
+FAIL: test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='verify_measurement_analysis')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 147, in test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay
+    self.service.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/service.py", line 208, in operate
+    return module.operate(operation,data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 553, in operate
+    return {'analyze_measurement_evidence': self.analyze,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 480, in verify
+    record = self._replay(p['analysis_id'], purpose)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 457, in _replay
+    payload, parents = self._analysis(record['payload']['input_snapshot'], known_scope)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 375, in _analysis
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Corrupted source reached original bytes
+
+======================================================================
+FAIL: test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay) (operation='assess_measurement_conformance')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 147, in test_corrupt_source_is_rejected_before_bytes_in_analysis_and_replay
+    self.service.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/service.py", line 208, in operate
+    return module.operate(operation,data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 553, in operate
+    return {'analyze_measurement_evidence': self.analyze,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 493, in conform
+    record = self._replay(p['analysis_id'], purpose, known_scope)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 457, in _replay
+    payload, parents = self._analysis(record['payload']['input_snapshot'], known_scope)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/measurement_evidence.py", line 375, in _analysis
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Corrupted source reached original bytes
+
+======================================================================
+FAIL: test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='material')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 168, in test_corrupt_record_identity_cannot_be_ignored_by_recomputation
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_model')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 168, in test_corrupt_record_identity_cannot_be_ignored_by_recomputation
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='evidence_artifact')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 168, in test_corrupt_record_identity_cannot_be_ignored_by_recomputation
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_analysis')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 168, in test_corrupt_record_identity_cannot_be_ignored_by_recomputation
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_corrupt_record_identity_cannot_be_ignored_by_recomputation (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_record_identity_cannot_be_ignored_by_recomputation) (kind='measurement_limits')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 168, in test_corrupt_record_identity_cannot_be_ignored_by_recomputation
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_corrupt_calibration_source_cannot_support_a_new_result (tests.test_measurement_evidence.MeasurementEvidenceTests.test_corrupt_calibration_source_cannot_support_a_new_result)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_measurement_evidence.py", line 189, in test_corrupt_calibration_source_cannot_support_a_new_result
+    with self.assertRaisesRegex(ValueError, 'hash'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.219s
+
+FAILED (failures=9)

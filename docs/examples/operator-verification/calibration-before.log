@@ -1,0 +1,22 @@
+   Compiling polyforge-runner v0.3.0 (/workspace/PolyForge-Material-Engine/runner)
+    Finished `test` profile [unoptimized] target(s) in 8.56s
+     Running tests/operator.rs (runner/target/debug/deps/operator-be088feb6b5eaf96)
+
+running 1 test
+test claimed_complete_replay_cannot_override_unknown_calibration ... FAILED
+
+failures:
+
+---- claimed_complete_replay_cannot_override_unknown_calibration stdout ----
+
+thread 'claimed_complete_replay_cannot_override_unknown_calibration' (202227) panicked at tests/operator.rs:211:9:
+assertion failed: view.replays[0].rows[0].replay_value.is_none()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    claimed_complete_replay_cannot_override_unknown_calibration
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test operator`

@@ -1,0 +1,34 @@
+{
+  "source": "Debian trixie signed APT indexes",
+  "architecture": "amd64",
+  "packages": [
+    {
+      "package": "gromacs-data",
+      "version": "2025.2-1",
+      "filename": "gromacs-data_2025.2-1_all.deb",
+      "url": "https://deb.debian.org/debian/pool/main/g/gromacs/gromacs-data_2025.2-1_all.deb",
+      "sha256": "173aee0a368995937d051824b7cbdfcc09afdbb5f945905b4bed49ba057f605f"
+    },
+    {
+      "package": "gromacs",
+      "version": "2025.2-1",
+      "filename": "gromacs_2025.2-1_amd64.deb",
+      "url": "https://deb.debian.org/debian/pool/main/g/gromacs/gromacs_2025.2-1_amd64.deb",
+      "sha256": "26ce326ca36e4b161a0406aee73f5c56a32b700414fe3e7a95977342217c01b6"
+    },
+    {
+      "package": "libgromacs10",
+      "version": "2025.2-1",
+      "filename": "libgromacs10_2025.2-1_amd64.deb",
+      "url": "https://deb.debian.org/debian/pool/main/g/gromacs/libgromacs10_2025.2-1_amd64.deb",
+      "sha256": "f72cb7a0395e1d81d14c1f2630d0b6c864b3650cafb0118209609e8dc0de008d"
+    },
+    {
+      "package": "libmuparser2v5",
+      "version": "2.3.4-1+b1",
+      "filename": "libmuparser2v5_2.3.4-1+b1_amd64.deb",
+      "url": "https://deb.debian.org/debian/pool/main/m/muparser/libmuparser2v5_2.3.4-1+b1_amd64.deb",
+      "sha256": "2dd5bba1a9f0cf9e4e8ee0d5c8c96715e34c83516ee83e179b36ce580de43003"
+    }
+  ]
+}

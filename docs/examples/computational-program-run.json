@@ -1,0 +1,457 @@
+{
+  "schema": "polyforge.computational_program_example/0.1",
+  "product": "POLYFORGE",
+  "date": "2026-10-28",
+  "nature": "synthetic",
+  "fixture_ids": {
+    "program_id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+    "supply_spec_id": "discovery_spec:423e35e1-c7ba-482f-be14-2275c60cd931",
+    "source_id": "source:c5d20e7e-5978-461f-9a16-f52673fcb7de",
+    "reference_work_order_id": "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38",
+    "reference_dataset_id": "dataset_snapshot:724adb88-3390-4db1-9326-e824eb05849b",
+    "created": true,
+    "compilation_id": "program_compilation:f3db95ce-9c58-47f8-99a3-4e2082204dc5",
+    "workflow_plan_id": "workflow_plan:b557619d-0c63-4c9c-9b02-a6e72a51916b",
+    "compilation_status": "ready",
+    "diagnostics": []
+  },
+  "program": {
+    "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+    "name": "POLYFORGE \u00b7 material development program",
+    "objective": "Execute one traceable computational program for source-constrained material research and a separate manufacturing-reference comparison.",
+    "nature": "synthetic",
+    "status": "succeeded",
+    "material_ids": [
+      "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4",
+      "material:1e397137-63da-4cd0-b724-235b7c985ed2",
+      "material:6d7db0f5-b451-4753-934d-83138a509758",
+      "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+    ],
+    "compilation_id": "program_compilation:f3db95ce-9c58-47f8-99a3-4e2082204dc5",
+    "workflow_plan_id": "workflow_plan:b557619d-0c63-4c9c-9b02-a6e72a51916b",
+    "diagnostics": [],
+    "stages": [
+      {
+        "id": "accounting",
+        "name": "Supplied formulation accounting",
+        "kind": "operation",
+        "depends_on": [],
+        "status": "succeeded",
+        "output_record_id": "operation_result:b2ee24a1-d327-4f90-a9ab-855e017f0bbf",
+        "check_record_id": "program_result_check:d1254d06-a580-495c-ad9b-eee514ee73c6",
+        "context_ids": [
+          "material_definition:f09fea37-0975-4a36-a733-feee645da55a"
+        ],
+        "node_ids": [
+          "p000_task",
+          "p000_check"
+        ]
+      },
+      {
+        "id": "supply",
+        "name": "Declared filler disruption",
+        "kind": "operation",
+        "depends_on": [],
+        "status": "succeeded",
+        "output_record_id": "supply_evaluation:dc994472-1fb5-456a-9903-a4f745ab4305",
+        "check_record_id": "program_result_check:35567846-6f01-4504-a2dc-20c6d017f3bc",
+        "context_ids": [],
+        "node_ids": [
+          "p001_task",
+          "p001_check"
+        ]
+      },
+      {
+        "id": "discovery",
+        "name": "Source-constrained material discovery",
+        "kind": "material_research",
+        "depends_on": [
+          "accounting",
+          "supply"
+        ],
+        "status": "succeeded",
+        "output_record_id": "discovery_decision:90519723-17f5-4467-a2f2-bb47832fa220",
+        "check_record_id": "program_result_check:cbac00f9-91ec-4fe8-958d-032577fa337e",
+        "context_ids": [],
+        "node_ids": [
+          "p002_n000",
+          "p002_n001",
+          "p002_n002",
+          "p002_check"
+        ]
+      },
+      {
+        "id": "cycles",
+        "name": "Historical process-reference cycles",
+        "kind": "operation",
+        "depends_on": [],
+        "status": "succeeded",
+        "output_record_id": "cycle_analysis:56c25eee-9e54-4266-9930-e0fcd868c677",
+        "check_record_id": "program_result_check:26b3a8ca-4333-4511-9212-727a03d9bc72",
+        "context_ids": [],
+        "node_ids": [
+          "p003_task",
+          "p003_check"
+        ]
+      },
+      {
+        "id": "process_model",
+        "name": "Separate process-reference model",
+        "kind": "operation",
+        "depends_on": [
+          "cycles"
+        ],
+        "status": "succeeded",
+        "output_record_id": "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+        "check_record_id": "program_result_check:eac4d8c6-369f-4916-9ebb-143f0342f896",
+        "context_ids": [],
+        "node_ids": [
+          "p004_task",
+          "p004_check"
+        ]
+      },
+      {
+        "id": "advice",
+        "name": "Bounded process-reference advice",
+        "kind": "operation",
+        "depends_on": [
+          "process_model",
+          "discovery"
+        ],
+        "status": "succeeded",
+        "output_record_id": "change_proposal:99e7938d-8bf3-463f-afe7-0776b8a80aad",
+        "check_record_id": "program_result_check:282576bc-751d-46d6-a9bb-1f6d7001838b",
+        "context_ids": [],
+        "node_ids": [
+          "p005_task",
+          "p005_check"
+        ]
+      }
+    ],
+    "latest_run": {
+      "machine_write_enabled": false,
+      "permitted_uses": [
+        "research"
+      ],
+      "plan_id": "workflow_plan:b557619d-0c63-4c9c-9b02-a6e72a51916b",
+      "request_key": null,
+      "id": "workflow_run:d33e5b56-6336-4bf3-84a9-987188e74e29",
+      "status": "succeeded",
+      "created_at": "2026-10-28T17:59:05.458376+00:00",
+      "latest_event_id": "workflow_event:827e5814-1cd4-4526-afc0-74094d553466",
+      "nodes": {
+        "p000_check": {
+          "job_id": "job:fb479991-4045-48f5-a125-eda545fee61f",
+          "result_record_id": "program_result_check:d1254d06-a580-495c-ad9b-eee514ee73c6",
+          "status": "succeeded"
+        },
+        "p000_task": {
+          "job_id": "job:0bd7918d-2401-4ebc-a8c2-abb78a631343",
+          "result_record_id": "operation_result:b2ee24a1-d327-4f90-a9ab-855e017f0bbf",
+          "status": "succeeded"
+        },
+        "p001_check": {
+          "job_id": "job:76ef40b9-8cba-4946-981c-72864dff3ac4",
+          "result_record_id": "program_result_check:35567846-6f01-4504-a2dc-20c6d017f3bc",
+          "status": "succeeded"
+        },
+        "p001_task": {
+          "job_id": "job:4c07c629-893e-42ee-90e0-e742cf14c25c",
+          "result_record_id": "supply_evaluation:dc994472-1fb5-456a-9903-a4f745ab4305",
+          "status": "succeeded"
+        },
+        "p002_check": {
+          "job_id": "job:33739933-d2b7-4fe8-977d-47c9cde96630",
+          "result_record_id": "program_result_check:cbac00f9-91ec-4fe8-958d-032577fa337e",
+          "status": "succeeded"
+        },
+        "p002_n000": {
+          "job_id": "job:1710937f-d536-4b68-9c9a-148f08731e2e",
+          "result_record_id": "material_dataset:e3f80ac8-1940-449d-b6aa-476fe947349b",
+          "status": "succeeded"
+        },
+        "p002_n001": {
+          "job_id": "job:e149a747-3aff-461c-9365-3e80b4ace6c6",
+          "result_record_id": "material_model:61a42d0b-35f8-4bdf-81de-ec657056f844",
+          "status": "succeeded"
+        },
+        "p002_n002": {
+          "job_id": "job:15316c66-6ba8-4c0d-bd06-d4f194e16ced",
+          "result_record_id": "discovery_decision:90519723-17f5-4467-a2f2-bb47832fa220",
+          "status": "succeeded"
+        },
+        "p003_check": {
+          "job_id": "job:39bae129-5d56-4d92-bd6e-38fdd6f58db2",
+          "result_record_id": "program_result_check:26b3a8ca-4333-4511-9212-727a03d9bc72",
+          "status": "succeeded"
+        },
+        "p003_task": {
+          "job_id": "job:b270521a-c1d0-41d4-8015-143e80154864",
+          "result_record_id": "cycle_analysis:56c25eee-9e54-4266-9930-e0fcd868c677",
+          "status": "succeeded"
+        },
+        "p004_check": {
+          "job_id": "job:41dd6cc7-1489-4005-a568-f7312d5dd916",
+          "result_record_id": "program_result_check:eac4d8c6-369f-4916-9ebb-143f0342f896",
+          "status": "succeeded"
+        },
+        "p004_task": {
+          "job_id": "job:b5293a79-afc4-460c-aa51-b5cd0d0cd420",
+          "result_record_id": "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+          "status": "succeeded"
+        },
+        "p005_check": {
+          "job_id": "job:990597dc-4612-4925-ae4e-24609d7cab4d",
+          "result_record_id": "program_result_check:282576bc-751d-46d6-a9bb-1f6d7001838b",
+          "status": "succeeded"
+        },
+        "p005_task": {
+          "job_id": "job:9219298d-c446-4305-bb64-4f48880b6ffa",
+          "result_record_id": "change_proposal:99e7938d-8bf3-463f-afe7-0776b8a80aad",
+          "status": "succeeded"
+        }
+      },
+      "run_id": "workflow_run:d33e5b56-6336-4bf3-84a9-987188e74e29",
+      "cancellation_requested": false,
+      "error": null
+    },
+    "runs": [
+      {
+        "machine_write_enabled": false,
+        "permitted_uses": [
+          "research"
+        ],
+        "plan_id": "workflow_plan:b557619d-0c63-4c9c-9b02-a6e72a51916b",
+        "request_key": null,
+        "id": "workflow_run:d33e5b56-6336-4bf3-84a9-987188e74e29",
+        "status": "succeeded",
+        "created_at": "2026-10-28T17:59:05.458376+00:00",
+        "latest_event_id": "workflow_event:827e5814-1cd4-4526-afc0-74094d553466",
+        "nodes": {
+          "p000_check": {
+            "job_id": "job:fb479991-4045-48f5-a125-eda545fee61f",
+            "result_record_id": "program_result_check:d1254d06-a580-495c-ad9b-eee514ee73c6",
+            "status": "succeeded"
+          },
+          "p000_task": {
+            "job_id": "job:0bd7918d-2401-4ebc-a8c2-abb78a631343",
+            "result_record_id": "operation_result:b2ee24a1-d327-4f90-a9ab-855e017f0bbf",
+            "status": "succeeded"
+          },
+          "p001_check": {
+            "job_id": "job:76ef40b9-8cba-4946-981c-72864dff3ac4",
+            "result_record_id": "program_result_check:35567846-6f01-4504-a2dc-20c6d017f3bc",
+            "status": "succeeded"
+          },
+          "p001_task": {
+            "job_id": "job:4c07c629-893e-42ee-90e0-e742cf14c25c",
+            "result_record_id": "supply_evaluation:dc994472-1fb5-456a-9903-a4f745ab4305",
+            "status": "succeeded"
+          },
+          "p002_check": {
+            "job_id": "job:33739933-d2b7-4fe8-977d-47c9cde96630",
+            "result_record_id": "program_result_check:cbac00f9-91ec-4fe8-958d-032577fa337e",
+            "status": "succeeded"
+          },
+          "p002_n000": {
+            "job_id": "job:1710937f-d536-4b68-9c9a-148f08731e2e",
+            "result_record_id": "material_dataset:e3f80ac8-1940-449d-b6aa-476fe947349b",
+            "status": "succeeded"
+          },
+          "p002_n001": {
+            "job_id": "job:e149a747-3aff-461c-9365-3e80b4ace6c6",
+            "result_record_id": "material_model:61a42d0b-35f8-4bdf-81de-ec657056f844",
+            "status": "succeeded"
+          },
+          "p002_n002": {
+            "job_id": "job:15316c66-6ba8-4c0d-bd06-d4f194e16ced",
+            "result_record_id": "discovery_decision:90519723-17f5-4467-a2f2-bb47832fa220",
+            "status": "succeeded"
+          },
+          "p003_check": {
+            "job_id": "job:39bae129-5d56-4d92-bd6e-38fdd6f58db2",
+            "result_record_id": "program_result_check:26b3a8ca-4333-4511-9212-727a03d9bc72",
+            "status": "succeeded"
+          },
+          "p003_task": {
+            "job_id": "job:b270521a-c1d0-41d4-8015-143e80154864",
+            "result_record_id": "cycle_analysis:56c25eee-9e54-4266-9930-e0fcd868c677",
+            "status": "succeeded"
+          },
+          "p004_check": {
+            "job_id": "job:41dd6cc7-1489-4005-a568-f7312d5dd916",
+            "result_record_id": "program_result_check:eac4d8c6-369f-4916-9ebb-143f0342f896",
+            "status": "succeeded"
+          },
+          "p004_task": {
+            "job_id": "job:b5293a79-afc4-460c-aa51-b5cd0d0cd420",
+            "result_record_id": "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+            "status": "succeeded"
+          },
+          "p005_check": {
+            "job_id": "job:990597dc-4612-4925-ae4e-24609d7cab4d",
+            "result_record_id": "program_result_check:282576bc-751d-46d6-a9bb-1f6d7001838b",
+            "status": "succeeded"
+          },
+          "p005_task": {
+            "job_id": "job:9219298d-c446-4305-bb64-4f48880b6ffa",
+            "result_record_id": "change_proposal:99e7938d-8bf3-463f-afe7-0776b8a80aad",
+            "status": "succeeded"
+          }
+        },
+        "run_id": "workflow_run:d33e5b56-6336-4bf3-84a9-987188e74e29",
+        "cancellation_requested": false,
+        "error": null
+      }
+    ],
+    "output_record_ids": [
+      "operation_result:b2ee24a1-d327-4f90-a9ab-855e017f0bbf",
+      "supply_evaluation:dc994472-1fb5-456a-9903-a4f745ab4305",
+      "discovery_decision:90519723-17f5-4467-a2f2-bb47832fa220",
+      "cycle_analysis:56c25eee-9e54-4266-9930-e0fcd868c677",
+      "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+      "change_proposal:99e7938d-8bf3-463f-afe7-0776b8a80aad"
+    ],
+    "supersedes": null,
+    "superseded_by": null,
+    "qualification": "NOT_QUALIFIED",
+    "production_authorized": false,
+    "machine_write_enabled": false
+  },
+  "native_execution": {
+    "runner": "bevy/0.16.1",
+    "status": "succeeded",
+    "workflow_run_id": "workflow_run:d33e5b56-6336-4bf3-84a9-987188e74e29",
+    "workflow_nodes": 14,
+    "snapshot_integrity": {
+      "records": 515,
+      "valid": true
+    }
+  },
+  "stage_results": {
+    "accounting": {
+      "record_id": "operation_result:b2ee24a1-d327-4f90-a9ab-855e017f0bbf",
+      "kind": "operation_result",
+      "check_record_id": "program_result_check:d1254d06-a580-495c-ad9b-eee514ee73c6",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [],
+        "mismatched_material_ids": [],
+        "status": "unbound"
+      }
+    },
+    "supply": {
+      "record_id": "supply_evaluation:dc994472-1fb5-456a-9903-a4f745ab4305",
+      "kind": "supply_evaluation",
+      "check_record_id": "program_result_check:35567846-6f01-4504-a2dc-20c6d017f3bc",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [
+          "material:1e397137-63da-4cd0-b724-235b7c985ed2"
+        ],
+        "mismatched_material_ids": [],
+        "status": "matches_explicit_references"
+      }
+    },
+    "discovery": {
+      "record_id": "discovery_decision:90519723-17f5-4467-a2f2-bb47832fa220",
+      "kind": "discovery_decision",
+      "check_record_id": "program_result_check:cbac00f9-91ec-4fe8-958d-032577fa337e",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [
+          "material:1e397137-63da-4cd0-b724-235b7c985ed2",
+          "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4"
+        ],
+        "mismatched_material_ids": [],
+        "status": "matches_explicit_references"
+      }
+    },
+    "cycles": {
+      "record_id": "cycle_analysis:56c25eee-9e54-4266-9930-e0fcd868c677",
+      "kind": "cycle_analysis",
+      "check_record_id": "program_result_check:26b3a8ca-4333-4511-9212-727a03d9bc72",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "mismatched_material_ids": [],
+        "status": "matches_explicit_references"
+      }
+    },
+    "process_model": {
+      "record_id": "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+      "kind": "process_model",
+      "check_record_id": "program_result_check:eac4d8c6-369f-4916-9ebb-143f0342f896",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "mismatched_material_ids": [],
+        "status": "matches_explicit_references"
+      }
+    },
+    "advice": {
+      "record_id": "change_proposal:99e7938d-8bf3-463f-afe7-0776b8a80aad",
+      "kind": "change_proposal",
+      "check_record_id": "program_result_check:282576bc-751d-46d6-a9bb-1f6d7001838b",
+      "check_status": "passed",
+      "material_context": {
+        "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+        "material_ids": [
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "material:b0d8eb10-71f9-4cfe-8746-26d3cb702173"
+        ],
+        "mismatched_material_ids": [],
+        "status": "matches_explicit_references"
+      }
+    }
+  },
+  "discovery_selected_features": [
+    [
+      0.05,
+      440.0
+    ],
+    [
+      0.05,
+      460.0
+    ]
+  ],
+  "reference_advice": {
+    "model_id": "process_model:b5d552dc-f929-4227-a0ab-1e106465ce83",
+    "work_order_id": "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38",
+    "status": "proposed",
+    "advisory_only": true,
+    "machine_write_enabled": false,
+    "nature": "synthetic"
+  },
+  "complete_evidence_package": {
+    "artifact_count": 1,
+    "download_path": "/api/artifacts/evidence_artifact:8c4c04a4-ab9b-41a5-a203-8449fae062a8/content",
+    "package_artifact_id": "evidence_artifact:8c4c04a4-ab9b-41a5-a203-8449fae062a8",
+    "permitted_uses": [
+      "research"
+    ],
+    "qualification": "NOT_QUALIFIED",
+    "record_count": 219,
+    "root": "workflow_event:827e5814-1cd4-4526-afc0-74094d553466"
+  },
+  "included_program_and_all_stage_outputs_and_checks": true,
+  "integrity_after_export": {
+    "valid": true,
+    "records": 517
+  },
+  "physical_observations": 0,
+  "qualification": "NOT_QUALIFIED",
+  "production_authorized": false,
+  "interpretation": "One native/backend computational program. Synthetic discovery candidates were not manufactured or qualified by the separate historical process-reference study."
+}

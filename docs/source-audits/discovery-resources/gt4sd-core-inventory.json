@@ -1,0 +1,2371 @@
+{
+  "schema": "polyforge.reference_archive_inventory/0.1",
+  "name": "gt4sd-core",
+  "upload_pointer": "sediment://file_00000000c32c81f582f9996f2b86e2c7",
+  "archive_path": "/workspace/attachments/c8337ae8-237b-4543-bc14-dc13b3c4c35a/gt4sd-core-main.zip",
+  "archive_sha256": "28d118a1bad2a50e54caeed217f4298062eec647318146593a69fc81a0581f6f",
+  "archive_size_bytes": 10996513,
+  "file_count": 393,
+  "expanded_bytes": 15622083,
+  "files": [
+    {
+      "path": "gt4sd-core-main/.clabot",
+      "sha256": "94e529448450a5c4173ad52e84c36ae29704cc55f82f8d464e07a4d49a0aedd1",
+      "size_bytes": 868,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/ISSUE_TEMPLATE/bug_report.md",
+      "sha256": "12be6a139948cb1fa1bbf72539d2231dd729b063438ad1f156549189477b9a2f",
+      "size_bytes": 674,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/ISSUE_TEMPLATE/cla-signature.yaml",
+      "sha256": "4145262abe5eee23c4c56e9e34330a680c5485a1b6bea2903c8c2fa1f2b82e88",
+      "size_bytes": 692,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/ISSUE_TEMPLATE/feature_request.md",
+      "sha256": "03f83267d5cfe75dfa867a3aa96bc96421404e9d7fce5f4fee6b1512b21aee0e",
+      "size_bytes": 617,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/workflows/cla-signature.yaml",
+      "sha256": "8eaa10160288429237a2ec35963363163a68d4de74d9e7c9b69c1d523caea6bf",
+      "size_bytes": 2303,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/workflows/docs.yaml",
+      "sha256": "eb5407347ce8e88b6b8311237b798fc48cea27e2d4907eadc38b3caace0c2de0",
+      "size_bytes": 1712,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/workflows/pypi.yaml",
+      "sha256": "2aeb071f093413bd7460a11c54429dca9b5d71f905f10c8976ec8d9645979154",
+      "size_bytes": 920,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.github/workflows/tests.yaml",
+      "sha256": "a987d6c4bd1cb772449ab16fa7feec1394a55fb20cd77fd36cb4aebaea50bf97",
+      "size_bytes": 2061,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/.gitignore",
+      "sha256": "e720e9e18538183a3f2b9bc7da79c4dd4fd5d8f9a72cd10b93e059fee3f948db",
+      "size_bytes": 1969,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/CITATION.cff",
+      "sha256": "cbcbe14b92e16ccbf780ac21220e90c25de43521569b114a92d109f924c0dba2",
+      "size_bytes": 2041,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/CODE_OF_CONDUCT.md",
+      "sha256": "1ee2613f6c6f879237f0c0baf789b1bf2e453a5d20ce0294f19673fad30fded7",
+      "size_bytes": 5475,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/CONTRIBUTING.md",
+      "sha256": "961980522d1d3ddcb63a48b33f854020f7baaf34d3cab944d3533ecf94d0425b",
+      "size_bytes": 4563,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/Dockerfile",
+      "sha256": "c8fe005d20b4739c5929889d4f5da7980b60b21c044f1b0b244e3fb331a66b5e",
+      "size_bytes": 626,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/LICENSE",
+      "sha256": "5e27a4676c1d0962f5365e875e80cc5ce9e594c4b76c4db1b22cec7c96128e28",
+      "size_bytes": 1067,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/README.md",
+      "sha256": "2600efd691a0d758cc93c308e40e8e02cf5b8cee50b446abc28d75129a9bd71a",
+      "size_bytes": 18204,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/conda_cpu_linux.yml",
+      "sha256": "8df98585910dacf9141af1d8e3e9b015c7cc3480ff2654199dd57a5128368445",
+      "size_bytes": 697,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/conda_cpu_mac.yml",
+      "sha256": "2fb7cae559a452b605a7901eef1cd421c619734e82bd13e3ebd0874b099e76cc",
+      "size_bytes": 689,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/conda_gpu.yml",
+      "sha256": "71e34e5446d7ebd46b7100de81fb3e5581eebc551d7a4d91fbdc86d5de156762",
+      "size_bytes": 747,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/cpu_requirements.txt",
+      "sha256": "72f7b06ac3e591e5eb9565a2d7a7c7b4c6b68fb512c64be3e02c59f821cec35b",
+      "size_bytes": 499,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/dev_requirements.txt",
+      "sha256": "bcda3bd26da03ca4df70677d735acc85e34460e627807dbe4d4e1a106da653d5",
+      "size_bytes": 275,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/Makefile",
+      "sha256": "a1f04257ce0eb9059ea3bdc58b8634015de290e40e619036a7d425a6ab4a9e7a",
+      "size_bytes": 686,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_static/gt4sd_case_study.jpg",
+      "sha256": "173acc9c8067c55a4ee57f2a7cb16441378c41127700696b7a97a7ce411adc02",
+      "size_bytes": 1131807,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_static/gt4sd_components.png",
+      "sha256": "4cd0440639da2db383ac0dab35853aa76402fbf9d78578a031f889977d5fabfb",
+      "size_bytes": 760187,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_static/gt4sd_gradio_apps.png",
+      "sha256": "c1b80808d0dbb4ccd4463f3ec37c4408c4f5001fc709d39821a62d12f6f761b6",
+      "size_bytes": 4612965,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_static/gt4sd_graphical_abstract.png",
+      "sha256": "8cd7b8525a98ff6868c9ae4a2df19fe4bf1b87e72c34aeb1bb9ea152fa8e940d",
+      "size_bytes": 1433309,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_static/gt4sd_logo.png",
+      "sha256": "8b28f9dd6c304fc261b9d99b2cbafb336c4b0bd36243784382d99f4823ac8725",
+      "size_bytes": 145035,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_templates/module.rst",
+      "sha256": "48972a67b33754afe0b75a1052ff1322a791200204032126330e61c141152668",
+      "size_bytes": 1361,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/_templates/package.rst",
+      "sha256": "fe86f61000722d656dbc442ad4eb6e48d3ebf5b1b1b6c3f44796c6ac182e93d3",
+      "size_bytes": 2558,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/app.py",
+      "sha256": "cf36f1710afe96b7434bf9b09d4baf0514b462e9c7db783059b6813075c21258",
+      "size_bytes": 2052,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/conf.py",
+      "sha256": "c253d632542c2c0045eaebc9978185f0962ffec04851a1def938baa3c32a6b45",
+      "size_bytes": 3580,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/index.md",
+      "sha256": "28734c8fb14f29856ff60744e2313b7cd1d9b93ab7b2648b34529d21581ba1dd",
+      "size_bytes": 704,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/make.bat",
+      "sha256": "b593cd1da19314a43db9a0854f6f92f2c59217571502da3321f9498c02fa16c8",
+      "size_bytes": 795,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/source/gt4sd_algorithm_addition_md.md",
+      "sha256": "5df63a3235200280533fb08032ffe01bbe9b2c0ffdce7b6ddb5d07a9a1c6ed3a",
+      "size_bytes": 13832,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/source/gt4sd_gfn_usage_md.md",
+      "sha256": "8ac916bbda7a58b1d8d9e4a72b1f276b004f01922c36d938681dc76ce2431b63",
+      "size_bytes": 2955,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/source/gt4sd_inference_usage_md.md",
+      "sha256": "64ab47828fa96d5c33f83b16ddd48317533078d8a20ae24365fd809608210e2e",
+      "size_bytes": 3448,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/docs/source/gt4sd_server_upload_md.md",
+      "sha256": "c952b4bbfeb6c5af260006bf0c1996ac39fcc03a2b6d66579ad6828bda898839",
+      "size_bytes": 3572,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/README.md",
+      "sha256": "e15fc6c29b9a88d57f6f605bf169d45dae8dc4b98f62f3f569c841027ce694a5",
+      "size_bytes": 96,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/cli/README.md",
+      "sha256": "ae746ae4483ef35bc1ab074afc2463ab0697316595d38fabca4ee70688ac704e",
+      "size_bytes": 9587,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/crystals/README.md",
+      "sha256": "10331269ae272614179ebd7042e6d50353cdf48da80ea713c930b6fb1d5372ec",
+      "size_bytes": 1195,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/enzeptional/README.md",
+      "sha256": "bfbc69d95bc52409cc1523caf2c25445fe399adacf56023ac96ad98761455441",
+      "size_bytes": 829,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/enzeptional/example_enzeptional.py",
+      "sha256": "7ce7077cafbd75893ce3d04181ea98fe0123ed27334efbb8986047470cbc7b88",
+      "size_bytes": 6752,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/gflownet/README.md",
+      "sha256": "81b799a8026074e251274d4d38ce3f558662630a7b344e78408fc2919d09c9b5",
+      "size_bytes": 993,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/gflownet/example_qm9.py",
+      "sha256": "7540aaf1819c1fbe40e327d6e5dec12acd4020a626e22b6eb47ec805cee5b79d",
+      "size_bytes": 1162,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/granular/ae_mlp_example/README.md",
+      "sha256": "5f2819692be76ce8ef2787e0b99d1a2f003126d8ba798fc7cd8a3d7db3c10a97",
+      "size_bytes": 632,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/granular/ae_mlp_example/example_test_ae_and_mlp.py",
+      "sha256": "7d89c19b610cf3fc24ea775ad167191e45fe26d409f50f471a90ec9508d91541",
+      "size_bytes": 4074,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/granular/ae_mlp_example/example_train_ae_and_mlp.py",
+      "sha256": "d3c507a4b1cbf98316082b91359dc67f082fd123981ed6251590f97566da8c91",
+      "size_bytes": 187,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/molecular_vae/README.md",
+      "sha256": "96a4b7950cebbf3039136248be05635954e479577f2b7913c0c12a267a158113",
+      "size_bytes": 3318,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/molformer/README.md",
+      "sha256": "d8fb12e4294e88be4df45ffb0126c4ea9bebf452dd350a78e2286b3a822f6380",
+      "size_bytes": 3404,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/pgt/README.md",
+      "sha256": "207005ad137e5661107a27ed2bc5d0b54685749d1f6676e65cf55f524c8917fe",
+      "size_bytes": 922,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/pgt/patent_dataset.jsonl",
+      "sha256": "79baaa95b348186d0d1a351b0b4c6186f35ca37090223e950500c2a3810f25cf",
+      "size_bytes": 5622,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/protein_driven_molecule_generation/README.md",
+      "sha256": "54d1064fe1e22ec848906c0ce6f2d87fedaee9ac41bc84a4dd455d9404d423ab",
+      "size_bytes": 1782,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/regression_transformer/README.md",
+      "sha256": "692c56e0916b314aea0b2971fce0c71aeb23c059ba75d2c5a05be8e8bd04c967",
+      "size_bytes": 6878,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/regression_transformer/inference_generate.json",
+      "sha256": "56d67d50ff15cda7ed9cb24fd47367ee4d2f7fd9ef9055f2701e6f4840225d79",
+      "size_bytes": 422,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/regression_transformer/inference_predict.json",
+      "sha256": "840c23261b9665832159024c484bbd64e7586c332d9b2f6be069dc7524aa1a02",
+      "size_bytes": 50,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/examples/regression_transformer/rt_config.json",
+      "sha256": "9605236078286501c342409c1b0c929407adedb2c3f8f8adaff4421e35541150",
+      "size_bytes": 879,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/extras_requirements.txt",
+      "sha256": "57a4825c575d6068af75671349954419d4f05f9a8bbf94358860ddd0d70169f9",
+      "size_bytes": 76,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/gpu_requirements.txt",
+      "sha256": "63b5d34647ebcdf2eb10e123ec87e02e93912f027c4d2eb82605ed8c4c4d867e",
+      "size_bytes": 76,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/iCLA.md",
+      "sha256": "080798e8744db4fff9dd2810d1295600a60061beb36947ce00c7578870841329",
+      "size_bytes": 5353,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/mit.tmpl",
+      "sha256": "0cd1f14a98a359d61ce942b8d2be02d315b07edd28e8d0ee75ce33541d8dd4d2",
+      "size_bytes": 1069,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/README.md",
+      "sha256": "821b9eab3510cd0e3a45586d37ccf8b89174798c1744ce477a66a1f148a741d6",
+      "size_bytes": 471,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-demo.ipynb",
+      "sha256": "a21e99a536b4d90ef84626fc4eb40df34aed000a4ba52bb9416c943b851df060",
+      "size_bytes": 5874,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/1000041.cif",
+      "sha256": "0bcd6c330ab41e08fc3cc8b1c7b3edbc11655ec39cc0afad185883cd96f8df91",
+      "size_bytes": 4568,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/1000050.cif",
+      "sha256": "24a55d104a2e6781e61bc3b597e17aeb3da4324f92127298a0e5f098b375db5d",
+      "size_bytes": 2416,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/1101051.cif",
+      "sha256": "a2d9a6ad73b51c1e8aec4033b0424c5c20984b96abd6508f7f4f399ef4f4e848",
+      "size_bytes": 2407,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/1507756.cif",
+      "sha256": "8ed029c6d426a32d017e19a9882ae91dacf6df3a7ade0eca587b67e0100baa9c",
+      "size_bytes": 2389,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/7206075.cif",
+      "sha256": "73de943d4bcb1928513c0b7c680a5c4cba0cae240fc0bff35d6fbe8e9686cab0",
+      "size_bytes": 3286,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/9000046.cif",
+      "sha256": "5ae91d86612fa4335d2c3a50bec30878e402277b38ecdfb31e9e145b23caee41",
+      "size_bytes": 2183,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/9009743.cif",
+      "sha256": "de7ee558a95ce2ff0125faba37da3e7e23bf12acb538b08860e4d138c27fff7d",
+      "size_bytes": 2303,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/9011050.cif",
+      "sha256": "08131b8616a9b2ecdedfbb1a578c0a7d72e4d712b7408f4b7abd65862a3202f1",
+      "size_bytes": 4985,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/9011998.cif",
+      "sha256": "2e22f010208d4b9bb3b6551b465e74b27111f4663a7ec10c257a77ddb1788e00",
+      "size_bytes": 5030,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/cgcnn-sample/9012304.cif",
+      "sha256": "bb722b51a0e4aadf1f81595f3f54e3175573fefb4fb7718287d1994b657cf70a",
+      "size_bytes": 5080,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/diffusion-demo.ipynb",
+      "sha256": "32bf9738c83e41a7b8523451015ba894fc65df0155ca0edca59a8cdfccec497f",
+      "size_bytes": 1426885,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/discovery-demo.ipynb",
+      "sha256": "0b8640072c1c5fb0bf7fe7da2991322cd6bbc6dd606163b182eeca6674f9bdb2",
+      "size_bytes": 371889,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/explore-molecular-generative-models-latent-spaces.ipynb",
+      "sha256": "317115e3693b6c762bec99a62ad9332150d1620f717773fef9e7e385913da9f5",
+      "size_bytes": 300067,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/explore-pgt.ipynb",
+      "sha256": "3ab3d133de26d092ff373d0f1de4968533b8e419d0f40e94ffcdc496c380b053",
+      "size_bytes": 15351,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/gt4sd-and-rxn-demo.ipynb",
+      "sha256": "475082d4c712a2e55827ae085b0fe4ec92533eeb1f8e7a383318087732384506",
+      "size_bytes": 2525076,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/gt4sd-molgx-example.ipynb",
+      "sha256": "3878a305a44b9e68b896523f1e2e0c95434a7e233274f181eeb5feb20d042789",
+      "size_bytes": 2764,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/isgc2022-demo.ipynb",
+      "sha256": "dba0476a9a950110e8d42d594dfebf5525664474ec323175e3bc0f3be8e32bca",
+      "size_bytes": 389558,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/molformer-demo.ipynb",
+      "sha256": "977b8c415bbf4c7e6808afdbd1a7a5167170ec05fcdf009c34c12849c47901e7",
+      "size_bytes": 23016,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/regression-transformer-demo.ipynb",
+      "sha256": "643018f7bc54d8a03d644df69f92ba60b31b1e3f1cff4d069a2e780efa9b96cd",
+      "size_bytes": 180160,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/requirements.txt",
+      "sha256": "548ccecc928a4daf4c7260b1771e83bba21a38938abff8d755c23f48028740c9",
+      "size_bytes": 139,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/notebooks/visum-2022-handson-generative-models.ipynb",
+      "sha256": "c3a823197f6db4d0a5e9d82b2acb589eb2393e17db124fc99238dec623f64f17",
+      "size_bytes": 171125,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/pyproject.toml",
+      "sha256": "27474e630224fd3616d524fad234e930979bd984934a13f770fdd473173320be",
+      "size_bytes": 351,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/requirements.txt",
+      "sha256": "1abffd8b3080d76bde73d3919f8be6d606377099907b0acfbffd5fcd4f48f78f",
+      "size_bytes": 1452,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/setup.cfg",
+      "sha256": "01ab2b631c1100f19a4507b7474af3483697653e3071647f9d6c982c18019d6c",
+      "size_bytes": 5367,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/setup.py",
+      "sha256": "9eab88ae585180329efa80f37d40691fe12a30658b6bb9a3635ff780f00ca624",
+      "size_bytes": 92,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/__init__.py",
+      "sha256": "3ef65ebcb000367bbc2a1bdfcaa573a9649d70428f3ea2c013b0819e739492fc",
+      "size_bytes": 1512,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/__init__.py",
+      "sha256": "f4ac88de15ae1699103f8445977ba288cbb12355ee55322b9bb5b252f0c158bc",
+      "size_bytes": 3243,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/__init__.py",
+      "sha256": "45919a97066541fa34451332f9f2636ca167cf2916c463f4d74390d82042cce4",
+      "size_bytes": 1644,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/core.py",
+      "sha256": "d96eb71c2bf6f8735433ee1983e39539870023c54d013b014697294b9775df65",
+      "size_bytes": 29460,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/__init__.py",
+      "sha256": "a185b3e31fee799cd67af8f8fcca74d0cb21949f7cb4857cd9c614133cedbc32",
+      "size_bytes": 22153,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/graph_ga.py",
+      "sha256": "41a86d29d86af32247d0a26fdab91218984000ac87d592738e365af4a86a2a50",
+      "size_bytes": 3165,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/graph_mcts.py",
+      "sha256": "5ec4b9ff663c1ec417cde86f4dc83acfe47afc9e7ae7a3b4d5fb6d67c74a2580",
+      "size_bytes": 3458,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/moses_aae.py",
+      "sha256": "cdaa7e2bd2c85c40d17e10d1c0401c71f875df527a48a391d0627b5975c28169",
+      "size_bytes": 2444,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/moses_organ.py",
+      "sha256": "b19547f0d7b21c28f08af8b36cd91a08023bf984c5ec3b261394227a6a0f5d2e",
+      "size_bytes": 2471,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/moses_vae.py",
+      "sha256": "cedd68afbfa7a5ab01df86c6c1ebb24bd34e91a90bf68b8b1d5dd3e738e6f3d1",
+      "size_bytes": 2572,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/smiles_ga.py",
+      "sha256": "2f016da78b770b3b5dae7e31ea519bc3d9245895736590749ef332a9f894d577",
+      "size_bytes": 3138,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/smiles_lstm_hc.py",
+      "sha256": "7373b1fe2d4aa1eebf460b2d8dfccc100274f0d698419a8d8001c7e630c4c21b",
+      "size_bytes": 3707,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/guacamol/implementation/smiles_lstm_ppo.py",
+      "sha256": "0d19528a68364c859cfbd427099f74c83014d6c85f12548f57bb36aa5ae5ff9e",
+      "size_bytes": 3016,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/key_bert/__init__.py",
+      "sha256": "c3e9164f4d3538acf0c3b0db9c4e41a13ea824fff9e0598b523eb0b9478b374a",
+      "size_bytes": 1300,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/key_bert/core.py",
+      "sha256": "25da8c82d5d34221f95155cb2909e79abc4a624e1b29c0ebc0dbb34827b8e1df",
+      "size_bytes": 7418,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/key_bert/implementation.py",
+      "sha256": "67772ed17997c400b0be57dc552780fb15ae0b1e67d3c25ae8b6b71f9ac5ec0d",
+      "size_bytes": 4660,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/molgx/__init__.py",
+      "sha256": "5cee6a31a7f3cb18e2059414b775dcdf131e829c560e0ae0f8bbbf5ea9ab602b",
+      "size_bytes": 1328,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/molgx/core.py",
+      "sha256": "424f5f3e9199a9ff129058b1e02c4df209afa34221897e4da909f9782b494687",
+      "size_bytes": 8860,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/molgx/implementation.py",
+      "sha256": "852100a9c5ab81afc47d3077214a7fec02875c7d7b3b013312a4a60467462835",
+      "size_bytes": 9537,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/paccmann_rl/__init__.py",
+      "sha256": "ea58ff4c6c726c905f5fda0c1521bd4431cdf66813099519a0f96f1a844bcf51",
+      "size_bytes": 1360,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/paccmann_rl/core.py",
+      "sha256": "b30b39b7a195eab471874892d09420d0157dbe4e956f5d478e1dfcd00e6daead",
+      "size_bytes": 10151,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/paccmann_rl/implementation.py",
+      "sha256": "c7d5d17ed0fbd16201ce1b19a365ed44a736ee087edb28bf2edf14b744ce832f",
+      "size_bytes": 14210,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/regression_transformer/__init__.py",
+      "sha256": "801bf3831149b909367ab185fc5bb3a8dfad55ef3745f471445fe1cb57c4ef6f",
+      "size_bytes": 1393,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/regression_transformer/core.py",
+      "sha256": "bd8a6e7fed595d3bd6d12b542af10a4c4649cf6137bd6cf6ceb45d792107192c",
+      "size_bytes": 20484,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/regression_transformer/implementation.py",
+      "sha256": "e7de29e39c971676eff2dd9be45243e2e47ae8464cbf3a843fe319ef4e21a593",
+      "size_bytes": 53256,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/regression_transformer/utils.py",
+      "sha256": "6df8795ee10995d3c24f619390b45e942e87bc2fdbb1f85c2eafe540300aec99",
+      "size_bytes": 3497,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/__init__.py",
+      "sha256": "921f066d5e8d8ec3b8a21ccb92eec43746679fa5cdf0750f4b1b811569e77a21",
+      "size_bytes": 1232,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/core.py",
+      "sha256": "8619d8ab910ff373d03f388b2fa7b54dace3b81d9f3b899b4e5296000fb28253",
+      "size_bytes": 6332,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/implementation.py",
+      "sha256": "24e758dbb1b65981371576d62c6f242a2c1965fa9e702c834c4c87f756f57c54",
+      "size_bytes": 5274,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/reinvent_core/LICENSE",
+      "sha256": "dfd308dd6ed803bccccc7b1b65706dc87f4df6a1458ca70a6961b88fec63b6e6",
+      "size_bytes": 11345,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/reinvent_core/README.md",
+      "sha256": "6cbd82775738ce74a786caa9c6ff41879e45e45a69447f3a5e49510db61e43c9",
+      "size_bytes": 2501,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/reinvent_core/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/reinvent/reinvent_core/core.py",
+      "sha256": "e9d1a2cb690edbb725e8737eaa9f56ea86a0ca9aefb22f36078a0c1f836a5d69",
+      "size_bytes": 5605,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/template/__init__.py",
+      "sha256": "1705cd62616249f1eff83dea1efd7b92c989c71077d766c5c275944f01933d6c",
+      "size_bytes": 1243,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/template/core.py",
+      "sha256": "c18d357f14b8a0d49034402fb2c62e2e3764f61f1a2cc951e4d6b3875f4211a8",
+      "size_bytes": 4716,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/template/implementation.py",
+      "sha256": "336652496acbff7529c4e4133b922fd2cb21137c9f58318c4ce72c67f03972b6",
+      "size_bytes": 2038,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_guacamol.py",
+      "sha256": "793ba79baf0e933b465b4ee99a6cd1daf7501d7265a81fb56e004c1fb26fc055",
+      "size_bytes": 8073,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_key_bert.py",
+      "sha256": "9af07442888e825d3a48bd0870d686178b8b246d8d1a3f112a3bf26df694977d",
+      "size_bytes": 3988,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_molgx.py",
+      "sha256": "8e133ce001672102e92bdf5300f6580ed5f25e1763a33ad9b880dfa1da714401",
+      "size_bytes": 4019,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_moses.py",
+      "sha256": "b335fe6a6841220eac8960d9376e12f3e42978eb2927759d7475b6edb057234e",
+      "size_bytes": 4597,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_paccmann_rl.py",
+      "sha256": "2c7b71a0ca8f88a0258d69d49e597ecc9e79fc9ba0cb4538faf99c6766ef6cb4",
+      "size_bytes": 5606,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_regression_transformer.py",
+      "sha256": "5528a57aed32e6e8327bd450da396ce8bcac7c4235b885ee4152f545ea03d531",
+      "size_bytes": 14669,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/conditional_generation/tests/test_reinvent.py",
+      "sha256": "f40848d04e710df02cda291c93853f5ed8c511905245a6d404c758b7fbbe51f6",
+      "size_bytes": 3962,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/__init__.py",
+      "sha256": "f07bb77b2cce4a8400c33ef6cf76906842076f2ed904566251ccb6338aafcd34",
+      "size_bytes": 1271,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/core.py",
+      "sha256": "7be81722b668030c12463036a2924a6950accec25b8d8532697fcf35a5a2386a",
+      "size_bytes": 6803,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/implementation/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/implementation/core.py",
+      "sha256": "c9c8532cec1ad0d72fb71e40268a006318ecc032ac9592c8b29efebae3538f31",
+      "size_bytes": 19840,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/implementation/nccr/__init__.py",
+      "sha256": "3586e0b2554bb186bc2c3e1da4e57d05e558702441d64bdfef8e33ffd9a9bc7a",
+      "size_bytes": 1256,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/advanced_manufacturing/implementation/nccr/core.py",
+      "sha256": "b7ab9ad0bd82524fe2bf3564ece7541ad5ca1c3a7d2f3546d5490fbbde1c29a5",
+      "size_bytes": 9433,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/class_controlled_sampling/__init__.py",
+      "sha256": "dd5eb45b23fecdb8f3ccfb56d758baae55ebd30e160dfa0411d3c8e05b923dde",
+      "size_bytes": 1483,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/class_controlled_sampling/core.py",
+      "sha256": "4a1fe66667f5d516eac8471e31c2c922588a31b5f849c81606e827042e20d227",
+      "size_bytes": 8646,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/paccmann_gp/__init__.py",
+      "sha256": "283e1533af2e1071598020308679bd5e88d187dd84145023fd2ed462c0cdf05d",
+      "size_bytes": 1242,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/paccmann_gp/core.py",
+      "sha256": "30695c1423cb83dcec54a4d31e2cb5e2ef54e840ce7151a91b9bc21a3bf9f471",
+      "size_bytes": 11756,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/paccmann_gp/implementation.py",
+      "sha256": "3515f17072577727047c02123e12df8b62213338dedb9bb59578a88e78d7a445",
+      "size_bytes": 13448,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/tests/test_advanced_manufacturing.py",
+      "sha256": "b50aeb9aad67a742fd6d5a3cf70a88e864cb6cb7ec121f6113d93589b99ed1d4",
+      "size_bytes": 5248,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/tests/test_class_controlled_sampling.py",
+      "sha256": "8f6a67a5b6f30293a1e5c9647ecab7475242a63203c5d544e4a29c93d5982320",
+      "size_bytes": 6710,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/controlled_sampling/tests/test_paccmann_gp.py",
+      "sha256": "84ba7c69f4226f109b533d6b7b4690a91e399e9c18bb0a73422f25dd21027c51",
+      "size_bytes": 5251,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/core.py",
+      "sha256": "d0ab520dfe8059f6ff26c092e7fb58a697c5773ce57af56474716a09d2a52e0b",
+      "size_bytes": 35024,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/__init__.py",
+      "sha256": "867fcebda6d88cf035c0e5a9154e1cfd6ee560bbdfc05ccbb74862a5c78ec701",
+      "size_bytes": 1628,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/core.py",
+      "sha256": "d1239b0c55d6325428355c56d1f512b6884771e08cc1f1b8bf8b05557230936f",
+      "size_bytes": 12649,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/core.py",
+      "sha256": "d3b8463bbff504e0a83112036861c5ad39f9cd552faef0db4828c99bc8c326f2",
+      "size_bytes": 9550,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/model/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/model/core.py",
+      "sha256": "bea4e8e0a089e61a4ca98d9c8e408544e09b84a14afccb5b80661176722ed168",
+      "size_bytes": 12122,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/model/layers.py",
+      "sha256": "6c53216088fbfe645d991147f0ac7eabd6e5caf38667cc785a5b7040bc4a4c7e",
+      "size_bytes": 15380,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/geodiff/model/utils.py",
+      "sha256": "9a27bb326fe8c505db151684088c688bbf546f171bb5a71b3149efa524394638",
+      "size_bytes": 8694,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/diffusion/implementation.py",
+      "sha256": "909c2335e61150a5884f8e391995ed7c17c86b22f25d29909425f34fe2b5356f",
+      "size_bytes": 5393,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/hugging_face/__init__.py",
+      "sha256": "fd02c0b5c05a50137336b7051ebf6e68c0db5bb339e3b909cff22a09834f9371",
+      "size_bytes": 1734,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/hugging_face/core.py",
+      "sha256": "b406e9bc103b4bbe6c345aa3b332b7b459817aad4f20bf6cb17452082dbd2d2e",
+      "size_bytes": 12564,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/hugging_face/implementation.py",
+      "sha256": "40b222f9bfc13512783e9e62420a3bbdcf63de2acd2e411af694f7bc08278090",
+      "size_bytes": 10931,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/moler/__init__.py",
+      "sha256": "59479b19036fab74321684c65cf24cecf92e2ea0839404fcbcb392296a0cdb74",
+      "size_bytes": 1336,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/moler/core.py",
+      "sha256": "16da4d7663aa1c9f979bb0566f5b6c83a4ea3025a61059fc6a6ba1e4a410d16d",
+      "size_bytes": 6794,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/moler/implementation.py",
+      "sha256": "eed54cf25ce6ab99280a78594772fc2f06add654c941d25b30035493a949d0bf",
+      "size_bytes": 4599,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/paccmann_vae/__init__.py",
+      "sha256": "0fb0615217b39a68c5c511d94301ce73d56148f174ca0074708e0d30fa0d6346",
+      "size_bytes": 1247,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/paccmann_vae/core.py",
+      "sha256": "173c1925d99ee0d16373a5872660ca2b4206ffde3487c3ffa00bf0c204eb0cbf",
+      "size_bytes": 5416,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/paccmann_vae/implementation.py",
+      "sha256": "598a915e90b3918f4bcd29d7d5f67841e0e9fc48d30c47d3cd8968651aef183f",
+      "size_bytes": 3894,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/pgt/__init__.py",
+      "sha256": "b9281cd093f4484940bff5182a76a9dacfcd65994d4877dabf2aa45582eceee3",
+      "size_bytes": 1274,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/pgt/core.py",
+      "sha256": "d9855617a29a74468dd8800f483cc533007160200a5bc8513cdd743476dbfa81",
+      "size_bytes": 13254,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/pgt/implementation.py",
+      "sha256": "53f91986b56fefb9f64388840a5d002dd88423ea56e4156469e121c884322da0",
+      "size_bytes": 15685,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/polymer_blocks/__init__.py",
+      "sha256": "86a19d5570a5727754aa58e0f354b3caad22430e760718689bb2f6f409cb9f21",
+      "size_bytes": 1257,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/polymer_blocks/core.py",
+      "sha256": "ef0728f9aa73f7095e99c52cebb6abfe1ce14f7c3d02118f4b739f2df36d5021",
+      "size_bytes": 6847,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/polymer_blocks/implementation.py",
+      "sha256": "d15c085988d797408c48b4d29681eb4a22381afb8411bf7bd37c68b71a60d311",
+      "size_bytes": 5775,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/mol_dct.pkl",
+      "sha256": "4627c7441ff73bfea4f3868a414ad1e90be2a775a1434a258c1394d11be3cee4",
+      "size_bytes": 128648,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_diffusion.py",
+      "sha256": "dc59a64ee390acbb48a43f7d096d086a080bc89d343ccd9e82d8a1e60edc5dff",
+      "size_bytes": 8365,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_hugging_face.py",
+      "sha256": "aa1a941995134c7a8061adcd51af23622c39c1ac84e0e5602f52defc2bca3974",
+      "size_bytes": 8520,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_moler.py",
+      "sha256": "ba34f8a8afa4c0580f296255f1cdaa710e2cf9cd4f420b4472c95b97fb7708a5",
+      "size_bytes": 5137,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_paccmann_vae.py",
+      "sha256": "f6c101770fe053d371caa61483a095e2c23e8cc301c0e337b491b99428ceb180",
+      "size_bytes": 3798,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_pgt.py",
+      "sha256": "b8280f0c4081703cc2c9b4ea0c2d90b54540870d636b737f483dc2c80606127a",
+      "size_bytes": 5097,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_polymer_blocks.py",
+      "sha256": "104e5a4bfaeeb3962e66429187242b39f256adc24bc89f65b8bb7fd1aab6e794",
+      "size_bytes": 3884,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/tests/test_torchdrug.py",
+      "sha256": "adf2ac563fa5a5dcf10e413aabe25e7c84945d63d2369ffe341e13c82f3c536b",
+      "size_bytes": 6849,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/torchdrug/__init__.py",
+      "sha256": "563a621d74bfebc2a8c0d0e28d87836f4a5ed88b92931fc948f2dc9853fe6622",
+      "size_bytes": 1301,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/torchdrug/core.py",
+      "sha256": "029cc2e841ff94278efd084cbe36a80c9873c1fbbe95567f22799c20c6700f30",
+      "size_bytes": 8623,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/generation/torchdrug/implementation.py",
+      "sha256": "0c4000cbba19ac5d16fb2ef36cb5435ea61b711ad6b6bf1dd8f2dddc4e4c0fa4",
+      "size_bytes": 7305,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/paccmann/__init__.py",
+      "sha256": "28a19afdee76fa18953307645b63a601824cbd110177dd5dd747073a7c8c4c5a",
+      "size_bytes": 1200,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/paccmann/core.py",
+      "sha256": "dc9a5d21745ba30087f225f0663751659cb84a5c1c5eab47c537c4a300459404",
+      "size_bytes": 5275,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/paccmann/implementation.py",
+      "sha256": "56e804cf891a44e65a8956eccbb451299440428360e1e749b957f9bddf4fbe59",
+      "size_bytes": 6450,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/tests/test_paccmann.py",
+      "sha256": "e2dcb02f809e1941d04584c167f5df4690d6f219c26791dacd52ed5ca5f1afba",
+      "size_bytes": 4976,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/tests/test_topics_zero_shot.py",
+      "sha256": "56af35139de5351a165816e35bd86eb9128565c285c26450253717e729ec92c6",
+      "size_bytes": 4166,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/topics_zero_shot/__init__.py",
+      "sha256": "5e2dbd782586abf1b027122cf9dbf870d766d2885cb1dce114b8d9b214837c15",
+      "size_bytes": 1272,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/topics_zero_shot/core.py",
+      "sha256": "0609d68d7333b82e36d6ebe6288c31afe32d1de338ae7397b798a3c0d86cef71",
+      "size_bytes": 4963,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/prediction/topics_zero_shot/implementation.py",
+      "sha256": "2c7360b00cc0af56e1f8dade93a4a420ca33ccdda27c2439d3f8c3d9568bc569",
+      "size_bytes": 3867,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/registry.py",
+      "sha256": "cfc7749ccc9fc428f37b4bdd09b701895508b366172bc3eb66bfe432c96c912f",
+      "size_bytes": 14366,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/tests/test_config.py",
+      "sha256": "dc82aa7cfb705ec55b3a0a59eb58d2850985bc18f66b58ba86418ae61c5038d3",
+      "size_bytes": 2392,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/algorithms/tests/test_registry.py",
+      "sha256": "2ae7e8a53a14254894caa7c87beb48596ec056481cf01d8e7d17421e11d0a3fd",
+      "size_bytes": 5143,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/__init__.py",
+      "sha256": "befc66f04ccb4b8ecd766b2f616bd1ecf5267a9b2a7f5df1f44b313caa0a02fc",
+      "size_bytes": 1148,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/algorithms.py",
+      "sha256": "31994db329099396f859a433894c52b280c666b3522524b589ac2ca7f96fd269",
+      "size_bytes": 3211,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/argument_parser.py",
+      "sha256": "0dd83b424a1cc10f26acee82591ff899a76dd9ce40dac7275fcb23d4ce65e845",
+      "size_bytes": 7977,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/hf_to_st_converter.py",
+      "sha256": "b4c889965f1b58546ab4640901c01cf95d05b9b722c36e195c586050a15aee21",
+      "size_bytes": 4380,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/inference.py",
+      "sha256": "520a8d0b8e4ded4cbe543bcdb744a1ed2815cd6acd326d58af20f5899d4e70b1",
+      "size_bytes": 6910,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/load_arguments_from_dataclass.py",
+      "sha256": "044e8973ff98b22b1711a9ca9ca8533a4e772b1ee7962a99cd260c1f1df0171b",
+      "size_bytes": 3848,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/saving.py",
+      "sha256": "a280bf4ad79e2d9b02e9f68de05e30200c8f3c2a0cefb2a0c27922ad193f28da",
+      "size_bytes": 7893,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/trainer.py",
+      "sha256": "dfd4f0747fe26aef3c5fcc147f02f5cf24f7d1b3a088e312b1371cdeca49a6a7",
+      "size_bytes": 6950,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/cli/upload.py",
+      "sha256": "2105fa6e7c066bc84614fbf477801a0243b6feb7294a7352fdd90711c808a0a7",
+      "size_bytes": 8169,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/configuration.py",
+      "sha256": "11497437f3b6c9d5b3b49209d5487d27dedf036ff70402063cd93876c0537479",
+      "size_bytes": 12451,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/conftest.py",
+      "sha256": "f82c8296da61a6563f70be6c91090f8740fe6415dc8894b528b59f6a3e9aafe0",
+      "size_bytes": 1394,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/domains/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/domains/core.py",
+      "sha256": "3b8ad547a916d441bf1759a26f2035992dd5f74809d9f3ed9d8d5b0a0912370b",
+      "size_bytes": 1426,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/domains/materials/__init__.py",
+      "sha256": "45ec321b8e06d5d8f4558dd34a40117425644c624b45eddb572e4c0c86a17203",
+      "size_bytes": 4411,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/domains/materials/protein_encoding.py",
+      "sha256": "7a5b8b4acfe2b60961e43bad5fd8492b221231b44e67ce2d4163fca8ec924904",
+      "size_bytes": 9964,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/domains/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/exceptions.py",
+      "sha256": "35081d21d465f68551e6a46e14ac72f1a0e1de0c470d4bde60fde378e32e718b",
+      "size_bytes": 3746,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/extras/__init__.py",
+      "sha256": "f9bcaf4c04027d57daa8a8e3bb8d8a3f6f93e37950eaaa9a8241067a98e17d6a",
+      "size_bytes": 1312,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/cgcnn/__init__.py",
+      "sha256": "45e01339d754cacfb56a41bca9acc636c23ea9b44133f1e1ec91f0f558a00614",
+      "size_bytes": 1179,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/cgcnn/data.py",
+      "sha256": "4b8ac9112dc9e50fa5a349131833a0b955df5618fddcf446bbe9f2f81a4ab933",
+      "size_bytes": 15749,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/cgcnn/model.py",
+      "sha256": "21014ed7ab9e3d0a2b28072d930568b19521c23cacda8857cb606abd4ce43f08",
+      "size_bytes": 9607,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/crystals_rfc/__init__.py",
+      "sha256": "d7c4656a32722f2f47ff44a8d63e35f431495417bb74528a2e03a5f88c94c7f2",
+      "size_bytes": 1179,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/crystals_rfc/atomic_data.csv",
+      "sha256": "27fbff7f5b9f278e0a1993d3cc9c0132ca99b94d380cb49849ee320d0fafc49d",
+      "size_bytes": 32266,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/crystals_rfc/feature_engine.py",
+      "sha256": "544e538a2f22364436aea00226230b656f7d81e219e2be8b046a192e23f3f593",
+      "size_bytes": 7815,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/crystals_rfc/rf_classifier.py",
+      "sha256": "b85b24465c906dfeb97537d4a67f5e7e9f9aa3cd9ce2d4a06ac2c541d5135cff",
+      "size_bytes": 7256,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/enzeptional/__init__.py",
+      "sha256": "c0b8eacb66ec21467dad68652b6a311d0b52b1cd022df858f4531b6e41c9020e",
+      "size_bytes": 1547,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/enzeptional/tests/__init__.py",
+      "sha256": "9ce0d39ee697084ef247194079535f6eee942b62bade514ce3bf0469ac26b160",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/enzeptional/tests/test_core.py",
+      "sha256": "b17994a4fddea2516bba19186710f6afbd95377abff0d7f2261ddf580d4a4f5f",
+      "size_bytes": 4552,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/enzeptional/tests/test_processing.py",
+      "sha256": "d9b8c232254baf259c255b2f8f11f64887a27714552c732ccec40999737d4832",
+      "size_bytes": 3419,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/__init__.py",
+      "sha256": "400c8ef317d742025035c23746043f0bcb186eaf5bd060b3faf1456dc0a340f0",
+      "size_bytes": 1155,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/arg_parser/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/arg_parser/parser.py",
+      "sha256": "4641b612f2ca784520655f8fdfad98f901f9edd3263aa7b4efc998556f119386",
+      "size_bytes": 7965,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/arg_parser/utils.py",
+      "sha256": "e607cc1cd1f9d40a7bc0f02e75f2a0ae5013db51312528ead5e59543c6e41a67",
+      "size_bytes": 2239,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/dataloader/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/dataloader/data_module.py",
+      "sha256": "295c05901769a42b8adc3879f8a7c80c629242623f96c8025981bf32b7192113",
+      "size_bytes": 7472,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/dataloader/dataset.py",
+      "sha256": "3dac8c1565e1b770a16b1a602ba94a3e0a872cb1d0fa55c8e4c4b672c359f431",
+      "size_bytes": 11806,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/dataloader/sampler.py",
+      "sha256": "e365ca1f1962250a628f07bcda410e3f4a9e6229b4bbfe19983f1871bd4d99ea",
+      "size_bytes": 11674,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/envs/__init__.py",
+      "sha256": "04d3e6545bc7ebe342ed95f76d1546b7590353725a9971e95369377b6a73cdb9",
+      "size_bytes": 2010,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/envs/graph_building_env.py",
+      "sha256": "95c5bbf53510bf80ea68cc6ca2a8e9aec31d1c15b91c8b5661619e1bbe257154",
+      "size_bytes": 27141,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/envs/mol_building_env.py",
+      "sha256": "f56a95dc4ead75a63aca905ea916b212c58db3c3fc033be65be18f99cf87b8e8",
+      "size_bytes": 14389,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/loss/__init__.py",
+      "sha256": "d666ead2c570f194a83d08461eeffa3cd4681a501bf7ae025554d52592b15430",
+      "size_bytes": 1338,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/loss/td_loss.py",
+      "sha256": "1f8644668797062b4b72b5bfce23f4bf78984e8e0a9232b35ecbff5f7cec258d",
+      "size_bytes": 1537,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/loss/trajectory_balance.py",
+      "sha256": "d5cd4d9ff82c9095197afabc2ab4c58495a0c6da585e930720485af3d03d3839",
+      "size_bytes": 19317,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/ml/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/ml/models/__init__.py",
+      "sha256": "d2511844bcda00c053919459f1b2176bfb2715e179f7e1d2c9aff23256c4abc9",
+      "size_bytes": 1346,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/ml/models/graph_transformer.py",
+      "sha256": "236f91ba8990a8aa6b62cc83517b523922dadf8bb3db36c33246844b8fd0ab7f",
+      "size_bytes": 8328,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/ml/models/mxmnet.py",
+      "sha256": "080a5e6c8def2147180cb40063f8034611d3e6c09b5d2d28d30892156797169b",
+      "size_bytes": 34091,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/ml/module.py",
+      "sha256": "b383f362612922cf3280d24c3527ee042ece15304a71e1dbfe124fd0fd1f58fd",
+      "size_bytes": 10671,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/tests/qm9.py",
+      "sha256": "78ec30c2b79942b86aaf2bd1d86e1608dcea473f57c3ff047a905476953168ff",
+      "size_bytes": 8004,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/tests/test_gfn.py",
+      "sha256": "60d0481357bb5ef3cf3e4e87a199b94fe0ca1850d22e5c788cd42fe6dc7fd1df",
+      "size_bytes": 5021,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/train/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/train/core.py",
+      "sha256": "d4ff6aeede3ce1f1de13c5c1ccd6843e8106fdc0ed1b35d61c040171ddf8dc9e",
+      "size_bytes": 5208,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/gflownet/util.py",
+      "sha256": "fa0555c6b1030a2c3fe1ad289e2b9202e5c920d8900e6772e409db2fe4492836",
+      "size_bytes": 5467,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/__init__.py",
+      "sha256": "24089944a96d00073503e5bf58a3c8ca766763078d645bad154afea9237c89e5",
+      "size_bytes": 1178,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/arg_parser/__init__.py",
+      "sha256": "deeee4b71d8354770f48d38b903b75536c214fe83202688f9d36e23d330a9baa",
+      "size_bytes": 1140,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/arg_parser/parser.py",
+      "sha256": "258452176caaa46e571a0fe3193a526792c6a129f31d254b7c42c845c43bdfc3",
+      "size_bytes": 4693,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/arg_parser/utils.py",
+      "sha256": "e607cc1cd1f9d40a7bc0f02e75f2a0ae5013db51312528ead5e59543c6e41a67",
+      "size_bytes": 2239,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/dataloader/__init__.py",
+      "sha256": "afc7663ca76489993c014a6438760e28fed6596787b6fa3924fc64c85b3c95bc",
+      "size_bytes": 1135,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/dataloader/data_module.py",
+      "sha256": "0aea5937b07611b9fd3248e716fe6aed8b397fb97f9f11af5e7198a4cb14c36b",
+      "size_bytes": 8831,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/dataloader/dataset.py",
+      "sha256": "cce8902c1443e5f44a8cde17c1529ca144f324377d6962d58caac127bf99c703",
+      "size_bytes": 18863,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/dataloader/sampler.py",
+      "sha256": "dda22ccb581b39d264ebd26a15b2b9bb5ee7da181a0e1f87d699802ef482be60",
+      "size_bytes": 3216,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/__init__.py",
+      "sha256": "7efa8ec5f5085777db1d8de63c3d7ed806741b53d2846d598f919d111cf43b78",
+      "size_bytes": 1126,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/__init__.py",
+      "sha256": "9cca7ebdc874b3d3a025ce7d70983764246511f5ee9c7a1865e43ab593ddecf4",
+      "size_bytes": 1998,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/activation.py",
+      "sha256": "51386b77e76da1a4c1964df31597c2632737ad8a66a3903d22b62b86051d8772",
+      "size_bytes": 1347,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/base_model.py",
+      "sha256": "8a99bf6de122e0f4d3e9b1c7b3035b46ef70611539f4e8bd083c30bc062f5482",
+      "size_bytes": 5517,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/loss.py",
+      "sha256": "067c57268d47571555587e8e919290ac0cba7353ac59a85b6609820884d1d31f",
+      "size_bytes": 6765,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/mlp_auto_encoder/__init__.py",
+      "sha256": "d2d21a34042b7b76c75a9f88f2e81dd58b78897625a5852510594934571f9b7f",
+      "size_bytes": 1198,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/mlp_auto_encoder/core.py",
+      "sha256": "7ecf2cb57d11134d2c8eb3d75462c62f1556e52d395efce123a296a1c23e05ab",
+      "size_bytes": 8923,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/mlp_predictor/__init__.py",
+      "sha256": "f5d8cf9dcfca401819054f5f2b2f49c0f4cab102942882ba970f3a34995ad56c",
+      "size_bytes": 1194,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/mlp_predictor/core.py",
+      "sha256": "ceddf8a8125331117bb82e7a3448a3b7288fc5c55ada1faf5ce3e77d9eecfea2",
+      "size_bytes": 7160,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/model_builder.py",
+      "sha256": "eb4c1bec230d3c70608eb967ebcd9430f8b4c755ac18c50a452cbdbf010506f9",
+      "size_bytes": 5917,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/module.py",
+      "sha256": "cb72adcb1ba4f6cf66d3273409d3a55d62432700b48d88a4f02540d914957bc9",
+      "size_bytes": 35475,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/no_encoding/__init__.py",
+      "sha256": "47307a175ad1a6e6c371767fb4cec01c8d065699d422d4f4e61803e81026a0c0",
+      "size_bytes": 1190,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/no_encoding/core.py",
+      "sha256": "4e70d699fffe218a3b9eb88ecdfe92febee3a5aef86a675b2a21f0174b7da0b5",
+      "size_bytes": 5797,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/utils.py",
+      "sha256": "6639b62068aa99d260dbeed192823e869934e503533eba2d606ab2b8acd7820d",
+      "size_bytes": 2172,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_mlp/__init__.py",
+      "sha256": "869ae6b4a85bc8af676d63ec72dd3eb8903e038495c27b3502e46c685dbcab17",
+      "size_bytes": 1202,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_mlp/core.py",
+      "sha256": "3b05e2ea8f0053b1195a63e0cd428d75da0c569e9b49584af0d1ed4e2f102097",
+      "size_bytes": 10825,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_rnn/__init__.py",
+      "sha256": "db132bbae0a5811a4e4d916fa79a030107d02fa259057083d3dddab5f5838520",
+      "size_bytes": 1202,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_rnn/core.py",
+      "sha256": "2b209a291ca2ffe0fa563b7dafdc47cc1c3828572c631e5c97d752846d9cb584",
+      "size_bytes": 12917,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_trans/__init__.py",
+      "sha256": "4c612a6f8959181f0b494a76cdceed59f96e7ebb6b7359ad88720bb26c1a1c7b",
+      "size_bytes": 1218,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/models/vae_trans/core.py",
+      "sha256": "5979471bf4c394a2da9d4362389cd54508cb37195fe335709056b4f4a4aeac8a",
+      "size_bytes": 15186,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/ml/module.py",
+      "sha256": "3a524b9223403c68e29d0fa4fbcddae10efb4dc28a5e52a6f2ebfb91916c27b9",
+      "size_bytes": 10081,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/tests/test_tokenizer.py",
+      "sha256": "fa22365aeaf873fe223af7323b0ebd74b41ba1c87a531ac7ad0fa169d7e2c652",
+      "size_bytes": 4984,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/tokenizer/__init__.py",
+      "sha256": "c4e631b39995defa407b3bd3774ad0342e704f78acc4af7000d056774af6556c",
+      "size_bytes": 1281,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/tokenizer/tokenizer.py",
+      "sha256": "e9882611ea5e9624db1fed40be702c41e63a7c96e93cc58a2052f1a51a9f5c7b",
+      "size_bytes": 18134,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/train/__init__.py",
+      "sha256": "2d04475efe9d10fb2bdf5c99da6716f88d882b69893d6e06717773a51abef121",
+      "size_bytes": 1129,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/granular/train/core.py",
+      "sha256": "1eadf2f17e5d3db4edc3df24d5d463f597f5d4652b2ca19609004c67f7217223",
+      "size_bytes": 4482,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/torch/__init__.py",
+      "sha256": "d0e3b82cb0d234ccd7716d1226502f4cf425a21deec8dde8b41971d6a744f324",
+      "size_bytes": 3330,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/frameworks/torch/vae.py",
+      "sha256": "a5db40a3b40d368b7fd6fe1f8d4818819e0138884d4c944f23cd67b364822e68",
+      "size_bytes": 1626,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/__init__.py",
+      "sha256": "118be5723a1e9b51d8a1d0064dce2a9e06b92bcc8710d3487b524c6a540da0f1",
+      "size_bytes": 4518,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/core.py",
+      "sha256": "6f791a301b2e5f40f860c81266ef816fca8c5afa1d479174ce4ef16bafe573ce",
+      "size_bytes": 4893,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/crystals/__init__.py",
+      "sha256": "a2697275e4606af6ead37e37bfacbcbbdf20db394f2a0e609ffa22d8daf7f311",
+      "size_bytes": 2736,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/crystals/core.py",
+      "sha256": "f5e7364cceb3c5505b8f86e596bbaf6c523d43ceb5e14d8bda533829e4f02fec",
+      "size_bytes": 11103,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/molecules/__init__.py",
+      "sha256": "27ce0a6414a83c56e6932b952bda75cb14f5271ab3b020b654443834adaf7191",
+      "size_bytes": 5066,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/molecules/core.py",
+      "sha256": "ceb4e0536b97f04d5ec6f8587e8b10290b998e13c45cf9f9a66660760595ce9c",
+      "size_bytes": 30731,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/molecules/functions.py",
+      "sha256": "336e10daecf1a214f727e568611f11d207622b54e5c01c9671b94da3b41e757c",
+      "size_bytes": 8273,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/proteins/__init__.py",
+      "sha256": "dc6d975ab99e0e48b16e5fa48ec9fa9dedd1f5f69e9e6708554f814cf38d5ae6",
+      "size_bytes": 2483,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/proteins/core.py",
+      "sha256": "1996ed8211b07c41884ac0567137eb6e4676bc3a73a688710c82b496f01412af",
+      "size_bytes": 4991,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/proteins/functions.py",
+      "sha256": "d340e42918a2ddb94dc85f53a9a713c04caf85845160b17ceb62f50df824acd6",
+      "size_bytes": 4925,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/scorer.py",
+      "sha256": "829b825e90d5df6e19cfb877788848beaae4052d58dd886d16c61df5073de7ff",
+      "size_bytes": 6581,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/scores/__init__.py",
+      "sha256": "45f2fe043df3f9c1170a234af54a63053450c1dbed51388b4010dfca3d6642cb",
+      "size_bytes": 1673,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/scores/core.py",
+      "sha256": "4d7c225993cc01335703f8255507863c61a05fe57a822e789aace08eb87bf041",
+      "size_bytes": 11408,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/tests/1000041.cif",
+      "sha256": "0bcd6c330ab41e08fc3cc8b1c7b3edbc11655ec39cc0afad185883cd96f8df91",
+      "size_bytes": 4568,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/tests/crf_data.csv",
+      "sha256": "a7d1fbf4c2ef081996e9997156990e8f9d0599259b645477edd7f458c21ca31b",
+      "size_bytes": 143,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/tests/test_properties.py",
+      "sha256": "d6962923487a1c69072d4e1a2eaaf1d7f619465507c329d23a4683a51b61a28a",
+      "size_bytes": 9859,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/tests/test_properties_scorer.py",
+      "sha256": "4e60240ccae6b922dfb52fb9733fd55e0607113e8bfd5b101e3064601783af26",
+      "size_bytes": 9268,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/properties/utils.py",
+      "sha256": "d7bc370d622a2b881e3c14cd62288c0a2bc0c465007ece124953eb4a1e453a19",
+      "size_bytes": 7948,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/py.typed",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/s3.py",
+      "sha256": "5df8384660bdf60f2067c5b15ac7a7676805c4248005f22d3f3d71edb99978a1",
+      "size_bytes": 8377,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/tests/test_configuration.py",
+      "sha256": "79da66f4b7391cc66c18a10dcf49fa89c1d90a8df528e480afe3f402becf72cc",
+      "size_bytes": 2106,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/tests/test_exceptions.py",
+      "sha256": "04fa4950a2187dd625cf748bfad147873e337e8f3222b0a97a009f657ed17222",
+      "size_bytes": 2254,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/tests/utils.py",
+      "sha256": "fb56b8e6010002b4927a6feeb061bd87b2ed2feada5a4501787ab8b51c8a9391",
+      "size_bytes": 2423,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/__init__.py",
+      "sha256": "9560e8a1fc740210af1578ca0dbb4d0967c2fe6754a7a907aee5f32fc7c3b2e5",
+      "size_bytes": 9744,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/cgcnn/__init__.py",
+      "sha256": "77294088ba0cf215c7a83b4d96120f51d5c02b8e0597fcfe22f803c615a39316",
+      "size_bytes": 1155,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/cgcnn/core.py",
+      "sha256": "8394c18f06c64dcf020d91d5a77d7d639bc65704f7b8270d784b9b964a382691",
+      "size_bytes": 24878,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/core.py",
+      "sha256": "963bc41120c36a99a2951758989b2d21bdc885556e423754569ba9930a6f0539",
+      "size_bytes": 1573,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/crystals_crf/__init__.py",
+      "sha256": "5e073b218d7d53fa4c1fbbfd50e9c2dd359340d2a08a0903a42009b6a0078770",
+      "size_bytes": 1162,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/crystals_crf/core.py",
+      "sha256": "46142c37987b9d47494645c62a8047c29c2df37cd7e661a76626665db87d3380",
+      "size_bytes": 3974,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/diffusion/__init__.py",
+      "sha256": "6bd9c44685be6a9f1965ce704ac95d28ed6851c7d7148e86f10509e3120753ae",
+      "size_bytes": 1159,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/diffusion/core.py",
+      "sha256": "6fdc3e3a78768ef553ccc8af3233f0d95aa9976f994281fd8637b883c0bde490",
+      "size_bytes": 16237,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/guacamol_baselines/__init__.py",
+      "sha256": "a0d1db6c3781ab79498f92e037b3aba48e35437ad6a01213f3359822eee4862d",
+      "size_bytes": 1169,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/guacamol_baselines/core.py",
+      "sha256": "14e4e00aaad4b3037eeaeacdf4a9f7fd3ec0e20b4f9c00e84bc079c0f59f45ec",
+      "size_bytes": 2731,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/guacamol_baselines/smiles_lstm/__init__.py",
+      "sha256": "dc15b805b805324d982fbba52b3dd3a15f394def8e360b17ff0e4225786516d6",
+      "size_bytes": 1170,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/guacamol_baselines/smiles_lstm/core.py",
+      "sha256": "3e6454d454787bd9faedbde7a04f34e356c9bb9283057f81e14e10af2a35f740",
+      "size_bytes": 3478,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/mock_training_pipeline.json",
+      "sha256": "84916706682a171d71867ae0415038a2933acbc60307e204c20c37463527c263",
+      "size_bytes": 400,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/__init__.py",
+      "sha256": "82858b7ea528acd83a932398ff3676b740317fd905dfd5b897ed9883ee4ec5d6",
+      "size_bytes": 1166,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/core.py",
+      "sha256": "1e632689dbbd50eb6ded3f40c44ce07d6127122aa867efdd697cc733ba3c6447",
+      "size_bytes": 3596,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/organ/__init__.py",
+      "sha256": "b55c13eff83758dc10de48e4b0dc5d2973e7adc22d4d32c4027de3e0f29e8841",
+      "size_bytes": 1161,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/organ/core.py",
+      "sha256": "6d74203cdabd1a24c152b5486c3009832bbb26305f3f808cd4c6c16a45844e50",
+      "size_bytes": 6037,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/vae/__init__.py",
+      "sha256": "0538da8ceb1ea9e4d20c52ad048f21f310e70dd79fb32f62c0d734983386a53c",
+      "size_bytes": 1159,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/moses/vae/core.py",
+      "sha256": "2773ccea0419a8336301e0514fb2e7ca7fab9173eca3db1d2371ffa0f479aa9a",
+      "size_bytes": 5319,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/paccmann/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/paccmann/core.py",
+      "sha256": "41f35445a436314ac13eb9bc07b28aef0e7b112d0f6d36fbcd8bcff9ed1fc486",
+      "size_bytes": 5529,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/paccmann/vae/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/paccmann/vae/core.py",
+      "sha256": "c2a23d9a2571a634067f66b3759f4443d4da44f5dc53a2ee26f3b4fdd18b58b0",
+      "size_bytes": 13987,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/gflownet/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/gflownet/core.py",
+      "sha256": "1d9bbbaa55aa46c6743f20d5cf7df7f5cd430d7131ff823f5619b19297ede36f",
+      "size_bytes": 16893,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/granular/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/granular/core.py",
+      "sha256": "16e963633d9a167088f2e05edf902ffbfaabe7331b1fa6315a705ee5c421a91e",
+      "size_bytes": 8062,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/molformer/__init__.py",
+      "sha256": "cc921d6e323a4f910fbd6439be3b70d9e5c90670373ab2a856867ea558245fc0",
+      "size_bytes": 1159,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/pytorch_lightning/molformer/core.py",
+      "sha256": "37bc09174c8cd81759ce325e3839c02c0c9bf293868c4893b4cd9ff72c3e1138",
+      "size_bytes": 16070,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/regression_transformer/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/regression_transformer/core.py",
+      "sha256": "05f68eeda720a37c0b6b8b4db7a691184be8ebc0c27362bbce39325e09296fbc",
+      "size_bytes": 7584,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/regression_transformer/implementation.py",
+      "sha256": "5bbe920b45feb64414792c9d285e665d59550d2d812925762a726a83128c645c",
+      "size_bytes": 15316,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/regression_transformer/utils.py",
+      "sha256": "857c17c4383c41d4ad2a0d69da0f8f8af70ee5450654c94c66fc1e36dc920ad0",
+      "size_bytes": 16473,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/terminator_training.json",
+      "sha256": "de67fcba903af1d14a9c6e67287a30df4271430d78b8c2592c419bb0d94817eb",
+      "size_bytes": 4299,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/1000041.cif",
+      "sha256": "0bcd6c330ab41e08fc3cc8b1c7b3edbc11655ec39cc0afad185883cd96f8df91",
+      "size_bytes": 4568,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/1000050.cif",
+      "sha256": "24a55d104a2e6781e61bc3b597e17aeb3da4324f92127298a0e5f098b375db5d",
+      "size_bytes": 2416,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/1101051.cif",
+      "sha256": "a2d9a6ad73b51c1e8aec4033b0424c5c20984b96abd6508f7f4f399ef4f4e848",
+      "size_bytes": 2407,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/1507756.cif",
+      "sha256": "8ed029c6d426a32d017e19a9882ae91dacf6df3a7ade0eca587b67e0100baa9c",
+      "size_bytes": 2389,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/7206075.cif",
+      "sha256": "73de943d4bcb1928513c0b7c680a5c4cba0cae240fc0bff35d6fbe8e9686cab0",
+      "size_bytes": 3286,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/9000046.cif",
+      "sha256": "5ae91d86612fa4335d2c3a50bec30878e402277b38ecdfb31e9e145b23caee41",
+      "size_bytes": 2183,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/9009743.cif",
+      "sha256": "de7ee558a95ce2ff0125faba37da3e7e23bf12acb538b08860e4d138c27fff7d",
+      "size_bytes": 2303,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/9011050.cif",
+      "sha256": "08131b8616a9b2ecdedfbb1a578c0a7d72e4d712b7408f4b7abd65862a3202f1",
+      "size_bytes": 4985,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/9011998.cif",
+      "sha256": "2e22f010208d4b9bb3b6551b465e74b27111f4663a7ec10c257a77ddb1788e00",
+      "size_bytes": 5030,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/9012304.cif",
+      "sha256": "bb722b51a0e4aadf1f81595f3f54e3175573fefb4fb7718287d1994b657cf70a",
+      "size_bytes": 5080,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/atom_init.json",
+      "sha256": "cb90bd2257dbf8cfc4e6b2b6d4348d4616e8e9680f1339b1461137032e0f1894",
+      "size_bytes": 28392,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/cgcnn-sample/id_prop.csv",
+      "sha256": "f9908642fde88bcc89b4598e61cace20cda6d3b60352ccec703a625dd7ebcf08",
+      "size_bytes": 99,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/crystals_rfc_sample.csv",
+      "sha256": "daecf2922080ecf0129a444383f43d86224d5131f9d94da6c4ddd88b70b37117",
+      "size_bytes": 1130,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/lm_example.jsonl",
+      "sha256": "4cd57c0cc4ce783f32769b000a64a3f00c25b496bba2a5d422afb26090e520d6",
+      "size_bytes": 5032,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/molecules.csv",
+      "sha256": "7ba859a6b929b6e1953175ad5ee81f82107c6494e936e9cb4b0fc4cfccecbdc7",
+      "size_bytes": 739,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/molecules.smi",
+      "sha256": "4262e79631e317f5d169ec75c56da18c126c64ab70255f95420086d34f17ec88",
+      "size_bytes": 1093,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/molecules.smiles",
+      "sha256": "b22c227c9691ea8a48f48d58708dd59cfa98017c5de3f3c69d5e5fa018e11a1a",
+      "size_bytes": 596,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/regression_transformer_copolymer_raw.csv",
+      "sha256": "e51d65997c418c3527fa8263b61616eb15df6e58da596a2e5978e26b30b90224",
+      "size_bytes": 296,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/regression_transformer_raw.csv",
+      "sha256": "fc5271b3efb2e6fba50bf554434f25605df9b9d0f842021e38ba3f12a73d3992",
+      "size_bytes": 718,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_argument_parser.py",
+      "sha256": "fdf13e919f8554d8edce59fdef0055a57b991ef187b489197741628af126cd07",
+      "size_bytes": 5332,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_cgnn.py",
+      "sha256": "22881834163bb66b1c7e6a98ab82c75d18c680ecbbfd176d2fc099a30be366e4",
+      "size_bytes": 2517,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_crystals_rfc.py",
+      "sha256": "bedd0f3c99a5daa1284350708f3f7c548f83c45aee779a11b72ccb1c6bb03978",
+      "size_bytes": 2126,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_diffusion.py",
+      "sha256": "bde24ee2a4bbbc62afada766be383bcff9bb4985ade296663db9806f2967cf33",
+      "size_bytes": 3332,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_gflownet.py",
+      "sha256": "1714127a7ae455db0ed07ecc69832ef5fa7d04f8d3e63217337ea08ca62cf31a",
+      "size_bytes": 4940,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_guacamol_baselines_smiles_lstm.py",
+      "sha256": "f19292e5dee9498746d431449ac437b57d8c6943c61bfc9ff9dfebba0464e2ea",
+      "size_bytes": 2378,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_moses_organ.py",
+      "sha256": "ff2384af750106289abfe22e5bc89e55b6168092b94b6e93dcb6bf7d4c35236f",
+      "size_bytes": 3444,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_moses_vae.py",
+      "sha256": "3aed35f842ed77a6454358b1e9e2d9114033da7da087742b1824c1c2e75663f0",
+      "size_bytes": 3343,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_paccmann_vae.py",
+      "sha256": "f0d534d5b8c1568559bc06bcc00f960b8070713136d1222782a4fc7384be73bf",
+      "size_bytes": 3054,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_pipelines.py",
+      "sha256": "7e767936f90a52f95f09ed970df79d00d849c70e1ad55f44f21caca27c4b8f8b",
+      "size_bytes": 2985,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_regression_transformer.py",
+      "sha256": "8445acded58edc11f84345f2d9c4560453442495fb57f3c94850eaedc3747edb",
+      "size_bytes": 7752,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_torchdrug_gcpn.py",
+      "sha256": "e944d4cb2c6e4e523f8b468c272fbe2364aea37736c9d242f39bdcde890a0829",
+      "size_bytes": 3427,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/tests/test_training_torchdrug_graphaf.py",
+      "sha256": "bf02b033812ee0d5794dd594d8ac5b3f7187079a9c0231854b925877df4158b5",
+      "size_bytes": 3294,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/__init__.py",
+      "sha256": "bf0469552ca9c0e40a722947018ee4ffaa503e9937d9aee0effc27b8c977359c",
+      "size_bytes": 2578,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/core.py",
+      "sha256": "03e7e376bbdcbf38f3816440c2fb8174f7f0896aac6dc793476015624997745c",
+      "size_bytes": 7801,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/dataset.py",
+      "sha256": "aa579c9eef0fc5e2e71aac8cba84405c060f8afb3c93b1ec7f57180286a31759",
+      "size_bytes": 3617,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/gcpn/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/gcpn/core.py",
+      "sha256": "fdca307d984ab279678048ede0c2a5fcd82aadbd65881600c68fecd6be3c6cc6",
+      "size_bytes": 11880,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/graphaf/__init__.py",
+      "sha256": "89802c152a84171e46589f30cd6ba8e66bf61198f71564a5d427985cf64ec323",
+      "size_bytes": 1109,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/graphaf/core.py",
+      "sha256": "48b546304467c5496694eb6c78049bfad6feee813fd5434bc2e9ea2b5192a690",
+      "size_bytes": 13413,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/src/gt4sd/training_pipelines/torchdrug/unpatch.py",
+      "sha256": "963591be758b3fc4d004a85a9ed01038655a3ed79334fe6003bc5f98e13591f5",
+      "size_bytes": 7164,
+      "symlink_reference": false
+    },
+    {
+      "path": "gt4sd-core-main/vcs_requirements.txt",
+      "sha256": "b78194ae8dfb516822f12c9c9de978759e2c70cfd422474d3445e05aea242e00",
+      "size_bytes": 827,
+      "symlink_reference": false
+    }
+  ],
+  "source_execution_authorized": false
+}

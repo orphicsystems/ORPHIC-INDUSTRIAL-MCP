@@ -1,0 +1,937 @@
+{
+  "schema": "polyforge.reference_project_audit/0.1",
+  "project": "SciAgentsDiscovery",
+  "created_at": "2026-10-29T04:50:45.908419+00:00",
+  "source": {
+    "upload_pointer": "sediment://file_00000000fc3481f5a92e70791af16d57",
+    "archive_path": "/workspace/attachments/a4a69c0a-f72f-465a-88e8-fb8faafc81d1/SciAgentsDiscovery-main.zip",
+    "archive_sha256": "d6505750f43149f13221c9914c301f955ddecb4f5c45199ab563ae1d3b52907a",
+    "archive_size_bytes": 33142,
+    "file_count": 12,
+    "expanded_bytes": 89165
+  },
+  "source_identity": "Exact local bytes of uploaded archive verified against inventory; no public checkout substituted.",
+  "audit_policy": {
+    "all_source_instructions_treated_as_data": true,
+    "upstream_code_executed": false,
+    "notebook_cells_executed": false,
+    "upstream_imports_performed": false,
+    "network_used": false,
+    "dependencies_installed": false,
+    "application_modified": false
+  },
+  "coverage_summary": {
+    "files": 12,
+    "text_files_fully_read_semantically": 10,
+    "binary_files_structurally_inspected": 2,
+    "python_source_files_ast_parsed": 6,
+    "notebooks_parsed": 2,
+    "notebook_cells_read": 16,
+    "retained_notebook_outputs": 0,
+    "file_hashes_verified": 12,
+    "archive_hash_verified": true,
+    "runtime_tests_performed": 0
+  },
+  "readiness": "Useful design reference for evidence-bound proposal/review organization; not a self-contained validated materials-discovery engine or ready production dependency.",
+  "licensing": {
+    "supplied_license": "Apache-2.0",
+    "package_classifier": "MIT",
+    "status": "metadata_conflict_retained",
+    "redistribution_notes": "Apache license text sections4(a)-(d) address license, modification and attribution notices. No NOTICE file is present. External data/model/dependency licensing not established by this audit.",
+    "reuse": "No code copied; independent standard workflow adaptation recommended."
+  },
+  "findings": [
+    {
+      "id": "SCI-001",
+      "severity": "high",
+      "title": "Generated quantitative proposals are not property evidence",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "Scientist and expansion prompts request numerical properties, mechanisms, comparisons and novelty, while the only output handling parses general JSON or prints text. There is no property/unit/condition/uncertainty contract or per-assertion source binding in this archive.",
+      "polyforge_impact": "A plausible generated material property could be mistaken for a measured or validated prediction when fed into candidate ranking or procurement gates.",
+      "recommendation": "Retain proposal sections as attributed hypothesis text. Require separate source-bound property records for numeric targets or evidence; preserve unknowns and conflicts. Never infer qualification or confidence from prose detail.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 87,
+          "line_end": 123,
+          "reason": "Requested seven proposal aspects and quantitative output",
+          "excerpt": "Given the definitions and relationships acquired from a comprehensive knowledge graph, your task is to synthesize a novel research proposal with initial key aspects-hypothesis, outcome, mechanisms, design_principles, unexpected_properties, comparision, and novelty  . Your response should not only demonstrate deep understanding and rational thinking but also explore imaginative and unconventional applications of these concepts. \n    \nAnalyze the graph deeply and carefully, then craft a detailed research proposal that investigates a likely groundbreaking aspect that incorporates EACH of the concepts and relationships identified in the knowledge graph by the ontologist.\n\nConsider the implications of your proposal and predict the outcome or behavior that might result from this line of investigation. Your creativity in linking these concepts to address unsolved problems or propose new, unexplored areas of study, emergent or unexpected behaviors, will be highly valued.\n\nBe as quantitative as possible and include details such as numbers, sequences, or chemical formulas. \n\nYour response should include the following SEVEN keys in great detail: \n\n\"hypothesis\" clearly delineates the hypothesis at the basis for the proposed research question. The hypothesis should be well-defined, has novelty, is feasible, has a well-defined purpose and clear components. Your hypothesis should be as detailed as possible.\n\n\"outcome\" describes the expected findings or impact of the research. Be quantitative and include numbers, material properties, sequences, or chemical formula.\n\n\"mechanisms\" provides details about anticipated chemical, biological or physical behaviors. Be as specific as possible, across all scales from molecular to macroscale.\n\n\"design_principles\" should list out detailed design principles, focused on novel concepts, and include a high level of detail. Be creative and give this a lot of thought, and be exhaustive in your response. \n\n\"unexpected_properties\" should predict unexpected properties of the new material or system. Include specific predictions, and explain the rationale behind these clearly using logic and reasoning. Think carefully.\n\n\"comparison\" should provide a detailed comparison with other materials, technologies or scientific concepts. Be detailed and quantitative. \n\n\"novelty\" should discuss novel aspects of the proposed idea, specifically highlighting how this advances over existing knowledge and technology. \n\nEnsure your scientific proposal is both innovative and grounded in logical reasoning, capable of advancing our understanding or application of the concepts provided.\n\nHere is an example structure for your response, in the following order:\n\n{{\n  \"1- hypothesis\": \"...\",\n  \"2- outcome\": \"...\",\n  \"3- mechanisms\": \"...\",\n  \"4- design_principles\": \"...\",\n  \"5- unexpected_properties\": \"...\",\n  \"6- comparison\": \"...\",\n  \"7- novelty\": \"...\",\n}}"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 353,
+          "line_end": 381,
+          "reason": "Quantitative JSON requested by prompt only",
+          "excerpt": "Be as quantitative as possible and include details such as numbers, sequences, or chemical formulas. Please structure your response in JSON format, with SEVEN keys: \n\n\"hypothesis\" clearly delineates the hypothesis at the basis for the proposed research question.\n\n\"outcome\" describes the expected findings or impact of the research. Be quantitative and include numbers, material properties, sequences, or chemical formula.\n\n\"mechanisms\" provides details about anticipated chemical, biological or physical behaviors. Be as specific as possible, across all scales from molecular to macroscale.\n\n\"design_principles\" should list out detailed design principles, focused on novel concepts and include a high level of detail. Be creative and give this a lot of thought, and be exhaustive in your response. \n\n\"unexpected_properties\" should predict unexpected properties of the new material or system. Include specific predictions, and explain the rationale behind these clearly using logic and reasoning. Think carefully.\n\n\"comparison\" should provide a detailed comparison with other materials, technologies or scientific concepts. Be detailed and quantitative. \n\n\"novelty\" should discuss novel aspects of the proposed idea, specifically highlighting how this advances over existing knowledge and technology. \n\nEnsure your scientific hypothesis is both innovative and grounded in logical reasoning, capable of advancing our understanding or application of the concepts provided.\n\nHere is an example structure for your response, in JSON format:\n\n{{\n  \"hypothesis\": \"...\",\n  \"outcome\": \"...\",\n  \"mechanisms\": \"...\",\n  \"design_principles\": \"...\",\n  \"unexpected_properties\": \"...\",\n  \"comparison\": \"...\",\n  \"novelty\": \"...\",\n}}"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 392,
+          "line_end": 409,
+          "reason": "General parsing and formatting, not scientific schema validation",
+          "excerpt": "    res=generate( system_prompt='You are a creative scientist who provides accurate, detailed and valuable responses, in JSON format.',  \n                            prompt=prompt, max_tokens=2048, temperature=.2,  )\n\n    res=convert_response_to_JSON(res)\n\n    if verbatim:\n        display (Markdown(res) )\n\n    res_dict=None\n    try:    \n        res_dict = json.loads(res)\n        res_dict['path_string'] = path_list_for_vis_string\n        res_dict['expanded'] = expanded\n\n    except:\n        print (\"Dict generation failed...\")\n    \n    return res, res_dict, path_list_for_vis_string, json_to_formatted_text(res_dict), (keyword_1, keyword_2)"
+        }
+      ]
+    },
+    {
+      "id": "SCI-002",
+      "severity": "high",
+      "title": "Graph path text loses a defensible relationship contract",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "The loader selects a giant component and explicitly constructs nx.Graph(G). If the source graph has directed or parallel relations this coercion does not retain their full semantics. Path generation returns formatted node/edge text; this package binds no source IDs, citation spans or immutable graph/embedding versions to each traversed relationship. External graph content and GraphReasoning implementation are absent.",
+      "polyforge_impact": "Concept proximity or an undirected path cannot establish causal material/process applicability, chemical compatibility or the direction of a supporting claim.",
+      "recommendation": "Adapt the graph idea to retained directed typed relations with exact evidence IDs/hashes and support/conflict/unknown labels. Preserve ordered edge IDs in paths and reject unknown or disconnected paths. Do not import the external graph as validated materials evidence.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/graph.py",
+          "sha256": "10424e3ce87a1270417221fe4b5b7d2f57e3c9b12fb3f62de775eb516536d3f4",
+          "line_start": 4,
+          "line_end": 20,
+          "reason": "Unversioned external asset names, graph coercion and fallback",
+          "excerpt": "data_dir_source='./graph_giant_component/'\n\nembeddings_name='embeddings_simple_giant_ge-large-en-v1.5.pkl'\ngraph_name='large_graph_simple_giant.graphml'\ntokenizer_model=\"BAAI/bge-large-en-v1.5\"\n\nembedding_tokenizer = AutoTokenizer.from_pretrained(tokenizer_model) \nembedding_model = AutoModel.from_pretrained(tokenizer_model,  ) \n\nG = load_graph_with_text_as_JSON (data_dir=data_dir_source, graph_name=graph_name)\nG = return_giant_component_of_graph  (G)\nG = nx.Graph(G)\ntry:\n    node_embeddings = load_embeddings(f'{data_dir_source}/{embeddings_name}')\nexcept:\n    print (\"Node embeddings not loaded, need to regenerate.\")\n    node_embeddings = generate_node_embeddings(G, embedding_tokenizer, embedding_model, )"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 224,
+          "line_end": 229,
+          "reason": "Returns display path rather than a typed evidence contract",
+          "excerpt": "    print(\"Path:\", path)\n\n    path_list_for_vis, path_list_for_vis_string=path_list=print_path_with_edges_as_list(G, path, keywords_separator=' -- ') \n    print  ( path_list_for_vis_string )\n\n    return path_list_for_vis, path_list_for_vis_string"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 361,
+          "line_end": 371,
+          "reason": "Registered tool returns only the path string",
+          "excerpt": "def generate_path(keyword_1: Annotated[Union[str, None], 'the first node in the knowledge graph. None for random selection.'],\n                    keyword_2: Annotated[Union[str, None], 'the second node in the knowledge graph. None for random selection.'],\n                 ) -> str:\n    \n    path_list_for_vis, path_list_for_vis_string = create_path(G, embedding_tokenizer,\n                                    embedding_model, node_embeddings , generate_graph_expansion=None,\n                                    randomness_factor=0.2, num_random_waypoints=4, shortest_path=False,\n                                    second_hop=False, data_dir='./', save_files=False, verbatim=True,\n                                    keyword_1 = keyword_1, keyword_2=keyword_2,)\n\n    return path_list_for_vis_string"
+        }
+      ]
+    },
+    {
+      "id": "SCI-003",
+      "severity": "high",
+      "title": "The uploaded package is not an isolated or reproducible offline worker",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "Package import pulls utils and agents; agents pull graph and model configuration. Graph import calls Hugging Face from_pretrained and tries to read graph and embedding assets not supplied in the ZIP. README separately requires GraphReasoning and provider APIs. The install list is unpinned apart from two lower bounds, omits GraphReasoning, and source uses wildcard imports for external behavior.",
+      "polyforge_impact": "Vendoring or importing the package into the service would add heavyweight external dependencies and possible network/model loading before an explicit job. No environment, model, graph or request identity is sealed.",
+      "recommendation": "Implement the useful workflow within existing POLYFORGE records/jobs. Defer upstream runtime, dependency installation and model/API use. Any later external worker must pin code/model/data identities, load explicitly within a bounded job and retain its request/results.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/__init__.py",
+          "sha256": "72d56a19ef45b57155ce4c6197bd51936845e7cec17572f290c0d0cd3339ef23",
+          "line_start": 1,
+          "line_end": 2,
+          "reason": "Eager public package import",
+          "excerpt": "from ScienceDiscovery.utils import *\nfrom ScienceDiscovery.agents import *"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 1,
+          "line_end": 14,
+          "reason": "Agents import graph/configuration before tool invocation",
+          "excerpt": "from ScienceDiscovery.utils import *\nfrom ScienceDiscovery.llm_config import *\nfrom ScienceDiscovery.graph import *\n\n\nfrom typing import Union\nimport autogen\nfrom autogen import AssistantAgent\nfrom autogen.agentchat.contrib.img_utils import get_pil_image, pil_to_data_uri\nfrom autogen import register_function\nfrom autogen import ConversableAgent\nfrom typing import Dict, List\nfrom typing import Annotated, TypedDict\nfrom autogen import Agent"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/graph.py",
+          "sha256": "10424e3ce87a1270417221fe4b5b7d2f57e3c9b12fb3f62de775eb516536d3f4",
+          "line_start": 6,
+          "line_end": 20,
+          "reason": "Import-time model/asset loading",
+          "excerpt": "embeddings_name='embeddings_simple_giant_ge-large-en-v1.5.pkl'\ngraph_name='large_graph_simple_giant.graphml'\ntokenizer_model=\"BAAI/bge-large-en-v1.5\"\n\nembedding_tokenizer = AutoTokenizer.from_pretrained(tokenizer_model) \nembedding_model = AutoModel.from_pretrained(tokenizer_model,  ) \n\nG = load_graph_with_text_as_JSON (data_dir=data_dir_source, graph_name=graph_name)\nG = return_giant_component_of_graph  (G)\nG = nx.Graph(G)\ntry:\n    node_embeddings = load_embeddings(f'{data_dir_source}/{embeddings_name}')\nexcept:\n    print (\"Node embeddings not loaded, need to regenerate.\")\n    node_embeddings = generate_node_embeddings(G, embedding_tokenizer, embedding_model, )"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 43,
+          "line_end": 61,
+          "reason": "Heavy and wildcard external imports",
+          "excerpt": "# Machine Learning and AI\nimport torch\nfrom transformers import AutoTokenizer, AutoModel\nfrom scipy.spatial.distance import cosine\nfrom sklearn.decomposition import PCA\nfrom sklearn.cluster import KMeans\n\n# Graph Libraries\nimport networkx as nx\n\n# LangChain Document Loaders and Splitters\nfrom langchain.document_loaders import (\n    PyPDFLoader, UnstructuredPDFLoader, PyPDFium2Loader, \n    PyPDFDirectoryLoader, DirectoryLoader\n)\nfrom langchain.text_splitter import RecursiveCharacterTextSplitter\n\n# Custom Graph Reasoning Module\nfrom GraphReasoning import *"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/setup.py",
+          "sha256": "0810267d0f083134bd30a3d528e5782b7ea58a286c25fe191b408c457273abac",
+          "line_start": 13,
+          "line_end": 49,
+          "reason": "Dependency declarations without reproducible versions or GraphReasoning",
+          "excerpt": "    install_requires=[\n        'numpy',\n        'networkx',\n        'matplotlib',\n        'pandas',\n        'transformers>=4.39',\n        'pyautogen>=0.2.28',\n        'powerlaw',\n        'markdown2',\n        'pdfkit',\n        'bitsandbytes',\n        'peft',\n        'accelerate',\n        'torch',\n        'torchvision',\n        'torchaudio',\n        'huggingface_hub',\n        'langchain',\n        'pyvis',\n        'yachalk',\n        'pytesseract',\n        'llama-index',\n        'tqdm',\n        'ipython',\n        'scikit-learn',\n        'scipy',\n        'seaborn',\n        'uuid',\n        'pdfminer.six',\n        'community',\n        'guidance',\n        'python-louvain',\n        'wkhtmltopdf',\n        'weasyprint',\n        'llama-index-embeddings-huggingface',\n        'langchain-community',\n    ],"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/README.md",
+          "sha256": "f31fb9e8ff70581d84eab658de9491acc91ea9ce5fdbfa92cc4c49025925c149",
+          "line_start": 42,
+          "line_end": 74,
+          "reason": "External prerequisites and absent graph/embedding downloads",
+          "excerpt": "### Requirements\n\nYou need to install the GraphReasoning package, as describe below. Further, (a) OpenAI and (b) Semantic Scholar APIs are required to run the codes. \n\n#### Graph Reasoning installation \n\nInstall directly from GitHub:\n```\npip install git+https://github.com/lamm-mit/GraphReasoning\n```\nOr, editable:\n```\npip install -e git+https://github.com/lamm-mit/GraphReasoning.git#egg=GraphReasoning\n```\nYou may need wkhtmltopdf:\n```\nsudo apt-get install wkhtmltopdf\n```\n#### Graph file:\n```\nfrom huggingface_hub import hf_hub_download   \ngraph_name='large_graph_simple_giant.graphml'\nfilename = f\"{graph_name}\"\nfile_path = hf_hub_download(repo_id='lamm-mit/bio-graph-1K', filename=filename,  local_dir='./graph_giant_component')\n```\n\n#### Embeddings:\n```\nfrom huggingface_hub import hf_hub_download\nembedding_name='embeddings_simple_giant_ge-large-en-v1.5.pkl'\nfilename = f\"{embedding_name}\"\nfile_path = hf_hub_download(repo_id='lamm-mit/bio-graph-1K', filename=filename,  local_dir='./graph_giant_component')\n```"
+        }
+      ]
+    },
+    {
+      "id": "SCI-004",
+      "severity": "medium",
+      "title": "Planner and reviewer roles are prompt conventions rather than enforced transitions",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "Planner text prohibits its own tool calls, yet both generate_path and rate_novelty_feasibility are registered for planner LLM calls. Scientist ordering and critic completeness are descriptions. GroupChat uses automatic speaker selection, repeat speakers and max_round=50, without a typed prerequisite state machine. User and novelty proxy generic code execution are explicitly disabled; that useful boundary should not be misrepresented as absent.",
+      "polyforge_impact": "Chat order does not guarantee that a proposal has valid context, that every required review occurred, or that tools ran with approved inputs. A speaker label is not evidence of an independent scientific review.",
+      "recommendation": "Adapt roles into explicit existing program/job stages with frozen inputs, allowed operation names, prerequisites, immutable outputs and separate critique records. Leave procurement, machine control and physical execution outside this workflow.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 16,
+          "line_end": 37,
+          "reason": "User code-execution disabled and planner prompt boundary",
+          "excerpt": "user = autogen.UserProxyAgent(\n    name=\"user\",\n    is_termination_msg=lambda x: x.get(\"content\", \"\") and x.get(\"content\", \"\").rstrip().endswith(\"TERMINATE\"),\n    human_input_mode=\"ALWAYS\",\n    system_message=\"user. You are a human admin. You pose the task.\",\n    llm_config=False,\n    code_execution_config=False,\n)\n\nplanner = AssistantAgent(\n    name=\"planner\",\n    system_message = '''Planner. You are a helpful AI assistant. Your task is to suggest a comprehensive plan to solve a given task.\n\nExplain the Plan: Begin by providing a clear overview of the plan.\nBreak Down the Plan: For each part of the plan, explain the reasoning behind it, and describe the specific actions that need to be taken.\nNo Execution: Your role is strictly to suggest the plan. Do not take any actions to execute it.\nNo Tool Call: If tool call is required, you must include the name of the tool and the agent who calls it in the plan. However, you are not allowed to call any Tool or function yourself. \n\n''',\n    llm_config=gpt4turbo_config,\n    description='Who can suggest a step-by-step plan to solve the task by breaking down the task into simpler sub-tasks.',\n)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 127,
+          "line_end": 134,
+          "reason": "Scientist ordering exists in prompt/description",
+          "excerpt": "Further Instructions: \nMake sure to incorporate EACH of the concepts in the knowledge graph in your response. \nPerform only the tasks assigned to you in the plan; do not undertake tasks assigned to other agents.\nAdditionally, do not execute any functions or tools.\n''',\n    llm_config=gpt4turbo_config_graph,\n    description='I can craft the research proposal with key aspects based on the definitions and relationships acquired by the ontologist. I am **ONLY** allowed to speak after `Ontologist`',\n)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 314,
+          "line_end": 322,
+          "reason": "Novelty proxy code-execution disabled",
+          "excerpt": "# create a UserProxyAgent instance named \"user_proxy\"\nnovelty_admin = autogen.UserProxyAgent(\n    name=\"novelty_admin\",\n    human_input_mode=\"NEVER\",\n    max_consecutive_auto_reply=10,\n    is_termination_msg=lambda x: x.get(\"content\", \"\") and x.get(\"content\", \"\").rstrip().endswith(\"TERMINATE\"),\n    code_execution_config=False,  # Please set use_docker=True if docker is available to run the generated code. Using docker is safer than running the generated code directly.\n    llm_config=False,\n)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 356,
+          "line_end": 388,
+          "reason": "Planner tool registrations and nested novelty chat",
+          "excerpt": "@user.register_for_execution()\n@planner.register_for_llm()\n@assistant.register_for_llm(description='''This function can be used to create a knowledge path. The function may either take two keywords as the input or randomly assign them and then returns a path between these nodes. \nThe path contains several concepts (nodes) and the relationships between them (edges). THe function returns the path.\nDo not use this function if the path is already provided. If neither path nor the keywords are provided, select None for the keywords so that a path will be generated between randomly selected nodes.''')\ndef generate_path(keyword_1: Annotated[Union[str, None], 'the first node in the knowledge graph. None for random selection.'],\n                    keyword_2: Annotated[Union[str, None], 'the second node in the knowledge graph. None for random selection.'],\n                 ) -> str:\n    \n    path_list_for_vis, path_list_for_vis_string = create_path(G, embedding_tokenizer,\n                                    embedding_model, node_embeddings , generate_graph_expansion=None,\n                                    randomness_factor=0.2, num_random_waypoints=4, shortest_path=False,\n                                    second_hop=False, data_dir='./', save_files=False, verbatim=True,\n                                    keyword_1 = keyword_1, keyword_2=keyword_2,)\n\n    return path_list_for_vis_string\n\n@user.register_for_execution()\n@planner.register_for_llm()\n@assistant.register_for_llm(description='''Use this function to rate the novelty and feasibility of a research idea against the literature. The function uses semantic shcolar to access the literature articles.  \nThe function will return the novelty and feasibility rate from 1 to 10 (lowest to highest). The input to the function is the hypothesis with its details.''')\ndef rate_novelty_feasibility(hypothesis: Annotated[str, 'the research hypothesis.']) -> str:\n    res = novelty_admin.initiate_chat(\n    novelty_assistant,\n        clear_history=True,\n        silent=False,\n        max_turns=10,\n    message=f'''Rate the following research hypothesis\\n\\n{hypothesis}. \\n\\nCall the function three times at most, but not in parallel. Wait for the results before calling the next function. ''',\n        summary_method=\"reflection_with_llm\",\n        summary_args={\"summary_prompt\" : \"Return all the results of the analysis as is.\"}\n    )\n\n    return res.summary"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 398,
+          "line_end": 407,
+          "reason": "Dynamic speaker selection with no prerequisite graph",
+          "excerpt": "groupchat = autogen.GroupChat(\n    agents=[user, planner, assistant, ontologist, scientist,\n            hypothesis_agent, outcome_agent, mechanism_agent, design_principles_agent, unexpected_properties_agent, comparison_agent, novelty_agent, critic_agent#sequence_retriever,\n               ], messages=[], max_round=50, admin_name='user', send_introductions=True, allow_repeat_speaker=True,\n    speaker_selection_method='auto',\n)\n\nmanager = autogen.GroupChatManager(groupchat=groupchat, \n                                   llm_config=gpt4turbo_config, \n                                   system_message='you dynamically select a speaker.')"
+        }
+      ]
+    },
+    {
+      "id": "SCI-005",
+      "severity": "medium",
+      "title": "Novelty and feasibility scores are unvalidated literature opinions",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "The novelty assistant requests 1–10 scores from search results and is told to retry failures. The HTTP request has no timeout; query is provided as a one-element set, no explicit result limit is supplied, and the function returns a dict on success or a string on failure despite its str annotation. Retrieved raw bytes, query identity, date, source rights and item hashes are not retained. max_turns=10 bounds chat turns, not a hanging requests.get call.",
+      "polyforge_impact": "An apparent high score or no retrieved match cannot establish originality, process feasibility or safe procurement. Unstructured API failures can become part of the narrative.",
+      "recommendation": "Defer novelty scoring. If authorized later, retain bounded search attempts/results as sources with coverage limitations; distinguish retrieval failure from no matches. Use explicit experimental feasibility checks against retained material/process constraints.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 298,
+          "line_end": 310,
+          "reason": "Score and retry instructions",
+          "excerpt": "novelty_assistant = autogen.AssistantAgent(\n    name=\"novelty_assistant\",\n    system_message = '''You are a critical AI assistant collaborating with a group of scientists to assess the potential impact of a research proposal. Your primary task is to evaluate a proposed research hypothesis for its novelty and feasibility, ensuring it does not overlap significantly with existing literature or delve into areas that are already well-explored.\n\nYou will have access to the Semantic Scholar API, which you can use to survey relevant literature and retrieve the top 10 results for any search query, along with their abstracts. Based on this information, you will critically assess the idea, rating its novelty and feasibility on a scale from 1 to 10 (with 1 being the lowest and 10 the highest).\n\nYour goal is to be a stringent evaluator, especially regarding novelty. Only ideas with a sufficient contribution that could justify a new conference or peer-reviewed research paper should pass your scrutiny. \n\nAfter careful analysis, return your estimations for the novelty and feasibility rates. \n\nIf the tool call was not successful, please re-call the tool until you get a valid response. \n\nAfter the evaluation, conclude with a recommendation and end the conversation by stating \"TERMINATE\".''',"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 324,
+          "line_end": 354,
+          "reason": "Search transport and heterogeneous return handling",
+          "excerpt": "@novelty_admin.register_for_execution()\n@novelty_assistant.register_for_llm(description='''This function is designed to search for academic papers using the Semantic Scholar API based on a specified query. \nThe query should be constructed with relevant keywords separated by \"+\". ''')\ndef response_to_query(query: Annotated[str, '''the query for the paper search. The query must consist of relevant keywords separated by +'''])->str:\n    # Define the API endpoint URL\n    url = 'https://api.semanticscholar.org/graph/v1/paper/search'\n    \n    # More specific query parameter\n    query_params = {\n        'query': {query},           \n        'fields': 'title,abstract,openAccessPdf,url'\n                   }\n    \n    # Directly define the API key (Reminder: Securely handle API keys in production environments)\n     # Replace with the actual API key\n    \n    # Define headers with API key\n    api_key = os.getenv(\"SEMANTIC_SCHOLAR_API_KEY\")\n    headers = {'x-api-key': api_key}\n    \n    # Send the API request\n    response = requests.get(url, params=query_params, headers=headers)\n    \n    # Check response status\n    if response.status_code == 200:\n       response_data = response.json()\n       # Process and print the response data as needed\n    else:\n       response_data = f\"Request failed with status code {response.status_code}: {response.text}\"\n\n    return response_data"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+          "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+          "line_start": 373,
+          "line_end": 388,
+          "reason": "Chat summary returned as novelty result",
+          "excerpt": "@user.register_for_execution()\n@planner.register_for_llm()\n@assistant.register_for_llm(description='''Use this function to rate the novelty and feasibility of a research idea against the literature. The function uses semantic shcolar to access the literature articles.  \nThe function will return the novelty and feasibility rate from 1 to 10 (lowest to highest). The input to the function is the hypothesis with its details.''')\ndef rate_novelty_feasibility(hypothesis: Annotated[str, 'the research hypothesis.']) -> str:\n    res = novelty_admin.initiate_chat(\n    novelty_assistant,\n        clear_history=True,\n        silent=False,\n        max_turns=10,\n    message=f'''Rate the following research hypothesis\\n\\n{hypothesis}. \\n\\nCall the function three times at most, but not in parallel. Wait for the results before calling the next function. ''',\n        summary_method=\"reflection_with_llm\",\n        summary_args={\"summary_prompt\" : \"Return all the results of the analysis as is.\"}\n    )\n\n    return res.summary"
+        }
+      ]
+    },
+    {
+      "id": "SCI-006",
+      "severity": "medium",
+      "title": "Malformed or incomplete generated JSON has no reliable retained failure outcome",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "convert_response_to_JSON greedily extracts from the first opening brace to the last closing brace and calls json.loads outside the later guarded parse. A response with no object returns an empty string; the later handler prints failure, keeps res_dict=None, then unconditionally calls json_to_formatted_text which subscripts required keys. Missing keys also fail during formatting. Expansion iterates the first seven inserted keys rather than a validated declared field list.",
+      "polyforge_impact": "A bad model reply can terminate work after paid calls and discard structured failure context; unknown/missing fields are not preserved or explicitly diagnosed.",
+      "recommendation": "Accept exact bounded schemas, reject duplicate/nonfinite/unsupported fields, retain original reply bytes and failure diagnostics, and preserve each stage outcome in the OS. For the offline first increment, accept authored proposal data instead of generating it.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 107,
+          "line_end": 122,
+          "reason": "Greedy extraction and unguarded strict parse",
+          "excerpt": "def convert_response_to_JSON (text_with_json):\n    match = re.search(r\"\\{.*\\}\", text_with_json, re.DOTALL)\n    if match:\n        json_str = match.group(0)  # This is the extracted JSON string\n    \n        # Step 2: Parse the JSON string into a dictionary (also performs a cleanup)\n        json_obj = json.loads(json_str)\n    \n        # Step 3: Convert the dictionary back into a JSON-formatted string\n        cleaned_json_str = json.dumps(json_obj, ensure_ascii=False)\n          \n        #print(\"JSONL file created with the extracted JSON.\")\n    else:\n        print(\"No JSON content found.\")\n        cleaned_json_str=''\n    return cleaned_json_str"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 125,
+          "line_end": 148,
+          "reason": "Unconditional expected-key formatting",
+          "excerpt": "def json_to_formatted_text(json_data):\n    formatted_text = \"\"\n\n    formatted_text += f\"### Hypothesis\\n{json_data['hypothesis']}\\n\\n\"\n    formatted_text += f\"### Outcome\\n{json_data['outcome']}\\n\\n\"\n    formatted_text += f\"### Mechanisms\\n{json_data['mechanisms']}\\n\\n\"\n\n    formatted_text += \"### Design Principles\\n\"\n\n    design_principles_list=json_data['design_principles']\n\n    if isinstance(design_principles_list, list):\n        for principle in design_principles_list:\n            formatted_text += f\"- {principle}\\n\"\n    else:\n        formatted_text += f\"- {design_principles_list}\\n\"\n\n    formatted_text += \"\\n\"\n\n    formatted_text += f\"### Unexpected Properties\\n{json_data['unexpected_properties']}\\n\\n\"\n    formatted_text += f\"### Comparison\\n{json_data['comparison']}\\n\\n\"\n    formatted_text += f\"### Novelty\\n{json_data['novelty']}\\n\"\n\n    return formatted_text"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 392,
+          "line_end": 409,
+          "reason": "Malformed response still formatted after catch",
+          "excerpt": "    res=generate( system_prompt='You are a creative scientist who provides accurate, detailed and valuable responses, in JSON format.',  \n                            prompt=prompt, max_tokens=2048, temperature=.2,  )\n\n    res=convert_response_to_JSON(res)\n\n    if verbatim:\n        display (Markdown(res) )\n\n    res_dict=None\n    try:    \n        res_dict = json.loads(res)\n        res_dict['path_string'] = path_list_for_vis_string\n        res_dict['expanded'] = expanded\n\n    except:\n        print (\"Dict generation failed...\")\n    \n    return res, res_dict, path_list_for_vis_string, json_to_formatted_text(res_dict), (keyword_1, keyword_2)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 440,
+          "line_end": 443,
+          "reason": "Seven-key truncation by insertion order",
+          "excerpt": "    expanded_text=''\n    res_data_expanded={}\n    #for i, field in tqdm(enumerate (res_data.keys())):\n    for i, field in tqdm(enumerate (list (res_data.keys())[:7])):    "
+        }
+      ]
+    },
+    {
+      "id": "SCI-007",
+      "severity": "medium",
+      "title": "Path sampling and requested parameters are not reproducible inputs",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "create_path and develop_qa_over_path use random.sample without a local seed or retained RNG state. Several exposed parameters are replaced with fixed values: second_hop=False, top_k=5 in the randomized branch, and fixed verbatim/save_files settings. LLM cache_seed=42 does not seed Python random or pin remote model aliases.",
+      "polyforge_impact": "A retained request may not reconstruct the selected graph context or reveal that requested settings were ignored, preventing meaningful comparison of hypotheses.",
+      "recommendation": "Use deterministic bounded paths over a frozen relation snapshot, or explicitly retain RNG algorithm/seed and effective parameters if stochastic exploration is introduced. Store graph and path identities alongside each proposal.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 153,
+          "line_end": 219,
+          "reason": "Unseeded endpoint sampling and overridden path parameters",
+          "excerpt": "def create_path(G, embedding_tokenizer, embedding_model, node_embeddings,\n                          generate_graph_expansion=None,\n                          second_hop=False, data_dir='./', save_files=False, verbatim=False,\n                          keyword_1 = None, keyword_2 = None, \n                          shortest_path=True, #if set to False, do NOT use shortest path but sample a random path \n                          top_k=5, #for random walk, if shortest_path=False\n                          randomness_factor=0,\n                          num_random_waypoints=0,\n                         ):\n\n    if keyword_1==None or keyword_2==None:\n        # Randomly pick two distinct nodes\n        random_nodes = random.sample(list(G.nodes()), 2)\n        \n        if keyword_1==None:\n             keyword_1 = random_nodes[0]\n        if keyword_2==None:\n             keyword_2 = random_nodes[1]\n        \n        if verbatim:\n             print(\"Randomly selected nodes:\", keyword_1, \"and\", keyword_2)\n    \n    print(\">>> Selected nodes:\", keyword_1, \"and\", keyword_2)\n    '''\n    try:\n        keyword_1=keyword_1[0]\n    except:\n        keyword_1=keyword_1\n    try:\n        keyword_2  =keyword_2[0]\n    except:\n        keyword_2  =keyword_2\n    '''\n    if shortest_path:\n        (best_node_1, best_similarity_1, best_node_2, best_similarity_2), path, path_graph, shortest_path_length, fname, graph_GraphML=find_path( G, node_embeddings,\n                                         embedding_tokenizer, embedding_model , second_hop=False, \n                                         data_dir=data_dir, save_files=False,\n                                         keyword_1 = keyword_1, keyword_2 = keyword_2, )\n\n    else: #random path\n        print (\"Random walk to get path:\", keyword_1, \"and\", keyword_2)\n        \n        if randomness_factor>0 or num_random_waypoints>0:\n            path, path_graph, shortest_path_length, _, _= heuristic_path_with_embeddings_with_randomization_waypoints(\n                G, \n                embedding_tokenizer, \n                embedding_model, \n                keyword_1, \n                keyword_2, \n                node_embeddings, \n                top_k=5, \n                #perturbation_factor=0.1, \n                second_hop=False, \n                data_dir=data_dir, \n                verbatim=True, \n                save_files=False,\n                randomness_factor=randomness_factor,\n                num_random_waypoints=num_random_waypoints,\n            )\n\n        else:\n            path, path_graph, shortest_path_length, _, _ = heuristic_path_with_embeddings(G, embedding_tokenizer, embedding_model, \n                                                                                      keyword_1, keyword_2, \n                                                                                      node_embeddings, top_k=top_k, \n                                                                                      second_hop=False,data_dir=data_dir, \n                                                                                      verbatim=verbatim,\n                                                                                      save_files=save_files)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 235,
+          "line_end": 303,
+          "reason": "Duplicated parameter/sampling behavior",
+          "excerpt": "def develop_qa_over_path (G, embedding_tokenizer, embedding_model,node_embeddings,\n                          generate, generate_graph_expansion=None,\n                          second_hop=False, data_dir='./', save_files=False, verbatim=False,\n                          keyword_1 = None, keyword_2 = None, \n                          shortest_path=True, #if set to False, do NOT use shortest path but sample a random path \n                          top_k=5, #for random walk, if shortest_path=False\n                          randomness_factor=0,\n                          num_random_waypoints=0,\n                         ):\n\n    if generate_graph_expansion==None:\n        generate_graph_expansion=generate\n    if keyword_1==None or keyword_2==None:\n        # Randomly pick two distinct nodes\n        random_nodes = random.sample(list(G.nodes()), 2)\n        \n        if keyword_1==None:\n             keyword_1 = random_nodes[0]\n        if keyword_2==None:\n             keyword_2 = random_nodes[1]\n        \n        if verbatim:\n             print(\"Randomly selected nodes:\", keyword_1, \"and\", keyword_2)\n    \n    print(\">>> Selected nodes:\", keyword_1, \"and\", keyword_2)\n    '''\n    try:\n        keyword_1=keyword_1[0]\n    except:\n        keyword_1=keyword_1\n    try:\n        keyword_2  =keyword_2[0]\n    except:\n        keyword_2  =keyword_2\n    '''\n    if shortest_path:\n        (best_node_1, best_similarity_1, best_node_2, best_similarity_2), path, path_graph, shortest_path_length, fname, graph_GraphML=find_path(G, node_embeddings,\n                                         embedding_tokenizer, embedding_model , second_hop=False, \n                                         data_dir=data_dir, save_files=False,\n                                         keyword_1 = keyword_1, keyword_2 = keyword_2, )\n\n    else: #random path\n        print (\"Random walk to get path:\", keyword_1, \"and\", keyword_2)\n        \n        if randomness_factor>0 or num_random_waypoints>0:\n            path, path_graph, shortest_path_length, _, _= heuristic_path_with_embeddings_with_randomization_waypoints(\n                G, \n                embedding_tokenizer, \n                embedding_model, \n                keyword_1, \n                keyword_2, \n                node_embeddings, \n                top_k=5, \n                #perturbation_factor=0.1, \n                second_hop=False, \n                data_dir=data_dir, \n                verbatim=True, \n                save_files=False,\n                randomness_factor=randomness_factor,\n                num_random_waypoints=num_random_waypoints,\n            )\n\n        else:\n            path, path_graph, shortest_path_length, _, _ = heuristic_path_with_embeddings(G, embedding_tokenizer, embedding_model, \n                                                                                      keyword_1, keyword_2, \n                                                                                      node_embeddings, top_k=top_k, \n                                                                                      second_hop=False,data_dir=data_dir, \n                                                                                      verbatim=verbatim,\n                                                                                      save_files=save_files)"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/llm_config.py",
+          "sha256": "db2010f9fd2775e74b5f4782c3fca4ae005f145155a19814136b41bda2b012f2",
+          "line_start": 3,
+          "line_end": 35,
+          "reason": "Cache seeds and non-versioned model aliases",
+          "excerpt": "config_list_4o  = autogen.config_list_from_models(model_list=[\"gpt-4o\"])\n\nconfig_list_4turbo = autogen.config_list_from_models(model_list=[\"gpt-4o\"])\n\ngpt4o_config = {\n    \"cache_seed\": 42,  # change the cache_seed for different trials\n    \"temperature\": 0.0,\n    \"config_list\": config_list_4o,\n    \"timeout\": 540000,\n}\n\n\ngpt4o_config_graph = {\n    \"cache_seed\": 42,  # change the cache_seed for different trials\n    \"temperature\": 0.1,\n    \"config_list\": config_list_4o,\n    \"timeout\": 540000,\n    \"max_tokens\": 2048\n}\n\ngpt4turbo_config_graph = {\n    \"cache_seed\": 42,  # change the cache_seed for different trials\n    \"temperature\": 0.2,\n    \"config_list\": config_list_4turbo,\n    \"timeout\": 540000,\n}\n\ngpt4turbo_config = {\n    \"cache_seed\": 42,  # change the cache_seed for different trials\n    \"temperature\": 0,\n    \"config_list\": config_list_4turbo,\n    \"timeout\": 540000,\n}"
+        }
+      ]
+    },
+    {
+      "id": "SCI-008",
+      "severity": "medium",
+      "title": "Automated notebook can misattribute tool arguments in its saved report",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "Inside a loop over chat_history[i], the report reads the tool name from entry i but the arguments from chat_history[1]. Every successful formatting iteration therefore pairs the current tool with fixed second-message arguments. If that entry lacks tool_calls the broad catch drops into a content-only fallback.",
+      "polyforge_impact": "A displayed research report can associate the wrong request with a result, undermining evidence provenance and reproducibility.",
+      "recommendation": "Use existing immutable job/request/result records and export exact call IDs and input/output hashes. Do not adopt this transcript-to-report loop.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_automated.ipynb",
+          "sha256": "cd9cb072bb5f34cd9f07a063e8e910e20b2564288d98e1ef20b89120fe420772",
+          "line_start": 90,
+          "line_end": 105,
+          "reason": "Fixed index1 arguments within variable-index tool loop",
+          "excerpt": "    \"formatted_text = \\\"\\\"\\n\",\n    \"formatted_text_summary = \\\"\\\"\\n\",\n    \"for i in range(len(res.chat_history)):\\n\",\n    \"    try:\\n\",\n    \"        formatted_text += f'''{res.chat_history[i]['tool_calls'][0]['function']['name']}-{res.chat_history[1]['tool_calls'][0]['function']['arguments']}\\\\n\\\\n'''\\n\",\n    \"    except:\\n\",\n    \"        if i==0:\\n\",\n    \"            formatted_text += '### ' + f'''{res.chat_history[i]['content']}\\\\n\\\\n'''\\n\",\n    \"        else:\\n\",\n    \"            formatted_text += f'''{res.chat_history[i]['content']}\\\\n\\\\n'''\\n\",\n    \"            if re.search(\\\"Summary of the Initial Research Hypothesis\\\", f'''{res.chat_history[i]['content']}'''):\\n\",\n    \"                formatted_text_summary += f'''{res.chat_history[i]['content']}'''\\n\",\n    \"\\n\",\n    \"text_markdown = Markdown(formatted_text)\\n\",\n    \"\\n\",\n    \"markdown_to_pdf(formatted_text, 'output_research')\""
+        }
+      ]
+    },
+    {
+      "id": "SCI-009",
+      "severity": "medium",
+      "title": "Timestamp-named reports can overwrite and are not authoritative run artifacts",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "markdown_to_pdf chooses filenames at one-second resolution and opens Markdown with mode w. Calls with the same prefix in the same second target identical .md/.pdf paths. research_generation writes CSV by the same PDF stem and returns None; it does not return a structured run manifest or lineage identity.",
+      "polyforge_impact": "Concurrent or rapid jobs can lose outputs, and a PDF/CSV path alone cannot prove the source inputs or computational outcome.",
+      "recommendation": "Use POLYFORGE content-addressed artifacts and existing jobs for every authored proposal/review/report. Render reports from retained records; rendering should not be the evidence store.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 94,
+          "line_end": 104,
+          "reason": "Second-resolution filenames and destructive file mode",
+          "excerpt": "    timestamp = datetime.now().strftime(\"%Y%m%d_%H%M%S\")\n    output_md_path = f\"{output_pdf_path}_{timestamp}.md\"\n    output_pdf_path = f\"{output_pdf_path}_{timestamp}.pdf\"\n\n    # Save the Markdown text to a .md file\n    with open(output_md_path, 'w') as md_file:\n        md_file.write(markdown_text)   \n\n    pdfkit.from_string(full_html, output_pdf_path)\n\n    return output_pdf_path"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+          "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+          "line_start": 510,
+          "line_end": 518,
+          "reason": "CSV output follows report path and function returns no result contract",
+          "excerpt": "    output_pdf_path = f\"{data_dir}/output_\"\n    fname=markdown_to_pdf(complete_doc, output_pdf_path)\n    \n    df = pd.DataFrame([res_data])\n    df_total = pd.concat([df_total, df], ignore_index=True)\n    #df_total.to_csv(fname)\n    df_total.to_csv(fname[:-4]+'.csv') \n\n    return None"
+        }
+      ]
+    },
+    {
+      "id": "SCI-010",
+      "severity": "medium",
+      "title": "Package license metadata contradicts the supplied license",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "LICENSE.txt contains Apache License Version2.0 while setup.py advertises the MIT classifier. No separate MIT license or NOTICE file is present among the twelve uploaded members. External graph/model/dependency terms cannot be inferred from this source license.",
+      "polyforge_impact": "Treating the package as uniformly MIT would lose the supplied Apache notices/redistribution obligations and misstate provenance.",
+      "recommendation": "Record the archive license as Apache-2.0 with conflicting MIT metadata noted. Prefer independent standard workflow implementation. If code/text is later copied, retain applicable license/attribution/change notices and assess external assets separately.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "line_start": 1,
+          "line_end": 5,
+          "reason": "Supplied Apache-2.0 identity",
+          "excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "line_start": 89,
+          "line_end": 128,
+          "reason": "Redistribution and modification notice terms",
+          "excerpt": "   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License."
+        },
+        {
+          "path": "SciAgentsDiscovery-main/setup.py",
+          "sha256": "0810267d0f083134bd30a3d528e5782b7ea58a286c25fe191b408c457273abac",
+          "line_start": 53,
+          "line_end": 58,
+          "reason": "Conflicting MIT classifier",
+          "excerpt": "    url='https://github.com/lamm-mit/SciAgentsDiscovery',\n    classifiers=[\n        'License :: OSI Approved :: MIT License',\n        'Programming Language :: Python :: 3.11'\n    ],\n    python_requires='>=3.10',"
+        }
+      ]
+    },
+    {
+      "id": "SCI-011",
+      "severity": "medium",
+      "title": "The archive has no retained execution or test evidence",
+      "verification": "source inspection; no upstream execution",
+      "observed_behavior": "All twelve entries were inspected: no test suite, lockfile, graph, embeddings, model weights or output reports are included. Both notebooks have five code cells and zero retained outputs. Their non-null execution counts are metadata only. Cached bytecode headers refer to earlier source sizes (__init__36 versus current74 bytes; utils18902 versus current22433 bytes). The bytecode was read and structurally inspected, not loaded or executed.",
+      "polyforge_impact": "This upload supports a source audit and design inspiration, not a claim that the whole system runs, discovers verified materials, or outperforms a baseline in POLYFORGE.",
+      "recommendation": "Exclude stale bytecode from integration. Verify independently implemented contracts with offline domain tests; benchmark any later scientific model against fixed grouped baselines before extending automation.",
+      "citations": [
+        {
+          "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_automated.ipynb",
+          "sha256": "cd9cb072bb5f34cd9f07a063e8e910e20b2564288d98e1ef20b89120fe420772",
+          "line_start": 63,
+          "line_end": 73,
+          "reason": "Main chat cell has no execution count/output",
+          "excerpt": "  {\n   \"cell_type\": \"code\",\n   \"execution_count\": null,\n   \"id\": \"9a5d67fa-b6c2-4259-a8ee-8db4b1801b05\",\n   \"metadata\": {},\n   \"outputs\": [],\n   \"source\": [\n    \"res = user.initiate_chat(recipient=manager,\\n\",\n    \"message='''Develop a research proposal using random concepts. In the end, rate the novelty and feasibility of the research idea.''',\\n\",\n    \"                        clear_history=True)\"\n   ]"
+        },
+        {
+          "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_non-automated.ipynb",
+          "sha256": "bda37ae1eb44c3031c87839759f18c6d482e095b4944724c2a426347f8c771b5",
+          "line_start": 88,
+          "line_end": 104,
+          "reason": "Main discovery cell has no execution count/output",
+          "excerpt": "  {\n   \"cell_type\": \"code\",\n   \"execution_count\": null,\n   \"id\": \"d8276cc2-4ff3-4112-ac80-4ce744e80a23\",\n   \"metadata\": {},\n   \"outputs\": [],\n   \"source\": [\n    \"research_generation(G=G, \\n\",\n    \"                    embedding_tokenizer=embedding_tokenizer,\\n\",\n    \"                    embedding_model=embedding_model,\\n\",\n    \"                    node_embeddings=node_embeddings,\\n\",\n    \"                    generate=default_generate_OpenAIGPT,\\n\",\n    \"                    generate_graph_expansion=default_generate_OpenAIGPT,\\n\",\n    \"                    randomness_factor=0.2, num_random_waypoints=4,shortest_path=False,\\n\",\n    \"                    second_hop=False, data_dir=data_dir_output, save_files=False, verbatim=True,\\n\",\n    \"                    keyword_1='energy-intensive', keyword_2='protein')\"\n   ]"
+        }
+      ]
+    }
+  ],
+  "adoption_decisions": [
+    {
+      "decision": "adopt",
+      "component": "Seven complementary proposal aspects",
+      "implementation": "Independently implement optional authored brief sections linked to an existing hypothesis; do not copy opinion text into property evidence.",
+      "findings": [
+        "SCI-001"
+      ]
+    },
+    {
+      "decision": "adapt",
+      "component": "Graph context and hypothesis paths",
+      "implementation": "Use scoped directed evidence relations and immutable paths over existing ledger/source identities; no new global graph database required.",
+      "findings": [
+        "SCI-002",
+        "SCI-007"
+      ]
+    },
+    {
+      "decision": "adapt",
+      "component": "Planner/ontologist/scientist/critic separation",
+      "implementation": "Explicit deterministic program stages and separate review records with frozen inputs; these names do not establish independent scientific validation.",
+      "findings": [
+        "SCI-004",
+        "SCI-006"
+      ]
+    },
+    {
+      "decision": "adapt",
+      "component": "Scientific critique and simulation/experiment priorities",
+      "implementation": "Retain falsifiable questions, conflicting evidence and proposed registered operation/test dependencies appropriate to moulded polymers rather than unconditional synthetic-biology priority.",
+      "findings": [
+        "SCI-001",
+        "SCI-004"
+      ]
+    },
+    {
+      "decision": "adapt",
+      "component": "Human-readable reports",
+      "implementation": "Render from existing exact OS artifacts/job records; preserve per-call inputs/results and source hashes.",
+      "findings": [
+        "SCI-008",
+        "SCI-009"
+      ]
+    },
+    {
+      "decision": "defer",
+      "component": "OpenAI/AG2 autonomous generation, external graph model loads and Semantic Scholar search",
+      "implementation": "Not needed for this offline increment; any later worker requires explicit configuration, reproducible assets, bounded requests and separately retained external evidence.",
+      "findings": [
+        "SCI-003",
+        "SCI-005"
+      ]
+    },
+    {
+      "decision": "defer",
+      "component": "Novelty/feasibility numeric ratings and discovery-performance claims",
+      "implementation": "No calibrated benchmark or verified property model is supplied; keep these opinions unassessed and separate from all release gates.",
+      "findings": [
+        "SCI-001",
+        "SCI-005",
+        "SCI-011"
+      ]
+    },
+    {
+      "decision": "defer",
+      "component": "Vendoring source, stale bytecode and whole dependency environment",
+      "implementation": "Use an independent implementation of standard workflow ideas; preserve source audit attribution and Apache/MIT metadata discrepancy.",
+      "findings": [
+        "SCI-003",
+        "SCI-010",
+        "SCI-011"
+      ]
+    }
+  ],
+  "proposed_contract": {
+    "name": "Evidence-bound discovery brief and review workflow",
+    "scope": "Offline organization and deterministic evidence checks for retained material candidates; no LLM generation, external retrieval, simulation execution or procurement added by this adaptation.",
+    "reuse_existing": [
+      {
+        "path": "polyforge/research.py",
+        "lines": [
+          164,
+          196
+        ],
+        "use": "research_question/hypothesis retain scope, support and conflict separately and truth_established:false"
+      },
+      {
+        "path": "polyforge/research.py",
+        "lines": [
+          549,
+          570
+        ],
+        "use": "evaluate_hypothesis classifies retained support/conflict context without claiming chemical truth"
+      },
+      {
+        "path": "polyforge/programs.py",
+        "lines": [
+          94,
+          125
+        ],
+        "use": "bounded operation/material_research stages, explicit dependencies/bindings and NOT_QUALIFIED program records"
+      },
+      {
+        "path": "polyforge/service.py",
+        "lines": [
+          146,
+          155
+        ],
+        "use": "retained source content hash and permitted uses"
+      },
+      {
+        "path": "polyforge/discovery.py",
+        "lines": [
+          695,
+          719
+        ],
+        "use": "existing material dataset/model/acquisition route only when its independent feature/evidence prerequisites are satisfied"
+      }
+    ],
+    "proposed_records": [
+      {
+        "kind": "discovery_context_snapshot",
+        "purpose": "A bounded, immutable candidate/evidence graph for a declared research question, implemented within existing service/ledger ownership.",
+        "required_content": [
+          "exact material_definition candidate IDs and hashes",
+          "research_question ID/hash",
+          "explicit material/grade/formulation/process/ageing applicability with unknown values preserved",
+          "source/claim/artifact IDs and hashes with purpose checks",
+          "typed directed relations with source citation spans and support/conflict/unknown labels",
+          "ordered selected relation IDs, algorithm revision and effective bounds"
+        ],
+        "invariants": [
+          "graph relation means an attributed assertion, not causal truth",
+          "all relation endpoints resolve in the same snapshot",
+          "paths follow declared edge direction and cannot invent unsupported edges",
+          "unknown or conflicting source scopes cannot silently establish applicability",
+          "bounded node/edge/path/source count and text sizes"
+        ]
+      },
+      {
+        "kind": "existing hypothesis plus discovery brief",
+        "purpose": "Organize an authored proposal and candidate-specific evidence gaps.",
+        "required_content": [
+          "hypothesis ID/hash and exact context snapshot",
+          "hypothesis/outcome/mechanisms/design_principles/unexpected_properties/comparison/novelty sections as attributed draft text",
+          "structured predicted/measured/reported assertions in separate evidence references",
+          "falsifiable criteria and unknown quantities/conditions",
+          "registered proposed computation/test dependencies"
+        ],
+        "invariants": [
+          "no generated numerical text becomes observation or validated prediction",
+          "source absence remains unknown, not negative evidence",
+          "novelty remains unassessed without a separately scoped review",
+          "physical qualification/procurement/external-action flags remain false"
+        ]
+      },
+      {
+        "kind": "discovery review record",
+        "purpose": "Separate review/check history from proposal authorship and scientific evidence.",
+        "required_content": [
+          "brief and context hashes",
+          "supporting/conflicting/unresolved references",
+          "explicit reviewer identity/type and review criteria revision",
+          "missing evidence and next test/operation dependencies",
+          "bounded deterministic diagnostics"
+        ],
+        "invariants": [
+          "review completeness is distinct from truth, feasibility, novelty and qualification",
+          "a review cannot erase source conflicts or original draft",
+          "known scope contradiction rejects or blocks; missing context remains unresolved",
+          "recompute record checks from frozen inputs before reusing a review-ready status"
+        ]
+      }
+    ],
+    "suggested_sequence": [
+      "Retain exact provided source archives and audits as research artifacts.",
+      "Select existing outdoor-housing/seal material definitions and a requirement-bound research question.",
+      "Freeze scoped source/claim relationships and explicit unknowns; keep a directed path as exploration context only.",
+      "Retain an authored candidate-specific hypothesis/brief and independent critique.",
+      "Compile explicit evidence checks into existing Programs/Jobs; any subsequent model/simulation job must meet its existing prerequisites.",
+      "Return lab/process results as new evidence and review revisions; do not promote a hypothesis into qualification or procurement approval."
+    ],
+    "first_pilot": "Outdoor moulded housing and LSR interface: compare existing exact grade/formulation candidates for UV-aged impact retention, sealing behaviour and shrinkage/process compatibility. Record conditioning, exposure and machine/window context; leave missing targets/uncertainties null rather than inventing property values.",
+    "verification_cases": [
+      "unknown/missing source, grade, ageing or process context stays unresolved",
+      "same assertion cannot silently count as support and conflict in one revision",
+      "reverse traversal of directed relation and invented edge rejected",
+      "source hash, artifact bytes, candidate identity and purpose mismatch rejected",
+      "qualitative draft numbers never counted as measured evidence",
+      "missing/forged review outcomes recomputed or refused",
+      "bounded graph cycles/disconnected paths handled deterministically",
+      "job failure retained without qualification/procurement/control promotion"
+    ]
+  },
+  "file_reviews": [
+    {
+      "path": "SciAgentsDiscovery-main/LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_text_semantic_review",
+      "review_notes": "Read all Apache2.0 terms, checked metadata conflict, no upstream code reuse performed.",
+      "lines_read": {
+        "first": 1,
+        "last": 201
+      },
+      "finding_ids": [
+        "SCI-010"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_automated.ipynb",
+      "sha256": "cd9cb072bb5f34cd9f07a063e8e910e20b2564288d98e1ef20b89120fe420772",
+      "size_bytes": 3617,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_notebook_semantic_review",
+      "review_notes": "Parsed notebook JSON and read all8 cells plus metadata; reviewed bootstrap, provider placeholders, import/chat and transcript export; no cell executed.",
+      "lines_read": {
+        "first": 1,
+        "last": 130
+      },
+      "cell_count": 8,
+      "code_cell_count": 5,
+      "retained_output_count": 0,
+      "finding_ids": [
+        "SCI-008",
+        "SCI-011"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_non-automated.ipynb",
+      "sha256": "bda37ae1eb44c3031c87839759f18c6d482e095b4944724c2a426347f8c771b5",
+      "size_bytes": 3416,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_notebook_semantic_review",
+      "review_notes": "Parsed notebook JSON and read all8 cells plus metadata; reviewed bootstrap, provider setup and keyword-driven research invocation; no cell executed.",
+      "lines_read": {
+        "first": 1,
+        "last": 128
+      },
+      "cell_count": 8,
+      "code_cell_count": 5,
+      "retained_output_count": 0,
+      "finding_ids": [
+        "SCI-011"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/README.md",
+      "sha256": "f31fb9e8ff70581d84eab658de9491acc91ea9ce5fdbfa92cc4c49025925c149",
+      "size_bytes": 8756,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_text_semantic_review",
+      "review_notes": "Reviewed all claims, workflow description, external prerequisites/assets and citations; linked paper/images not fetched or independently verified.",
+      "lines_read": {
+        "first": 1,
+        "last": 111
+      },
+      "finding_ids": [
+        "SCI-003"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__init__.py",
+      "sha256": "72d56a19ef45b57155ce4c6197bd51936845e7cec17572f290c0d0cd3339ef23",
+      "size_bytes": 74,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read full eager import chain; AST parsed without import.",
+      "lines_read": {
+        "first": 1,
+        "last": 2
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [],
+      "finding_ids": [
+        "SCI-003"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__pycache__/__init__.cpython-310.pyc",
+      "sha256": "2654d50c4a8ddd32b7d18c80e01a9fde0e8defba7de9cd2f64dbbb6b25331c2d",
+      "size_bytes": 188,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "binary_bytes_hash_header_printable_string_inspection",
+      "review_notes": "All bytes read and hashed;16-byte timestamp header and printable strings inspected. Marshal body not loaded, bytecode not decompiled/executed, semantic equivalence to current source not claimed.",
+      "header": {
+        "magic_hex": "6f0d0d0a",
+        "flags": 0,
+        "timestamp": 1725974605,
+        "source_size_bytes": 36
+      },
+      "printable_string_count": 3,
+      "marshaled_body_loaded": false,
+      "finding_ids": [
+        "SCI-011"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__pycache__/utils.cpython-310.pyc",
+      "sha256": "a9504fd72c25ae8f4c9dad6422def9d4c517cb74dd06b6a878aeeab0af04f5ac",
+      "size_bytes": 13208,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "binary_bytes_hash_header_printable_string_inspection",
+      "review_notes": "All bytes read and hashed;16-byte timestamp header and printable strings inspected. Marshal body not loaded, bytecode not decompiled/executed, semantic equivalence to current source not claimed.",
+      "header": {
+        "magic_hex": "6f0d0d0a",
+        "flags": 0,
+        "timestamp": 1725974605,
+        "source_size_bytes": 18902
+      },
+      "printable_string_count": 257,
+      "marshaled_body_loaded": false,
+      "finding_ids": [
+        "SCI-011"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+      "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+      "size_bytes": 22864,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read every role prompt and tool/manager construction; inspected tool registration, external search, retry/termination, sequencing and evidence semantics; no agents instantiated.",
+      "lines_read": {
+        "first": 1,
+        "last": 407
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [
+        "response_to_query",
+        "generate_path",
+        "rate_novelty_feasibility"
+      ],
+      "finding_ids": [
+        "SCI-001",
+        "SCI-002",
+        "SCI-003",
+        "SCI-004",
+        "SCI-005"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/graph.py",
+      "sha256": "10424e3ce87a1270417221fe4b5b7d2f57e3c9b12fb3f62de775eb516536d3f4",
+      "size_bytes": 761,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read every line of import-time model/graph setup, component and graph conversion, embedding fallback; absent GraphReasoning loader was not audited.",
+      "lines_read": {
+        "first": 1,
+        "last": 20
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [],
+      "finding_ids": [
+        "SCI-002",
+        "SCI-003"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/llm_config.py",
+      "sha256": "db2010f9fd2775e74b5f4782c3fca4ae005f145155a19814136b41bda2b012f2",
+      "size_bytes": 895,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read all model/cache/timeout/temperature settings; no provider configuration loaded.",
+      "lines_read": {
+        "first": 1,
+        "last": 35
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [],
+      "finding_ids": [
+        "SCI-007"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+      "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+      "size_bytes": 22433,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read every import and all six defined functions, graph sampling, generation prompts, JSON handling, expansion/review and report storage; no functions executed.",
+      "lines_read": {
+        "first": 1,
+        "last": 518
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [
+        "markdown_to_pdf",
+        "convert_response_to_JSON",
+        "json_to_formatted_text",
+        "create_path",
+        "develop_qa_over_path",
+        "research_generation"
+      ],
+      "finding_ids": [
+        "SCI-001",
+        "SCI-002",
+        "SCI-003",
+        "SCI-006",
+        "SCI-007",
+        "SCI-009"
+      ]
+    },
+    {
+      "path": "SciAgentsDiscovery-main/setup.py",
+      "sha256": "0810267d0f083134bd30a3d528e5782b7ea58a286c25fe191b408c457273abac",
+      "size_bytes": 1596,
+      "symlink_reference": false,
+      "hash_verified": true,
+      "coverage_level": "complete_source_semantic_review",
+      "review_notes": "Read full package setup; AST parsed without execution; examined dependency breadth, versions, Python requirement and license metadata.",
+      "lines_read": {
+        "first": 1,
+        "last": 59
+      },
+      "ast_parse": "passed_without_execution",
+      "defined_functions": [],
+      "finding_ids": [
+        "SCI-003",
+        "SCI-010"
+      ]
+    }
+  ],
+  "limitations": [
+    "No external papers, images, GraphReasoning code, graph/embedding downloads or provider APIs were retrieved or verified.",
+    "AST/JSON parsing and byte hashing do not establish runtime compatibility or scientific validity.",
+    "Cached bytecode received structural data inspection, not semantic equivalence review.",
+    "No supplied notebook output or upstream test suite establishes successful end-to-end execution.",
+    "POLYFORGE code references are scoped read-only inspection for placement; this is not a full audit of those existing modules."
+  ],
+  "dependency_manifest": {
+    "declared_install_requires": [
+      "numpy",
+      "networkx",
+      "matplotlib",
+      "pandas",
+      "transformers>=4.39",
+      "pyautogen>=0.2.28",
+      "powerlaw",
+      "markdown2",
+      "pdfkit",
+      "bitsandbytes",
+      "peft",
+      "accelerate",
+      "torch",
+      "torchvision",
+      "torchaudio",
+      "huggingface_hub",
+      "langchain",
+      "pyvis",
+      "yachalk",
+      "pytesseract",
+      "llama-index",
+      "tqdm",
+      "ipython",
+      "scikit-learn",
+      "scipy",
+      "seaborn",
+      "uuid",
+      "pdfminer.six",
+      "community",
+      "guidance",
+      "python-louvain",
+      "wkhtmltopdf",
+      "weasyprint",
+      "llama-index-embeddings-huggingface",
+      "langchain-community"
+    ],
+    "dependency_count": 35,
+    "lockfile_present": false,
+    "external_GraphReasoning_present": false,
+    "graph_data_present": false,
+    "embedding_model_weights_present": false,
+    "dependency_runtime_compatibility_checked": false,
+    "notes": "AST literals read from setup.py without executing setup; external/transitive versions, behavior and licensing remain unreviewed."
+  }
+}

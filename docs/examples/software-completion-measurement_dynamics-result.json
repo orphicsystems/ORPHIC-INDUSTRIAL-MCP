@@ -1,0 +1,1874 @@
+{
+  "authoritative_persistence": "existing POLYFORGE API, workflow queue and ledger",
+  "compilation": {
+    "created_at": "2026-10-29T18:44:25.208290+00:00",
+    "hash": "ada901881e5c8bc6b098f8ad604dc90dacf880c6d331370e3a02b54560d2e051",
+    "id": "program_compilation:687acfb5-8cbf-495a-a443-1674ceeec58e",
+    "kind": "program_compilation",
+    "parents": [
+      "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+      "workflow_plan:ae387b48-6e09-4e6f-a9fa-50d9abd0770b"
+    ],
+    "payload": {
+      "diagnostics": [],
+      "interpretation": "One existing workflow runtime. Scientific acceptance checks and material identity context are explicit; computation does not authorize manufacturing or material substitution.",
+      "machine_write_enabled": false,
+      "nature": "synthetic",
+      "node_count": 12,
+      "permitted_uses": [
+        "research"
+      ],
+      "production_authorized": false,
+      "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "revision": "polyforge.computational_platform/0.1",
+      "schema": "polyforge.program_compilation/0.1",
+      "source_digest": "8eab29cdd2c8d73cca830b7b19ee6a3334326b489cf72bbbad3effa05203c144",
+      "stages": [
+        {
+          "completion_node_id": "p000_check",
+          "context_ids": [],
+          "depends_on": [],
+          "id": "temporal",
+          "kind": "operation",
+          "name": "Compute supplied temporal model",
+          "node_ids": [
+            "p000_task",
+            "p000_check"
+          ],
+          "output_node_id": "p000_task",
+          "research_compilation_id": null
+        },
+        {
+          "completion_node_id": "p002_check",
+          "context_ids": [],
+          "depends_on": [],
+          "id": "state",
+          "kind": "operation",
+          "name": "Compute supplied state model",
+          "node_ids": [
+            "p002_task",
+            "p002_check"
+          ],
+          "output_node_id": "p002_task",
+          "research_compilation_id": null
+        },
+        {
+          "completion_node_id": "p004_check",
+          "context_ids": [],
+          "depends_on": [],
+          "id": "sensors",
+          "kind": "operation",
+          "name": "Compute supplied sensors model",
+          "node_ids": [
+            "p004_task",
+            "p004_check"
+          ],
+          "output_node_id": "p004_task",
+          "research_compilation_id": null
+        },
+        {
+          "completion_node_id": "p001_check",
+          "context_ids": [],
+          "depends_on": [
+            "temporal"
+          ],
+          "id": "temporal_verify",
+          "kind": "operation",
+          "name": "Recompute original temporal inputs",
+          "node_ids": [
+            "p001_task",
+            "p001_check"
+          ],
+          "output_node_id": "p001_task",
+          "research_compilation_id": null
+        },
+        {
+          "completion_node_id": "p003_check",
+          "context_ids": [],
+          "depends_on": [
+            "state"
+          ],
+          "id": "state_verify",
+          "kind": "operation",
+          "name": "Recompute original state inputs",
+          "node_ids": [
+            "p003_task",
+            "p003_check"
+          ],
+          "output_node_id": "p003_task",
+          "research_compilation_id": null
+        },
+        {
+          "completion_node_id": "p005_check",
+          "context_ids": [],
+          "depends_on": [
+            "sensors"
+          ],
+          "id": "sensors_verify",
+          "kind": "operation",
+          "name": "Recompute original sensors inputs",
+          "node_ids": [
+            "p005_task",
+            "p005_check"
+          ],
+          "output_node_id": "p005_task",
+          "research_compilation_id": null
+        }
+      ],
+      "status": "ready",
+      "workflow_plan_id": "workflow_plan:ae387b48-6e09-4e6f-a9fa-50d9abd0770b"
+    },
+    "previous_hash": "58d8ea041466d69c6079266a4d371c48d5957d87387b5a5b9386bc6ca0290ec1"
+  },
+  "computational_success": true,
+  "gate_decisions": [
+    {
+      "computational_only": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_dynamics_verification",
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+      "reference_screen_passed": null,
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "verified_computation",
+      "tool_cutting_authorized": null,
+      "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity"
+    },
+    {
+      "as_of": "2026-10-29T12:01:00+00:00",
+      "computational_only": true,
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "frame_id": "synthetic_dynamics_reference",
+      "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+      "kind": "state_estimation_analysis",
+      "machine_write_enabled": false,
+      "method_revision": "synthetic-dynamics/1",
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "profile": "linear_gaussian_state",
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+      "reference_screen_passed": null,
+      "reference_state": "conditioned_23C",
+      "scope": {
+        "formulation_id": null,
+        "grade_id": null,
+        "lot_id": null,
+        "machine_id": null,
+        "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+        "specimen_id": null,
+        "work_order_id": null
+      },
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "computed",
+      "tool_cutting_authorized": null
+    },
+    {
+      "as_of": "2026-10-29T12:01:00+00:00",
+      "computational_only": true,
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "frame_id": "synthetic_dynamics_reference",
+      "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+      "kind": "sensor_observability_analysis",
+      "machine_write_enabled": false,
+      "method_revision": "synthetic-dynamics/1",
+      "model_scope": "declared_linear",
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "profile": "linear_observability",
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+      "reference_screen_passed": null,
+      "reference_state": "conditioned_23C",
+      "scope": {
+        "formulation_id": null,
+        "grade_id": null,
+        "lot_id": null,
+        "machine_id": null,
+        "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+        "specimen_id": null,
+        "work_order_id": null
+      },
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "computed",
+      "tool_cutting_authorized": null
+    },
+    {
+      "computational_only": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_dynamics_verification",
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+      "reference_screen_passed": null,
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "verified_computation",
+      "tool_cutting_authorized": null,
+      "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity"
+    },
+    {
+      "computational_only": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "kind": "measurement_dynamics_verification",
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+      "reference_screen_passed": null,
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "verified_computation",
+      "tool_cutting_authorized": null,
+      "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity"
+    },
+    {
+      "as_of": "2026-10-29T12:01:00+00:00",
+      "computational_only": true,
+      "context_complete": true,
+      "controller_runtime_bound": false,
+      "engineering_status": null,
+      "external_message_sent": false,
+      "frame_id": "synthetic_dynamics_reference",
+      "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+      "kind": "temporal_measurement_analysis",
+      "machine_write_enabled": false,
+      "method_revision": "synthetic-dynamics/1",
+      "motion_authorized": false,
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "profile": "causal_fir",
+      "qualification": "NOT_QUALIFIED",
+      "ready_for_toll_review": null,
+      "record_id": "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+      "reference_screen_passed": null,
+      "reference_state": "conditioned_23C",
+      "scope": {
+        "formulation_id": null,
+        "grade_id": null,
+        "lot_id": null,
+        "machine_id": null,
+        "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+        "specimen_id": null,
+        "work_order_id": null
+      },
+      "scope_applicability_established": false,
+      "source_authenticity_established": false,
+      "status": "computed",
+      "tool_cutting_authorized": null
+    }
+  ],
+  "latest_event": {
+    "created_at": "2026-10-29T18:44:40.364408+00:00",
+    "hash": "510018a1b93b37634450ccaf570f6fe943c02aa1c41f4504b46b87cdb2882e46",
+    "id": "workflow_event:70a774a9-d84b-4018-bc16-5ebd5641cb63",
+    "kind": "workflow_event",
+    "parents": [
+      "workflow_run:d241d962-ec8e-4eb4-baa7-84c7d753f224",
+      "workflow_event:6441ef7f-4d76-42b3-8246-4a73b9f5675e",
+      "job:9ee6c661-3f49-453e-a4b1-fa669a2fabaf",
+      "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+      "job:318e263a-6232-43d7-b817-15733113f2e3",
+      "program_result_check:d3550381-73b8-4dca-8adb-fe14750fc9a3",
+      "job:3a9b4bae-072a-41db-a788-dcf716e2ca02",
+      "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+      "job:a0ff2e75-0b92-4323-ab3a-1afd0c16dd57",
+      "program_result_check:726d93e4-2f2e-4018-bbc3-4e231c7ffc3b",
+      "job:ba0bda45-7350-487a-8806-fed2428f809d",
+      "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+      "job:03eeb733-3aac-4f48-a8de-afa1171b91b0",
+      "program_result_check:95767b4c-161a-4f95-9f45-9e9d4e8fd3f3",
+      "job:0305e6d6-c94b-4446-9099-55ad4b359e49",
+      "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+      "job:d3e3140b-d71d-4c45-9bcd-e44c86c684f2",
+      "program_result_check:d513ef27-7825-4821-a727-fc6a9686c2c2",
+      "job:748cc48f-8dc1-4618-9f51-b30104540064",
+      "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+      "job:ff1a76e0-68a1-48da-b1ef-972c3790e9ad",
+      "program_result_check:072599f7-a4d5-4cfa-937d-9222ba67a28d",
+      "job:f69993c9-032e-48c5-a1b5-b07bd9c98b14",
+      "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+      "job:708d7740-465d-47a2-a983-ad5b7a68cce4",
+      "program_result_check:e4dfa9c6-554f-4e68-8876-91a9be2196ba"
+    ],
+    "payload": {
+      "error": null,
+      "nodes": {
+        "p000_check": {
+          "job_id": "job:318e263a-6232-43d7-b817-15733113f2e3",
+          "result_record_id": "program_result_check:d3550381-73b8-4dca-8adb-fe14750fc9a3",
+          "status": "succeeded"
+        },
+        "p000_task": {
+          "job_id": "job:9ee6c661-3f49-453e-a4b1-fa669a2fabaf",
+          "result_record_id": "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+          "status": "succeeded"
+        },
+        "p001_check": {
+          "job_id": "job:d3e3140b-d71d-4c45-9bcd-e44c86c684f2",
+          "result_record_id": "program_result_check:d513ef27-7825-4821-a727-fc6a9686c2c2",
+          "status": "succeeded"
+        },
+        "p001_task": {
+          "job_id": "job:0305e6d6-c94b-4446-9099-55ad4b359e49",
+          "result_record_id": "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+          "status": "succeeded"
+        },
+        "p002_check": {
+          "job_id": "job:a0ff2e75-0b92-4323-ab3a-1afd0c16dd57",
+          "result_record_id": "program_result_check:726d93e4-2f2e-4018-bbc3-4e231c7ffc3b",
+          "status": "succeeded"
+        },
+        "p002_task": {
+          "job_id": "job:3a9b4bae-072a-41db-a788-dcf716e2ca02",
+          "result_record_id": "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+          "status": "succeeded"
+        },
+        "p003_check": {
+          "job_id": "job:ff1a76e0-68a1-48da-b1ef-972c3790e9ad",
+          "result_record_id": "program_result_check:072599f7-a4d5-4cfa-937d-9222ba67a28d",
+          "status": "succeeded"
+        },
+        "p003_task": {
+          "job_id": "job:748cc48f-8dc1-4618-9f51-b30104540064",
+          "result_record_id": "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+          "status": "succeeded"
+        },
+        "p004_check": {
+          "job_id": "job:03eeb733-3aac-4f48-a8de-afa1171b91b0",
+          "result_record_id": "program_result_check:95767b4c-161a-4f95-9f45-9e9d4e8fd3f3",
+          "status": "succeeded"
+        },
+        "p004_task": {
+          "job_id": "job:ba0bda45-7350-487a-8806-fed2428f809d",
+          "result_record_id": "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+          "status": "succeeded"
+        },
+        "p005_check": {
+          "job_id": "job:708d7740-465d-47a2-a983-ad5b7a68cce4",
+          "result_record_id": "program_result_check:e4dfa9c6-554f-4e68-8876-91a9be2196ba",
+          "status": "succeeded"
+        },
+        "p005_task": {
+          "job_id": "job:f69993c9-032e-48c5-a1b5-b07bd9c98b14",
+          "result_record_id": "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+          "status": "succeeded"
+        }
+      },
+      "permitted_uses": [
+        "research"
+      ],
+      "run_id": "workflow_run:d241d962-ec8e-4eb4-baa7-84c7d753f224",
+      "status": "succeeded"
+    },
+    "previous_hash": "866587ea0494a886a0cef573bf22456e541fcbd2235471197493a6cf4b8c5381"
+  },
+  "machine_write_enabled": false,
+  "physical_qualification_established": false,
+  "program": {
+    "created_at": "2026-10-29T18:40:56.681015+00:00",
+    "hash": "35686aab04ad0211c0cd6b4e06ab83da5c1a32c05ffde8ea4d091eb496d1d644",
+    "id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+    "kind": "computational_program",
+    "parents": [
+      "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+      "source:ca8316d8-cec8-4df3-8325-a7d350496cae",
+      "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd",
+      "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+      "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b",
+      "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+      "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c",
+      "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d"
+    ],
+    "payload": {
+      "input_digest": "08d5c35e9492e5f84df9a29bc2b5807cec8f2e07d7760230c9e6ab23714d0c5f",
+      "machine_write_enabled": false,
+      "material_ids": [
+        "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+      ],
+      "name": "POLYFORGE \u00b7 temporal uncertainty and supplied-model studies",
+      "nature": "synthetic",
+      "objective": "Retain causal support and full covariance, declared linear state/noise assumptions and bounded sensor studies with exact replay. No plant-model identification or qualification follows.",
+      "permitted_uses": [
+        "research"
+      ],
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "revision": "polyforge.computational_platform/0.1",
+      "schema": "polyforge.computational_program/0.1",
+      "source_ids": [
+        "source:ca8316d8-cec8-4df3-8325-a7d350496cae"
+      ],
+      "stages": [
+        {
+          "bindings": {},
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "computed",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [],
+          "id": "temporal",
+          "input": {
+            "artifact_id": "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd"
+          },
+          "kind": "operation",
+          "name": "Compute supplied temporal model",
+          "operation": "analyze_temporal_measurements"
+        },
+        {
+          "bindings": {
+            "analysis_id": {
+              "path": [
+                "record",
+                "id"
+              ],
+              "stage": "temporal"
+            }
+          },
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "verified_computation",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [
+            "temporal"
+          ],
+          "id": "temporal_verify",
+          "input": {},
+          "kind": "operation",
+          "name": "Recompute original temporal inputs",
+          "operation": "verify_measurement_dynamics"
+        },
+        {
+          "bindings": {},
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "computed",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [],
+          "id": "state",
+          "input": {
+            "artifact_id": "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b"
+          },
+          "kind": "operation",
+          "name": "Compute supplied state model",
+          "operation": "estimate_linear_state"
+        },
+        {
+          "bindings": {
+            "analysis_id": {
+              "path": [
+                "record",
+                "id"
+              ],
+              "stage": "state"
+            }
+          },
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "verified_computation",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [
+            "state"
+          ],
+          "id": "state_verify",
+          "input": {},
+          "kind": "operation",
+          "name": "Recompute original state inputs",
+          "operation": "verify_measurement_dynamics"
+        },
+        {
+          "bindings": {},
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "computed",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [],
+          "id": "sensors",
+          "input": {
+            "artifact_id": "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c"
+          },
+          "kind": "operation",
+          "name": "Compute supplied sensors model",
+          "operation": "assess_sensor_observability"
+        },
+        {
+          "bindings": {
+            "analysis_id": {
+              "path": [
+                "record",
+                "id"
+              ],
+              "stage": "sensors"
+            }
+          },
+          "context_ids": [],
+          "criteria": [
+            {
+              "equals": "verified_computation",
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "depends_on": [
+            "sensors"
+          ],
+          "id": "sensors_verify",
+          "input": {},
+          "kind": "operation",
+          "name": "Recompute original sensors inputs",
+          "operation": "verify_measurement_dynamics"
+        }
+      ],
+      "status": "draft"
+    },
+    "previous_hash": "d1d9af173b5f1820e7df64dce5c2f661042f6bf991457cd55400ed0c41297de0"
+  },
+  "stage_outcomes": [
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:29.995895+00:00",
+        "hash": "19537a3483c506ac23502fee935eac1ce97ad97b37bc3be0c1b98388c83ff5a8",
+        "id": "program_result_check:d3550381-73b8-4dca-8adb-fe14750fc9a3",
+        "kind": "program_result_check",
+        "parents": [
+          "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "computed",
+              "equals": "computed",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "64b4dda2fdbbacda203f86875b266eb19fbd9fc5d1ea5c1791c9be15f4dfc4ee"
+      },
+      "computational_check_passed": true,
+      "name": "Compute supplied temporal model",
+      "output": {
+        "created_at": "2026-10-29T18:44:27.767784+00:00",
+        "hash": "bffa144296d0ac64e5696a85b1c6e6210bfa9fb41c2b22b1aaa3f47f02663567",
+        "id": "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+        "kind": "temporal_measurement_analysis",
+        "parents": [
+          "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd",
+          "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+          "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+          "source:ca8316d8-cec8-4df3-8325-a7d350496cae",
+          "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+          "as_of": "2026-10-29T12:01:00+00:00",
+          "bound_record_hashes": {
+            "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489": "eb21bb2475e947cdff30563dd113bf3f8660b506a104fd4de6feeec31a48ec3b",
+            "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23": "a474708390f6d6987dfff872a8801894fca1320bebefcf29a7f78756ec6eb107",
+            "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba": "eb2999de6b5ef08b85a8bb676d182ae94c53e97d1498e31018262726f3b802d2",
+            "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd": "0a347a77d60725f6091cf741157596aa8d5f663a2f8ce08e1e5cc1e798806edd",
+            "source:ca8316d8-cec8-4df3-8325-a7d350496cae": "21d36d5c23ae2304899e7d20158bb382e154103805dfd3b6cdee2e7879f9f077"
+          },
+          "checks": [],
+          "coefficient_normalization_performed": false,
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "covariance_input_order": "frame_major_then_axis_order",
+          "covariance_output_order": [
+            {
+              "axis_index": 0,
+              "frame_index": 1
+            },
+            {
+              "axis_index": 0,
+              "frame_index": 2
+            }
+          ],
+          "external_message_sent": false,
+          "frame_id": "synthetic_dynamics_reference",
+          "frames": [
+            {
+              "axis_checks": [
+                {
+                  "axis_id": "pressure",
+                  "reasons": [],
+                  "usable": true
+                }
+              ],
+              "capture_timestamp": "2026-10-29T12:00:00+00:00",
+              "covariance": null,
+              "frame_index": 0,
+              "gap_before": false,
+              "sample_id": "temporal_0",
+              "source_time_display_rounded": false,
+              "source_time_s": 0.0,
+              "source_timestamp": "2026-10-29T12:00:00+00:00",
+              "standard_uncertainties": null,
+              "status": "insufficient_support",
+              "support_indices": [],
+              "support_sample_ids": [],
+              "values": [
+                null
+              ],
+              "weight_sum": 1.0
+            },
+            {
+              "axis_checks": [
+                {
+                  "axis_id": "pressure",
+                  "reasons": [],
+                  "usable": true
+                }
+              ],
+              "capture_timestamp": "2026-10-29T12:00:01+00:00",
+              "covariance": [
+                [
+                  0.9
+                ]
+              ],
+              "frame_index": 1,
+              "gap_before": false,
+              "sample_id": "temporal_1",
+              "source_time_display_rounded": false,
+              "source_time_s": 1.0,
+              "source_timestamp": "2026-10-29T12:00:01+00:00",
+              "standard_uncertainties": [
+                0.9486832980505138
+              ],
+              "status": "computed",
+              "support_indices": [
+                0,
+                1
+              ],
+              "support_sample_ids": [
+                "temporal_0",
+                "temporal_1"
+              ],
+              "values": [
+                41.0
+              ],
+              "weight_sum": 1.0
+            },
+            {
+              "axis_checks": [
+                {
+                  "axis_id": "pressure",
+                  "reasons": [],
+                  "usable": true
+                }
+              ],
+              "capture_timestamp": "2026-10-29T12:00:02+00:00",
+              "covariance": [
+                [
+                  0.9
+                ]
+              ],
+              "frame_index": 2,
+              "gap_before": false,
+              "sample_id": "temporal_2",
+              "source_time_display_rounded": false,
+              "source_time_s": 2.0,
+              "source_timestamp": "2026-10-29T12:00:02+00:00",
+              "standard_uncertainties": [
+                0.9486832980505138
+              ],
+              "status": "computed",
+              "support_indices": [
+                1,
+                2
+              ],
+              "support_sample_ids": [
+                "temporal_1",
+                "temporal_2"
+              ],
+              "values": [
+                43.0
+              ],
+              "weight_sum": 1.0
+            }
+          ],
+          "input_axes": [
+            {
+              "axis_id": "pressure",
+              "quantity": "pressure",
+              "unit": "MPa"
+            }
+          ],
+          "input_digest": "b5cd566bd15e5698bf10c3ee6b6ca9492db63da98fec113692b0212b7a14d2a9",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd",
+            "purpose": "research"
+          },
+          "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+          "joint_output_covariance": [
+            [
+              0.9,
+              0.85
+            ],
+            [
+              0.85,
+              0.9
+            ]
+          ],
+          "machine_write_enabled": false,
+          "method": "explicit_causal_fir_full_joint_temporal_covariance",
+          "method_revision": "synthetic-dynamics/1",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "numerical_identity": {
+            "code_sha256": "b0e829074413eafc8b3b83320e22a300b27e2f6e21fd2c1688600d85f4bcd49d",
+            "host_code_sha256": "bc046de77067c84193120f2f2f0306866ed18240c81a64d8de0f7d0020e36f38",
+            "numpy_version": "2.3.5",
+            "revision": "polyforge.measurement_dynamics_math/0.1"
+          },
+          "original_input": {
+            "axis_ids": [
+              "pressure"
+            ],
+            "covariance_basis": "full_joint_temporal_source_declared",
+            "frame_id": "synthetic_dynamics_reference",
+            "frames": [
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:00+00:00",
+                "sample_id": "temporal_0",
+                "source_timestamp": "2026-10-29T12:00:00+00:00",
+                "values": [
+                  40.0
+                ]
+              },
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:01+00:00",
+                "sample_id": "temporal_1",
+                "source_timestamp": "2026-10-29T12:00:01+00:00",
+                "values": [
+                  42.0
+                ]
+              },
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:02+00:00",
+                "sample_id": "temporal_2",
+                "source_timestamp": "2026-10-29T12:00:02+00:00",
+                "values": [
+                  44.0
+                ]
+              }
+            ],
+            "joint_covariance": [
+              [
+                1.0,
+                0.8,
+                0.8
+              ],
+              [
+                0.8,
+                1.0,
+                0.8
+              ],
+              [
+                0.8,
+                0.8,
+                1.0
+              ]
+            ],
+            "method_revision": "synthetic-dynamics/1",
+            "plan_hash": "0a347a77d60725f6091cf741157596aa8d5f663a2f8ce08e1e5cc1e798806edd",
+            "plan_id": "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_dynamics_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": null,
+              "lot_id": null,
+              "machine_id": null,
+              "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+              "specimen_id": null,
+              "work_order_id": null
+            },
+            "units": [
+              "MPa"
+            ]
+          },
+          "original_sha256": "b5386bb0c80ec7d39dfd5d5c5c11d8ac154985d54ec613635893b42af764b973",
+          "output_axes": [
+            {
+              "axis_id": "filtered_pressure",
+              "quantity": "pressure",
+              "unit": "MPa"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "plan_hash": "0a347a77d60725f6091cf741157596aa8d5f663a2f8ce08e1e5cc1e798806edd",
+          "plan_id": "measurement_dynamics_plan:327b256f-7d3e-4401-b53a-be8bfc6136bd",
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "causal_fir",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "schema": "polyforge.temporal_measurement_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": null,
+            "lot_id": null,
+            "machine_id": null,
+            "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+            "specimen_id": null,
+            "work_order_id": null
+          },
+          "scope_applicability_established": false,
+          "source_authenticity_established": false,
+          "status": "computed"
+        },
+        "previous_hash": "515f9dd17bea66c4c507d2f09cc76ce11cc3d0ec6a207f1870108de404f9ba20"
+      },
+      "stage_id": "temporal"
+    },
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:31.192972+00:00",
+        "hash": "e6c4b60cc0f9a938337ddab1dd487ec8352924977f9e9e625b6beb2c73e8b51a",
+        "id": "program_result_check:726d93e4-2f2e-4018-bbc3-4e231c7ffc3b",
+        "kind": "program_result_check",
+        "parents": [
+          "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "computed",
+              "equals": "computed",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "0720e033505610a8eec550b54e9aab4cd6266f893be9d4afd9f09e20e55548c3"
+      },
+      "computational_check_passed": true,
+      "name": "Compute supplied state model",
+      "output": {
+        "created_at": "2026-10-29T18:44:28.261287+00:00",
+        "hash": "3a1b21ffbba2f1634d90058ba54ce1e337e9b4140d9523b7cbd20357d35c2aa7",
+        "id": "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+        "kind": "state_estimation_analysis",
+        "parents": [
+          "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b",
+          "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+          "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+          "source:ca8316d8-cec8-4df3-8325-a7d350496cae",
+          "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+          "as_of": "2026-10-29T12:01:00+00:00",
+          "bound_record_hashes": {
+            "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736": "bdaee8eda6513e3eab93729dcf2dc16c7b5692dea84aab117715be7c0d5e37cf",
+            "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23": "a474708390f6d6987dfff872a8801894fca1320bebefcf29a7f78756ec6eb107",
+            "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba": "eb2999de6b5ef08b85a8bb676d182ae94c53e97d1498e31018262726f3b802d2",
+            "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b": "de60d58f4feba9aa593218f789d27ae8da385d86acc880bc57d2a0f507386a25",
+            "source:ca8316d8-cec8-4df3-8325-a7d350496cae": "21d36d5c23ae2304899e7d20158bb382e154103805dfd3b6cdee2e7879f9f077"
+          },
+          "checks": [],
+          "computational_only": true,
+          "computed_covariance_symmetry_normalization": "arithmetic_average_of_computed_transpose_only",
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "declared_covariance_repair_performed": false,
+          "external_message_sent": false,
+          "final_covariance": [
+            [
+              0.3333333333333333
+            ]
+          ],
+          "final_mean": [
+            1.3333333333333333
+          ],
+          "frame_id": "synthetic_dynamics_reference",
+          "frames": [
+            {
+              "axis_checks": [
+                {
+                  "axis_id": "observed_width",
+                  "reasons": [],
+                  "usable": true
+                }
+              ],
+              "capture_timestamp": "2026-10-29T12:00:01+00:00",
+              "computed_covariance_symmetry_residual": 0.0,
+              "covariance": [
+                [
+                  0.5
+                ]
+              ],
+              "frame_index": 0,
+              "gain": [
+                [
+                  0.5
+                ]
+              ],
+              "innovation": [
+                2.0
+              ],
+              "innovation_covariance": [
+                [
+                  2.0
+                ]
+              ],
+              "mean": [
+                1.0
+              ],
+              "sample_id": "state_0",
+              "selected_measurement_indices": [
+                0
+              ],
+              "source_time_display_rounded": false,
+              "source_time_s": 1.0,
+              "source_timestamp": "2026-10-29T12:00:01+00:00",
+              "status": "updated"
+            },
+            {
+              "axis_checks": [
+                {
+                  "axis_id": "observed_width",
+                  "reasons": [],
+                  "usable": true
+                }
+              ],
+              "capture_timestamp": "2026-10-29T12:00:02+00:00",
+              "computed_covariance_symmetry_residual": 0.0,
+              "covariance": [
+                [
+                  0.3333333333333333
+                ]
+              ],
+              "frame_index": 1,
+              "gain": [
+                [
+                  0.3333333333333333
+                ]
+              ],
+              "innovation": [
+                1.0
+              ],
+              "innovation_covariance": [
+                [
+                  1.5
+                ]
+              ],
+              "mean": [
+                1.3333333333333333
+              ],
+              "sample_id": "state_1",
+              "selected_measurement_indices": [
+                0
+              ],
+              "source_time_display_rounded": false,
+              "source_time_s": 2.0,
+              "source_timestamp": "2026-10-29T12:00:02+00:00",
+              "status": "updated"
+            }
+          ],
+          "input_axes": [
+            {
+              "axis_id": "observed_width",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "input_digest": "8dbe46ea3b532a889cb3811146c2068980d6361d219989d0b1a1fedc454f4768",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b",
+            "purpose": "research"
+          },
+          "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+          "machine_write_enabled": false,
+          "method": "supplied_linear_gaussian_with_declared_joint_process_measurement_noise",
+          "method_revision": "synthetic-dynamics/1",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "noise_assumption": "white_joint_process_measurement_independent_of_prior",
+          "numerical_identity": {
+            "code_sha256": "b0e829074413eafc8b3b83320e22a300b27e2f6e21fd2c1688600d85f4bcd49d",
+            "host_code_sha256": "bc046de77067c84193120f2f2f0306866ed18240c81a64d8de0f7d0020e36f38",
+            "numpy_version": "2.3.5",
+            "revision": "polyforge.measurement_dynamics_math/0.1"
+          },
+          "numerical_relative_tolerance": 1e-12,
+          "original_input": {
+            "axis_ids": [
+              "observed_width"
+            ],
+            "frame_id": "synthetic_dynamics_reference",
+            "frames": [
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:01+00:00",
+                "sample_id": "state_0",
+                "source_timestamp": "2026-10-29T12:00:01+00:00",
+                "values": [
+                  2.0
+                ]
+              },
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:02+00:00",
+                "sample_id": "state_1",
+                "source_timestamp": "2026-10-29T12:00:02+00:00",
+                "values": [
+                  2.0
+                ]
+              }
+            ],
+            "method_revision": "synthetic-dynamics/1",
+            "noise_assumption": "white_joint_process_measurement_independent_of_prior",
+            "plan_hash": "de60d58f4feba9aa593218f789d27ae8da385d86acc880bc57d2a0f507386a25",
+            "plan_id": "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_dynamics_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": null,
+              "lot_id": null,
+              "machine_id": null,
+              "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+              "specimen_id": null,
+              "work_order_id": null
+            },
+            "units": [
+              "mm"
+            ]
+          },
+          "original_sha256": "dd45571cf183c23379bf50fc85f61b4c3621cf4f1e0a87008334b5cd0f38d05d",
+          "output_axes": [
+            {
+              "axis_id": "estimated_width",
+              "quantity": "length",
+              "unit": "mm"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "plan_hash": "de60d58f4feba9aa593218f789d27ae8da385d86acc880bc57d2a0f507386a25",
+          "plan_id": "measurement_dynamics_plan:cb9f7ac4-67ca-4553-be0f-0e9dc2c5cf0b",
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "linear_gaussian_state",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "reference_state": "conditioned_23C",
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "schema": "polyforge.state_estimation_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": null,
+            "lot_id": null,
+            "machine_id": null,
+            "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+            "specimen_id": null,
+            "work_order_id": null
+          },
+          "scope_applicability_established": false,
+          "source_authenticity_established": false,
+          "status": "computed"
+        },
+        "previous_hash": "767850497e9dd5e4f4ee8d407a3fe042a4dff33f10cee9f2c4f933d597b92ec0"
+      },
+      "stage_id": "state"
+    },
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:31.843565+00:00",
+        "hash": "b7f5f5399cfec9cecd6b23ab27f74b7eb16ef063d8bbe9eb353bcf83fe685bd0",
+        "id": "program_result_check:95767b4c-161a-4f95-9f45-9e9d4e8fd3f3",
+        "kind": "program_result_check",
+        "parents": [
+          "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "computed",
+              "equals": "computed",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "05de1753be72dbcd8e45a73577119a04735d160b731adf9c123702e002229ef0"
+      },
+      "computational_check_passed": true,
+      "name": "Compute supplied sensors model",
+      "output": {
+        "created_at": "2026-10-29T18:44:29.410652+00:00",
+        "hash": "c0dc91973ce846a85f45a9059ee206d55ed244dcc2faa9635192feeb151670db",
+        "id": "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+        "kind": "sensor_observability_analysis",
+        "parents": [
+          "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c",
+          "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d",
+          "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+          "source:ca8316d8-cec8-4df3-8325-a7d350496cae",
+          "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba"
+        ],
+        "payload": {
+          "artifact_id": "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d",
+          "as_of": "2026-10-29T12:01:00+00:00",
+          "bound_record_hashes": {
+            "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d": "65970d98e374b233fe3734545384890fe88345ff72111a6c182a80abf6a01454",
+            "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23": "a474708390f6d6987dfff872a8801894fca1320bebefcf29a7f78756ec6eb107",
+            "material_definition:c611bb0d-8f31-4129-b46b-9cbf55ab1cba": "eb2999de6b5ef08b85a8bb676d182ae94c53e97d1498e31018262726f3b802d2",
+            "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c": "51f7fbf6baeeaecaeecc90b2cbc1c235edfa3a48f940619f740fb92136c595a2",
+            "source:ca8316d8-cec8-4df3-8325-a7d350496cae": "21d36d5c23ae2304899e7d20158bb382e154103805dfd3b6cdee2e7879f9f077"
+          },
+          "checks": [],
+          "computational_only": true,
+          "context_complete": true,
+          "controller_runtime_bound": false,
+          "empirical_noise_estimated": false,
+          "external_message_sent": false,
+          "frame_id": "synthetic_dynamics_reference",
+          "input_axes": [
+            {
+              "axis_id": "pressure",
+              "quantity": "pressure",
+              "unit": "MPa"
+            },
+            {
+              "axis_id": "pressure_rate",
+              "quantity": "pressure_rate",
+              "unit": "MPa/s"
+            }
+          ],
+          "input_digest": "57518243d8a72fc0d8ddb11bac2f7c0337d5bd01e4c93a21efb2a1f2c7db357a",
+          "input_snapshot": {
+            "artifact_id": "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d",
+            "as_of": "2026-10-29T12:01:00+00:00",
+            "plan_id": "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c",
+            "purpose": "research"
+          },
+          "interpretation": "supplied_linear_or_temporal_model_computation_no_empirical_validation",
+          "linearization_point": [
+            40.0,
+            2.0
+          ],
+          "machine_write_enabled": false,
+          "method_revision": "synthetic-dynamics/1",
+          "model_scope": "declared_linear",
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "noise_assumption": "white_measurement_noise_across_time_source_declared",
+          "numerical_identity": {
+            "code_sha256": "b0e829074413eafc8b3b83320e22a300b27e2f6e21fd2c1688600d85f4bcd49d",
+            "host_code_sha256": "bc046de77067c84193120f2f2f0306866ed18240c81a64d8de0f7d0020e36f38",
+            "numpy_version": "2.3.5",
+            "revision": "polyforge.measurement_dynamics_math/0.1"
+          },
+          "observability_status": "observable",
+          "original_input": {
+            "axis_ids": [
+              "pressure",
+              "pressure_rate"
+            ],
+            "frame_id": "synthetic_dynamics_reference",
+            "frames": [
+              {
+                "axis_context": [
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  },
+                  {
+                    "calibration_ref": null,
+                    "calibration_status": "not_applicable",
+                    "quality": "good",
+                    "semantics": "declared"
+                  }
+                ],
+                "capture_timestamp": "2026-10-29T12:00:00+00:00",
+                "sample_id": "sensors_0",
+                "source_timestamp": "2026-10-29T12:00:00+00:00",
+                "values": [
+                  40.0,
+                  2.0
+                ]
+              }
+            ],
+            "method_revision": "synthetic-dynamics/1",
+            "noise_assumption": "white_measurement_noise_across_time_source_declared",
+            "plan_hash": "51f7fbf6baeeaecaeecc90b2cbc1c235edfa3a48f940619f740fb92136c595a2",
+            "plan_id": "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c",
+            "reference_state": "conditioned_23C",
+            "schema": "polyforge.measurement_dynamics_input/0.1",
+            "scope": {
+              "formulation_id": null,
+              "grade_id": null,
+              "lot_id": null,
+              "machine_id": null,
+              "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+              "specimen_id": null,
+              "work_order_id": null
+            },
+            "units": [
+              "MPa",
+              "MPa/s"
+            ]
+          },
+          "original_sha256": "de0b3b1bf580f63cd6b1e323b84ee3c4f734824919a0e88737eb0b0c82e29ef6",
+          "output_axes": [
+            {
+              "axis_id": "pressure_gauge",
+              "quantity": "pressure",
+              "unit": "MPa"
+            },
+            {
+              "axis_id": "rate_gauge",
+              "quantity": "pressure_rate",
+              "unit": "MPa/s"
+            }
+          ],
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "plan_hash": "51f7fbf6baeeaecaeecc90b2cbc1c235edfa3a48f940619f740fb92136c595a2",
+          "plan_id": "measurement_dynamics_plan:db6daf0e-c088-46a7-a81e-7c40a5e91c1c",
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "profile": "linear_observability",
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "rank": 2,
+          "rank_cutoff": 1.902113032590307e-10,
+          "recommendation_status": "full_rank_subset",
+          "reference_state": "conditioned_23C",
+          "relative_rank_tolerance": 1e-10,
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "scaled_observability_matrix": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "schema": "polyforge.sensor_observability_analysis/0.1",
+          "scope": {
+            "formulation_id": null,
+            "grade_id": null,
+            "lot_id": null,
+            "machine_id": null,
+            "material_id": "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23",
+            "specimen_id": null,
+            "work_order_id": null
+          },
+          "scope_applicability_established": false,
+          "selected_information": [
+            [
+              2.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "selected_sensor_ids": [
+            "pressure_gauge"
+          ],
+          "selected_sensor_indices": [
+            0
+          ],
+          "selection_criterion": "highest_observable_rank_then_logdet_information_when_full_rank",
+          "sensor_subsets": [
+            {
+              "information": [
+                [
+                  2.0,
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ]
+              ],
+              "information_display_may_obscure_rank": false,
+              "logdet_information": 2.220446049250313e-16,
+              "logdet_method": "twice_sum_log_whitened_singular_values",
+              "rank": 2,
+              "sensor_indices": [
+                0
+              ]
+            },
+            {
+              "information": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.5
+                ]
+              ],
+              "information_display_may_obscure_rank": false,
+              "logdet_information": null,
+              "logdet_method": "twice_sum_log_whitened_singular_values",
+              "rank": 1,
+              "sensor_indices": [
+                1
+              ]
+            }
+          ],
+          "singular_values": [
+            1.902113032590307,
+            1.1755705045849465
+          ],
+          "source_authenticity_established": false,
+          "state_count": 2,
+          "state_scales": [
+            1.0,
+            1.0
+          ],
+          "status": "computed"
+        },
+        "previous_hash": "e82ec70a69ac84786b25126cd9c3f548ee5e31d76a8af18be39f2fa693691a21"
+      },
+      "stage_id": "sensors"
+    },
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:36.218483+00:00",
+        "hash": "e6fa3a1b7717e8147ea22e68f2ee8515290b834ee513a24f5a1b0cb56760887b",
+        "id": "program_result_check:d513ef27-7825-4821-a727-fc6a9686c2c2",
+        "kind": "program_result_check",
+        "parents": [
+          "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "verified_computation",
+              "equals": "verified_computation",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "377944d0831e07f229f9996c966b3cea9d1db6a6ed869796651d7ae176ef30af"
+      },
+      "computational_check_passed": true,
+      "name": "Recompute original temporal inputs",
+      "output": {
+        "created_at": "2026-10-29T18:44:33.291580+00:00",
+        "hash": "24d6769b47e34b09c9cc25bc67a5e2d67cde2a7cca58dbb62adfd0f8554edfe6",
+        "id": "measurement_dynamics_verification:12bc998d-3150-41c6-b2b6-43c41434f85e",
+        "kind": "measurement_dynamics_verification",
+        "parents": [
+          "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7"
+        ],
+        "payload": {
+          "analysis_hash": "bffa144296d0ac64e5696a85b1c6e6210bfa9fb41c2b22b1aaa3f47f02663567",
+          "analysis_id": "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7",
+          "bound_record_hashes": {
+            "temporal_measurement_analysis:d235ec6d-5a17-46a9-b3c2-a93896fdaef7": "bffa144296d0ac64e5696a85b1c6e6210bfa9fb41c2b22b1aaa3f47f02663567"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "schema": "polyforge.measurement_dynamics_verification/0.1",
+          "scope_applicability_established": false,
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity",
+          "verified_result_digest": "fbc3c3eca8e5d0ef34bd96cdf7aefcd1e30fea88ebe79b44af5913465207a9df"
+        },
+        "previous_hash": "269a16409a4ac95300428cc7f72868dba79b56b101e4072dbc4b3548ab509a27"
+      },
+      "stage_id": "temporal_verify"
+    },
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:37.536078+00:00",
+        "hash": "751fd6330a55572ca10e7fa97eb8b6365b73f5a648a3d1367f00bdab8cd55525",
+        "id": "program_result_check:072599f7-a4d5-4cfa-937d-9222ba67a28d",
+        "kind": "program_result_check",
+        "parents": [
+          "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "verified_computation",
+              "equals": "verified_computation",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "53c4055a75ffec5baee2eb7781264abb90383eef86d02307c7811997b110b176"
+      },
+      "computational_check_passed": true,
+      "name": "Recompute original state inputs",
+      "output": {
+        "created_at": "2026-10-29T18:44:33.997975+00:00",
+        "hash": "bc678273df691e7d27d3f8536f94192d16a86cc6a7257c7422761a543d0861b4",
+        "id": "measurement_dynamics_verification:3b2ac4ab-166d-4725-950f-24b0d0fdbe8c",
+        "kind": "measurement_dynamics_verification",
+        "parents": [
+          "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14"
+        ],
+        "payload": {
+          "analysis_hash": "3a1b21ffbba2f1634d90058ba54ce1e337e9b4140d9523b7cbd20357d35c2aa7",
+          "analysis_id": "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14",
+          "bound_record_hashes": {
+            "state_estimation_analysis:bc6d3193-09b0-4d81-aeb1-970abf7ccd14": "3a1b21ffbba2f1634d90058ba54ce1e337e9b4140d9523b7cbd20357d35c2aa7"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "schema": "polyforge.measurement_dynamics_verification/0.1",
+          "scope_applicability_established": false,
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity",
+          "verified_result_digest": "5577066183aead90e7723a46c82cf2d04f2f86136352fe41bca4f8628d5e1e20"
+        },
+        "previous_hash": "5d137b9f99312c5acda54c126ff971f6699d1b64a40713de568f7853749558a8"
+      },
+      "stage_id": "state_verify"
+    },
+    {
+      "check": {
+        "created_at": "2026-10-29T18:44:38.804498+00:00",
+        "hash": "84df46ff47343ad7fde0e0da55866d9f10a687bc302125d3654a589550d9eacd",
+        "id": "program_result_check:e4dfa9c6-554f-4e68-8876-91a9be2196ba",
+        "kind": "program_result_check",
+        "parents": [
+          "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+          "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176"
+        ],
+        "payload": {
+          "criteria": [
+            {
+              "actual": "verified_computation",
+              "equals": "verified_computation",
+              "found": true,
+              "passed": true,
+              "path": [
+                "status"
+              ]
+            }
+          ],
+          "interpretation": "Declared computational result criteria only; this check does not grant physical qualification, material substitution or production release.",
+          "machine_write_enabled": false,
+          "material_context": {
+            "interpretation": "Only explicit identity references were checked. Physical compatibility, model applicability and process qualification are not established.",
+            "material_ids": [
+              "material:160e4ee7-e1f8-4383-ab49-2bcb92357f23"
+            ],
+            "mismatched_material_ids": [],
+            "status": "matches_explicit_references"
+          },
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "production_authorized": false,
+          "program_id": "computational_program:8eec1bb9-2d21-4102-ad20-85391590e176",
+          "qualification": "NOT_QUALIFIED",
+          "record_id": "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+          "revision": "polyforge.computational_platform/0.1",
+          "schema": "polyforge.program_result_check/0.1",
+          "status": "passed"
+        },
+        "previous_hash": "20486ed3a87ca9a4563fc7eb5f7438970065d409d66d9747c9ad04720b1ff9df"
+      },
+      "computational_check_passed": true,
+      "name": "Recompute original sensors inputs",
+      "output": {
+        "created_at": "2026-10-29T18:44:35.410577+00:00",
+        "hash": "12106960599b4ed0fbf88cd6e8f4f3330505bc4c6f0a766f52686a5bbc7463d4",
+        "id": "measurement_dynamics_verification:d3b9dd00-0b96-4cda-9384-75610ac576e9",
+        "kind": "measurement_dynamics_verification",
+        "parents": [
+          "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1"
+        ],
+        "payload": {
+          "analysis_hash": "c0dc91973ce846a85f45a9059ee206d55ed244dcc2faa9635192feeb151670db",
+          "analysis_id": "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1",
+          "bound_record_hashes": {
+            "sensor_observability_analysis:a7c99134-1841-476d-bf33-d7fcff954da1": "c0dc91973ce846a85f45a9059ee206d55ed244dcc2faa9635192feeb151670db"
+          },
+          "computational_only": true,
+          "controller_runtime_bound": false,
+          "external_message_sent": false,
+          "machine_write_enabled": false,
+          "motion_authorized": false,
+          "nature": "synthetic",
+          "permitted_uses": [
+            "research"
+          ],
+          "physical_execution_authorized": false,
+          "physical_qualification_established": false,
+          "primary_controller_replacement_authorized": false,
+          "procurement_authorized": false,
+          "production_authorized": false,
+          "purpose": "research",
+          "qualification": "NOT_QUALIFIED",
+          "revision": "polyforge.measurement_dynamics/0.1",
+          "schema": "polyforge.measurement_dynamics_verification/0.1",
+          "scope_applicability_established": false,
+          "source_authenticity_established": false,
+          "status": "verified_computation",
+          "verification_scope": "recomputed_original_declared_linear_temporal_inputs_not_physical_validity",
+          "verified_result_digest": "f6c05b6effb3a3ac0ad5df2757345c59166c9cd8647c87f1969811f0019db3dd"
+        },
+        "previous_hash": "f2c0bc3d72056cf0a20bbaca2f0d7fd5a39e14ac332316ce8555b6dba7fe1d22"
+      },
+      "stage_id": "sensors_verify"
+    }
+  ],
+  "status": "succeeded",
+  "verified_artifacts": [
+    {
+      "artifact_id": "evidence_artifact:121c9353-47ef-4f70-be2b-d34e5f277489",
+      "sha256": "b5386bb0c80ec7d39dfd5d5c5c11d8ac154985d54ec613635893b42af764b973",
+      "size_bytes": 1453,
+      "verified": true
+    },
+    {
+      "artifact_id": "evidence_artifact:2ed95a2b-3685-41d0-8925-9b1e8978f736",
+      "sha256": "dd45571cf183c23379bf50fc85f61b4c3621cf4f1e0a87008334b5cd0f38d05d",
+      "size_bytes": 1146,
+      "verified": true
+    },
+    {
+      "artifact_id": "evidence_artifact:45ee39a1-b00d-4312-ba62-1e9c384f800d",
+      "sha256": "de0b3b1bf580f63cd6b1e323b84ee3c4f734824919a0e88737eb0b0c82e29ef6",
+      "size_bytes": 1020,
+      "verified": true
+    }
+  ],
+  "workflow": {
+    "created_at": "2026-10-29T18:44:25.470303+00:00",
+    "hash": "9d5fe987c1d5f39d67af9fae52b1e5c837ffbff815cd9eb99dde2408bc904073",
+    "id": "workflow_run:d241d962-ec8e-4eb4-baa7-84c7d753f224",
+    "kind": "workflow_run",
+    "parents": [
+      "workflow_plan:ae387b48-6e09-4e6f-a9fa-50d9abd0770b"
+    ],
+    "payload": {
+      "machine_write_enabled": false,
+      "permitted_uses": [
+        "research"
+      ],
+      "plan_id": "workflow_plan:ae387b48-6e09-4e6f-a9fa-50d9abd0770b",
+      "request_key": "polyforge-completion-measurement_dynamics-v1"
+    },
+    "previous_hash": "ada901881e5c8bc6b098f8ad604dc90dacf880c6d331370e3a02b54560d2e051"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "polyforge.current_backup_drill/0.1",
+  "status": "passed",
+  "recorded_at": "2026-10-29T18:48:03.559407+00:00",
+  "record_hashes_verified": 2813,
+  "blob_count": 283,
+  "blob_bytes": 170598428,
+  "archive_path": "/tmp/polyforge-current-backup-c7auf202/workspace.zip",
+  "restored_to": "/tmp/polyforge-current-backup-c7auf202/restored",
+  "archive_sha256": "ea5102dc29287fd6a24030698343005c867b5e634eb37d7b8ab9b5ed6343cb56",
+  "source_ledger_writes": 0,
+  "public_cli_exercised": true,
+  "seconds": 11.154042737005511
+}

@@ -1,0 +1,1 @@
+{"status": "passed", "matched_files": 106, "programs": {"research": {"stage_count": 14, "node_count": 28, "verified_artifacts": 12, "packaged_records": 266, "packaged_artifacts": 12}, "manufacturing": {"stage_count": 14, "node_count": 28, "verified_artifacts": 20, "packaged_records": 241, "packaged_artifacts": 20}}, "physical_observations": 0}

@@ -1,0 +1,24 @@
+{
+  "schema": "polyforge.manufacturing_priorities_retention/0.1",
+  "date": "2026-10-28",
+  "timezone": "America/Toronto",
+  "source_id": "source:2781cd25-0609-4afc-bb13-1d129c272af5",
+  "claim_ids": [
+    "claim:07c6ed6d-3905-49b5-b885-588ccd9db496",
+    "claim:e90c2f41-a18b-4419-a4ac-7ed66a9e4f45"
+  ],
+  "planning_artifact_id": "evidence_artifact:e55870ce-8f16-4e74-8617-ea79e50e19ec",
+  "planning_artifact_sha256": "3be20198546ad1f4bdf056b0eb63c9292f2035fc64824a5e68cc9a379ab6bdd3",
+  "original_record_count": 865,
+  "original_hashes_preserved": true,
+  "integrity": {
+    "valid": true,
+    "records": 869
+  },
+  "physical_observations": 0,
+  "market_claims_assessment": "unreviewed",
+  "customer_demand_evidence_added": false,
+  "equipment_or_work_orders_modified": false,
+  "production_authorized": false,
+  "machine_write_enabled": false
+}

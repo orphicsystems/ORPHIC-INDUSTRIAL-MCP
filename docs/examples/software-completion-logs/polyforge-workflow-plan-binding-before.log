@@ -1,0 +1,39 @@
+test_corrupted_completed_source_cannot_be_reused (tests.test_workflow_resume.WorkflowContinuationTests.test_corrupted_completed_source_cannot_be_reused) ... ok
+test_inherited_checkpoint_must_bind_the_same_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_checkpoint_must_bind_the_same_exact_plan) ... FAIL
+test_projected_event_cannot_replace_the_original_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_projected_event_cannot_replace_the_original_exact_plan) ... FAIL
+test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs (tests.test_workflow_resume.WorkflowContinuationTests.test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs) ... ok
+test_request_key_cannot_switch_checkpoint_or_start_mode (tests.test_workflow_resume.WorkflowContinuationTests.test_request_key_cannot_switch_checkpoint_or_start_mode) ... ok
+test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes (tests.test_workflow_resume.WorkflowContinuationTests.test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes) ... ok
+test_success_event_cannot_hide_an_unfinished_node (tests.test_workflow_resume.WorkflowContinuationTests.test_success_event_cannot_hide_an_unfinished_node) ... FAIL
+
+======================================================================
+FAIL: test_inherited_checkpoint_must_bind_the_same_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_checkpoint_must_bind_the_same_exact_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_workflow_resume.py", line 136, in test_inherited_checkpoint_must_bind_the_same_exact_plan
+    with self.assertRaisesRegex(ValueError, 'plan'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_projected_event_cannot_replace_the_original_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_projected_event_cannot_replace_the_original_exact_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_workflow_resume.py", line 121, in test_projected_event_cannot_replace_the_original_exact_plan
+    with self.assertRaisesRegex(ValueError, 'plan|identity'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_success_event_cannot_hide_an_unfinished_node (tests.test_workflow_resume.WorkflowContinuationTests.test_success_event_cannot_hide_an_unfinished_node)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_workflow_resume.py", line 144, in test_success_event_cannot_hide_an_unfinished_node
+    with self.assertRaisesRegex(ValueError, 'succeeded|complete'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.478s
+
+FAILED (failures=3)

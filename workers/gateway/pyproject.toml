@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyforge-gateway-worker"
+version = "0.1.0"
+description = "Read-only OPC UA and Modbus TCP worker for the materials evidence gateway"
+requires-python = ">=3.12"
+dependencies = ["asyncua==1.1.8", "pymodbus==3.11.4"]
+
+[tool.setuptools]
+py-modules = ["polyforge_gateway_worker", "polyforge_modbus_read"]

@@ -1,0 +1,34 @@
+{
+  "assembly_sha256": "6bb62585f79da4d9b07bf78d0966a181d26efb1beef78f3ecb72ce452ad222f4",
+  "conflicting_retry": {
+    "different_payload_digests": true,
+    "exception_raised": false,
+    "first_raw": 100.0,
+    "retained_raw": 100.0,
+    "retry_raw": 200.0,
+    "same_observation_id": true,
+    "stored_rows": 1
+  },
+  "execution": "reviewed_MIT_modules_only_no_package_initializer",
+  "hardware_used": false,
+  "imported_file_sha256": {
+    "instruments/measurement/metrology/src/instrument_chain/calibration.py": "cd2c80f2f81be91f0715e2129cf5f502ad50a86300327e097b71b85e319dbe60",
+    "instruments/measurement/metrology/src/instrument_chain/digest.py": "0303ec9407082535d723ad2a83209d38cfd090a2a1d21fa2a0dd3ebfab8718bd",
+    "instruments/measurement/metrology/src/instrument_chain/manifest.py": "e1cc4c5840cb4ab0eaefcf7a0b13b7d1af942232f992af5aa14baa2b21769971",
+    "instruments/measurement/metrology/src/instrument_chain/observation.py": "1f6b837155bb5a339de638258fedd51bf8a6af38adca21ea22f8e027685dee40",
+    "instruments/measurement/metrology/src/instrument_chain/receiver.py": "047ab0079414319f613f308a2f5b55b614b477baa2e6b2f71681a4286ea44651",
+    "instruments/measurement/metrology/src/instrument_chain/transport.py": "0acc306b9f4c65249cc989d6074dc0249d10d660b00b87379453dde71e583f68"
+  },
+  "nan_input": {
+    "acquisition": "received",
+    "calibration": "applicable",
+    "indicated_is_nan": true,
+    "later_digest_rejection": "ValueError"
+  },
+  "network_used": false,
+  "polyforge_state_changed": false,
+  "schema": "polyforge.source-reproduction/0.1",
+  "uploaded_zip_identity_confirmed": false,
+  "upstream_commit": "861e29fa8f78e3f953991ca7f5f62790a3088df7",
+  "upstream_full_test_suite_run": false
+}

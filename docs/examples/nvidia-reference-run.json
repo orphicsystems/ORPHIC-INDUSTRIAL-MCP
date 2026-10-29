@@ -1,0 +1,254 @@
+{
+  "program_id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+  "workflow_plan_id": "workflow_plan:b8e783d2-48c7-4d9e-8cc3-e9dee836c0c5",
+  "run_id": "workflow_run:2b1f876c-7457-4a54-b8ab-7b6e64023443",
+  "status": "succeeded",
+  "node_count": 14,
+  "result_record_ids": {
+    "0": "nvidia_runtime_probe:5ac39d53-1707-4a15-b666-b2440975045a",
+    "1": "nvidia_thermal_dataset:962c73e7-cff8-4e13-a5c5-5076b845f097",
+    "2": "nvidia_thermal_surrogate:52f802e4-51cc-4ba3-97e9-6aa18abfe1bc",
+    "3": "nvidia_thermal_predictions:66413a0a-008a-4f81-9036-4086f88d7cbd",
+    "4": "nvidia_rigid_simulation:c5b701a5-42db-4c7e-8477-a66e79ece9af",
+    "5": "twin_snapshot:174a10bd-cd22-42db-a949-00c84294cfcc",
+    "6": "twin_telemetry_replay:d6b0ecd4-967c-4acc-80ee-175e8c933b49"
+  },
+  "export_record_id": "package_export:da06aac1-4abf-41d5-bb59-ad8062e6f1d7",
+  "package_artifact_id": "evidence_artifact:1e3f6848-b25b-4650-ab54-59883cca6a3b",
+  "existing_records_preserved": 869,
+  "integrity": {
+    "valid": true,
+    "records": 1011
+  },
+  "physical_observations": 0,
+  "device": "cpu",
+  "test_metrics": {
+    "case_count": 2,
+    "group_balanced_mae_K": 0.193222128514218,
+    "group_balanced_rmse_K": 0.25796638663790233,
+    "groups": [
+      {
+        "case_ids": [
+          "slab-5"
+        ],
+        "labelled_point_count": 363,
+        "mae_K": 0.1846296027500324,
+        "max_absolute_error_K": 0.42280509264787725,
+        "physics_group": "slab-5",
+        "rmse_K": 0.22735081882047808
+      },
+      {
+        "case_ids": [
+          "slab-6"
+        ],
+        "labelled_point_count": 363,
+        "mae_K": 0.20181465427840356,
+        "max_absolute_error_K": 0.7915573617545419,
+        "physics_group": "slab-6",
+        "rmse_K": 0.28531547180566563
+      }
+    ],
+    "independent_group_count": 2,
+    "labelled_point_count": 726,
+    "mae_K": 0.193222128514218,
+    "max_absolute_error_K": 0.7915573617545419,
+    "positive_time_interior": {
+      "case_count": 2,
+      "group_balanced_mae_K": 0.22625656688666626,
+      "group_balanced_rmse_K": 0.27914868484597827,
+      "groups": [
+        {
+          "case_ids": [
+            "slab-5"
+          ],
+          "labelled_point_count": 310,
+          "mae_K": 0.2161949963950554,
+          "max_absolute_error_K": 0.42280509264787725,
+          "physics_group": "slab-5",
+          "rmse_K": 0.24601919226491759
+        },
+        {
+          "case_ids": [
+            "slab-6"
+          ],
+          "labelled_point_count": 310,
+          "mae_K": 0.23631813737827712,
+          "max_absolute_error_K": 0.7915573617545419,
+          "physics_group": "slab-6",
+          "rmse_K": 0.3087434752991488
+        }
+      ],
+      "independent_group_count": 2,
+      "labelled_point_count": 620,
+      "mae_K": 0.22625656688666626,
+      "max_absolute_error_K": 0.7915573617545419,
+      "r2": 0.9998594021356529,
+      "rmse_K": 0.27914868484597827
+    },
+    "r2": 0.9999063855077347,
+    "rmse_K": 0.25796638663790233
+  },
+  "quality_gate": {
+    "failure_reasons": [],
+    "max_test_rmse_K": 5.0,
+    "passed": true,
+    "positive_time_interior_test_rmse_K": 0.27914868484597827,
+    "scope": "held_out_simulation_reference_only",
+    "test_outside_domain_case_ids": [],
+    "test_rmse_K": 0.25796638663790233
+  },
+  "runtime": {
+    "machine_write_enabled": false,
+    "nature": "reported",
+    "operations": [
+      "probe",
+      "warp_thermal",
+      "newton_reference",
+      "export_usd",
+      "train_thermal",
+      "predict_thermal"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.nvidia_research/0.1",
+    "schema": "polyforge.nvidia_runtime/0.1",
+    "status": "probed",
+    "torch_cuda_available": false,
+    "torch_cuda_runtime": null,
+    "usd_version": [
+      0,
+      25,
+      11
+    ],
+    "versions": {
+      "newton": "1.7.0",
+      "numpy": "2.3.5",
+      "nvidia-physicsnemo": "2.2.2",
+      "polyforge-nvidia-worker": "0.1.0",
+      "torch": "2.10.0+cpu",
+      "torchvision": "0.25.0+cpu",
+      "usd-core": "25.11",
+      "warp-lang": "1.18.0"
+    },
+    "warp_cuda_available": false,
+    "warp_devices": [
+      {
+        "is_cuda": false,
+        "name": "cpu"
+      }
+    ],
+    "worker_code_sha256": "a1a8a814e37fda1f12d3a8582daf1076cb59acd0e32089af08611545b0d7138b",
+    "worker_revision": "polyforge.nvidia_worker/0.1",
+    "worker_stderr": "Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.\nWarp 1.18.0 initialized:\n   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)\n   Devices:\n     \"cpu\"      : \"CPU\"\n   Kernel cache:\n     /workspace/.cache/polyforge-nvidia/warp/1.18.0\n"
+  },
+  "thermal_validation": [
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 6.821210263296962e-13,
+      "finite": true,
+      "max_absolute_error_K": 0.009540739683359334,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.006643318400698253
+    },
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 9.663381206337363e-13,
+      "finite": true,
+      "max_absolute_error_K": 0.00206916973212401,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.001440784867002277
+    },
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 6.821210263296962e-13,
+      "finite": true,
+      "max_absolute_error_K": 0.01122582426955887,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.00781666070006091
+    },
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 5.684341886080802e-14,
+      "finite": true,
+      "max_absolute_error_K": 0.005620901740087447,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.003913893597078582
+    },
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 4.547473508864641e-13,
+      "finite": true,
+      "max_absolute_error_K": 0.007071929689402623,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.004924259773682348
+    },
+    {
+      "boundary_max_absolute_error_K": 0.0,
+      "discrete_eigenmode_max_absolute_error_K": 3.979039320256561e-13,
+      "finite": true,
+      "max_absolute_error_K": 0.004307453571470887,
+      "maximum_principle_satisfied": true,
+      "reference": "independent continuous heat-equation eigenmode and closed-form discrete eigenvalue",
+      "rmse_K": 0.0029993256834705165
+    }
+  ],
+  "replay": {
+    "frame_count": 3,
+    "sample_count": 3,
+    "threshold_breach_count": 1,
+    "verified_context_breach_count": 1,
+    "unresolved_sample_count": 1,
+    "synchronization_status": "not_live",
+    "prediction_status": "no_quality_or_maintenance_model_bound"
+  },
+  "rigid_scene_id": "scene_geometry:1ba88997-416a-4501-9e87-58fae8866ccd",
+  "twin_scene_id": "scene_geometry:0f39d99e-c93e-4983-8a10-3edddcfe1f26",
+  "programs": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    }
+  ],
+  "verification_date": "2026-10-28",
+  "scope": "CPU numerical references and synthetic recorded replay; no physical grade or cell qualification",
+  "wheel_sha256": {
+    "polyforge_nvidia_worker-0.1.0-py3-none-any.whl": "c70c611b36df58be1458065cedfe58451cb4422ec8fb11f6379c38318d79074a",
+    "polyforge_material_engine-0.3.0-py3-none-any.whl": "3236fc768576cce8edbf2ea54c237191d56861a72e26a5f0fa6f462c7a30d0b2"
+  },
+  "registered_operations": 88,
+  "computational_domains": 27,
+  "verification": {
+    "python_tests": 704,
+    "python_elapsed_s": 397.663,
+    "rust_tests": 38,
+    "browser_workflows": 7,
+    "native_openusd_projection_rendered": true,
+    "native_newton_timestamped_playback_verified": true,
+    "retained_openusd_fixture": "runner/tests/fixtures/openusd_projection.json",
+    "physical_observations": 0
+  }
+}

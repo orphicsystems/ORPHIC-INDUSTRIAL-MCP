@@ -1,0 +1,1205 @@
+{
+  "schema": "polyforge.material_learning_run/0.2",
+  "date": "2026-10-28",
+  "program": {
+    "program_id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+    "source_id": "source:af1dc8a4-7fe0-4c86-b86a-c3fe8f00fad2",
+    "material_id": "material:05534bb0-13c6-415f-b7a2-7bc47fc401b0",
+    "raw_dataset_artifact_id": "evidence_artifact:49fe92ac-4281-42d4-8a0b-4bffde56698e",
+    "density_artifact_id": "evidence_artifact:8cd1452c-5b7e-4baf-a21f-79e1f70f9e51",
+    "trajectory_artifact_id": "evidence_artifact:b4911df4-4c8b-4adc-b8b1-bf1202d6c451",
+    "preparation_id": "md_preparation:81ebad0f-d613-4dbc-bd39-c0e284bf4f96",
+    "created": true,
+    "compilation_id": "program_compilation:14a49b24-0c5c-4614-97df-74e683172fb0",
+    "workflow_plan_id": "workflow_plan:bc1de240-d26f-4c19-8918-5d50a0288a56",
+    "compilation_status": "ready",
+    "diagnostics": []
+  },
+  "bevy_execution": {
+    "status": "succeeded",
+    "runner": "bevy/0.16.1",
+    "run_id": "workflow_run:94bcf341-2c33-461b-b248-eb99db39bc2e",
+    "latest_event_id": "workflow_event:78395110-d9cd-4d85-98ff-b53d39564c39",
+    "node_count": 22,
+    "nodes": {
+      "p000_check": {
+        "job_id": "job:bf1fb510-4374-42ac-8b82-0e5410c75cc9",
+        "result_record_id": "program_result_check:92d5fb18-c98f-4bb8-8922-46fd265d7481",
+        "status": "succeeded"
+      },
+      "p000_task": {
+        "job_id": "job:9b559241-f675-43c8-9346-70a55f363e00",
+        "result_record_id": "benchmark_dataset:ef759a06-755d-4354-b849-07088b9c3a1d",
+        "status": "succeeded"
+      },
+      "p001_check": {
+        "job_id": "job:dcf5cf22-6493-4ebf-8119-6df8c1419fc5",
+        "result_record_id": "program_result_check:a9112198-4751-40d1-a741-11dc311ce9b3",
+        "status": "succeeded"
+      },
+      "p001_task": {
+        "job_id": "job:bc8a076c-0a64-4a8a-8497-fad5032ca3a2",
+        "result_record_id": "material_representation:f28b680b-3efc-45b4-98b7-b83984c6f0ce",
+        "status": "succeeded"
+      },
+      "p002_check": {
+        "job_id": "job:17acccb5-362b-4332-9019-727f5e14025b",
+        "result_record_id": "program_result_check:b1c6441a-f782-41df-b2e7-9f9226651d6f",
+        "status": "succeeded"
+      },
+      "p002_task": {
+        "job_id": "job:39fe61a2-f1dd-4093-b173-d9f4483c13ed",
+        "result_record_id": "benchmark_split:947bbe06-9036-41dd-bd31-08dcd7ed4a3f",
+        "status": "succeeded"
+      },
+      "p003_check": {
+        "job_id": "job:1bbea838-940e-481b-8e2f-ab8d64f76b3a",
+        "result_record_id": "program_result_check:2a6f97c9-2f95-4393-a995-93746d5746f2",
+        "status": "succeeded"
+      },
+      "p003_task": {
+        "job_id": "job:bbeecb05-92ea-46f7-8be8-68fe08560d51",
+        "result_record_id": "benchmark_result:b7dff963-f36c-4a72-a437-c6411de77e15",
+        "status": "succeeded"
+      },
+      "p004_check": {
+        "job_id": "job:1f011f9c-677b-4800-bdb9-d2c46ab37ec5",
+        "result_record_id": "program_result_check:b0477258-d9a5-4553-9ea6-06e4a55e9209",
+        "status": "succeeded"
+      },
+      "p004_task": {
+        "job_id": "job:2cef0faf-315d-44e4-bf9a-b51cfa67d38d",
+        "result_record_id": "benchmark_result:e103a2bc-9af8-427d-b1e6-239f17fc1124",
+        "status": "succeeded"
+      },
+      "p005_check": {
+        "job_id": "job:e3433f36-3ecf-4ca4-9b75-583e475ad630",
+        "result_record_id": "program_result_check:9e531b33-5f6a-4082-91fe-04eba40976a8",
+        "status": "succeeded"
+      },
+      "p005_task": {
+        "job_id": "job:40b12965-fba1-452c-94c5-fff734caea18",
+        "result_record_id": "benchmark_result:5106a548-f8aa-4889-88e5-5280d6eaf3d4",
+        "status": "succeeded"
+      },
+      "p006_check": {
+        "job_id": "job:2050e167-a69d-459c-8076-47ff29701229",
+        "result_record_id": "program_result_check:f1633a9f-ad02-4d68-a9e1-b9cf3e69490e",
+        "status": "succeeded"
+      },
+      "p006_task": {
+        "job_id": "job:706ed1fe-0bbd-4d7f-8415-85ce9c7e6066",
+        "result_record_id": "material_residual_model:b9280f44-ca25-4d8b-8064-93362fc267af",
+        "status": "succeeded"
+      },
+      "p007_check": {
+        "job_id": "job:0fcbe5c9-3e37-4330-9f8a-5acd1d58a787",
+        "result_record_id": "program_result_check:283780e0-9315-492b-ac22-41dcd35ce176",
+        "status": "succeeded"
+      },
+      "p007_task": {
+        "job_id": "job:c3d1f8d0-3845-44c2-953d-f00bd47fe7af",
+        "result_record_id": "density_temperature_analysis:c025fe3b-0929-4211-a119-1ab7f8d328b2",
+        "status": "succeeded"
+      },
+      "p008_check": {
+        "job_id": "job:fe722855-67e5-412b-bec5-4fdae85cbb43",
+        "result_record_id": "program_result_check:6f4b7aca-d13d-4294-beb1-57ba041c135e",
+        "status": "succeeded"
+      },
+      "p008_task": {
+        "job_id": "job:997ce6cd-2f3f-444b-98b6-61231eb9bc44",
+        "result_record_id": "diffusion_window_analysis:4c3ee3b3-3013-47a6-9094-e7c5b5789499",
+        "status": "succeeded"
+      },
+      "p009_check": {
+        "job_id": "job:0b6c4058-160f-4e2a-8dbe-ef801d15a231",
+        "result_record_id": "program_result_check:081e4bce-271e-4b20-a19b-9dcfe645c399",
+        "status": "succeeded"
+      },
+      "p009_task": {
+        "job_id": "job:ff70386d-849c-476b-bf82-6c4b74c05af3",
+        "result_record_id": "thermal_md_protocol:f88e0c50-e96b-41dd-9f85-fce0c962ce43",
+        "status": "succeeded"
+      },
+      "p010_check": {
+        "job_id": "job:c158f99f-98cd-4385-ab20-dbc29f873abc",
+        "result_record_id": "program_result_check:aa55af7c-8b28-4399-80b6-9bc976314f1b",
+        "status": "succeeded"
+      },
+      "p010_task": {
+        "job_id": "job:65625f94-def2-4263-bac8-b5a6419d8c4f",
+        "result_record_id": "thermal_md_verification:be3e1737-d813-4f3e-af93-8f11c0556af6",
+        "status": "succeeded"
+      }
+    }
+  },
+  "package": {
+    "artifact_count": 41,
+    "download_path": "/api/artifacts/evidence_artifact:aec97a45-70d3-4b5a-94a6-7f449399bac6/content",
+    "package_artifact_id": "evidence_artifact:aec97a45-70d3-4b5a-94a6-7f449399bac6",
+    "permitted_uses": [
+      "research"
+    ],
+    "qualification": "NOT_QUALIFIED",
+    "record_count": 113,
+    "root": "workflow_event:78395110-d9cd-4d85-98ff-b53d39564c39"
+  },
+  "source_tables": {
+    "datasets": {
+      "openpoly": {
+        "source_id": "source:ee9e03f0-4f24-4da1-ac16-54616ac98304",
+        "archive_artifact_id": "evidence_artifact:04786862-7005-4a08-b28a-b2e2fd05526f",
+        "table_artifact_id": "evidence_artifact:0ce5ad2a-54ac-436e-8e14-750a7b84f194",
+        "dataset_id": "benchmark_dataset:e3023996-a069-4abd-aea9-051de14d2564",
+        "split_id": "benchmark_split:02dac030-25da-4f67-8a50-eecd2dc7be32",
+        "summary": {
+          "canonical_repeat_graphs": 585,
+          "grouping_aliases": 571,
+          "invalid_identity_rows": 0,
+          "issue_counts": {
+            "identical_target_columns": 741,
+            "multiple_reported_values_per_repeat_graph": 2951,
+            "name_structure_mismatch": 1,
+            "shared_grouping_alias": 56,
+            "shared_repeat_graph": 219
+          },
+          "property_counts": {
+            "Bandgap (eV)": {
+              "missing": 630,
+              "present": 111,
+              "quarantined": 0,
+              "usable": 110
+            },
+            "CO2 Permeability (Barrer)": {
+              "missing": 679,
+              "present": 62,
+              "quarantined": 62,
+              "usable": 0
+            },
+            "Compressive Strength (MPa)": {
+              "missing": 627,
+              "present": 114,
+              "quarantined": 0,
+              "usable": 113
+            },
+            "Crystallization Temperature (K)": {
+              "missing": 626,
+              "present": 115,
+              "quarantined": 0,
+              "usable": 114
+            },
+            "Dielectric Constant Electronic": {
+              "missing": 446,
+              "present": 295,
+              "quarantined": 0,
+              "usable": 295
+            },
+            "Dielectric Constant Ionic": {
+              "missing": 446,
+              "present": 295,
+              "quarantined": 0,
+              "usable": 295
+            },
+            "Dielectric Constant Total": {
+              "missing": 446,
+              "present": 295,
+              "quarantined": 0,
+              "usable": 295
+            },
+            "Elongation at Break (%)": {
+              "missing": 590,
+              "present": 151,
+              "quarantined": 0,
+              "usable": 150
+            },
+            "Flexural Strength (MPa)": {
+              "missing": 640,
+              "present": 101,
+              "quarantined": 0,
+              "usable": 100
+            },
+            "H2 Permeability (Barrer)": {
+              "missing": 684,
+              "present": 57,
+              "quarantined": 0,
+              "usable": 56
+            },
+            "Hardness (MPa)": {
+              "missing": 656,
+              "present": 85,
+              "quarantined": 0,
+              "usable": 84
+            },
+            "Impact Strength (kJ/m2)": {
+              "missing": 652,
+              "present": 89,
+              "quarantined": 0,
+              "usable": 88
+            },
+            "Ion Exchange Capacity (meq/g)": {
+              "missing": 670,
+              "present": 71,
+              "quarantined": 0,
+              "usable": 70
+            },
+            "Limiting Oxygen Index (%)": {
+              "missing": 646,
+              "present": 95,
+              "quarantined": 0,
+              "usable": 94
+            },
+            "Lower Critical Solution Temperature (K)": {
+              "missing": 634,
+              "present": 107,
+              "quarantined": 0,
+              "usable": 106
+            },
+            "Methanol Permeability (cm2/s)": {
+              "missing": 711,
+              "present": 30,
+              "quarantined": 0,
+              "usable": 30
+            },
+            "O2 Permeability (Barrer)": {
+              "missing": 679,
+              "present": 62,
+              "quarantined": 62,
+              "usable": 0
+            },
+            "Refractive Index": {
+              "missing": 593,
+              "present": 148,
+              "quarantined": 0,
+              "usable": 147
+            },
+            "Swelling Degree (%)": {
+              "missing": 654,
+              "present": 87,
+              "quarantined": 0,
+              "usable": 86
+            },
+            "Td (K)": {
+              "missing": 568,
+              "present": 173,
+              "quarantined": 0,
+              "usable": 172
+            },
+            "Tensile Strength (MPa)": {
+              "missing": 574,
+              "present": 167,
+              "quarantined": 0,
+              "usable": 166
+            },
+            "Tg (K)": {
+              "missing": 298,
+              "present": 443,
+              "quarantined": 0,
+              "usable": 442
+            },
+            "Thermal Conductivity (W/m K)": {
+              "missing": 610,
+              "present": 131,
+              "quarantined": 0,
+              "usable": 130
+            },
+            "Tm (K)": {
+              "missing": 573,
+              "present": 168,
+              "quarantined": 0,
+              "usable": 167
+            },
+            "Upper Critical Solution Temperature (K)": {
+              "missing": 684,
+              "present": 57,
+              "quarantined": 0,
+              "usable": 56
+            },
+            "Water Contact Angle (deg)": {
+              "missing": 566,
+              "present": 175,
+              "quarantined": 0,
+              "usable": 174
+            },
+            "Water Uptake (%)": {
+              "missing": 611,
+              "present": 130,
+              "quarantined": 0,
+              "usable": 129
+            },
+            "Young's Modulus (MPa)": {
+              "missing": 570,
+              "present": 171,
+              "quarantined": 0,
+              "usable": 170
+            }
+          },
+          "quarantined_identity_rows": 1,
+          "rows": 741,
+          "unknown_condition_rows": 741,
+          "unknown_source_rows": 741,
+          "unresolved_boundary_grouping_rows": 34
+        }
+      },
+      "pemd": {
+        "source_id": "source:49d066c9-942d-4be3-b07f-305d1fd8d173",
+        "archive_artifact_id": "evidence_artifact:3be4ffa0-75ed-44e6-b1c5-c768df191e55",
+        "table_artifact_id": "evidence_artifact:f8b01dc1-192b-4311-a454-aede56e42938",
+        "dataset_id": "benchmark_dataset:66704907-9120-44c6-ab4e-42f70b07e86e",
+        "split_id": "benchmark_split:d4a8402f-a823-46cf-94ef-8cec7988eab5",
+        "summary": {
+          "canonical_repeat_graphs": 18,
+          "grouping_aliases": 18,
+          "invalid_identity_rows": 0,
+          "issue_counts": {},
+          "property_counts": {
+            "reported_Tg": {
+              "missing": 0,
+              "present": 18,
+              "quarantined": 0,
+              "usable": 18
+            },
+            "reported_conductivity": {
+              "missing": 0,
+              "present": 18,
+              "quarantined": 0,
+              "usable": 18
+            },
+            "simulation_conductivity": {
+              "missing": 0,
+              "present": 18,
+              "quarantined": 0,
+              "usable": 18
+            }
+          },
+          "quarantined_identity_rows": 0,
+          "rows": 18,
+          "unknown_condition_rows": 11,
+          "unknown_source_rows": 0,
+          "unresolved_boundary_grouping_rows": 0
+        }
+      }
+    },
+    "benchmarks": {
+      "openpoly": {
+        "dataset_id": "benchmark_dataset:e3023996-a069-4abd-aea9-051de14d2564",
+        "representation_id": "material_representation:eee67e43-9238-459f-9ec8-4ec456ce302e",
+        "split_id": "benchmark_split:02dac030-25da-4f67-8a50-eecd2dc7be32",
+        "context_policy": "Explicit external screening with unknown methods/measurement context preserved.",
+        "models": [
+          {
+            "model": "mean",
+            "record_id": "benchmark_result:0c36a8ed-f287-4fd2-9664-0136d948ca7a",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 46,
+                "coverage": 0.8043478260869565,
+                "group_balanced_mae": 55.16406352592791,
+                "group_count": 33,
+                "group_coverage": 0.8484848484848485,
+                "mae": 57.35343195806354,
+                "r2": -0.26034728332843216,
+                "rmse": 70.78542921026167
+              },
+              "test": {
+                "count": 67,
+                "coverage": 0.7164179104477612,
+                "group_balanced_mae": 76.76744192819194,
+                "group_count": 47,
+                "group_coverage": 0.6808510638297872,
+                "mae": 75.00526819823754,
+                "r2": -0.07752243995767416,
+                "rmse": 98.46002141787794
+              },
+              "train": {
+                "count": 282,
+                "coverage": 0.6985815602836879,
+                "group_balanced_mae": 77.49166865152364,
+                "group_count": 176,
+                "group_coverage": 0.6590909090909091,
+                "mae": 74.40923001347267,
+                "r2": 0.0,
+                "rmse": 90.56323304031426
+              },
+              "validation": {
+                "count": 47,
+                "coverage": 0.8085106382978723,
+                "group_balanced_mae": 72.53433922154115,
+                "group_count": 42,
+                "group_coverage": 0.8095238095238095,
+                "mae": 71.75879236937527,
+                "r2": -0.00033126394539939596,
+                "rmse": 82.87386630288253
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 33,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": 103.89047385354615,
+              "rank": 28,
+              "reason": null,
+              "unit": "group"
+            }
+          },
+          {
+            "model": "ridge",
+            "record_id": "benchmark_result:0ee8fc31-2743-41cc-83ac-5713f68ad7e7",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 46,
+                "coverage": 0.782608695652174,
+                "group_balanced_mae": 35.94197307094699,
+                "group_count": 33,
+                "group_coverage": 0.8484848484848485,
+                "mae": 35.4491536870902,
+                "r2": 0.541262485335671,
+                "rmse": 42.70521214535871
+              },
+              "test": {
+                "count": 67,
+                "coverage": 0.6567164179104478,
+                "group_balanced_mae": 53.362449403191185,
+                "group_count": 47,
+                "group_coverage": 0.6170212765957447,
+                "mae": 52.98097596366027,
+                "r2": 0.415132255649458,
+                "rmse": 72.53967400376924
+              },
+              "train": {
+                "count": 282,
+                "coverage": 0.9787234042553191,
+                "group_balanced_mae": 5.17831640999373,
+                "group_count": 176,
+                "group_coverage": 0.9829545454545454,
+                "mae": 8.846799571786299,
+                "r2": 0.9330065686376242,
+                "rmse": 23.440562514241172
+              },
+              "validation": {
+                "count": 47,
+                "coverage": 0.6595744680851063,
+                "group_balanced_mae": 64.48684954419976,
+                "group_count": 42,
+                "group_coverage": 0.6190476190476191,
+                "mae": 62.663513666335994,
+                "r2": 0.03445605742863289,
+                "rmse": 81.42011305140605
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 33,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": 60.36411613987883,
+              "rank": 28,
+              "reason": null,
+              "unit": "group"
+            }
+          },
+          {
+            "model": "random_forest",
+            "record_id": "benchmark_result:f817edce-aaf3-441b-9f1f-f68bef65be13",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 46,
+                "coverage": 0.8913043478260869,
+                "group_balanced_mae": 27.22716421052261,
+                "group_count": 33,
+                "group_coverage": 0.8484848484848485,
+                "mae": 23.157613702716457,
+                "r2": 0.7505195993682975,
+                "rmse": 31.493213064187312
+              },
+              "test": {
+                "count": 67,
+                "coverage": 0.7164179104477612,
+                "group_balanced_mae": 44.395388640568406,
+                "group_count": 47,
+                "group_coverage": 0.6808510638297872,
+                "mae": 45.071160530056034,
+                "r2": 0.572708472084291,
+                "rmse": 62.00245777075174
+              },
+              "train": {
+                "count": 282,
+                "coverage": 0.8297872340425532,
+                "group_balanced_mae": 35.978926385718296,
+                "group_count": 176,
+                "group_coverage": 0.7556818181818182,
+                "mae": 31.080894947427268,
+                "r2": 0.7633743146706724,
+                "rmse": 44.053747729656855
+              },
+              "validation": {
+                "count": 47,
+                "coverage": 0.6382978723404256,
+                "group_balanced_mae": 49.24356758004836,
+                "group_count": 42,
+                "group_coverage": 0.6190476190476191,
+                "mae": 48.081146675148744,
+                "r2": 0.5369351467891912,
+                "rmse": 56.38539002160747
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 33,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": 53.044796810416244,
+              "rank": 28,
+              "reason": null,
+              "unit": "group"
+            }
+          }
+        ],
+        "residual": null,
+        "qualification": "NOT_QUALIFIED",
+        "production_authorized": false
+      },
+      "pemd": {
+        "dataset_id": "benchmark_dataset:66704907-9120-44c6-ab4e-42f70b07e86e",
+        "representation_id": "material_representation:6f33cfa8-4a88-4fc5-a6ea-75f550585319",
+        "split_id": "benchmark_split:d4a8402f-a823-46cf-94ef-8cec7988eab5",
+        "context_policy": "Explicit external screening with unknown methods/measurement context preserved.",
+        "models": [
+          {
+            "model": "mean",
+            "record_id": "benchmark_result:0c845869-0b0d-4125-8086-c8717b1d6ea7",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              },
+              "test": {
+                "count": 8,
+                "coverage": null,
+                "group_balanced_mae": 0.05385903596801517,
+                "group_count": 1,
+                "group_coverage": null,
+                "mae": 0.05385903596801517,
+                "r2": -89.62980794548707,
+                "rmse": 0.05415865527484807
+              },
+              "train": {
+                "count": 10,
+                "coverage": null,
+                "group_balanced_mae": 0.03333416520279924,
+                "group_count": 2,
+                "group_coverage": null,
+                "mae": 0.02991260051056486,
+                "r2": 0.0,
+                "rmse": 0.0354627078357954
+              },
+              "validation": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 0,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": null,
+              "rank": 1,
+              "reason": "Insufficient independent calibration groups for the requested finite-sample quantile",
+              "unit": "group"
+            }
+          },
+          {
+            "model": "ridge",
+            "record_id": "benchmark_result:8ec5dc5a-8f5a-483e-87f2-9c166c2d0c44",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              },
+              "test": {
+                "count": 8,
+                "coverage": null,
+                "group_balanced_mae": 0.027074860120968422,
+                "group_count": 1,
+                "group_coverage": null,
+                "mae": 0.027074860120968422,
+                "r2": -22.577456498966853,
+                "rmse": 0.027623634486707755
+              },
+              "train": {
+                "count": 10,
+                "coverage": null,
+                "group_balanced_mae": 0.011478356580249273,
+                "group_count": 2,
+                "group_coverage": null,
+                "mae": 0.01401682595377641,
+                "r2": 0.6856713087401035,
+                "rmse": 0.019882175648050983
+              },
+              "validation": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 0,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": null,
+              "rank": 1,
+              "reason": "Insufficient independent calibration groups for the requested finite-sample quantile",
+              "unit": "group"
+            }
+          },
+          {
+            "model": "random_forest",
+            "record_id": "benchmark_result:e5109000-d8d0-4931-9240-13602e7d7b1a",
+            "status": "fitted",
+            "metrics": {
+              "calibration": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              },
+              "test": {
+                "count": 8,
+                "coverage": null,
+                "group_balanced_mae": 0.023974802620471275,
+                "group_count": 1,
+                "group_coverage": null,
+                "mae": 0.023974802620471275,
+                "r2": -17.749197706513677,
+                "rmse": 0.02463336188428738
+              },
+              "train": {
+                "count": 10,
+                "coverage": null,
+                "group_balanced_mae": 0.016474579248491557,
+                "group_count": 2,
+                "group_coverage": null,
+                "mae": 0.018721448596993703,
+                "r2": 0.5982848783670542,
+                "rmse": 0.022476619008194174
+              },
+              "validation": {
+                "count": 0,
+                "coverage": null,
+                "group_balanced_mae": null,
+                "group_count": 0,
+                "group_coverage": null,
+                "mae": null,
+                "r2": null,
+                "rmse": null
+              }
+            },
+            "calibration": {
+              "alpha": 0.2,
+              "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+              "group_count": 0,
+              "method": "split_conformal_max_absolute_residual",
+              "quantile": null,
+              "rank": 1,
+              "reason": "Insufficient independent calibration groups for the requested finite-sample quantile",
+              "unit": "group"
+            }
+          }
+        ],
+        "residual": {
+          "record_id": "material_residual_model:9bf9d815-5483-4c29-91bf-79daa50de733",
+          "status": "fitted",
+          "metrics": {
+            "calibration": {
+              "count": 0,
+              "coverage": null,
+              "group_balanced_mae": null,
+              "group_count": 0,
+              "group_coverage": null,
+              "mae": null,
+              "r2": null,
+              "rmse": null
+            },
+            "test": {
+              "count": 8,
+              "coverage": null,
+              "group_balanced_mae": 0.01587138984235289,
+              "group_count": 1,
+              "group_coverage": null,
+              "mae": 0.01587138984235289,
+              "r2": -7.750516483574733,
+              "rmse": 0.01682864644317212
+            },
+            "train": {
+              "count": 10,
+              "coverage": null,
+              "group_balanced_mae": 0.011057265251644213,
+              "group_count": 2,
+              "group_coverage": null,
+              "mae": 0.013241844108949182,
+              "r2": 0.7523326179037148,
+              "rmse": 0.017648439108852304
+            },
+            "validation": {
+              "count": 0,
+              "coverage": null,
+              "group_balanced_mae": null,
+              "group_count": 0,
+              "group_coverage": null,
+              "mae": null,
+              "r2": null,
+              "rmse": null
+            }
+          },
+          "baseline_metrics": {
+            "calibration": {
+              "count": 0,
+              "coverage": null,
+              "group_balanced_mae": null,
+              "group_count": 0,
+              "group_coverage": null,
+              "mae": null,
+              "r2": null,
+              "rmse": null
+            },
+            "test": {
+              "count": 8,
+              "coverage": null,
+              "group_balanced_mae": 0.00874120425100491,
+              "group_count": 1,
+              "group_coverage": null,
+              "mae": 0.00874120425100491,
+              "r2": -2.379866784836409,
+              "rmse": 0.010458806649047626
+            },
+            "train": {
+              "count": 10,
+              "coverage": null,
+              "group_balanced_mae": 0.039576271184062525,
+              "group_count": 2,
+              "group_coverage": null,
+              "mae": 0.04903071241823241,
+              "r2": -1.5885213804555156,
+              "rmse": 0.05705553372390755
+            },
+            "validation": {
+              "count": 0,
+              "coverage": null,
+              "group_balanced_mae": null,
+              "group_count": 0,
+              "group_coverage": null,
+              "mae": null,
+              "r2": null,
+              "rmse": null
+            }
+          },
+          "calibration": {
+            "alpha": 0.2,
+            "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+            "group_count": 0,
+            "method": "split_conformal_max_absolute_residual",
+            "quantile": null,
+            "rank": 1,
+            "reason": "Insufficient independent calibration groups for the requested finite-sample quantile",
+            "unit": "group"
+          }
+        },
+        "qualification": "NOT_QUALIFIED",
+        "production_authorized": false
+      }
+    }
+  },
+  "results": {
+    "mean": {
+      "record_id": "benchmark_result:b7dff963-f36c-4a72-a437-c6411de77e15",
+      "kind": "benchmark_result",
+      "status": "fitted",
+      "nature": "synthetic",
+      "unit": "MPa",
+      "metrics": {
+        "calibration": {
+          "count": 9,
+          "coverage": 1.0,
+          "group_balanced_mae": 3.002,
+          "group_count": 5,
+          "group_coverage": 1.0,
+          "mae": 3.020306513409961,
+          "r2": -0.19653436165395965,
+          "rmse": 3.6585904715259656
+        },
+        "test": {
+          "count": 14,
+          "coverage": 0.9285714285714286,
+          "group_balanced_mae": 3.13039408866995,
+          "group_count": 7,
+          "group_coverage": 0.8571428571428571,
+          "mae": 3.13039408866995,
+          "r2": -0.14910919524066601,
+          "rmse": 3.5649773176014357
+        },
+        "train": {
+          "count": 58,
+          "coverage": 0.9310344827586207,
+          "group_balanced_mae": 3.0749227110582638,
+          "group_count": 29,
+          "group_coverage": 0.8620689655172413,
+          "mae": 3.0749227110582638,
+          "r2": 0.0,
+          "rmse": 3.7360839691439818
+        },
+        "validation": {
+          "count": 14,
+          "coverage": 1.0,
+          "group_balanced_mae": 3.0,
+          "group_count": 7,
+          "group_coverage": 1.0,
+          "mae": 3.0,
+          "r2": -0.06396714776825818,
+          "rmse": 3.519444330880296
+        }
+      },
+      "baseline_metrics": null,
+      "calibration": {
+        "alpha": 0.2,
+        "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+        "group_count": 5,
+        "method": "split_conformal_max_absolute_residual",
+        "quantile": 6.172758620689649,
+        "rank": 5,
+        "reason": null,
+        "unit": "group"
+      },
+      "worker_code_sha256": "b139e9053bc4edc9b0872f769b9b46cf401a4f7b00461fcf2ac27cc8f19b4d72"
+    },
+    "ridge": {
+      "record_id": "benchmark_result:e103a2bc-9af8-427d-b1e6-239f17fc1124",
+      "kind": "benchmark_result",
+      "status": "fitted",
+      "nature": "synthetic",
+      "unit": "MPa",
+      "metrics": {
+        "calibration": {
+          "count": 9,
+          "coverage": 1.0,
+          "group_balanced_mae": 1.4862684182612234,
+          "group_count": 5,
+          "group_coverage": 1.0,
+          "mae": 1.5245524494376577,
+          "r2": 0.7276515272986929,
+          "rmse": 1.745475203393578
+        },
+        "test": {
+          "count": 14,
+          "coverage": 0.7142857142857143,
+          "group_balanced_mae": 1.4324695415166013,
+          "group_count": 7,
+          "group_coverage": 0.7142857142857143,
+          "mae": 1.4324695415166013,
+          "r2": 0.6630449353296637,
+          "rmse": 1.9304658140903757
+        },
+        "train": {
+          "count": 58,
+          "coverage": 0.8620689655172413,
+          "group_balanced_mae": 1.2738631432320136,
+          "group_count": 29,
+          "group_coverage": 0.8620689655172413,
+          "mae": 1.2738631432320136,
+          "r2": 0.8169487728949513,
+          "rmse": 1.5984643352864936
+        },
+        "validation": {
+          "count": 14,
+          "coverage": 1.0,
+          "group_balanced_mae": 0.8184663213959047,
+          "group_count": 7,
+          "group_coverage": 1.0,
+          "mae": 0.8184663213959047,
+          "r2": 0.9132479844818057,
+          "rmse": 1.0049623177860227
+        }
+      },
+      "baseline_metrics": null,
+      "calibration": {
+        "alpha": 0.2,
+        "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+        "group_count": 5,
+        "method": "split_conformal_max_absolute_residual",
+        "quantile": 2.404949229340872,
+        "rank": 5,
+        "reason": null,
+        "unit": "group"
+      },
+      "worker_code_sha256": "b139e9053bc4edc9b0872f769b9b46cf401a4f7b00461fcf2ac27cc8f19b4d72"
+    },
+    "forest": {
+      "record_id": "benchmark_result:5106a548-f8aa-4889-88e5-5280d6eaf3d4",
+      "kind": "benchmark_result",
+      "status": "fitted",
+      "nature": "synthetic",
+      "unit": "MPa",
+      "metrics": {
+        "calibration": {
+          "count": 9,
+          "coverage": 1.0,
+          "group_balanced_mae": 1.7311855530753952,
+          "group_count": 5,
+          "group_coverage": 1.0,
+          "mae": 1.7972912395282168,
+          "r2": 0.5986241903886732,
+          "rmse": 2.118979761373441
+        },
+        "test": {
+          "count": 14,
+          "coverage": 1.0,
+          "group_balanced_mae": 1.0093477802579345,
+          "group_count": 7,
+          "group_coverage": 1.0,
+          "mae": 1.0093477802579345,
+          "r2": 0.8199882716338651,
+          "rmse": 1.4109984019757005
+        },
+        "train": {
+          "count": 58,
+          "coverage": 1.0,
+          "group_balanced_mae": 1.1414426890907232,
+          "group_count": 29,
+          "group_coverage": 1.0,
+          "mae": 1.1414426890907232,
+          "r2": 0.8651168424485658,
+          "rmse": 1.372130729056086
+        },
+        "validation": {
+          "count": 14,
+          "coverage": 1.0,
+          "group_balanced_mae": 0.8129798664257345,
+          "group_count": 7,
+          "group_coverage": 1.0,
+          "mae": 0.8129798664257345,
+          "r2": 0.886691796313344,
+          "rmse": 1.1485255692394694
+        }
+      },
+      "baseline_metrics": null,
+      "calibration": {
+        "alpha": 0.2,
+        "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+        "group_count": 5,
+        "method": "split_conformal_max_absolute_residual",
+        "quantile": 3.1839352678571373,
+        "rank": 5,
+        "reason": null,
+        "unit": "group"
+      },
+      "worker_code_sha256": "b139e9053bc4edc9b0872f769b9b46cf401a4f7b00461fcf2ac27cc8f19b4d72"
+    },
+    "residual": {
+      "record_id": "material_residual_model:b9280f44-ca25-4d8b-8064-93362fc267af",
+      "kind": "material_residual_model",
+      "status": "fitted",
+      "nature": "synthetic",
+      "unit": "MPa",
+      "metrics": {
+        "calibration": {
+          "count": 9,
+          "coverage": 1.0,
+          "group_balanced_mae": 0.00022049008062623442,
+          "group_count": 5,
+          "group_coverage": 1.0,
+          "mae": 0.0002182634179656399,
+          "r2": 0.9999999956376191,
+          "rmse": 0.00022090879290642383
+        },
+        "test": {
+          "count": 14,
+          "coverage": 0.8571428571428571,
+          "group_balanced_mae": 0.00021548008964040427,
+          "group_count": 7,
+          "group_coverage": 0.7142857142857143,
+          "mae": 0.00021548008964040427,
+          "r2": 0.9999999956397015,
+          "rmse": 0.00021960095652567193
+        },
+        "train": {
+          "count": 58,
+          "coverage": 0.9655172413793104,
+          "group_balanced_mae": 0.00021548008964161183,
+          "group_count": 29,
+          "group_coverage": 0.9310344827586207,
+          "mae": 0.00021548008964161183,
+          "r2": 0.9999999966111249,
+          "rmse": 0.00021749256016010557
+        },
+        "validation": {
+          "count": 14,
+          "coverage": 1.0,
+          "group_balanced_mae": 0.00021548008964141933,
+          "group_count": 7,
+          "group_coverage": 1.0,
+          "mae": 0.00021548008964141933,
+          "r2": 0.9999999959887376,
+          "rmse": 0.00021609789202117324
+        }
+      },
+      "baseline_metrics": {
+        "calibration": {
+          "count": 9,
+          "coverage": null,
+          "group_balanced_mae": 3.7099999999999995,
+          "group_count": 5,
+          "group_coverage": null,
+          "mae": 3.5888888888888886,
+          "r2": -0.29426879511801696,
+          "rmse": 3.8050770177633866
+        },
+        "test": {
+          "count": 14,
+          "coverage": null,
+          "group_balanced_mae": 3.5607142857142855,
+          "group_count": 7,
+          "group_coverage": null,
+          "mae": 3.5607142857142855,
+          "r2": -0.28929912255386414,
+          "rmse": 3.7761824070651793
+        },
+        "train": {
+          "count": 58,
+          "coverage": null,
+          "group_balanced_mae": 3.4465517241379304,
+          "group_count": 29,
+          "group_coverage": null,
+          "mae": 3.4465517241379318,
+          "r2": 0.03536730286780343,
+          "rmse": 3.669421640042718
+        },
+        "validation": {
+          "count": 14,
+          "coverage": null,
+          "group_balanced_mae": 3.4857142857142844,
+          "group_count": 7,
+          "group_coverage": null,
+          "mae": 3.4857142857142844,
+          "r2": -0.17835893893921906,
+          "rmse": 3.703810778875492
+        }
+      },
+      "calibration": {
+        "alpha": 0.2,
+        "assumptions": "Exchangeable independent groups; no guarantee for domain shift or application qualification.",
+        "group_count": 5,
+        "method": "split_conformal_max_absolute_residual",
+        "quantile": 0.000266109751869692,
+        "rank": 5,
+        "reason": null,
+        "unit": "group"
+      },
+      "worker_code_sha256": "b139e9053bc4edc9b0872f769b9b46cf401a4f7b00461fcf2ac27cc8f19b4d72"
+    },
+    "density": {
+      "record_id": "density_temperature_analysis:c025fe3b-0929-4211-a119-1ab7f8d328b2",
+      "kind": "density_temperature_analysis",
+      "status": "estimated",
+      "nature": "synthetic",
+      "candidate_temperature": {
+        "unit": "K",
+        "value": 300.0
+      },
+      "interval": {
+        "max": 300.0,
+        "method": "declared_replica_bootstrap",
+        "min": 300.0,
+        "requested_samples": 100,
+        "successful_samples": 100,
+        "unit": "K"
+      },
+      "equilibration_established": false
+    },
+    "diffusion": {
+      "record_id": "diffusion_window_analysis:4c3ee3b3-3013-47a6-9094-e7c5b5789499",
+      "kind": "diffusion_window_analysis",
+      "status": "estimated",
+      "nature": "synthetic",
+      "diffusion_coefficient": {
+        "unit": "m2/s",
+        "value": 9.768134090835308e-10
+      },
+      "interval": {
+        "max": 1.0076723757527195e-09,
+        "method": "declared_replica_mean_bootstrap",
+        "min": 9.61362985636643e-10,
+        "replica_count": 3,
+        "unit": "m2/s"
+      }
+    },
+    "thermal_protocol": {
+      "record_id": "thermal_md_protocol:f88e0c50-e96b-41dd-9f85-fce0c962ce43",
+      "kind": "thermal_md_protocol",
+      "status": "ready",
+      "nature": "simulation",
+      "total_steps": 40,
+      "equilibration_established": false
+    },
+    "thermal_run": {
+      "record_id": "thermal_md_verification:be3e1737-d813-4f3e-af93-8f11c0556af6",
+      "kind": "thermal_md_verification",
+      "status": "completed",
+      "nature": "simulation",
+      "total_steps": 40,
+      "atom_count": 648,
+      "equilibration_established": false,
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    }
+  },
+  "limitations": [
+    "Every outdoor pilot response and numerical density/random-walk control is synthetic; water NPT is a separate simulation.",
+    "Source tables lack complete methods, formulation/process/ageing context. Unknown context was explicitly permitted only for external numerical screening.",
+    "OpenPoly conservative aliases are a grouping heuristic; different periodic lengths and stereochemical cuts remain unresolved.",
+    "PEMD has only three DOI groups; its held-out test contains one source and no finite-sample calibration interval.",
+    "PEMD residual correction worsened the simulation baseline on this frozen split and is not selected for predictive use.",
+    "Density/MSD window estimates do not establish equilibrium, outdoor lifetime, chemical resistance, sealing qualification or production release."
+  ],
+  "workspace": {
+    "integrity": {
+      "valid": true,
+      "records": 748
+    },
+    "physical_observations": 0,
+    "operation_count": 74,
+    "domain_count": 22
+  }
+}

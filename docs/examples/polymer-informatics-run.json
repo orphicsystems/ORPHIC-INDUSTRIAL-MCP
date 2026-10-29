@@ -1,0 +1,343 @@
+{
+  "verification_date": "2026-10-28",
+  "scope": "CPU numerical references and explicit synthetic formulation/appearance hypotheses; no molecular-to-process calibration or physical tests",
+  "ids": {
+    "program_id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+    "source_id": "source:96bb80c0-8bec-4302-8964-1bb2cd3eb7dc",
+    "material_id": "material:ee835dd5-6ed7-41a4-98e7-63dfc04a8111",
+    "molecular_material_id": "material:4fbd5739-34e0-4125-8040-0a6bad38ee49",
+    "design_space_id": "composite_design_space:f1d341b8-fbf9-4ce3-ae43-26acefa57d1f",
+    "proposal_id": "composite_design_proposal:3e2179dd-8127-4679-a463-c85d8dbb5cba",
+    "physics_model_ids": [
+      "physics_model:7ac64923-ce23-488d-8ed3-8f9c3200c1dc",
+      "physics_model:805ae0be-26b7-4d32-b8d5-513f950690a6"
+    ],
+    "candidate_definition_ids": [
+      "material_definition:70ce5b81-ac4a-4590-9834-a90ea9c4fc9e",
+      "material_definition:5257a3f5-3ec6-4933-b227-98c733631378",
+      "material_definition:408f077e-6e73-490f-8e1b-bbc68d8412fc"
+    ],
+    "prediction_rows_artifact_id": "evidence_artifact:d3b6c7e7-da13-4dc6-848a-88313f5c3970",
+    "appearance_artifact_id": "evidence_artifact:a195b84e-a79a-4dbf-bd44-c629c779928a",
+    "created": true,
+    "compilation_id": "program_compilation:94c40565-7775-4a4f-822f-166169468772",
+    "workflow_plan_id": "workflow_plan:a9b5e591-5680-4bf6-9bf9-3fd53b9d433f"
+  },
+  "run_id": "workflow_run:0a8f19c8-9e5b-4992-a22c-1b3e92a54733",
+  "status": "succeeded",
+  "node_count": 18,
+  "stage_records": {
+    "runtime": {
+      "id": "nvidia_runtime_probe:d6ab8951-ab65-45f0-9902-08ed0adbdda5",
+      "hash": "dc76696ea9f3f613a4b36999406adb810a62062bf57d9a48047d629b33e06906",
+      "kind": "nvidia_runtime_probe"
+    },
+    "molecular": {
+      "id": "polymer_md_reference:cab42c38-a4ba-476b-9e1c-f769d3fc1d7a",
+      "hash": "08803dad84d33faf4dcef9afd6126d50ac23aaa3cde46e20cea2d85879d78918",
+      "kind": "polymer_md_reference"
+    },
+    "neighbors": {
+      "id": "atomistic_neighbor_analysis:c8e1e705-f19e-48b0-8257-a30d52efd198",
+      "hash": "ef4de4c69456232e9ef69f1ced151fa6adbe33906c658fd3e1c17b5a90df8c87",
+      "kind": "atomistic_neighbor_analysis"
+    },
+    "rheology_data": {
+      "id": "rheology_dataset:e81c71fc-ff1c-4a7c-bf5e-04121ca07cfb",
+      "hash": "6f0f4c790c1564a086b89ddd24374303e4060d899d4b16fb5908a5cbb84edd25",
+      "kind": "rheology_dataset"
+    },
+    "rheology_model": {
+      "id": "rheology_surrogate:17e1375b-cce8-44b5-be7c-744a165beac3",
+      "hash": "63ad78fe549397f3f3a40392c940db09d7e0a8ec22b9ec38f9278d46b2e44d10",
+      "kind": "rheology_surrogate"
+    },
+    "inference": {
+      "id": "rheology_predictions:6aa12b96-e819-450a-b54f-352111e3e663",
+      "hash": "ffb22accd1511ff12c7ac830a32e3baa6475a290e8af1bef663dfa9cceb206ec",
+      "kind": "rheology_predictions"
+    },
+    "equations": {
+      "id": "rheology_channel_reference:1e9f5a6a-e050-4fa1-aa1e-1002a27a362c",
+      "hash": "3970e3130d92f6bf2cb4257317327a6ba8e86e5f39cde5f2aad77a2efaac7f5d",
+      "kind": "rheology_channel_reference"
+    },
+    "compound_screen": {
+      "id": "rheology_candidate_screen:00757088-2e9e-4809-afc4-4f9cdf210729",
+      "hash": "1eecbf6e55f84bb057329596ab533d188ed5151481646aeff47136ef8f157526",
+      "kind": "rheology_candidate_screen"
+    },
+    "appearance": {
+      "id": "material_appearance_asset:54a05981-506b-46a7-b1e3-cfc72ccf2ec3",
+      "hash": "cb3d497832e9c1dc1ba7b555cbed7817ed61ec67a3f413a8666be667db32e115",
+      "kind": "material_appearance_asset"
+    }
+  },
+  "export_record_id": "package_export:10d78d5f-8c61-48ab-ba67-75e4d2b5bfa7",
+  "package_artifact_id": "evidence_artifact:e48d491e-8e28-4198-a539-b03d432347a2",
+  "package_sha256": "0a10d94c5ebf6f9990b401eec0fc6574774586452b31bc86de9918df111cfc2e",
+  "package_records": 93,
+  "package_artifact_files": 11,
+  "previous_records_preserved": 1011,
+  "integrity": {
+    "valid": true,
+    "records": 1162
+  },
+  "physical_observations": 0,
+  "runtime": {
+    "machine_write_enabled": false,
+    "nature": "reported",
+    "operations": [
+      "probe",
+      "warp_thermal",
+      "newton_reference",
+      "export_usd",
+      "train_thermal",
+      "predict_thermal",
+      "run_polymer_md",
+      "analyze_atomistic_neighbors",
+      "train_rheology",
+      "predict_rheology",
+      "inspect_materialx",
+      "check_rheology_channel"
+    ],
+    "physical_execution_authorized": false,
+    "physical_qualification_established": false,
+    "production_authorized": false,
+    "purpose": "research",
+    "qualification": "NOT_QUALIFIED",
+    "revision": "polyforge.nvidia_research/0.1",
+    "schema": "polyforge.nvidia_runtime/0.1",
+    "status": "probed",
+    "torch_cuda_available": false,
+    "torch_cuda_runtime": null,
+    "usd_version": [
+      0,
+      25,
+      11
+    ],
+    "versions": {
+      "MaterialX": "1.39.5",
+      "lammps": "2025.7.22.4.0",
+      "mpich": "5.0.2",
+      "newton": "1.7.0",
+      "numpy": "2.3.5",
+      "nvalchemi-toolkit-ops": "0.5.0",
+      "nvidia-physicsnemo": "2.2.2",
+      "polyforge-nvidia-worker": "0.1.0",
+      "torch": "2.10.0+cpu",
+      "torchvision": "0.25.0+cpu",
+      "usd-core": "25.11",
+      "warp-lang": "1.18.0"
+    },
+    "warp_cuda_available": false,
+    "warp_devices": [
+      {
+        "is_cuda": false,
+        "name": "cpu"
+      }
+    ],
+    "worker_code_sha256": "0e8028f566e159ac344ee36956af54c52ff25257f62314357358574d97c4de2f",
+    "worker_revision": "polyforge.nvidia_worker/0.1",
+    "worker_stderr": "Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.\nWarp 1.18.0 initialized:\n   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)\n   Devices:\n     \"cpu\"      : \"CPU\"\n   Kernel cache:\n     /workspace/.cache/polyforge-nvidia/warp/1.18.0\n"
+  },
+  "rheology_test_metrics": {
+    "group_balanced_mae_log10_Pa_s": 0.044396694140608844,
+    "group_balanced_rmse_log10_Pa_s": 0.056387633449889105,
+    "groups": [
+      {
+        "effective_group": "temperature-400:0",
+        "group_ids": [
+          "temperature-400"
+        ],
+        "labelled_row_count": 9,
+        "mae_log10_Pa_s": 0.06957666585653602,
+        "rmse_log10_Pa_s": 0.07649888634274579,
+        "row_ids": [
+          "temperature-400:0",
+          "temperature-400:1",
+          "temperature-400:2",
+          "temperature-400:3",
+          "temperature-400:4",
+          "temperature-400:5",
+          "temperature-400:6",
+          "temperature-400:7",
+          "temperature-400:8"
+        ]
+      },
+      {
+        "effective_group": "temperature-460:0",
+        "group_ids": [
+          "temperature-460"
+        ],
+        "labelled_row_count": 9,
+        "mae_log10_Pa_s": 0.019216722424681667,
+        "rmse_log10_Pa_s": 0.022517788534351373,
+        "row_ids": [
+          "temperature-460:0",
+          "temperature-460:1",
+          "temperature-460:2",
+          "temperature-460:3",
+          "temperature-460:4",
+          "temperature-460:5",
+          "temperature-460:6",
+          "temperature-460:7",
+          "temperature-460:8"
+        ]
+      }
+    ],
+    "independent_group_count": 2,
+    "labelled_row_count": 18,
+    "mae_Pa_s": 29.853665501377993,
+    "mae_log10_Pa_s": 0.044396694140608844,
+    "masked_target_row_count": 0,
+    "max_absolute_error_log10_Pa_s": 0.11216308788999996,
+    "r2_log10": 0.9935732601208622,
+    "rmse_Pa_s": 56.26178810687606,
+    "rmse_log10_Pa_s": 0.056387633449889105,
+    "training_mean_baseline_rmse_log10_Pa_s": 0.7038344688893345
+  },
+  "rheology_quality_gate": {
+    "failure_reasons": [],
+    "group_balanced_test_rmse_log10_Pa_s": 0.056387633449889105,
+    "max_test_log10_rmse": 0.1,
+    "passed": true,
+    "scope": "held_out_numerical_reference_only",
+    "test_outside_domain_row_ids": [],
+    "test_rmse_log10_Pa_s": 0.056387633449889105
+  },
+  "md": {
+    "atom_count": 16,
+    "units": {
+      "energy": "LJ_epsilon",
+      "position": "LJ_sigma",
+      "pressure": "LJ_epsilon/sigma3",
+      "temperature": "LJ_epsilon/kB",
+      "time": "LJ_tau"
+    },
+    "validation": {
+      "fene_extension_limit_sigma": 1.5,
+      "finite": true,
+      "max_bond_length_sigma": 1.014536669939909
+    },
+    "display_mapping": {
+      "basis": "visualization_only",
+      "sigma_m": 1e-09,
+      "source_id": "source:96bb80c0-8bec-4302-8964-1bb2cd3eb7dc",
+      "tau_s": 1e-12
+    },
+    "scene_id": "scene_geometry:1240a9b2-26aa-4ba6-97ad-ab06804960c9",
+    "equilibration_established": false,
+    "physical_scale_calibration_established": false,
+    "kokkos_enabled": false
+  },
+  "neighbors": {
+    "directed_pair_count": 28,
+    "validation": {
+      "finite": true,
+      "independent_minimum_image_match": true
+    },
+    "source_frame_step": 100,
+    "source_time_tau": 0.2,
+    "length_unit": "LJ_sigma"
+  },
+  "symbolic": {
+    "parameters": {
+      "consistency_Pa_s_n": 100.0,
+      "flow_index": 0.5,
+      "half_gap_m": 0.001,
+      "points": 64,
+      "pressure_gradient_Pa_m": 1000000.0
+    },
+    "validation": {
+      "all_finite": true,
+      "analytic_stress_max_error_Pa": 4.547473508864641e-13,
+      "centreline_evaluated": false,
+      "flux_grid_tolerance": 0.0007558578987150416,
+      "flux_relative_error": 0.0003359156838305614,
+      "force_balance_relative_error": 1.1368683772161603e-16,
+      "force_balance_relative_tolerance": 1e-10,
+      "force_balance_residual_Pa": 2.2737367544323206e-13,
+      "max_absolute_momentum_residual_Pa_m": 3.4924596548080444e-10,
+      "max_relative_momentum_residual": 3.4924596548080445e-16,
+      "momentum_relative_tolerance": 1e-08,
+      "passed": true,
+      "stress_antisymmetry_max_error_Pa": 0.0,
+      "velocity_symmetry_max_error_m_s": 0.0,
+      "wall_velocity_max_m_s": 0.0
+    },
+    "flux": {
+      "analytic_m2_s": 5e-05,
+      "grid_tolerance": 0.0007558578987150416,
+      "interpretation": "Volume flow divided by channel width; trapezoidal quadrature on the returned grid.",
+      "relative_error": 0.0003359156838305614,
+      "trapezoidal_m2_s": 4.9983204215808474e-05
+    },
+    "status": "verified_equation_reference"
+  },
+  "screen": {
+    "passing_count": 1,
+    "unresolved_count": 1,
+    "numerical_failure_count": 0,
+    "manufacturability_established": false
+  },
+  "appearance": {
+    "status": "appearance_document_valid",
+    "materialx_version": "1.39.5",
+    "engineering_properties_bound": false,
+    "solver_parameters_changed": false,
+    "definition_resolution": {
+      "complete": true,
+      "status": "resolved"
+    }
+  },
+  "programs": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    }
+  ],
+  "registered_operations": 96,
+  "computational_domains": 29,
+  "wheel_sha256": {
+    "polyforge_nvidia_worker-0.1.0-py3-none-any.whl": "9ca11062e8cca9f234028bcb63a87c764b9af4c6a93cdd3ce2c8f3e09f00d7c1",
+    "polyforge_material_engine-0.3.0-py3-none-any.whl": "c708c4ce3f127b668456720909644350d2e69e7393ea316130197017a7139761"
+  },
+  "verification": {
+    "python_tests": 769,
+    "python_elapsed_s": 646.662,
+    "rust_tests": 38,
+    "browser_workflows": 8,
+    "native_rendering": "separate software-rendered review after worker tests",
+    "worker_source_matches_installed": true,
+    "source_captures_verified": 72,
+    "source_requests_failed_recorded": 32,
+    "native_program_rendered": true,
+    "native_bead_scene_rendered": true,
+    "native_playback_frame": 2,
+    "native_display_time_s": 4e-14,
+    "native_time_basis": "explicit visualization_only mapping",
+    "completed_check_script_exit_code": 0
+  }
+}

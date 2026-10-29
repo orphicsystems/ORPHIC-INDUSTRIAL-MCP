@@ -1,0 +1,507 @@
+{
+  "schema": "polyforge.supply_context_example/0.1",
+  "product": "POLYFORGE",
+  "nature": "synthetic",
+  "date": "2026-10-28",
+  "fixture_ids": {
+    "spec_id": "discovery_spec:423e35e1-c7ba-482f-be14-2275c60cd931",
+    "original_spec_id": "discovery_spec:5a842af8-f07b-4037-b659-f78b37251306",
+    "source_id": "source:a35376c7-1e15-499a-bc46-29ebb7977751",
+    "geo_artifact_id": "evidence_artifact:a6bf87d2-eb3b-47ee-a62b-f9525b75f0b2",
+    "geo_context_id": "supply_geo_context:f0c1a935-be31-4f53-a4af-ee04eaeeb53e",
+    "trade_evidence_id": "trade_flow_evidence:875ea5f4-ecb2-4475-b92f-95742ae6ea16",
+    "snapshot_ids": [
+      "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff",
+      "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc"
+    ],
+    "scenario_ids": [
+      "supply_scenario:7dc934cf-54ed-4c74-af2a-1e165fc0a16b",
+      "supply_scenario:4c62f736-8494-468f-9dc1-577fb8bb1234"
+    ],
+    "evaluation_ids": [
+      "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+      "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c"
+    ],
+    "candidate_definition_ids": [
+      "material_definition:f09fea37-0975-4a36-a733-feee645da55a",
+      "material_definition:726145a2-3df8-40ce-9872-afc04c33caeb",
+      "material_definition:6e5ecf7d-4448-4d8a-bba6-fc513623250d",
+      "material_definition:a17f1efd-517c-4c34-a6f8-f03fddbbc331",
+      "material_definition:dbd04f75-34a4-4b1f-b65e-534ca567408a",
+      "material_definition:16e8abbd-6bfd-4a15-8520-6f7a3dd02024"
+    ],
+    "supply_assessment_ids": [
+      "material_supply_assessment:e18cfcd5-c68d-4fc3-8bc7-7c34b7dc731d",
+      "material_supply_assessment:3cfddbaa-cc55-4e19-b78d-8e9826a63350",
+      "material_supply_assessment:294bd33a-b724-428d-a2b6-9b2bc877e61c",
+      "material_supply_assessment:9171afa2-dd6f-43f3-8662-a90e99c4930b",
+      "material_supply_assessment:28c3758d-7885-4357-b0ad-630f9969d882",
+      "material_supply_assessment:8b702662-d0f4-49bf-b726-29c630345f72"
+    ],
+    "filler_grade_id": "grade:3bd89c9e-694a-45cb-8010-f7779886ed53",
+    "created": true,
+    "compilation_id": "discovery_compilation:ea63da67-61b3-4d55-8091-34d9c04e7cfb",
+    "workflow_plan_id": "workflow_plan:e201cce7-e640-4dcd-8045-2a82385d76c4",
+    "compilation_status": "ready",
+    "diagnostics": []
+  },
+  "raw_supplied_input_rate": {
+    "value": 100,
+    "unit": "kg/day"
+  },
+  "filler_disruption": {
+    "baseline_rate": 40.0,
+    "disrupted_rate": 10.0,
+    "unit": "kg/day",
+    "minimum_cut": {
+      "capacity": 10.0,
+      "edge_ids": [],
+      "node_ids": [
+        "hub"
+      ],
+      "supplier_ids": []
+    },
+    "single_node_failure_screen": [
+      {
+        "capacity_loss": 40.0,
+        "node_id": "hub",
+        "remaining_rate": 0.0,
+        "required_rate_still_covered": false
+      },
+      {
+        "capacity_loss": 20.0,
+        "node_id": "origin_a",
+        "remaining_rate": 20.0,
+        "required_rate_still_covered": false
+      },
+      {
+        "capacity_loss": 20.0,
+        "node_id": "origin_b",
+        "remaining_rate": 20.0,
+        "required_rate_still_covered": false
+      }
+    ]
+  },
+  "runs": {
+    "observe": {
+      "workflow_run_id": "workflow_run:803f816a-eaea-48b7-af77-9784d8f3b815",
+      "workflow_plan_id": "workflow_plan:0fea98a6-dbc1-46b3-a404-3a5d264c2351",
+      "decision_id": "discovery_decision:6224e321-a25c-42ef-935f-30b13b2fd8e6",
+      "model_id": "material_model:cde76628-749b-41cc-a57b-629a889f5992",
+      "status": "succeeded",
+      "eligible_candidates": 6,
+      "planned_cost": 150.0,
+      "selected": [
+        {
+          "definition_id": "material_definition:dbd04f75-34a4-4b1f-b65e-534ca567408a",
+          "features": [
+            0.25,
+            440.0
+          ],
+          "cost": 75.0,
+          "supply_context": {
+            "assessment_coverage_status": "shortfall",
+            "assessment_id": "material_supply_assessment:28c3758d-7885-4357-b0ad-630f9969d882",
+            "components": [
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 120.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                "grade_id": "grade:64729081-f910-4aa2-8a84-354dd8784aa8",
+                "ingredient_ids": [
+                  "resin"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 120.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 75.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "75"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff",
+                "status": "sufficient_declared_capacity"
+              },
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 10.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                "grade_id": "grade:3bd89c9e-694a-45cb-8010-f7779886ed53",
+                "ingredient_ids": [
+                  "filler"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 10.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 25.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "25"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc",
+                "status": "shortfall"
+              }
+            ],
+            "coverage_status": "shortfall",
+            "joint_resource_feasibility_established": false,
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence",
+            "stale": false,
+            "total_supplied_rate": {
+              "unit": "kg/day",
+              "value": 100.0
+            }
+          }
+        },
+        {
+          "definition_id": "material_definition:16e8abbd-6bfd-4a15-8520-6f7a3dd02024",
+          "features": [
+            0.25,
+            460.0
+          ],
+          "cost": 75.0,
+          "supply_context": {
+            "assessment_coverage_status": "shortfall",
+            "assessment_id": "material_supply_assessment:8b702662-d0f4-49bf-b726-29c630345f72",
+            "components": [
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 120.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                "grade_id": "grade:64729081-f910-4aa2-8a84-354dd8784aa8",
+                "ingredient_ids": [
+                  "resin"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 120.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 75.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "75"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff",
+                "status": "sufficient_declared_capacity"
+              },
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 10.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                "grade_id": "grade:3bd89c9e-694a-45cb-8010-f7779886ed53",
+                "ingredient_ids": [
+                  "filler"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 10.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 25.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "25"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc",
+                "status": "shortfall"
+              }
+            ],
+            "coverage_status": "shortfall",
+            "joint_resource_feasibility_established": false,
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence",
+            "stale": false,
+            "total_supplied_rate": {
+              "unit": "kg/day",
+              "value": 100.0
+            }
+          }
+        }
+      ]
+    },
+    "require_declared_capacity": {
+      "workflow_run_id": "workflow_run:fd0bf149-1b24-4c6b-ac1b-cda62d763d77",
+      "workflow_plan_id": "workflow_plan:e201cce7-e640-4dcd-8045-2a82385d76c4",
+      "decision_id": "discovery_decision:baeefc06-695e-44c8-9a9c-f0c11ad5dfec",
+      "model_id": "material_model:d09288a0-0ff2-4785-aad8-377ed815fca7",
+      "status": "succeeded",
+      "eligible_candidates": 2,
+      "planned_cost": 150.0,
+      "selected": [
+        {
+          "definition_id": "material_definition:f09fea37-0975-4a36-a733-feee645da55a",
+          "features": [
+            0.05,
+            440.0
+          ],
+          "cost": 75.0,
+          "supply_context": {
+            "assessment_coverage_status": "sufficient_declared_capacity",
+            "assessment_id": "material_supply_assessment:e18cfcd5-c68d-4fc3-8bc7-7c34b7dc731d",
+            "components": [
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 120.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                "grade_id": "grade:64729081-f910-4aa2-8a84-354dd8784aa8",
+                "ingredient_ids": [
+                  "resin"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 120.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 95.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "95"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff",
+                "status": "sufficient_declared_capacity"
+              },
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 10.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                "grade_id": "grade:3bd89c9e-694a-45cb-8010-f7779886ed53",
+                "ingredient_ids": [
+                  "filler"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 10.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 5.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "5"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc",
+                "status": "sufficient_declared_capacity"
+              }
+            ],
+            "coverage_status": "sufficient_declared_capacity",
+            "joint_resource_feasibility_established": false,
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence",
+            "stale": false,
+            "total_supplied_rate": {
+              "unit": "kg/day",
+              "value": 100.0
+            }
+          }
+        },
+        {
+          "definition_id": "material_definition:726145a2-3df8-40ce-9872-afc04c33caeb",
+          "features": [
+            0.05,
+            460.0
+          ],
+          "cost": 75.0,
+          "supply_context": {
+            "assessment_coverage_status": "sufficient_declared_capacity",
+            "assessment_id": "material_supply_assessment:3cfddbaa-cc55-4e19-b78d-8e9826a63350",
+            "components": [
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 120.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                "grade_id": "grade:64729081-f910-4aa2-8a84-354dd8784aa8",
+                "ingredient_ids": [
+                  "resin"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 120.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:6573a36b-6d35-4cbb-8213-a5ea02482544",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 95.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "95"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:d3f129f2-a9b0-4d58-aac2-abb4801d89ff",
+                "status": "sufficient_declared_capacity"
+              },
+              {
+                "best_declared_rate": {
+                  "unit": "kg/day",
+                  "value": 10.0
+                },
+                "destination_bound": true,
+                "destination_node_id": "destination",
+                "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                "grade_id": "grade:3bd89c9e-694a-45cb-8010-f7779886ed53",
+                "ingredient_ids": [
+                  "filler"
+                ],
+                "options": [
+                  {
+                    "declared_rate": {
+                      "unit": "kg/day",
+                      "value": 10.0
+                    },
+                    "destination_node_id": "destination",
+                    "evaluation_id": "supply_evaluation:babee0f0-f5ca-42cb-8f48-5b9b9439c17c",
+                    "snapshot_as_of": "2026-10-28",
+                    "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc"
+                  }
+                ],
+                "required_rate": {
+                  "unit": "kg/day",
+                  "value": 5.0
+                },
+                "required_rate_exact": {
+                  "denominator": "1",
+                  "numerator": "5"
+                },
+                "snapshot_as_of": "2026-10-28",
+                "snapshot_id": "material_flow_snapshot:6b6b02ac-8e54-4691-9ce8-57406e53c9bc",
+                "status": "sufficient_declared_capacity"
+              }
+            ],
+            "coverage_status": "sufficient_declared_capacity",
+            "joint_resource_feasibility_established": false,
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence",
+            "stale": false,
+            "total_supplied_rate": {
+              "unit": "kg/day",
+              "value": 100.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "property_predictions_identical_between_policies": true,
+  "physical_observations": 0,
+  "integrity_at_execution": {
+    "valid": true,
+    "records": 413
+  },
+  "qualification": "NOT_QUALIFIED",
+  "production_authorized": false,
+  "interpretation": "Invented grades, observations, GIS context, trade quantities and capacities. Static per-grade supply coverage changes research selection; no physical performance, delivery commitment or substitute approval is established.",
+  "bevy_execution": {
+    "runner": "bevy/0.16.1",
+    "job_id": "job:fcb23db1-2462-422b-aa48-6b450d7c8e04",
+    "status": "succeeded",
+    "result_record_id": "supply_evaluation:c1cb289e-cc25-4238-bcc4-87cbc15a5573",
+    "operation": "evaluate_supply_scenario",
+    "disrupted_rate": 10,
+    "unit": "kg/day"
+  }
+}

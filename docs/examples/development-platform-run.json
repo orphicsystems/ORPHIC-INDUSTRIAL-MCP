@@ -1,0 +1,1062 @@
+{
+  "schema": "polyforge.development_platform_run/0.1",
+  "date": "2026-10-28",
+  "program": {
+    "program_id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+    "source_id": "source:ad85c09a-dbbe-4c29-aeea-50e5ffd4d9d2",
+    "design_space_id": "composite_design_space:090cb686-8a50-40ea-8e46-2a784bdf8927",
+    "model_id": "material_model:d5bdb852-8138-43c9-8597-56957977891c",
+    "trial_plan_id": "development_trial_plan:4e04c9dd-87fa-49dd-9b9c-ed01247ab3d9",
+    "trial_definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+    "work_order_id": "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+    "cycle_ids": [
+      "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+      "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+      "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb"
+    ],
+    "inspection_ids": [
+      "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+      "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+      "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+      "inspection:b71c700a-b743-46c2-a294-3e571c9e95aa",
+      "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+      "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd"
+    ],
+    "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+    "created": true,
+    "compilation_id": "program_compilation:5bba637d-3a6e-4a7a-adf6-73f05349d865",
+    "workflow_plan_id": "workflow_plan:b0888a20-711c-4bdf-bec1-7a7f10af1703",
+    "compilation_status": "ready",
+    "diagnostics": []
+  },
+  "bevy_run": {
+    "id": "workflow_run:fdbcaaca-679a-4abe-8a0c-805297b75770",
+    "status": "succeeded",
+    "latest_event_id": "workflow_event:8e90bdda-cf39-4299-b2cc-4f35c51a8e30",
+    "node_count": 12,
+    "runner": "bevy/0.16.1"
+  },
+  "stages": {
+    "composites": {
+      "record_id": "composite_design_proposal:576d6549-8a16-45bf-8b9b-747fb63cbf7c",
+      "kind": "composite_design_proposal",
+      "status": "model_screened",
+      "nature": "synthetic",
+      "design_space_id": "composite_design_space:090cb686-8a50-40ea-8e46-2a784bdf8927",
+      "model_id": "material_model:d5bdb852-8138-43c9-8597-56957977891c",
+      "selection_kind": "existing_scoped_GP_acquisition",
+      "closed_candidate_count": 6,
+      "selected": [
+        {
+          "acquisition_score": 0.012673295643106802,
+          "cost": 75.0,
+          "definition_id": "material_definition:b9413d8f-4735-47d6-97e4-b9e816c64017",
+          "eligible": true,
+          "features": [
+            0.25,
+            440.0
+          ],
+          "information_gain_nats": 3.677552540463639,
+          "joint_target_probability": 0.9504971732330101,
+          "material_id": "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4",
+          "pareto_optimal": true,
+          "predictions": {
+            "elongation_at_break": {
+              "epistemic_std": 0.3463346391825188,
+              "in_domain": true,
+              "information_gain_nats": 1.9456965618001925,
+              "mean": 3.0840090527282813,
+              "nearest_training_distance": 0.7319250547113998,
+              "predictive_std": 0.3499252524435547,
+              "target_probability": 0.9524367242627454,
+              "unit": "fraction"
+            },
+            "tensile_strength": {
+              "epistemic_std": 2.7809755142017396,
+              "in_domain": true,
+              "information_gain_nats": 1.7318559786634466,
+              "mean": 33.11634315395366,
+              "nearest_training_distance": 0.7319250547113998,
+              "predictive_std": 2.825566281400886,
+              "target_probability": 0.9979635906718772,
+              "unit": "MPa"
+            }
+          },
+          "reasons": [],
+          "supply_context": {
+            "coverage_status": "unbound",
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence"
+          }
+        },
+        {
+          "acquisition_score": 0.012435691987168561,
+          "cost": 75.0,
+          "definition_id": "material_definition:382576d1-9b3e-4aef-b469-a6b5e301c3b5",
+          "eligible": true,
+          "features": [
+            0.25,
+            460.0
+          ],
+          "information_gain_nats": 3.6775525404636378,
+          "joint_target_probability": 0.9326768990376421,
+          "material_id": "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4",
+          "pareto_optimal": false,
+          "predictions": {
+            "elongation_at_break": {
+              "epistemic_std": 0.3463346391825188,
+              "in_domain": true,
+              "information_gain_nats": 1.9456965618001925,
+              "mean": 3.0286665057254787,
+              "nearest_training_distance": 0.7319250547113998,
+              "predictive_std": 0.3499252524435547,
+              "target_probability": 0.9345800866439615,
+              "unit": "fraction"
+            },
+            "tensile_strength": {
+              "epistemic_std": 2.780975514201736,
+              "in_domain": true,
+              "information_gain_nats": 1.7318559786634453,
+              "mean": 33.11634315395366,
+              "nearest_training_distance": 0.7319250547113998,
+              "predictive_std": 2.8255662814008824,
+              "target_probability": 0.9979635906718773,
+              "unit": "MPa"
+            }
+          },
+          "reasons": [],
+          "supply_context": {
+            "coverage_status": "unbound",
+            "production_authorized": false,
+            "qualification_status": "requires_application_scoped_evidence"
+          }
+        }
+      ],
+      "process": "injection_moulding",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "production_authorized": false,
+      "machine_write_enabled": false
+    },
+    "protocol": {
+      "record_id": "development_trial_protocol:27b72727-bd27-4b5f-bce2-e7ac64bf42a0",
+      "kind": "development_trial_protocol",
+      "status": "ready",
+      "nature": "synthetic",
+      "process": "injection_moulding",
+      "criteria": [
+        {
+          "conditions": {
+            "ageing": {
+              "conditions": {
+                "exposure": {
+                  "unit": "h",
+                  "value": 0
+                },
+                "regime": "unaged"
+              },
+              "revision": "fictional-unaged/1"
+            },
+            "conditioning": {
+              "conditions": {
+                "duration": {
+                  "unit": "h",
+                  "value": 24
+                },
+                "temperature": {
+                  "unit": "C",
+                  "value": 23
+                }
+              },
+              "revision": "fictional-conditioning/1"
+            },
+            "test_temperature": {
+              "unit": "C",
+              "value": 23
+            }
+          },
+          "id": "response-1",
+          "max": 12.5,
+          "method_revision": "synthetic-balance/1",
+          "min": 11.5,
+          "min_count": 1,
+          "property": "part_mass",
+          "quantity_kind": "generic",
+          "unit": "g"
+        },
+        {
+          "conditions": {
+            "ageing": {
+              "conditions": {
+                "exposure": {
+                  "unit": "h",
+                  "value": 0
+                },
+                "regime": "unaged"
+              },
+              "revision": "fictional-unaged/1"
+            },
+            "conditioning": {
+              "conditions": {
+                "duration": {
+                  "unit": "h",
+                  "value": 24
+                },
+                "temperature": {
+                  "unit": "C",
+                  "value": 23
+                }
+              },
+              "revision": "fictional-conditioning/1"
+            },
+            "test_temperature": {
+              "unit": "C",
+              "value": 23
+            }
+          },
+          "id": "response-2",
+          "max": 0.1,
+          "method_revision": "fictional-pressure-decay-control/1",
+          "min_count": 1,
+          "property": "pressure_decay",
+          "quantity_kind": "generic",
+          "unit": "kPa"
+        }
+      ],
+      "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+      "work_order_id": "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+      "plan_id": "development_trial_plan:4e04c9dd-87fa-49dd-9b9c-ed01247ab3d9",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "execution_ready": false,
+      "production_authorized": false,
+      "machine_write_enabled": false
+    },
+    "clean_feedback": {
+      "record_id": "development_trial_assessment:42055d15-b8f3-4507-b855-0491ca13fb05",
+      "kind": "development_trial_assessment",
+      "status": "ready_for_research_update",
+      "nature": "synthetic",
+      "process": {
+        "counts": {
+          "completed": 1,
+          "interrupted": 0,
+          "rejected": 0
+        },
+        "cycles": [
+          {
+            "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+            "cycle_number": 1,
+            "deviations": [
+              {
+                "actual": 30.0,
+                "delta": 0.0,
+                "parameter": "cycle_time",
+                "prescribed": 30,
+                "tolerance": 2,
+                "unit": "s",
+                "within_tolerance": true
+              },
+              {
+                "actual": 230.0,
+                "delta": 0.0,
+                "parameter": "melt_temperature",
+                "prescribed": 230,
+                "tolerance": 3,
+                "unit": "C",
+                "within_tolerance": true
+              },
+              {
+                "actual": 45.0,
+                "delta": 0.0,
+                "parameter": "pack_pressure",
+                "prescribed": 45,
+                "tolerance": 2,
+                "unit": "MPa",
+                "within_tolerance": true
+              }
+            ],
+            "missing_parameters": [],
+            "nature": "synthetic",
+            "status": "completed",
+            "unprescribed_parameters": []
+          }
+        ],
+        "ignored_cycles": [],
+        "missing_actual_cycles": 0,
+        "outside_tolerance_cycles": 0,
+        "status": "within_declared_window"
+      },
+      "response_status": "within_declared_bounds",
+      "learning_handoff": {
+        "ambiguous_replicates": [],
+        "automatic_retraining": false,
+        "discovery_row_candidates": [
+          {
+            "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+            "group_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "observations": {
+              "part_mass": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+              "pressure_decay": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78"
+            }
+          }
+        ],
+        "downstream_operations": [
+          "build_material_dataset",
+          "advance_material_research"
+        ],
+        "eligible_labels": [
+          {
+            "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+            "evidence_id": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+            "fidelity": "synthetic",
+            "group_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "grouping_unit": "lot",
+            "kind": "inspection",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "observation_binding": {
+              "part_mass": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce"
+            },
+            "target": {
+              "conditions": {
+                "ageing": {
+                  "conditions": {
+                    "exposure": {
+                      "unit": "h",
+                      "value": 0
+                    },
+                    "regime": "unaged"
+                  },
+                  "revision": "fictional-unaged/1"
+                },
+                "conditioning": {
+                  "conditions": {
+                    "duration": {
+                      "unit": "h",
+                      "value": 24
+                    },
+                    "temperature": {
+                      "unit": "C",
+                      "value": 23
+                    }
+                  },
+                  "revision": "fictional-conditioning/1"
+                },
+                "test_temperature": {
+                  "unit": "C",
+                  "value": 23
+                }
+              },
+              "method_revision": "synthetic-balance/1",
+              "property": "part_mass",
+              "quantity_kind": "generic",
+              "unit": "g"
+            }
+          },
+          {
+            "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+            "evidence_id": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+            "fidelity": "synthetic",
+            "group_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "grouping_unit": "lot",
+            "kind": "inspection",
+            "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+            "observation_binding": {
+              "pressure_decay": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78"
+            },
+            "target": {
+              "conditions": {
+                "ageing": {
+                  "conditions": {
+                    "exposure": {
+                      "unit": "h",
+                      "value": 0
+                    },
+                    "regime": "unaged"
+                  },
+                  "revision": "fictional-unaged/1"
+                },
+                "conditioning": {
+                  "conditions": {
+                    "duration": {
+                      "unit": "h",
+                      "value": 24
+                    },
+                    "temperature": {
+                      "unit": "C",
+                      "value": 23
+                    }
+                  },
+                  "revision": "fictional-conditioning/1"
+                },
+                "test_temperature": {
+                  "unit": "C",
+                  "value": 23
+                }
+              },
+              "method_revision": "fictional-pressure-decay-control/1",
+              "property": "pressure_decay",
+              "quantity_kind": "generic",
+              "unit": "kPa"
+            }
+          }
+        ],
+        "excluded_labels": [],
+        "grouping_unit": "lot",
+        "physical_qualification_established": false,
+        "policy": "Automatic labels require completed, within-window actual process evidence and exact definition/lot/method/conditions/fidelity. Downstream APIs revalidate their own cohort, target and independence requirements.",
+        "process_assessment_status": "within_declared_window",
+        "process_inspection_ids": [
+          "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+          "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78"
+        ]
+      },
+      "criteria": [
+        {
+          "censored_response_count": 0,
+          "criterion": {
+            "conditions": {
+              "ageing": {
+                "conditions": {
+                  "exposure": {
+                    "unit": "h",
+                    "value": 0
+                  },
+                  "regime": "unaged"
+                },
+                "revision": "fictional-unaged/1"
+              },
+              "conditioning": {
+                "conditions": {
+                  "duration": {
+                    "unit": "h",
+                    "value": 24
+                  },
+                  "temperature": {
+                    "unit": "C",
+                    "value": 23
+                  }
+                },
+                "revision": "fictional-conditioning/1"
+              },
+              "test_temperature": {
+                "unit": "C",
+                "value": 23
+              }
+            },
+            "id": "response-1",
+            "max": 12.5,
+            "method_revision": "synthetic-balance/1",
+            "min": 11.5,
+            "min_count": 1,
+            "property": "part_mass",
+            "quantity_kind": "generic",
+            "unit": "g"
+          },
+          "exact_response_count": 1,
+          "missing_response_count": 0,
+          "replicates_are_independent_groups": false,
+          "responses": [
+            {
+              "context": {
+                "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.03,
+              "unit": "g",
+              "value": 12.05
+            }
+          ],
+          "status": "within_declared_bounds",
+          "within_bound_count": 1
+        },
+        {
+          "censored_response_count": 0,
+          "criterion": {
+            "conditions": {
+              "ageing": {
+                "conditions": {
+                  "exposure": {
+                    "unit": "h",
+                    "value": 0
+                  },
+                  "regime": "unaged"
+                },
+                "revision": "fictional-unaged/1"
+              },
+              "conditioning": {
+                "conditions": {
+                  "duration": {
+                    "unit": "h",
+                    "value": 24
+                  },
+                  "temperature": {
+                    "unit": "C",
+                    "value": 23
+                  }
+                },
+                "revision": "fictional-conditioning/1"
+              },
+              "test_temperature": {
+                "unit": "C",
+                "value": 23
+              }
+            },
+            "id": "response-2",
+            "max": 0.1,
+            "method_revision": "fictional-pressure-decay-control/1",
+            "min_count": 1,
+            "property": "pressure_decay",
+            "quantity_kind": "generic",
+            "unit": "kPa"
+          },
+          "exact_response_count": 1,
+          "missing_response_count": 0,
+          "replicates_are_independent_groups": false,
+          "responses": [
+            {
+              "context": {
+                "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.001,
+              "unit": "kPa",
+              "value": 0.01
+            }
+          ],
+          "status": "within_declared_bounds",
+          "within_bound_count": 1
+        }
+      ],
+      "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+      "work_order_id": "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+      "plan_id": "development_trial_plan:4e04c9dd-87fa-49dd-9b9c-ed01247ab3d9",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "production_authorized": false,
+      "machine_write_enabled": false
+    },
+    "trial_review": {
+      "record_id": "development_trial_assessment:65064e67-447e-4ab7-a4fb-704cebcc45f1",
+      "kind": "development_trial_assessment",
+      "status": "requires_review",
+      "nature": "synthetic",
+      "process": {
+        "counts": {
+          "completed": 2,
+          "interrupted": 0,
+          "rejected": 1
+        },
+        "cycles": [
+          {
+            "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+            "cycle_number": 1,
+            "deviations": [
+              {
+                "actual": 30.0,
+                "delta": 0.0,
+                "parameter": "cycle_time",
+                "prescribed": 30,
+                "tolerance": 2,
+                "unit": "s",
+                "within_tolerance": true
+              },
+              {
+                "actual": 230.0,
+                "delta": 0.0,
+                "parameter": "melt_temperature",
+                "prescribed": 230,
+                "tolerance": 3,
+                "unit": "C",
+                "within_tolerance": true
+              },
+              {
+                "actual": 45.0,
+                "delta": 0.0,
+                "parameter": "pack_pressure",
+                "prescribed": 45,
+                "tolerance": 2,
+                "unit": "MPa",
+                "within_tolerance": true
+              }
+            ],
+            "missing_parameters": [],
+            "nature": "synthetic",
+            "status": "completed",
+            "unprescribed_parameters": []
+          },
+          {
+            "cycle_id": "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+            "cycle_number": 2,
+            "deviations": [
+              {
+                "actual": 30.0,
+                "delta": 0.0,
+                "parameter": "cycle_time",
+                "prescribed": 30,
+                "tolerance": 2,
+                "unit": "s",
+                "within_tolerance": true
+              },
+              {
+                "actual": 230.0,
+                "delta": 0.0,
+                "parameter": "melt_temperature",
+                "prescribed": 230,
+                "tolerance": 3,
+                "unit": "C",
+                "within_tolerance": true
+              },
+              {
+                "actual": 52.0,
+                "delta": 7.0,
+                "parameter": "pack_pressure",
+                "prescribed": 45,
+                "tolerance": 2,
+                "unit": "MPa",
+                "within_tolerance": false
+              }
+            ],
+            "missing_parameters": [],
+            "nature": "synthetic",
+            "status": "completed",
+            "unprescribed_parameters": []
+          },
+          {
+            "cycle_id": "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+            "cycle_number": 3,
+            "deviations": [
+              {
+                "actual": 230.0,
+                "delta": 0.0,
+                "parameter": "melt_temperature",
+                "prescribed": 230,
+                "tolerance": 3,
+                "unit": "C",
+                "within_tolerance": true
+              },
+              {
+                "actual": 45.0,
+                "delta": 0.0,
+                "parameter": "pack_pressure",
+                "prescribed": 45,
+                "tolerance": 2,
+                "unit": "MPa",
+                "within_tolerance": true
+              }
+            ],
+            "missing_parameters": [
+              {
+                "parameter": "cycle_time",
+                "reason": "Actual process quantity is unknown"
+              }
+            ],
+            "nature": "synthetic",
+            "status": "rejected",
+            "unprescribed_parameters": []
+          }
+        ],
+        "ignored_cycles": [],
+        "missing_actual_cycles": 1,
+        "outside_tolerance_cycles": 1,
+        "status": "outside_declared_window"
+      },
+      "response_status": "inconclusive",
+      "learning_handoff": {
+        "ambiguous_replicates": [],
+        "automatic_retraining": false,
+        "discovery_row_candidates": [],
+        "downstream_operations": [
+          "build_material_dataset",
+          "advance_material_research"
+        ],
+        "eligible_labels": [],
+        "excluded_labels": [
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-2",
+            "evidence_id": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-2",
+            "evidence_id": "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          }
+        ],
+        "grouping_unit": "lot",
+        "physical_qualification_established": false,
+        "policy": "Automatic labels require completed, within-window actual process evidence and exact definition/lot/method/conditions/fidelity. Downstream APIs revalidate their own cohort, target and independence requirements.",
+        "process_assessment_status": "outside_declared_window",
+        "process_inspection_ids": []
+      },
+      "criteria": [
+        {
+          "censored_response_count": 0,
+          "criterion": {
+            "conditions": {
+              "ageing": {
+                "conditions": {
+                  "exposure": {
+                    "unit": "h",
+                    "value": 0
+                  },
+                  "regime": "unaged"
+                },
+                "revision": "fictional-unaged/1"
+              },
+              "conditioning": {
+                "conditions": {
+                  "duration": {
+                    "unit": "h",
+                    "value": 24
+                  },
+                  "temperature": {
+                    "unit": "C",
+                    "value": 23
+                  }
+                },
+                "revision": "fictional-conditioning/1"
+              },
+              "test_temperature": {
+                "unit": "C",
+                "value": 23
+              }
+            },
+            "id": "response-1",
+            "max": 12.5,
+            "method_revision": "synthetic-balance/1",
+            "min": 11.5,
+            "min_count": 1,
+            "property": "part_mass",
+            "quantity_kind": "generic",
+            "unit": "g"
+          },
+          "exact_response_count": 3,
+          "missing_response_count": 0,
+          "replicates_are_independent_groups": false,
+          "responses": [
+            {
+              "context": {
+                "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.03,
+              "unit": "g",
+              "value": 12.05
+            },
+            {
+              "context": {
+                "cycle_id": "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.03,
+              "unit": "g",
+              "value": 12.05
+            },
+            {
+              "context": {
+                "cycle_id": "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "rejected"
+              },
+              "evidence_id": "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.03,
+              "unit": "g",
+              "value": 12.05
+            }
+          ],
+          "status": "within_declared_bounds",
+          "within_bound_count": 3
+        },
+        {
+          "censored_response_count": 1,
+          "criterion": {
+            "conditions": {
+              "ageing": {
+                "conditions": {
+                  "exposure": {
+                    "unit": "h",
+                    "value": 0
+                  },
+                  "regime": "unaged"
+                },
+                "revision": "fictional-unaged/1"
+              },
+              "conditioning": {
+                "conditions": {
+                  "duration": {
+                    "unit": "h",
+                    "value": 24
+                  },
+                  "temperature": {
+                    "unit": "C",
+                    "value": 23
+                  }
+                },
+                "revision": "fictional-conditioning/1"
+              },
+              "test_temperature": {
+                "unit": "C",
+                "value": 23
+              }
+            },
+            "id": "response-2",
+            "max": 0.1,
+            "method_revision": "fictional-pressure-decay-control/1",
+            "min_count": 1,
+            "property": "pressure_decay",
+            "quantity_kind": "generic",
+            "unit": "kPa"
+          },
+          "exact_response_count": 2,
+          "missing_response_count": 0,
+          "replicates_are_independent_groups": false,
+          "responses": [
+            {
+              "context": {
+                "cycle_id": "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.001,
+              "unit": "kPa",
+              "value": 0.01
+            },
+            {
+              "context": {
+                "cycle_id": "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "completed"
+              },
+              "evidence_id": "inspection:b71c700a-b743-46c2-a294-3e571c9e95aa",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "<",
+              "reason": "Censor bound retained without conversion to a point label",
+              "reported_bound": {
+                "qualifier": "<",
+                "unit": "kPa",
+                "value": 0.02
+              },
+              "status": "censored",
+              "uncertainty": null,
+              "unit": "kPa",
+              "value": null
+            },
+            {
+              "context": {
+                "cycle_id": "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+                "lot_id": "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+                "status": "rejected"
+              },
+              "evidence_id": "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd",
+              "kind": "inspection",
+              "nature": "synthetic",
+              "qualifier": "=",
+              "status": "within_declared_bounds",
+              "uncertainty": 0.001,
+              "unit": "kPa",
+              "value": 0.01
+            }
+          ],
+          "status": "inconclusive",
+          "within_bound_count": 2
+        }
+      ],
+      "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+      "work_order_id": "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+      "plan_id": "development_trial_plan:4e04c9dd-87fa-49dd-9b9c-ed01247ab3d9",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "production_authorized": false,
+      "machine_write_enabled": false
+    },
+    "feedback": {
+      "record_id": "development_trial_iteration:cb9cb017-0cf1-4b99-84ca-66a054bc1498",
+      "kind": "development_trial_iteration",
+      "status": "review_recorded",
+      "nature": "synthetic",
+      "learning_handoff": {
+        "ambiguous_replicates": [],
+        "automatic_retraining": false,
+        "discovery_row_candidates": [],
+        "downstream_operations": [
+          "build_material_dataset",
+          "advance_material_research"
+        ],
+        "eligible_labels": [],
+        "excluded_labels": [
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-1",
+            "evidence_id": "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-2",
+            "evidence_id": "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          },
+          {
+            "criterion_id": "response-2",
+            "evidence_id": "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd",
+            "reason": "Missing/out-of-window process actuals cannot automatically label the frozen trial process context"
+          }
+        ],
+        "grouping_unit": "lot",
+        "physical_qualification_established": false,
+        "policy": "Automatic labels require completed, within-window actual process evidence and exact definition/lot/method/conditions/fidelity. Downstream APIs revalidate their own cohort, target and independence requirements.",
+        "process_assessment_status": "outside_declared_window",
+        "process_inspection_ids": []
+      },
+      "definition_id": "material_definition:1c195305-0a92-4b35-8fc6-ebac69537515",
+      "plan_id": "development_trial_plan:4e04c9dd-87fa-49dd-9b9c-ed01247ab3d9",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "automatic_retraining": false,
+      "production_authorized": false,
+      "machine_write_enabled": false
+    },
+    "handoff": {
+      "record_id": "material_handoff:a5bb94dd-69ca-4167-aa24-e4edf98307fb",
+      "kind": "material_handoff",
+      "status": "development_only",
+      "nature": "synthetic",
+      "process": null,
+      "definition_id": "material_definition:b9413d8f-4735-47d6-97e4-b9e816c64017",
+      "application_profile_id": "application_profile:1490c07a-9f3d-4812-ac64-105158bc6661",
+      "ready_for_operational_review": false,
+      "blocked_reasons": [
+        {
+          "code": "complete_manufacturing_scope",
+          "detail": "Bind the exact assembly, part, grade, machine, tool and recipe.",
+          "passed": false
+        },
+        {
+          "code": "exact_definition_grade",
+          "detail": "The supplied material definition must bind the exact scope grade and material.",
+          "passed": false
+        },
+        {
+          "code": "supplier_grade_revision",
+          "detail": "A commercial grade identity needs supplier and specification revision, not only a family name.",
+          "passed": false
+        },
+        {
+          "code": "physical_grade_context",
+          "detail": "No exact grade is bound; chemistry hypotheses stay development-only.",
+          "passed": false
+        },
+        {
+          "code": "qualification_plan_bound",
+          "detail": "A retained qualification plan is required for a qualified hand-off.",
+          "passed": false
+        },
+        {
+          "code": "physical_qualification",
+          "detail": "A reported property, simulation or source claim is not a physical qualification evaluation.",
+          "passed": false
+        },
+        {
+          "code": "process_window_evidence",
+          "detail": "A nominal point or proposed process window is not physical boundary coverage.",
+          "passed": false
+        },
+        {
+          "code": "responsible_scoped_release",
+          "detail": "An explicit responsible release must cite this exact evaluation, process window and boundary assessment.",
+          "passed": false
+        },
+        {
+          "code": "no_synthetic_ancestry",
+          "detail": "Synthetic ancestry remains synthetic and cannot support an operationally qualified scope.",
+          "passed": false
+        }
+      ],
+      "substitution_authorized": false,
+      "production_authorized": false,
+      "machine_write_enabled": false
+    }
+  },
+  "package": {
+    "artifact_count": 0,
+    "download_path": "/api/artifacts/evidence_artifact:19e2572c-7130-4a54-bb5a-88c0459161bd/content",
+    "package_artifact_id": "evidence_artifact:19e2572c-7130-4a54-bb5a-88c0459161bd",
+    "permitted_uses": [
+      "research"
+    ],
+    "qualification": "NOT_QUALIFIED",
+    "record_count": 144,
+    "root": "workflow_event:8e90bdda-cf39-4299-b2cc-4f35c51a8e30"
+  },
+  "preserved_prior_records": 748,
+  "prior_record_hashes_unchanged": true,
+  "workspace": {
+    "integrity": {
+      "valid": true,
+      "records": 865
+    },
+    "physical_observations": 0,
+    "operation_count": 80,
+    "domain_count": 25
+  },
+  "limitations": [
+    "All new mixtures, grades, process histories, responses and targets are explicitly synthetic controls.",
+    "The generated composite definitions and instrumented reference grade are separate material contexts; no proposed formulation was manufactured.",
+    "Clean eligible labels remain subject to downstream grouping/cohort and model-update checks. Deviations and censor bounds are not automatic nominal-process labels.",
+    "The proposed-composite hand-off remains development_only and grants no substitution, procurement, release or machine actuation.",
+    "Material density/reference-volume arithmetic and scoped GP screening are not orientation/warpage, UV/weathering, adhesion or physical qualification solvers."
+  ]
+}

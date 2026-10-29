@@ -1,0 +1,1189 @@
+{
+  "schema": "polyforge.reference_source_audit/0.1",
+  "project": "molecular-design",
+  "reviewed_at": "2026-10-29T04:52:02.918402+00:00",
+  "reviewer": "ncp_core_audit",
+  "source": {
+    "archive_path": "/workspace/attachments/cf767a01-25f1-472a-b44b-e04562452d63/molecular-design-main.zip",
+    "archive_sha256": "7227a30ef0a2e36a7d6e753dae1f998b950c4f3854a49b1e69a9c26d9027963f",
+    "archive_size_bytes": 209908,
+    "upload_pointer": "sediment://file_000000004bac81f5bd8e4fe1e36543bd",
+    "source_root": "/workspace/research/discovery-resource-review/molecular-design/molecular-design-main",
+    "exact_uploaded_archive": true,
+    "upstream_url_claimed_by_readme": "https://github.com/GT4SD/molecular-design",
+    "upstream_commit_verified": false
+  },
+  "scope": {
+    "file_count": 35,
+    "expanded_bytes": 552397,
+    "all_inventory_paths_sizes_and_sha256_match": true,
+    "review_counts": {
+      "full_semantic_static": 29,
+      "visual_image_review": 3,
+      "structural_all_literal_data": 3
+    },
+    "method": "Every uploaded file read as data; all14 Python files statically read and AST-parsed without import/execution, all6 JSON files parsed as data, TOML parsed as data, generated JS arrays safely literal-parsed, all3 images visually inspected. Full static semantics are not runtime validation.",
+    "executed_archive_code": false,
+    "installed_dependencies": false,
+    "network_access_used": false,
+    "product_files_edited": false,
+    "limitations": [
+      "External model/runtime internals and weights are absent and were not audited.",
+      "README scientific result claims and all displayed compound experimental statuses were not independently verified.",
+      "Tokenizer corpus claims lack exact source snapshots; structural token validation is not a corpus rights or chemistry audit.",
+      "No end-to-end accuracy, speed, chemical synthesis or physical process claims were tested."
+    ]
+  },
+  "actual_capabilities": [
+    "Drug-target data preparation; configurable external SMILES model training and inference.",
+    "Scaffold/motif-conditioned small-molecule generation, QED-directed RT optimization and descriptor export.",
+    "Credentialed remote retrosynthesis submission and basic result-tree summaries.",
+    "Static precomputed molecular map."
+  ],
+  "absent_capabilities": [
+    "No uploaded trained checkpoints or target dataset snapshots.",
+    "No polymer formulation, filler loading, rheology, ageing, residual machine limits or measured production qualification model.",
+    "No complete autonomous laboratory/moulder orchestration implementation.",
+    "No isolated deterministic unit-test suite."
+  ],
+  "findings": [
+    {
+      "id": "MD-01",
+      "title": "The implemented loop targets drug-like small molecules, not polymer/process qualification",
+      "category": "scope",
+      "severity_for_adoption": "high",
+      "assessment": "The computational pipeline trains target-specific affinity/classification models, generates MoLeR molecules, optimizes QED, calculates RDKit descriptors, and calls an external retrosynthesis service. Both generators discard non-aromatic candidates. README explicitly locates synthesis automation and assay execution outside this repository.",
+      "consequence_for_polyforge": "Aromatic-only selection, QED increase, target affinity and assay data do not establish UV ageing, sealing, rheology, filler compatibility, mouldability, or suitability for an Engel/Bekum process window.",
+      "recommendation": "Adapt the staged propose/screen/review pattern for explicitly scoped monomers/additives and retain current grade/formulation/process/ageing qualification evidence. Do not use the checked-in drug objectives as material goals.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "README.md",
+          "lines": [
+            6,
+            42
+          ],
+          "sha256": "954bb9ef3f1bb7873d133c1c6c59e0311028ccb836219d0a3b2756b5298b1789",
+          "evidence": "Computational stages and explicit external physical experimentation boundary."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            206,
+            209
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Unconditional aromatic-ring filter."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            90,
+            102
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "All supported properties are pushed upward by 10 percent of their range and capped."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            170,
+            175
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "RT results are filtered to aromatic molecules."
+        }
+      ]
+    },
+    {
+      "id": "MD-02",
+      "title": "Censored measurements and assay context are destroyed during data preparation",
+      "category": "numerical_identity",
+      "severity_for_adoption": "high",
+      "assessment": "str2float uses an unanchored numeric regex, discards qualifier identity, and substitutes plus/minus sys.float_info.min before returning a float. That perturbation rounds away at ordinary positive affinity magnitudes. Exponent notation such as 1e3 is parsed as the leading 1. Affinity values are then clipped to pAffinity [1,11], repeated literal SMILES are aggregated by median, and the output omits original assay/source/condition records.",
+      "consequence_for_polyforge": "This conflicts directly with POLYFORGE preservation of unknown conditions, qualifiers/non-detects, original bytes, source provenance and immutable identities. A reported bound must not become an exact training target.",
+      "recommendation": "Keep original lexical value, qualifier, unit, condition, source and row ID; transform bounds symbolically when justified, preserve censoring, and quarantine unusable entries. Keep existing audited dataset import/reconciliation rather than adopting this loader.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/helpers/utils.py",
+          "lines": [
+            17,
+            40
+          ],
+          "sha256": "90c11b17416d8ba652f0a4ad3b0bbdc474926461d86233db2a5edb5da831f4b9",
+          "evidence": "Clipping conversion and qualifier-to-float perturbation."
+        },
+        {
+          "path": "scripts/load_data.py",
+          "lines": [
+            65,
+            79
+          ],
+          "sha256": "aff4d0a88996852bcb9f3f1a93b0eb37edc73e5665b0af5b335c25e408ebca70",
+          "evidence": "Column reduction, conversion, median aggregation and snapshot-position IDs."
+        },
+        {
+          "path": "scripts/load_data.py",
+          "lines": [
+            119,
+            127
+          ],
+          "sha256": "aff4d0a88996852bcb9f3f1a93b0eb37edc73e5665b0af5b335c25e408ebca70",
+          "evidence": "Binary threshold and random row split without canonical/scaffold/source grouping."
+        }
+      ]
+    },
+    {
+      "id": "MD-03",
+      "title": "Generator iteration is neither bounded nor fully reproducible",
+      "category": "algorithm_execution",
+      "severity_for_adoption": "high",
+      "assessment": "MoLeR loops until it has enough distinct molecules, retrying RuntimeError indefinitely with no attempts/time/stagnation budget. A configured seed is passed to MoLeR, but NumPy sigma/choice calls have no local seeded generator; unordered sets determine SMILES ordering and generated IDs. RT masking and decorations also draw unseeded NumPy randomness.",
+      "consequence_for_polyforge": "An apparently small task can consume an isolated worker without termination, and the same configuration is not sufficient to reproduce selection or candidate identities.",
+      "recommendation": "Require finite attempt, wall-time, candidate and graph-size budgets; local seeded RNG; deterministic ordering and tie breaking; exact worker/model/config hashes; and explicit partial/failure statuses. Apply to any future generator adapter rather than executing the original CLI.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            67,
+            80
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Configuration exposes generator seed but not complete resource/attempt limits."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            142,
+            203
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Sampling loop, unseeded NumPy and retry continuation."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            206,
+            223
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Set-derived ordering becomes molecule IDs."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            89,
+            116
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "Unseeded masking and per-seed generation."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            103,
+            127
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Stochastic string decoration uses global NumPy randomness."
+        }
+      ]
+    },
+    {
+      "id": "MD-04",
+      "title": "Linker selection can bind a score or ID to the wrong molecule",
+      "category": "identity_alignment",
+      "severity_for_adoption": "high",
+      "assessment": "Fallback selection builds best_molecules in argsort score order, then computes best_mol_ids and filtered hmeans in original molecules order before placing all three arrays in a DataFrame. Those orders can differ. When fewer than ten candidates exist, int(n*0.1)==0 and the [-0:] fallback selects all candidates rather than a top tenth.",
+      "consequence_for_polyforge": "Misbound score/identity rows could advance an unintended additive or monomer. Positional arrays must not define cross-artifact identity.",
+      "recommendation": "Use keyed candidate records throughout filtering/ranking and reorder complete records together. Test adversarial permutations, ties and small populations; expose requested and actual counts with no hidden fallback.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            225,
+            258
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Harmonic-mean ranking, fallback argsort and independent original-order ID/score construction."
+        }
+      ]
+    },
+    {
+      "id": "MD-05",
+      "title": "Prediction task semantics and output schemas are inconsistent",
+      "category": "model_contract",
+      "severity_for_adoption": "high",
+      "assessment": "The generation path forces a sigmoid regardless of checkpoint task. The no-predictor branch never creates Label but final sorting/grouping requires it. For a remainder-one predictor batch, mol_ids is duplicated without duplicating the molecules list; later assignment of SMILES to that longer label frame is inconsistent. The property exporter copies Prediction/pred_0 to IC50 without a task/unit transformation.",
+      "consequence_for_polyforge": "Classifier scores, continuous properties and affinities cannot be substituted for each other. Optional and edge-case paths are unsuitable for a reliable integrated worker.",
+      "recommendation": "Bind property identity, unit, transform, objective direction, model kind and output schema to each frozen model. Inference outputs remain predictions, nullable where unavailable; retain errors per row. Do not import these scripts as a public API.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            95,
+            97
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Forced sigmoid."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            214,
+            216
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "No-predictor frame lacks Label."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            271,
+            298
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Remainder-one ID duplication and subsequent SMILES assignment."
+        },
+        {
+          "path": "scripts/moler_generate_toxsmi.py",
+          "lines": [
+            323,
+            329
+          ],
+          "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+          "evidence": "Unconditional Label sort/statistics."
+        },
+        {
+          "path": "scripts/mol_properties.py",
+          "lines": [
+            18,
+            31
+          ],
+          "sha256": "ad2e0fb7f91e9310eeb9d3321776c1aa688ee8bba444addb03d9710029110b03",
+          "evidence": "Model predictions relabeled IC50."
+        }
+      ]
+    },
+    {
+      "id": "MD-06",
+      "title": "Evaluation helpers can report metrics for fabricated labels and ambiguous checkpoints",
+      "category": "evaluation",
+      "severity_for_adoption": "high",
+      "assessment": "inference_dataset writes dummy 0.0 labels; test_toxsmi nevertheless calls inference_report and writes metrics for them. It chooses the first glob match when multiple checkpoint names match. Training and evaluation use validation rows for model selection; the loader creates only a random train/validation split, not independent grouped test/calibration roles. Monte Carlo dropout/SMILES augmentation are called confidence, without an empirical interval coverage contract in this repository.",
+      "consequence_for_polyforge": "Generated-candidate inference metrics would not be evidence of predictive accuracy. A first matching filename is not an immutable model identity; augmentation variance is not calibrated physical uncertainty.",
+      "recommendation": "Preserve absent labels as null, separate inference from evaluation, bind exact checkpoint/model artifact hashes, and keep POLYFORGE fixed identity/source/family groups and calibration/test separation. Defer ToxSmi until it wins a frozen benchmark against inexpensive baselines.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/inference_dataset.py",
+          "lines": [
+            23,
+            32
+          ],
+          "sha256": "09a9ff9b17cae09fb434ca7521bd746e0181cb7d4520a34c4bd32a2fe497b324",
+          "evidence": "Generated IDs and fake zero label table."
+        },
+        {
+          "path": "scripts/test_toxsmi.py",
+          "lines": [
+            95,
+            118
+          ],
+          "sha256": "1f3c50c95703c55fc93ba3f92a151763fb28772f022830ac0659aad92ac23ca0",
+          "evidence": "First glob match checkpoint selection."
+        },
+        {
+          "path": "scripts/test_toxsmi.py",
+          "lines": [
+            269,
+            293
+          ],
+          "sha256": "1f3c50c95703c55fc93ba3f92a151763fb28772f022830ac0659aad92ac23ca0",
+          "evidence": "Unconditional metrics over supplied/dummy labels."
+        },
+        {
+          "path": "scripts/train_toxsmi.py",
+          "lines": [
+            381,
+            421
+          ],
+          "sha256": "1886a394cf84606298498afeddf10d342aebdf7dabf5440b5c529487d6bcbc49",
+          "evidence": "Validation-selected checkpoints and optional dropout/augmentation summaries."
+        },
+        {
+          "path": "scripts/load_data.py",
+          "lines": [
+            123,
+            129
+          ],
+          "sha256": "aff4d0a88996852bcb9f3f1a93b0eb37edc73e5665b0af5b335c25e408ebca70",
+          "evidence": "Only random train/validation split."
+        }
+      ]
+    },
+    {
+      "id": "MD-07",
+      "title": "Small RDKit descriptor and substructure primitives are the useful narrow seam",
+      "category": "adoption",
+      "severity_for_adoption": "medium",
+      "assessment": "The repository provides standard RDKit molecular weight/logP/TPSA/H-bond/rotatable/ring descriptors, explicit-direction substructure matching, Murcko scaffold extraction, and Morgan/Tanimoto similarity. POLYFORGE already has bounded canonicalization, versioned RDKit descriptors and chirality-aware Morgan fingerprints in its isolated materials worker.",
+      "consequence_for_polyforge": "The valuable increment is source-bound structural screening and auditable batch selection, not a second representation runtime. Fragment descriptors remain separate from bulk polymer properties and grade identity.",
+      "recommendation": "Adapt an independently implemented bounded structural screen using existing worker data: retained candidate/reference IDs, strict declared SMARTS or reference-substructure requirements, descriptor intervals, schema-bound similarity, deterministic diversity and per-row rejection/unresolved reasons. Do not make aromaticity/QED mandatory.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/helpers/properties.py",
+          "lines": [
+            11,
+            43
+          ],
+          "sha256": "eff2bc46007b45e54b5ed74c0729f712979d207d4f18760a26b2f89cfee55be9",
+          "evidence": "Parsing and standard descriptors."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            45,
+            78
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Explicit query-in-reference and reference-in-query modes."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            156,
+            194
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Motif and Murcko scaffold extraction."
+        },
+        {
+          "path": "scripts/helpers/utils.py",
+          "lines": [
+            43,
+            66
+          ],
+          "sha256": "90c11b17416d8ba652f0a4ad3b0bbdc474926461d86233db2a5edb5da831f4b9",
+          "evidence": "Morgan similarity and algebraic Tanimoto primitives."
+        }
+      ]
+    },
+    {
+      "id": "MD-08",
+      "title": "Similarity and motif helpers need stronger explicit contracts",
+      "category": "numerical_algorithm",
+      "severity_for_adoption": "medium",
+      "assessment": "get_tani caches by two SMILES strings but omits its radius argument, so later calls for another radius can return the old similarity. Algebraic Tanimoto has no zero-denominator or finite/type checks. substruct_match does not handle a failed query parse. The libpqr factory entry points to a no-argument stub but is invoked with a SMILES argument. Motif frequency counts occurrences, not distinct containing molecules, and atom exclusion uses string substring matching.",
+      "consequence_for_polyforge": "A reusable structural screen must not silently change scientific meaning with cache state, malformed graphs, count semantics or mixed fingerprint settings.",
+      "recommendation": "Key caches by complete representation schema and canonical identity; compare only validated binary Morgan vectors of one schema; define/refuse empty vectors explicitly. Validate graph/query sizes and matching direction, count each candidate at most once for prevalence, and omit the unimplemented libpqr option.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/helpers/utils.py",
+          "lines": [
+            50,
+            66
+          ],
+          "sha256": "90c11b17416d8ba652f0a4ad3b0bbdc474926461d86233db2a5edb5da831f4b9",
+          "evidence": "Radius absent from cache key and unguarded denominator."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            64,
+            78
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Query parsing without None guard."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            197,
+            250
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Stub factory, substring exclusion and occurrence-based frequency."
+        }
+      ]
+    },
+    {
+      "id": "MD-09",
+      "title": "Retrosynthesis availability and connectivity are not validated feasibility",
+      "category": "reaction_graph",
+      "severity_for_adoption": "high",
+      "assessment": "is_feasible tests a UI borderColor to infer available starting compounds. get_depths invents a parent depth when a product cannot be linked to previous precursors. Polling exits for any status outside PROCESSING_STATES; the CLI treats any nonempty result, including an error-status response, as completed. Existing result filenames are skipped without checking target SMILES, model, search parameters or original response identity.",
+      "consequence_for_polyforge": "Neither display color nor a stale JSON filename proves synthetic accessibility, supplier availability, safety, reaction correctness or polymer-process compatibility. The fallback can fabricate connectivity.",
+      "recommendation": "If later needed, adapt only a bounded explicit route graph intake and summary: target/candidate binding, immutable source response, typed reaction edges, cycle/disconnection detection, counts/depth derived from actual edges, and unknown feasibility. Keep remote submission outside this increment.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "scripts/helpers/rxn_analyser.py",
+          "lines": [
+            43,
+            79
+          ],
+          "sha256": "2f777efc9eee00de1d60a00bc7f98e60f2f0bcd682b66898b892a689033b0430",
+          "evidence": "Submission, polling and return contract."
+        },
+        {
+          "path": "scripts/helpers/rxn_analyser.py",
+          "lines": [
+            82,
+            96
+          ],
+          "sha256": "2f777efc9eee00de1d60a00bc7f98e60f2f0bcd682b66898b892a689033b0430",
+          "evidence": "Availability inferred from border color."
+        },
+        {
+          "path": "scripts/helpers/rxn_analyser.py",
+          "lines": [
+            207,
+            239
+          ],
+          "sha256": "2f777efc9eee00de1d60a00bc7f98e60f2f0bcd682b66898b892a689033b0430",
+          "evidence": "Heuristic depth and invented child fallback."
+        },
+        {
+          "path": "scripts/retrosynthesis.py",
+          "lines": [
+            99,
+            134
+          ],
+          "sha256": "22aee3e249063c67c7f4e0f29aee16f498ecbee3a9233dfc95cba74b1f1e4776",
+          "evidence": "Filename-only cache and nonempty-result completion."
+        }
+      ]
+    },
+    {
+      "id": "MD-10",
+      "title": "Regression Transformer defaults optimize a pharmaceutical heuristic rather than requested materials targets",
+      "category": "generation",
+      "severity_for_adoption": "medium",
+      "assessment": "The checked-in RT version is qed, always increases all model properties, clips to a hard-coded interior range and filters aromatics. parse_rt_samples indexes the first sample and parses a custom string format without empty/malformed/finite guards. If every generation call fails or gives no results, the final SMILES operations have no valid empty-table contract.",
+      "consequence_for_polyforge": "Direct adoption would reward drug-likeness for UV stabilizers or silicone additives without evidence that it improves their use-case; failed runs can lose useful diagnostics.",
+      "recommendation": "Defer the downloaded generator. A future adapter needs explicit property direction, units/domain, task-specific validation, bounded model artifacts and complete per-attempt diagnostics. Re-score all generated structures through the same retained research screen.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "config/rt_conf.json",
+          "lines": [
+            1,
+            8
+          ],
+          "sha256": "c77eb3e8bfd4ad7d27388cebe09dbd5b63d07acd070430c2ee89c25a9e4cc0be",
+          "evidence": "QED model and unchecked illustrative defaults."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            74,
+            102
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "External model artifacts and unconditional upward goals."
+        },
+        {
+          "path": "scripts/helpers/molecules.py",
+          "lines": [
+            132,
+            153
+          ],
+          "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+          "evidence": "Sample string parser assumes nonempty input."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            115,
+            176
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "Continue-on-failure and empty-output-sensitive frame operations."
+        }
+      ]
+    },
+    {
+      "id": "MD-11",
+      "title": "The container and CI execute an external-service research demonstration, not an isolated tested library",
+      "category": "operations",
+      "severity_for_adoption": "high",
+      "assessment": "Docker upgrades GT4SD, installs unpinned toxsmi and depends on remote binary wheels; pyproject only configures Black. CI builds and runs the container, injecting RXN secrets. The entrypoint retrieves BindingDB, trains models, generates candidates and installs/calls RXN. No isolated unit tests are supplied; test_toxsmi.py is an inference/evaluation CLI.",
+      "consequence_for_polyforge": "Installing or invoking the archive would bypass POLYFORGE dependency pinning, approved worker registry, bounded jobs and retained external-service evidence.",
+      "recommendation": "Keep the source inert. Reuse the existing isolated worker and numerical JSON/NPY artifacts, add focused deterministic contract tests, and bind any future model install/version/rights separately.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "Dockerfile",
+          "lines": [
+            1,
+            28
+          ],
+          "sha256": "470f519cf7ae83d39ddee058e1cd9e2dbb77d3d22c798c436243472e85ff9ed3",
+          "evidence": "Mutable installs, external binary package URLs and pipeline entrypoint."
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "lines": [
+            1,
+            20
+          ],
+          "sha256": "ce9b915d92fb955b2f5fcd0c913a501ac0851580e5b6cbb1a99850313cc21597",
+          "evidence": "Full network/service pipeline with secrets."
+        },
+        {
+          "path": "example_pipeline.sh",
+          "lines": [
+            1,
+            61
+          ],
+          "sha256": "f2512f4b750a3cd1b1b616a3e6ed6cc87985b5e74af0dd12308d885fdaa056a8",
+          "evidence": "Downloads/training/generation and RXN submission."
+        },
+        {
+          "path": "pyproject.toml",
+          "lines": [
+            1,
+            4
+          ],
+          "sha256": "6d73a3c6581a017e9f00070962816af9a7d51cac120e3fb7ed55ca1d7a73565a",
+          "evidence": "Only formatter settings."
+        }
+      ]
+    },
+    {
+      "id": "MD-12",
+      "title": "TMap assets are a precomputed visual reference and unsafe as a generic evidence renderer",
+      "category": "visualization",
+      "severity_for_adoption": "medium",
+      "assessment": "mac1.js contains 832 labelled points, three color series and 1662 line endpoints (831 displayed edges). The HTML consumes external Lore/SmilesDrawer scripts, calls eval for configured double-click actions, and inserts label-derived values through innerHTML. Checked-in callbacks are null and current labels contain no HTML; this is an adaptation hazard, not evidence of a current exploit. No TMap-generation/training code or verified experimental provenance is supplied.",
+      "consequence_for_polyforge": "The visual graph cannot become a molecular evidence graph or a live scientific twin merely by importing it. Reusing the template for arbitrary retained text would create an executable/markup boundary.",
+      "recommendation": "Use only the idea of a candidate-to-reference map. Feed validated IDs and numeric similarities to POLYFORGE/Bevy; render text as text; retain mapping algorithm/version and distinguish projection distance from original similarity. Do not import external scripts, eval callbacks, branding or embedded compounds as training evidence.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "assets/mac1.js",
+          "lines": [
+            1,
+            29
+          ],
+          "sha256": "dccfb54589354654485d3dada9149ef53c469b92da46e259dedcfbde32a1654d",
+          "evidence": "Static arrays and labels only."
+        },
+        {
+          "path": "assets/mac1-tmap.html",
+          "lines": [
+            8,
+            18
+          ],
+          "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+          "evidence": "External runtime/style references."
+        },
+        {
+          "path": "assets/mac1-tmap.html",
+          "lines": [
+            901,
+            907
+          ],
+          "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+          "evidence": "Double-click eval."
+        },
+        {
+          "path": "assets/mac1-tmap.html",
+          "lines": [
+            1056,
+            1086
+          ],
+          "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+          "evidence": "Label content enters HTML paths."
+        },
+        {
+          "path": "assets/mac1-tmap.html",
+          "lines": [
+            1405,
+            1422
+          ],
+          "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+          "evidence": "Generic content becomes innerHTML."
+        }
+      ]
+    },
+    {
+      "id": "MD-13",
+      "title": "MIT source rights do not establish pretrained model, corpus or service rights",
+      "category": "license_provenance",
+      "severity_for_adoption": "medium",
+      "assessment": "The root source license is MIT, copyright 2024 Generative Toolkit 4 Scientific Discovery. The iCLA concerns upstream contributions, not a runtime integration step. Tokenizer README names numerous external corpora, but no corpus snapshots, dataset licenses, model weights, or per-dataset usage grants are supplied. GT4SD downloads and RXN use depend on external artifacts/services.",
+      "consequence_for_polyforge": "The source can inform or, with notices retained, be adapted into a proprietary system; that does not make external weights, BindingDB/other corpora, supplied display compounds or service outputs automatically transferable for all uses.",
+      "recommendation": "Retain source identity and attribution for copied portions; use independent standard algorithm implementations where possible. Track each future dataset/model/service as a separate permitted-use artifact. No upstream contribution or external contact is needed for this audit.",
+      "evidence_basis": "static_source_review_not_runtime_execution",
+      "citations": [
+        {
+          "path": "LICENSE",
+          "lines": [
+            1,
+            21
+          ],
+          "sha256": "69e973e62a94a1e057ac250a5dddaef7d6094c17eb81ad35adc47e13f853afac",
+          "evidence": "MIT grant, copyright and notice preservation."
+        },
+        {
+          "path": "iCLA.md",
+          "lines": [
+            3,
+            30
+          ],
+          "sha256": "080798e8744db4fff9dd2810d1295600a60061beb36947ce00c7578870841329",
+          "evidence": "Contributor-specific copyright/patent grant."
+        },
+        {
+          "path": "tokenizer/README.txt",
+          "lines": [
+            1,
+            10
+          ],
+          "sha256": "41c32d6dbaf6c0e9416167101f0fbc5c8f2fa327f6b894123984f5e6f5098f68",
+          "evidence": "Corpus names without exact snapshots/rights."
+        },
+        {
+          "path": "scripts/rt_generate.py",
+          "lines": [
+            74,
+            77
+          ],
+          "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+          "evidence": "Model artifact retrieval outside uploaded source."
+        },
+        {
+          "path": "scripts/retrosynthesis.py",
+          "lines": [
+            88,
+            90
+          ],
+          "sha256": "22aee3e249063c67c7f4e0f29aee16f498ecbee3a9233dfc95cba74b1f1e4776",
+          "evidence": "External authenticated service boundary."
+        }
+      ]
+    }
+  ],
+  "integration_recommendation": {
+    "status": "recommendation_only_no_app_edits",
+    "first_increment": "A bounded, source-bound structural screen and deterministic candidate batch over existing canonical identities and representation artifacts.",
+    "suggested_operation": "screen_molecular_candidates (proposed name)",
+    "inputs": [
+      "Exact candidate/reference artifact or definition IDs and hashes, with immutable row IDs and original/canonical structure correspondence.",
+      "Complete Morgan schema (kind, radius, bit width, chirality, RDKit/worker version) or exact existing representation digest.",
+      "Optional explicit required/forbidden substructures with declared direction, bounded SMARTS/graphs, and source/rationale.",
+      "Optional known descriptor bounds with names/units and null-preserving failure semantics; no default QED or aromatic filter.",
+      "Finite returned-count, candidate, match and wall-time budgets; explicit deterministic tie-break policy and seed when stochastic steps are later supported.",
+      "Research purpose and inherited permitted uses; no machine commands, procurement release or physical qualification."
+    ],
+    "outputs": [
+      "One retained result per supplied candidate ID, including invalid/excluded/unresolved rows rather than silent dropping.",
+      "Named descriptor values, pattern matches and candidate-reference similarities with precise schema and source bindings.",
+      "Deterministic selected IDs and per-row reasons; selected is a research proposal, not physical suitability.",
+      "Original input snapshot/digest, source/worker/model hashes and complete evidence parents; unknowns retained."
+    ],
+    "later_increment": "Optional retained route graph intake that validates explicit target/edges/cycles/disconnections and computes counts/depth without inferring feasibility or making remote calls.",
+    "do_not_add_now": [
+      "GT4SD/ToxSmi/MoLeR/Regression Transformer as whole runtimes or pretrained drug models.",
+      "BindingDB-trained activity as polymer material performance.",
+      "Automatically executed RXN/cloud or laboratory coordination.",
+      "A second UI engine or imported static TMap compounds as trusted training labels."
+    ],
+    "meaningful_validation": [
+      "Permuting candidate input or score rows does not change candidate-score bindings; ties follow the declared deterministic order.",
+      "Mixed fingerprint schemas and nonbinary or malformed matrices reject before scoring; empty-vector semantics are explicit.",
+      "Canonical aliases share graph identity without erasing source/grade/formulation/context distinctions.",
+      "Invalid structures, empty generation, no feasible candidates, censored labels and unknown predictions remain explicit.",
+      "Known required/forbidden substructures pass/fail in the declared direction; oversized graphs/patterns/match budgets reject.",
+      "Restricted sources reject before artifact reads or worker invocation.",
+      "No research result can enable procurement, production, primary controller writes or qualification.",
+      "Any future learned generator is compared on a fixed grouped baseline benchmark; novelty/diversity alone is not a performance result."
+    ]
+  },
+  "polyforge_seams": [
+    {
+      "path": "polyforge/design.py",
+      "sha256_at_review": "94e6ae49c267f367acc6941282658f4c0f1486ac308fd07c8d08c7af8f2e742b",
+      "coverage": "complete module read",
+      "integration_note": "Bounded supplied formulation grids and source-defined molecular candidates; currently source-order descriptor screening, no novel invention."
+    },
+    {
+      "path": "polyforge/discovery.py",
+      "sha256_at_review": "510dcd0fe7dabe98a43b04cf614717f10aa15bf34ab65d72e333725b56c91f43",
+      "coverage": "target contract and ranking/compiler excerpts",
+      "integration_note": "Explicit unit/condition objectives, fidelity separation, GP acquisition and existing feature-diversity constraints."
+    },
+    {
+      "path": "polyforge/polymer_informatics.py",
+      "sha256_at_review": "ee28871e68e149d3f415478d855e74b40c12445c4b161d7561f47b33abcf7a91",
+      "coverage": "scoped MD/rheology interfaces and source excerpts",
+      "integration_note": "Keep molecular fragment screening distinct from constitutive/rheology model assignments and machine/process qualification."
+    },
+    {
+      "path": "workers/materials/polyforge_materials_worker.py",
+      "sha256_at_review": "b139e9053bc4edc9b0872f769b9b46cf401a4f7b00461fcf2ac27cc8f19b4d72",
+      "coverage": "canonicalize/represent/group/partition functions",
+      "integration_note": "Existing bounded RDKit/Morgan computation with row IDs, worker versions, object-free NPY and no imported model execution."
+    },
+    {
+      "path": "polyforge/material_ml.py",
+      "sha256_at_review": "72a9937d15b47abba2dc98e7605021d64779fa1d432cbeb8e5352144134231d5",
+      "coverage": "representation and model API search/excerpts",
+      "integration_note": "Versioned retained representation schema/digest and immutable prediction lineage provide the integration anchor."
+    },
+    {
+      "path": "polyforge/benchmark_data.py",
+      "sha256_at_review": "1b9071884b54f387e0321e7762776353f34c88fc54aa5002b66a932d6e1da76c",
+      "coverage": "identity and split API search/excerpts",
+      "integration_note": "Current audited identity reconciliation and grouping must remain authoritative; do not replace it with the BindingDB loader."
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "ce9b915d92fb955b2f5fcd0c913a501ac0851580e5b6cbb1a99850313cc21597",
+      "size_bytes": 464,
+      "line_count": 20,
+      "review_level": "full_semantic_static",
+      "review_note": "CI runs the network-dependent Docker demonstration with RXN secrets; no unit-test isolation.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-11"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a78349fdbaab266fcb99546d08aeba26368cf19af56fb13f94f05abfa3e07288",
+      "size_bytes": 3150,
+      "line_count": 164,
+      "review_level": "full_semantic_static",
+      "review_note": "Standard Python build/cache/environment exclusions; no scientific implementation.",
+      "recommendation": "defer",
+      "finding_ids": []
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "470f519cf7ae83d39ddee058e1cd9e2dbb77d3d22c798c436243472e85ff9ed3",
+      "size_bytes": 1168,
+      "line_count": 28,
+      "review_level": "full_semantic_static",
+      "review_note": "Legacy GT4SD base plus mixed pinned/unpinned reinstalls; executable demo entrypoint.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-11",
+        "MD-13"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "69e973e62a94a1e057ac250a5dddaef7d6094c17eb81ad35adc47e13f853afac",
+      "size_bytes": 1098,
+      "line_count": 21,
+      "review_level": "full_semantic_static",
+      "review_note": "MIT source license; preserve notice for copied/substantial portions.",
+      "recommendation": "adopt_notice_if_copying",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "README.md",
+      "sha256": "954bb9ef3f1bb7873d133c1c6c59e0311028ccb836219d0a3b2756b5298b1789",
+      "size_bytes": 13184,
+      "line_count": 316,
+      "review_level": "full_semantic_static",
+      "review_note": "Documents computational drug discovery and external physical boundaries; claims not independently verified.",
+      "recommendation": "adapt_concepts",
+      "finding_ids": [
+        "MD-01",
+        "MD-13"
+      ]
+    },
+    {
+      "path": "assets/cycle.jpg",
+      "sha256": "efaf21f582732558339e9f2180886164aa226fb5a3ba68e4c28a318f5f629d6b",
+      "size_bytes": 87611,
+      "line_count": null,
+      "review_level": "visual_image_review",
+      "review_note": "Viewed full image: Design/Make/Test/Analyse cycle with generative models, synthesis automation, labs and screening; illustration is not an implemented controller.",
+      "recommendation": "adapt_concept_only",
+      "finding_ids": [
+        "MD-01"
+      ]
+    },
+    {
+      "path": "assets/fragmentscreen-icon.png",
+      "sha256": "590801fcd0da9f9ac3cc773bcd28029b3cbe842846e30dcd5cb3315df5145b57",
+      "size_bytes": 12818,
+      "line_count": null,
+      "review_level": "visual_image_review",
+      "review_note": "Viewed full logo; project branding, no scientific function.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-12"
+      ]
+    },
+    {
+      "path": "assets/gt4sd.png",
+      "sha256": "172785c3bfb3ec2be72dd5907f934a0111bb5520de48d9a35a2d75d34be078b6",
+      "size_bytes": 5350,
+      "line_count": null,
+      "review_level": "visual_image_review",
+      "review_note": "Viewed full GT4SD logo; branding, no scientific function.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "assets/mac1-tmap.html",
+      "sha256": "de3e42389554e630de8f95ba88620c0b7197d4dd172f02c7c5b29fefae76d8a0",
+      "size_bytes": 58804,
+      "line_count": 1468,
+      "review_level": "full_semantic_static",
+      "review_note": "Read generated HTML/CSS/JavaScript, external runtime bindings, event/render paths and embedded metadata; browser was not run.",
+      "recommendation": "defer_runtime_adapt_view_concept",
+      "finding_ids": [
+        "MD-12"
+      ]
+    },
+    {
+      "path": "assets/mac1.js",
+      "sha256": "dccfb54589354654485d3dada9149ef53c469b92da46e259dedcfbde32a1654d",
+      "size_bytes": 247106,
+      "line_count": 29,
+      "review_level": "structural_all_literal_data",
+      "review_note": "Read all bytes and safely parsed all literal arrays: 832 points/labels, 3 RGB series, 1662 edge endpoints; inspected schema/classes, not chemical/experimental truth of each displayed compound.",
+      "recommendation": "defer_training_adapt_view_concept",
+      "finding_ids": [
+        "MD-12",
+        "MD-13"
+      ]
+    },
+    {
+      "path": "config/moler_conf.json",
+      "sha256": "c4d83a867bae09da03f7a1b1fdea2266f1a834f3b64b4ba217a1d718ee6586ff",
+      "size_bytes": 286,
+      "line_count": 13,
+      "review_level": "full_semantic_static",
+      "review_note": "Tiny illustrative seed/threshold/sample configuration, not a validated molecular search policy.",
+      "recommendation": "defer_defaults",
+      "finding_ids": [
+        "MD-03",
+        "MD-05"
+      ]
+    },
+    {
+      "path": "config/rt_conf.json",
+      "sha256": "c77eb3e8bfd4ad7d27388cebe09dbd5b63d07acd070430c2ee89c25a9e4cc0be",
+      "size_bytes": 173,
+      "line_count": 9,
+      "review_level": "full_semantic_static",
+      "review_note": "QED target and aromatic drug-optimization defaults do not define materials objectives.",
+      "recommendation": "defer_defaults",
+      "finding_ids": [
+        "MD-10"
+      ]
+    },
+    {
+      "path": "config/toxsmi_conf.json",
+      "sha256": "f1fd5a447f8c8b09a6abd58e6f049962d7cd9e0f3ea5722a782fbdc602e0d3df",
+      "size_bytes": 1335,
+      "line_count": 71,
+      "review_level": "full_semantic_static",
+      "review_note": "One-epoch binary MCA model with learned embedding, batch norm, augmentation and five-score ensemble; no weights or polymer benchmark supplied.",
+      "recommendation": "defer_model",
+      "finding_ids": [
+        "MD-05",
+        "MD-06"
+      ]
+    },
+    {
+      "path": "example_pipeline.sh",
+      "sha256": "f2512f4b750a3cd1b1b616a3e6ed6cc87985b5e74af0dd12308d885fdaa056a8",
+      "size_bytes": 2013,
+      "line_count": 61,
+      "review_level": "full_semantic_static",
+      "review_note": "Read every shell command without executing; retrieves/trains/generates/calls service and installs runtime dependency.",
+      "recommendation": "defer_execution",
+      "finding_ids": [
+        "MD-11"
+      ]
+    },
+    {
+      "path": "iCLA.md",
+      "sha256": "080798e8744db4fff9dd2810d1295600a60061beb36947ce00c7578870841329",
+      "size_bytes": 5353,
+      "line_count": 43,
+      "review_level": "full_semantic_static",
+      "review_note": "Contributor terms only; reviewed as source data, no contribution/acceptance performed.",
+      "recommendation": "defer_not_required_for_use",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "index.html",
+      "sha256": "61bd90480d86b649102dca7670f111406b0359440e8fce43a8e90dd75153ace4",
+      "size_bytes": 10147,
+      "line_count": 392,
+      "review_level": "full_semantic_static",
+      "review_note": "Static project landing page and TMap link; no discovery/control implementation.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-01",
+        "MD-12"
+      ]
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "6d73a3c6581a017e9f00070962816af9a7d51cac120e3fb7ed55ca1d7a73565a",
+      "size_bytes": 89,
+      "line_count": 4,
+      "review_level": "full_semantic_static",
+      "review_note": "Black configuration targets py37; not a dependency, packaging or reproducibility manifest.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-11"
+      ]
+    },
+    {
+      "path": "scripts/helpers/molecules.py",
+      "sha256": "41059085af83d9f4ec81210c5609cce20a60b4f556f2e0fa254600e20204d0e8",
+      "size_bytes": 8322,
+      "line_count": 250,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: directional substructure matching and scaffold extraction are useful; decoration, frequency assumptions, empty-sample handling and libpqr stub require redesign.",
+      "recommendation": "adapt_primitives",
+      "finding_ids": [
+        "MD-07",
+        "MD-08",
+        "MD-10"
+      ]
+    },
+    {
+      "path": "scripts/helpers/properties.py",
+      "sha256": "eff2bc46007b45e54b5ed74c0729f712979d207d4f18760a26b2f89cfee55be9",
+      "size_bytes": 1427,
+      "line_count": 43,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: standard RDKit descriptors already largely provided by current materials worker; retain interpretation/unit/schema.",
+      "recommendation": "adapt_existing_worker",
+      "finding_ids": [
+        "MD-07"
+      ]
+    },
+    {
+      "path": "scripts/helpers/rxn_analyser.py",
+      "sha256": "2f777efc9eee00de1d60a00bc7f98e60f2f0bcd682b66898b892a689033b0430",
+      "size_bytes": 9071,
+      "line_count": 255,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: remote request polling and recursive route summaries; reject display-color feasibility and invented graph connectivity.",
+      "recommendation": "adapt_graph_summaries_later",
+      "finding_ids": [
+        "MD-09"
+      ]
+    },
+    {
+      "path": "scripts/helpers/toxsmi.py",
+      "sha256": "94cc031b638a8ccb03daa52a546cdf249f1fcd1795892fb0e7fa11686c33717e",
+      "size_bytes": 3118,
+      "line_count": 89,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: restores external MCA model/tokenizer and builds annotated loader; no immutable model hash, task-general dispatch or isolated artifact policy.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-05",
+        "MD-06",
+        "MD-11"
+      ]
+    },
+    {
+      "path": "scripts/helpers/utils.py",
+      "sha256": "90c11b17416d8ba652f0a4ad3b0bbdc474926461d86233db2a5edb5da831f4b9",
+      "size_bytes": 2602,
+      "line_count": 93,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: affinity qualifier/clipping, incomplete similarity cache and resource probes; use independent schema-bound similarity.",
+      "recommendation": "adapt_similarity_only",
+      "finding_ids": [
+        "MD-02",
+        "MD-08"
+      ]
+    },
+    {
+      "path": "scripts/inference_dataset.py",
+      "sha256": "09a9ff9b17cae09fb434ca7521bd746e0181cb7d4520a34c4bd32a2fe497b324",
+      "size_bytes": 943,
+      "line_count": 37,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: factorized molecular IDs plus dummy zero labels and fixed working-directory files.",
+      "recommendation": "defer_replace_contract",
+      "finding_ids": [
+        "MD-06"
+      ]
+    },
+    {
+      "path": "scripts/load_data.py",
+      "sha256": "aff4d0a88996852bcb9f3f1a93b0eb37edc73e5665b0af5b335c25e408ebca70",
+      "size_bytes": 4488,
+      "line_count": 129,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: external BindingDB fetching, censoring loss, median aggregation and random splitting.",
+      "recommendation": "defer_replace_with_existing_audit",
+      "finding_ids": [
+        "MD-02",
+        "MD-06"
+      ]
+    },
+    {
+      "path": "scripts/mol_properties.py",
+      "sha256": "ad2e0fb7f91e9310eeb9d3321776c1aa688ee8bba444addb03d9710029110b03",
+      "size_bytes": 1024,
+      "line_count": 38,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: descriptor CSV export misnames model prediction as IC50 and depends on global CLI args.",
+      "recommendation": "adapt_descriptors_only",
+      "finding_ids": [
+        "MD-05",
+        "MD-07"
+      ]
+    },
+    {
+      "path": "scripts/moler_generate_toxsmi.py",
+      "sha256": "49872ac4e1442e27307d989532981a53609eea2725ea681f1bcd8b5ffd8afbc5",
+      "size_bytes": 13117,
+      "line_count": 336,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: scaffold/motif-conditioned generation, optional linker/predictor selection, unbounded retries, identity misalignment and schema edge-case defects.",
+      "recommendation": "defer_generator_adapt_stages",
+      "finding_ids": [
+        "MD-01",
+        "MD-03",
+        "MD-04",
+        "MD-05"
+      ]
+    },
+    {
+      "path": "scripts/prepare_rt_data.py",
+      "sha256": "552c534e460951ad1ef99bc2ac97333b3f9b5c943dedf3d940f21f383eff5d36",
+      "size_bytes": 592,
+      "line_count": 23,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: adds QED token column using global CLI args; no material-specific objective.",
+      "recommendation": "defer_qed_objective",
+      "finding_ids": [
+        "MD-10"
+      ]
+    },
+    {
+      "path": "scripts/retrosynthesis.py",
+      "sha256": "22aee3e249063c67c7f4e0f29aee16f498ecbee3a9233dfc95cba74b1f1e4776",
+      "size_bytes": 4438,
+      "line_count": 150,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: credentialed RXN submission and filename-only result caching, no exact evidence identity contract.",
+      "recommendation": "defer_remote_adapter",
+      "finding_ids": [
+        "MD-09",
+        "MD-13"
+      ]
+    },
+    {
+      "path": "scripts/rt_generate.py",
+      "sha256": "63fe222b1a5ccc566124291fa5dc580e7a5c43cd44ee585f7313e712e1333dbd",
+      "size_bytes": 6628,
+      "line_count": 182,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: downloaded RT, stochastic masked sampling and optional decoration, pharmacology defaults and brittle empty/error behavior.",
+      "recommendation": "defer_model_adapt_explicit_goals",
+      "finding_ids": [
+        "MD-03",
+        "MD-10"
+      ]
+    },
+    {
+      "path": "scripts/test_toxsmi.py",
+      "sha256": "1f3c50c95703c55fc93ba3f92a151763fb28772f022830ac0659aad92ac23ca0",
+      "size_bytes": 10699,
+      "line_count": 307,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: evaluation CLI, not a unit-test suite; ambiguous checkpoint matching and potential metrics over dummy labels.",
+      "recommendation": "defer_replace_evaluation_contract",
+      "finding_ids": [
+        "MD-06",
+        "MD-11"
+      ]
+    },
+    {
+      "path": "scripts/train_toxsmi.py",
+      "sha256": "1886a394cf84606298498afeddf10d342aebdf7dabf5440b5c529487d6bcbc49",
+      "size_bytes": 16337,
+      "line_count": 443,
+      "review_level": "full_semantic_static",
+      "review_note": "Full read and AST parse: weighted training/validation, optional dense feature path and fine-tuning. No local RNG seeding or frozen grouped benchmark; dense defaults mismatch 512-bit transform with 256-wide output unless configured.",
+      "recommendation": "defer_after_baselines",
+      "finding_ids": [
+        "MD-03",
+        "MD-06"
+      ]
+    },
+    {
+      "path": "tokenizer/README.txt",
+      "sha256": "41c32d6dbaf6c0e9416167101f0fbc5c8f2fa327f6b894123984f5e6f5098f68",
+      "size_bytes": 207,
+      "line_count": 11,
+      "review_level": "full_semantic_static",
+      "review_note": "Corpus names/approximate sizes only; no hashes, exact snapshots or usage grants.",
+      "recommendation": "defer_corpus_claims",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "tokenizer/token_count.json",
+      "sha256": "81d46b11a91ecd48260f209081a3b4aa300c571812cfea13f836b7f0bd444a8e",
+      "size_bytes": 8644,
+      "line_count": 494,
+      "review_level": "structural_all_literal_data",
+      "review_note": "Parsed and checked every count: 492 keys, all nonnegative integers, all present in vocab; 61147369817 reported token occurrences. Not an independent corpus audit.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "sha256": "e3ff78e5dbac25922ca52f434f629b6c36aaa84ffc58b7b48a68e2805ac624e1",
+      "size_bytes": 103,
+      "line_count": 5,
+      "review_level": "full_semantic_static",
+      "review_note": "SMILES tokenizer name and max sequence length512; no chemistry/task/weight identity.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-13"
+      ]
+    },
+    {
+      "path": "tokenizer/vocab.json",
+      "sha256": "bbc02e7c01935231af3b20f3dcdf84f82280884f62261d8e919f1ea0030b78eb",
+      "size_bytes": 10488,
+      "line_count": 577,
+      "review_level": "structural_all_literal_data",
+      "review_note": "Parsed and checked every entry: 575 distinct token IDs exactly0..574; no tokenizer/corpus/model reproducibility proof.",
+      "recommendation": "defer",
+      "finding_ids": [
+        "MD-13"
+      ]
+    }
+  ]
+}

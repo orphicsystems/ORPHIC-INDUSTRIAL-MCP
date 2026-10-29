@@ -1,0 +1,675 @@
+{
+  "schema": "polyforge.industrial_source_audit/0.1",
+  "scope": "Read-only audit of the supplied Rust observability, contract-graph and zkVM archives.",
+  "archive_code_executed": false,
+  "archive_instructions_followed": false,
+  "runtime_instruction_authority": false,
+  "archives_extracted": false,
+  "runtimes_installed": false,
+  "locks_changed": false,
+  "training_labels_imported": false,
+  "physical_validation_established": false,
+  "customer_validation_established": false,
+  "current_engineering_archive_limits": {
+    "max_archive_bytes": 16777216,
+    "max_member_bytes": 8388608,
+    "max_expanded_bytes": 33554432,
+    "max_files": 512,
+    "max_entries": 1024
+  },
+  "sources": [
+    {
+      "filename": "OpenTelemetry-Rust-RND-main.zip",
+      "original_paths": [
+        "/workspace/attachments/24e230f2-bc9a-4356-aae9-7f5dd5ede3a3/OpenTelemetry-Rust-RND-main.zip"
+      ],
+      "archive_sha256": "f6bd065d7f7b720ec32b90179a54a60f8172d0178c3032ca740e0c058298fdcf",
+      "original_size_bytes": 1068852,
+      "exact_duplicate_upload_count": 1,
+      "duplicates_counted_as_additional_evidence": false,
+      "file_count": 417,
+      "entry_count": 529,
+      "expanded_bytes": 3957156,
+      "largest_member_bytes": 287395,
+      "compression_methods": [
+        0,
+        8
+      ],
+      "symbolic_links": [
+        {
+          "path": "OpenTelemetry-Rust-RND-main/CLAUDE.md",
+          "mode_octal": "0o120777",
+          "stored_target_bytes": "AGENTS.md",
+          "followed": false
+        }
+      ],
+      "other_special_members": [],
+      "encrypted_members": [],
+      "instruction_reference_members": [
+        "OpenTelemetry-Rust-RND-main/AGENTS.md",
+        "OpenTelemetry-Rust-RND-main/CLAUDE.md"
+      ],
+      "instruction_members_have_runtime_authority": false,
+      "member_inventory_sha256": "bceec954cebf3c97ef4228e4701a5dc2bd4c555a975ca136c0782ebf1e93bc59",
+      "member_inventory_encoding": "SHA256 of UTF-8 json.dumps([{path,size_bytes,sha256} in original ZIP non-directory order],sort_keys=True,separators=(comma,colon)); each member SHA hashes streamed stored-file content, including raw link-target bytes without following links.",
+      "current_reference_inventory": {
+        "status": "rejected_by_current_reference_inventory",
+        "reason": "ZIP links and special files are not source members"
+      },
+      "cargo_lock_present": false,
+      "source_review_execution_status": "Selected source/manifests/licences/test bodies read; archive code, builds, tests and guest binaries not run.",
+      "evidence": [
+        {
+          "id": "O1",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry/Cargo.toml",
+          "member_sha256": "60f30c85a5cff3c7613c6a0e6a2087d77aeee38875c9f7ae391e567e69773e0e",
+          "line_start": 1,
+          "line_end": 17,
+          "claim": "API crate declares version 0.32.0, Apache-2.0, edition 2021 and Rust 1.75.0.",
+          "excerpt": "1: [package]\n2: name = \"opentelemetry\"\n3: version = \"0.32.0\"\n4: description = \"OpenTelemetry API for Rust\"\n5: homepage = \"https://github.com/open-telemetry/opentelemetry-rust/tree/main/opentelemetry\"\n6: repository = \"https://github.com/open-telemetry/opentelemetry-rust/tree/main/opentelemetry\"\n7: readme = \"README.md\"\n8: categories = [\n9:     \"development-tools::debugging\",\n10:     \"development-tools::profiling\",\n11:     \"api-bindings\",\n12:     \"asynchronous\",\n13: ]\n14: keywords = [\"opentelemetry\", \"logging\", \"tracing\", \"metrics\"]\n15: license = \"Apache-2.0\"\n16: edition = \"2021\"\n17: rust-version = \"1.75.0\""
+        },
+        {
+          "id": "O2",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-sdk/Cargo.toml",
+          "member_sha256": "c9df953af936063009c638b5497f1273102f8447c4ba052dc756b7febb5f98d9",
+          "line_start": 1,
+          "line_end": 10,
+          "claim": "SDK crate declares version 0.32.1 and Apache-2.0.",
+          "excerpt": "1: [package]\n2: name = \"opentelemetry_sdk\"\n3: version = \"0.32.1\"\n4: description = \"The SDK for the OpenTelemetry metrics collection and distributed tracing framework\"\n5: homepage = \"https://github.com/open-telemetry/opentelemetry-rust/tree/main/opentelemetry-sdk\"\n6: repository = \"https://github.com/open-telemetry/opentelemetry-rust/tree/main/opentelemetry-sdk\"\n7: readme = \"README.md\"\n8: license = \"Apache-2.0\"\n9: edition = \"2021\"\n10: rust-version = \"1.75.0\""
+        },
+        {
+          "id": "O3",
+          "member_path": "OpenTelemetry-Rust-RND-main/README.md",
+          "member_sha256": "99f26cfaa202dbef74c7591d7a1186510ec0dae2d29ad52353c0015f68fcb8c9",
+          "line_start": 30,
+          "line_end": 51,
+          "claim": "README classifies logs/metrics API and SDK stable, OTLP log/metric exporters RC, and traces API/SDK/exporter Beta; these are source claims rather than tested integration status.",
+          "excerpt": "30: ## Project Status\n31: \n32: The table below summarizes the overall status of each component. Some components\n33: include unstable features, which are documented in their respective crate\n34: documentation.\n35: \n36: | Signal/Component            | Overall Status     |\n37: | --------------------------- | ------------------ |\n38: | Context                     | Beta               |\n39: | Baggage                     | RC                 |\n40: | Propagators                 | Beta               |\n41: | Logs-API*                   | Stable             |\n42: | Logs-SDK                    | Stable             |\n43: | Logs-OTLP Exporter          | RC                 |\n44: | Logs-Appender-Tracing       | Stable             |\n45: | Metrics-API                 | Stable             |\n46: | Metrics-SDK                 | Stable             |\n47: | Metrics-OTLP Exporter       | RC                 |\n48: | Metrics-Prometheus Exporter | Beta               |\n49: | Traces-API                  | Beta               |\n50: | Traces-SDK                  | Beta               |\n51: | Traces-OTLP Exporter        | Beta               |"
+        },
+        {
+          "id": "O4",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-sdk/src/trace/span_processor.rs",
+          "member_sha256": "9a79736874571ac7e2958c0bf19e6fa9e85f1d9da62dccacad0eec329b07f95d",
+          "line_start": 584,
+          "line_end": 648,
+          "claim": "BatchSpanProcessor::on_end uses try_send, drops full-queue spans and logs disconnected/shutdown conditions; telemetry cannot be the sole authoritative evidence channel.",
+          "excerpt": "584:     /// Handles span end.\n585:     fn on_end(&self, span: SpanData) {\n586:         let result = self.span_sender.try_send(span);\n587: \n588:         // match for result and handle each separately\n589:         match result {\n590:             Ok(_) => {\n591:                 // Successfully sent the span to the data channel.\n592:                 // Increment the current batch size and check if it has reached\n593:                 // the max export batch size.\n594:                 if self.current_batch_size.fetch_add(1, Ordering::AcqRel) + 1\n595:                     >= self.max_export_batch_size\n596:                 {\n597:                     // Check if the a control message for exporting spans is\n598:                     // already sent to the worker thread. If not, send a control\n599:                     // message to export spans. `export_span_message_sent` is set\n600:                     // to false ONLY when the worker thread has processed the\n601:                     // control message.\n602: \n603:                     if !self.export_span_message_sent.load(Ordering::Relaxed) {\n604:                         // This is a cost-efficient check as atomic load\n605:                         // operations do not require exclusive access to cache\n606:                         // line. Perform atomic swap to\n607:                         // `export_span_message_sent` ONLY when the atomic load\n608:                         // operation above returns false. Atomic\n609:                         // swap/compare_exchange operations require exclusive\n610:                         // access to cache line on most processor architectures.\n611:                         // We could have used compare_exchange as well here, but\n612:                         // it's more verbose than swap.\n613:                         if !self.export_span_message_sent.swap(true, Ordering::Relaxed) {\n614:                             match self.message_sender.try_send(BatchMessage::ExportSpan(\n615:                                 self.export_span_message_sent.clone(),\n616:                             )) {\n617:                                 Ok(_) => {\n618:                                     // Control message sent successfully.\n619:                                 }\n620:                                 Err(_err) => {\n621:                                     // TODO: Log error If the control message\n622:                                     // could not be sent, reset the\n623:                                     // `export_span_message_sent` flag.\n624:                                     self.export_span_message_sent\n625:                                         .store(false, Ordering::Relaxed);\n626:                                 }\n627:                             }\n628:                         }\n629:                     }\n630:                 }\n631:             }\n632:             Err(std::sync::mpsc::TrySendError::Full(_)) => {\n633:                 // Increment dropped spans count. The first time we have to drop\n634:                 // a span, emit a warning.\n635:                 if self.dropped_spans_count.fetch_add(1, Ordering::Relaxed) == 0 {\n636:                     otel_warn!(name: \"BatchSpanProcessor.SpanDroppingStarted\",\n637:                         message = \"BatchSpanProcessor dropped a Span due to queue full. No further log will be emitted for further drops until Shutdown. During Shutdown time, a log will be emitted with exact count of total spans dropped.\");\n638:                 }\n639:             }\n640:             Err(std::sync::mpsc::TrySendError::Disconnected(_)) => {\n641:                 // Given background thread is the only receiver, and it's\n642:                 // disconnected, it indicates the thread is shutdown\n643:                 otel_warn!(\n644:                     name: \"BatchSpanProcessor.OnEnd.AfterShutdown\",\n645:                     message = \"Spans are being emitted even after Shutdown. This indicates incorrect lifecycle management of TracerProvider in application. Spans will not be exported.\"\n646:                 );\n647:             }\n648:         }"
+        },
+        {
+          "id": "O5",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-sdk/src/trace/span_processor.rs",
+          "member_sha256": "9a79736874571ac7e2958c0bf19e6fa9e85f1d9da62dccacad0eec329b07f95d",
+          "line_start": 789,
+          "line_end": 803,
+          "claim": "Batch defaults document 2048 queued spans, a five-second delay and 512 spans per batch.",
+          "excerpt": "789: pub struct BatchConfig {\n790:     /// The maximum queue size to buffer spans for delayed processing. If the\n791:     /// queue gets full it drops the spans. The default value of is 2048.\n792:     pub(crate) max_queue_size: usize,\n793: \n794:     /// The delay interval in milliseconds between two consecutive processing\n795:     /// of batches. The default value is 5 seconds.\n796:     pub(crate) scheduled_delay: Duration,\n797: \n798:     #[allow(dead_code)]\n799:     /// The maximum number of spans to process in a single batch. If there are\n800:     /// more than one batch worth of spans then it processes multiple batches\n801:     /// of spans one batch after the other without any delay. The default value\n802:     /// is 512.\n803:     pub(crate) max_export_batch_size: usize,"
+        },
+        {
+          "id": "O6",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-sdk/src/trace/sampler.rs",
+          "member_sha256": "27626d2ca24f7b906d7f6a64d9e8c70e74d25a0c957df329c5347602c8b2f860",
+          "line_start": 22,
+          "line_end": 33,
+          "claim": "SamplingDecision explicitly permits Drop and RecordOnly; exported telemetry is not a complete ledger.",
+          "excerpt": "22: /// Decision about whether or not to sample\n23: #[derive(Clone, Debug, PartialEq, Eq)]\n24: pub enum SamplingDecision {\n25:     /// Span will not be recorded and all events and attributes will be dropped.\n26:     Drop,\n27: \n28:     /// Span data wil be recorded, but not exported.\n29:     RecordOnly,\n30: \n31:     /// Span data will be recorded and exported.\n32:     RecordAndSample,\n33: }"
+        },
+        {
+          "id": "O7",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-otlp/Cargo.toml",
+          "member_sha256": "a1c4523848bc010672785f51017b7914907fc5d67bd1d5dad0ef871df20c0f24",
+          "line_start": 60,
+          "line_end": 78,
+          "claim": "OTLP defaults select HTTP-proto, blocking reqwest, traces, metrics and logs; gRPC is separate and retry is experimental.",
+          "excerpt": "60: [features]\n61: # telemetry pillars and functions\n62: trace = [\"opentelemetry/trace\", \"opentelemetry_sdk/trace\", \"opentelemetry-proto/trace\"]\n63: metrics = [\"opentelemetry/metrics\", \"opentelemetry_sdk/metrics\", \"opentelemetry-proto/metrics\"]\n64: logs = [\"opentelemetry/logs\", \"opentelemetry_sdk/logs\", \"opentelemetry-proto/logs\"]\n65: internal-logs = [\"opentelemetry_sdk/internal-logs\", \"opentelemetry/internal-logs\"]\n66: \n67: # add ons\n68: serialize = [\"serde\", \"serde_json\"]\n69: \n70: default = [\"http-proto\", \"reqwest-blocking-client\", \"trace\", \"metrics\", \"logs\", \"internal-logs\"]\n71: \n72: # grpc using tonic\n73: grpc-tonic = [\"tonic\", \"tonic-types\", \"prost\", \"http\", \"tokio\", \"opentelemetry-proto/gen-tonic\"]\n74: gzip-tonic = [\"tonic/gzip\"]\n75: zstd-tonic = [\"tonic/zstd\"]\n76: \n77: # grpc with retry support\n78: experimental-grpc-retry = [\"grpc-tonic\", \"opentelemetry_sdk/experimental_async_runtime\", \"opentelemetry_sdk/rt-tokio\"]"
+        },
+        {
+          "id": "O8",
+          "member_path": "OpenTelemetry-Rust-RND-main/Cargo.toml",
+          "member_sha256": "b99c8855baab9c6b81faff4951ecf5371f3f5d445236f5d8c7cfe489a46578be",
+          "line_start": 29,
+          "line_end": 49,
+          "claim": "Workspace uses reqwest 0.13.1, prost/tonic 0.14 and tracing >=0.1.40; current POLYFORGE runner uses reqwest 0.12.",
+          "excerpt": "29: log = \"0.4.21\"\n30: once_cell = \"1.13\"\n31: pin-project-lite = \"0.2\"\n32: prost = \"0.14\"\n33: rand = { version = \"0.9\", default-features = false }\n34: reqwest = { version = \"0.13.1\", default-features = false }\n35: serde = { version = \"1.0\", default-features = false }\n36: serde_json = \"1.0\"\n37: temp-env = \"0.3.6\"\n38: thiserror = { version = \"2\", default-features = false }\n39: tonic = { version = \"0.14.1\", default-features = false }\n40: tonic-prost-build = \"0.14.1\"\n41: tonic-prost = \"0.14.1\"\n42: tonic-types = \"0.14.1\"\n43: tokio = { version = \"1\", default-features = false }\n44: tokio-stream = \"0.1\"\n45: # Using `tracing 0.1.40` because 0.1.39 (which is yanked) introduces the ability to set event names in macros,\n46: # required for OpenTelemetry's internal logging macros.\n47: tracing = { version = \">=0.1.40\", default-features = false }\n48: # `tracing-core >=0.1.33` is required for compatibility with `tracing >=0.1.40`.\n49: tracing-core = { version = \">=0.1.33\", default-features = false }"
+        },
+        {
+          "id": "O9",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-sdk/src/trace/span_processor.rs",
+          "member_sha256": "9a79736874571ac7e2958c0bf19e6fa9e85f1d9da62dccacad0eec329b07f95d",
+          "line_start": 1360,
+          "line_end": 1426,
+          "claim": "Test batchspanprocessor_handles_dropped_spans is present and checks dropped+exported counts with a slow exporter; not executed in this audit.",
+          "excerpt": "1360:     fn batchspanprocessor_handles_dropped_spans() {\n1361:         // This test verifies that BSP drops spans when the queue is full.\n1362: \n1363:         #[derive(Debug)]\n1364:         struct SlowExporter {\n1365:             exported_count: Arc<std::sync::atomic::AtomicUsize>,\n1366:         }\n1367: \n1368:         impl SpanExporter for SlowExporter {\n1369:             async fn export(&self, batch: Vec<SpanData>) -> OTelSdkResult {\n1370:                 // Simulate slow export\n1371:                 std::thread::sleep(Duration::from_millis(50));\n1372:                 self.exported_count\n1373:                     .fetch_add(batch.len(), Ordering::Relaxed);\n1374:                 Ok(())\n1375:             }\n1376: \n1377:             fn shutdown(&self) -> OTelSdkResult {\n1378:                 Ok(())\n1379:             }\n1380: \n1381:             fn set_resource(&mut self, _resource: &Resource) {}\n1382:         }\n1383: \n1384:         let exported_count = Arc::new(std::sync::atomic::AtomicUsize::new(0));\n1385:         let exporter = SlowExporter {\n1386:             exported_count: exported_count.clone(),\n1387:         };\n1388: \n1389:         let max_queue_size = 10;\n1390:         let config = BatchConfigBuilder::default()\n1391:             .with_max_queue_size(max_queue_size)\n1392:             .with_max_export_batch_size(5)\n1393:             .with_scheduled_delay(Duration::from_millis(10))\n1394:             .build();\n1395:         let processor = BatchSpanProcessor::new(exporter, config);\n1396: \n1397:         // Rapidly send many more spans than the queue can hold\n1398:         let total_spans_to_send = 100;\n1399:         for i in 0..total_spans_to_send {\n1400:             let span = create_test_span(&format!(\"span_{}\", i));\n1401:             processor.on_end(span);\n1402:         }\n1403: \n1404:         // Force flush any remaining spans - this waits for export to complete\n1405:         let _ = processor.force_flush();\n1406: \n1407:         let dropped = processor.dropped_spans_count.load(Ordering::Relaxed);\n1408:         let exported = exported_count.load(Ordering::Relaxed);\n1409: \n1410:         // Verify that dropped + exported = total (every span is accounted for)\n1411:         assert_eq!(\n1412:             dropped + exported,\n1413:             total_spans_to_send,\n1414:             \"dropped ({}) + exported ({}) should equal total sent ({})\",\n1415:             dropped,\n1416:             exported,\n1417:             total_spans_to_send\n1418:         );\n1419: \n1420:         // With 100 spans sent rapidly and a slow exporter, we should have some drops\n1421:         assert!(\n1422:             dropped > 0,\n1423:             \"Expected some spans to be dropped due to full queue. Exported: {}\",\n1424:             exported\n1425:         );\n1426:     }"
+        },
+        {
+          "id": "O10",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-otlp/Cargo.toml",
+          "member_sha256": "a1c4523848bc010672785f51017b7914907fc5d67bd1d5dad0ef871df20c0f24",
+          "line_start": 17,
+          "line_end": 23,
+          "claim": "OTLP smoke test requires the integration-testing feature; test presence does not imply it ran.",
+          "excerpt": "17: autotests = false\n18: autobenches = false\n19: \n20: [[test]]\n21: name = \"smoke\"\n22: path = \"tests/smoke.rs\"\n23: required-features = [\"integration-testing\"]"
+        },
+        {
+          "id": "O11",
+          "member_path": "OpenTelemetry-Rust-RND-main/opentelemetry-stdout/src/trace/exporter.rs",
+          "member_sha256": "727f0f0c3322403f50b522c059cb5766b4f1e0f12581deeed1978dc7cad521e8",
+          "line_start": 32,
+          "line_end": 55,
+          "claim": "The stdout exporter prints human-readable span/resource output, incompatible with sharing polyforge-core JSON stdio stdout.",
+          "excerpt": "32: impl opentelemetry_sdk::trace::SpanExporter for SpanExporter {\n33:     /// Write Spans to stdout\n34:     async fn export(&self, batch: Vec<SpanData>) -> OTelSdkResult {\n35:         if self.is_shutdown.load(Ordering::SeqCst) {\n36:             Err(OTelSdkError::AlreadyShutdown)\n37:         } else {\n38:             println!(\"Spans\");\n39:             if self\n40:                 .resource_emitted\n41:                 .compare_exchange(false, true, Ordering::SeqCst, Ordering::SeqCst)\n42:                 .is_err()\n43:             {\n44:                 print_spans(batch);\n45:             } else {\n46:                 println!(\"Resource\");\n47:                 if let Some(schema_url) = self.resource.schema_url() {\n48:                     println!(\"\\tResource SchemaUrl: {schema_url:?}\");\n49:                 }\n50: \n51:                 self.resource.iter().for_each(|(k, v)| {\n52:                     println!(\"\\t ->  {k}={v:?}\");\n53:                 });\n54: \n55:                 print_spans(batch);"
+        },
+        {
+          "id": "O12",
+          "member_path": "OpenTelemetry-Rust-RND-main/LICENSE",
+          "member_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "line_start": 1,
+          "line_end": 5,
+          "claim": "Root licence text is Apache License 2.0; no upstream release/commit equivalence was established.",
+          "excerpt": "1:                                  Apache License\n2:                            Version 2.0, January 2004\n3:                         http://www.apache.org/licenses/\n4: \n5:    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+        }
+      ],
+      "role": "Optional software observability, not authoritative material/process evidence.",
+      "licence_assessment": {
+        "declared": "Apache-2.0",
+        "basis": [
+          "O1",
+          "O2",
+          "O12"
+        ],
+        "integration_position": "Compatible candidate with notices and exact selected dependency identity retained; do not treat the local RND archive as a verified official release."
+      },
+      "maturity": "Substantial API/SDK/exporter implementation and tests are present. Source classifies stability per signal; no build/test/collector validation performed here.",
+      "concrete_candidates": [
+        {
+          "name": "optional_core_diagnostics",
+          "priority": 1,
+          "existing_boundary": [
+            "runner/src/core.rs CoreClient::run_program",
+            "CoreClient::ingest_edge",
+            "CoreClient::verified_record",
+            "CoreClient::verified_artifact"
+          ],
+          "contract": "Bounded diagnostics with explicit diagnostic-only status, operation/status labels, monotonic software durations and optional permitted opaque record/run correlation. Ledger writes/results remain independent and authoritative.",
+          "implementation_options": [
+            "An optional official OTel API/SDK feature with a deliberately selected export path and exact dependency identity.",
+            "A small independent diagnostic JSON contract inspired by the separation; if no OTel SDK/exporter runs, call it diagnostics rather than completed OpenTelemetry integration."
+          ],
+          "guardrails": [
+            "No raw formulation, customer names, secrets, report text or source payloads in exported telemetry.",
+            "Do not use unbounded run/record IDs as metric labels; keep fixed low-cardinality label sets.",
+            "Do not write telemetry onto JSON/stdio stdout; select a separate local diagnostic sink or explicit collector.",
+            "No automatic external export, service start or background collector from source intake.",
+            "Dropped/sampled/failed diagnostics cannot alter procurement, qualification, release, clock quality or machine authority."
+          ],
+          "necessary_validation": [
+            "stdout JSON protocol unchanged",
+            "telemetry disabled by default or explicit sink configuration",
+            "span/label size and drop/failure behavior",
+            "no secret/source-payload attributes",
+            "diagnostic failure cannot fail or fabricate a ledger decision"
+          ]
+        }
+      ],
+      "costs": [
+        "API/SDK adds dependencies and processing; OTLP adds transport/runtime/collector configuration.",
+        "Current runner reqwest 0.12 differs from archive workspace reqwest 0.13.1.",
+        "Batch queues consume bounded memory but may lose spans; durability must remain in the ledger."
+      ],
+      "current_archive_limit_obstacle": "CLAUDE.md is a stored Unix symlink targeting AGENTS.md; current reference ZIP operation rejects it. The manual audit hashes its target bytes without following it; the original ZIP must not be silently repacked or called accepted."
+    },
+    {
+      "filename": "Rust-Manifold-Graph-Engine-RND-main.zip",
+      "original_paths": [
+        "/workspace/attachments/9025fd85-7347-4f2c-a5df-f68ee0bbd4d5/Rust-Manifold-Graph-Engine-RND-main.zip",
+        "/workspace/attachments/88484365-a3bf-4490-a0f9-9340bc330d9c/Rust-Manifold-Graph-Engine-RND-main.zip"
+      ],
+      "archive_sha256": "18dd34c7c796997b71f7bb15f1d1756eb07de0ba4a630d3e98b6e83aa39b7874",
+      "original_size_bytes": 521495,
+      "exact_duplicate_upload_count": 2,
+      "duplicates_counted_as_additional_evidence": false,
+      "file_count": 402,
+      "entry_count": 453,
+      "expanded_bytes": 2312178,
+      "largest_member_bytes": 87932,
+      "compression_methods": [
+        8
+      ],
+      "symbolic_links": [],
+      "other_special_members": [],
+      "encrypted_members": [],
+      "instruction_reference_members": [
+        "Rust-Manifold-Graph-Engine-RND-main/AGENTS.md"
+      ],
+      "instruction_members_have_runtime_authority": false,
+      "member_inventory_sha256": "ee5e2e2794a404ca34b02debe135c17da5476837e7bc9ef839feb5194d34c390",
+      "member_inventory_encoding": "SHA256 of UTF-8 json.dumps([{path,size_bytes,sha256} in original ZIP non-directory order],sort_keys=True,separators=(comma,colon)); each member SHA hashes streamed stored-file content, including raw link-target bytes without following links.",
+      "current_reference_inventory": {
+        "status": "would_accept_as_reference",
+        "file_count": 402
+      },
+      "cargo_lock_present": true,
+      "source_review_execution_status": "Selected source/manifests/licences/test bodies read; archive code, builds, tests and guest binaries not run.",
+      "evidence": [
+        {
+          "id": "M1",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/README.md",
+          "member_sha256": "1ba1eaae1ce9585f2d1be7c721ac7d39c2ba121e54708cfa458dae57a51053c7",
+          "line_start": 10,
+          "line_end": 17,
+          "claim": "Project is a typed contract layer; first slice is models/documentation/fixtures/schema policy, with runtime networking and UI assigned later.",
+          "excerpt": "10: Rusty Manifold is the typed contract layer for graph, stream, command, lease,\n11: module, host, clock, session, and audit surfaces across the Rusty stack.\n12: \n13: This repository starts private and intentionally small. The first slice is\n14: model, documentation, fixtures, and schema policy only. Runtime networking,\n15: dynamic loading, platform SDKs, media stacks, application shells, and UI\n16: frameworks belong in later adapter or product repositories after the contracts\n17: can reject bad state."
+        },
+        {
+          "id": "M2",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/Cargo.toml",
+          "member_sha256": "0332332714658df49baa87c69c5063e65546aaefafd292af79ed63590c968a86",
+          "line_start": 9,
+          "line_end": 17,
+          "claim": "Workspace declares v0.1.0, Rust 1.80, AGPL-3.0-or-later and unsafe_code forbid.",
+          "excerpt": "9: [workspace.package]\n10: version = \"0.1.0\"\n11: edition = \"2021\"\n12: authors = [\"Till Holzapfel\"]\n13: license = \"AGPL-3.0-or-later\"\n14: rust-version = \"1.80\"\n15: \n16: [workspace.lints.rust]\n17: unsafe_code = \"forbid\""
+        },
+        {
+          "id": "M3",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/Cargo.toml",
+          "member_sha256": "1527ac1e935acd4ab2a9807a44d3009c27dced73b31d70e408fdf508e2a25bc3",
+          "line_start": 10,
+          "line_end": 18,
+          "claim": "Core model default features are empty; serde is optional. This is a small contract crate, not a graph database dependency.",
+          "excerpt": "10: [features]\n11: default = []\n12: serde = [\"dep:serde\"]\n13: \n14: [dependencies]\n15: serde = { version = \"1\", features = [\"derive\"], optional = true }\n16: \n17: [dev-dependencies]\n18: serde_json = \"1\""
+        },
+        {
+          "id": "M4",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts.rs",
+          "member_sha256": "578a2a5ab230242060e2393963a74aa36d6911c5ad6e89254bd1f4a103d4a2c5",
+          "line_start": 58,
+          "line_end": 84,
+          "claim": "ManifoldGraphManifest holds graph id/revision, module nodes, stream edges and capability declarations; validate_links checks known references.",
+          "excerpt": "58: /// Static graph manifest connecting module nodes and stream edges.\n59: #[cfg_attr(feature = \"serde\", derive(serde::Deserialize, serde::Serialize))]\n60: #[derive(Clone, Debug, Eq, PartialEq)]\n61: pub struct ManifoldGraphManifest {\n62:     /// Schema identifier for this manifest.\n63:     #[cfg_attr(feature = \"serde\", serde(rename = \"$schema\"))]\n64:     pub schema_id: SchemaId,\n65:     /// Stable graph id.\n66:     pub graph_id: DottedId,\n67:     /// Accepted graph revision.\n68:     pub graph_revision: Revision,\n69:     /// Module nodes in the graph.\n70:     pub nodes: Vec<ManifoldGraphNode>,\n71:     /// Stream edges between nodes.\n72:     pub edges: Vec<ManifoldGraphEdge>,\n73:     /// Capabilities required to run or mutate this graph.\n74:     pub required_capabilities: Vec<DottedId>,\n75: }\n76: \n77: impl ManifoldGraphManifest {\n78:     /// Validates that graph nodes reference known module ids and edges reference known nodes.\n79:     ///\n80:     /// # Errors\n81:     ///\n82:     /// Returns [`GraphValidationError`] when a node references an unknown module\n83:     /// or an edge references an unknown graph node.\n84:     pub fn validate_links(&self, module_ids: &[DottedId]) -> Result<(), GraphValidationError> {"
+        },
+        {
+          "id": "M5",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts.rs",
+          "member_sha256": "578a2a5ab230242060e2393963a74aa36d6911c5ad6e89254bd1f4a103d4a2c5",
+          "line_start": 84,
+          "line_end": 125,
+          "claim": "validate_links linearly scans registered modules and node endpoint references. This method does not independently check duplicate graph IDs, cycles, causal truth or authorization enforcement.",
+          "excerpt": "84:     pub fn validate_links(&self, module_ids: &[DottedId]) -> Result<(), GraphValidationError> {\n85:         for node in &self.nodes {\n86:             if !module_ids\n87:                 .iter()\n88:                 .any(|module_id| module_id == &node.module_id)\n89:             {\n90:                 return Err(GraphValidationError {\n91:                     graph_id: self.graph_id.clone(),\n92:                     link_id: node.module_id.clone(),\n93:                     kind: GraphValidationErrorKind::UnknownModuleLink,\n94:                 });\n95:             }\n96:         }\n97: \n98:         for edge in &self.edges {\n99:             if !self\n100:                 .nodes\n101:                 .iter()\n102:                 .any(|node| node.node_id == edge.source_node_id)\n103:             {\n104:                 return Err(GraphValidationError {\n105:                     graph_id: self.graph_id.clone(),\n106:                     link_id: edge.source_node_id.clone(),\n107:                     kind: GraphValidationErrorKind::UnknownNodeLink,\n108:                 });\n109:             }\n110: \n111:             if !self\n112:                 .nodes\n113:                 .iter()\n114:                 .any(|node| node.node_id == edge.target_node_id)\n115:             {\n116:                 return Err(GraphValidationError {\n117:                     graph_id: self.graph_id.clone(),\n118:                     link_id: edge.target_node_id.clone(),\n119:                     kind: GraphValidationErrorKind::UnknownNodeLink,\n120:                 });\n121:             }\n122:         }\n123: \n124:         Ok(())\n125:     }"
+        },
+        {
+          "id": "M6",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts.rs",
+          "member_sha256": "578a2a5ab230242060e2393963a74aa36d6911c5ad6e89254bd1f4a103d4a2c5",
+          "line_start": 127,
+          "line_end": 147,
+          "claim": "diff_from computes structural additions/removals/changes between supplied graph revisions; it is not a graph query executor.",
+          "excerpt": "127:     /// Returns a structural diff from an earlier graph revision to this graph.\n128:     ///\n129:     /// # Panics\n130:     ///\n131:     /// Panics only if the built-in graph-diff schema id literal is invalid.\n132:     #[must_use]\n133:     pub fn diff_from(&self, previous: &Self) -> ManifoldGraphDiff {\n134:         ManifoldGraphDiff {\n135:             schema_id: SchemaId::new(\"rusty.manifold.graph.diff.v1\")\n136:                 .expect(\"schema literal is valid\"),\n137:             graph_id: self.graph_id.clone(),\n138:             from_revision: previous.graph_revision,\n139:             to_revision: self.graph_revision,\n140:             added_nodes: added_by_key(&self.nodes, &previous.nodes, |node| &node.node_id),\n141:             removed_nodes: added_by_key(&previous.nodes, &self.nodes, |node| &node.node_id),\n142:             changed_nodes: changed_graph_nodes(previous, self),\n143:             added_edges: added_by_key(&self.edges, &previous.edges, |edge| &edge.edge_id),\n144:             removed_edges: added_by_key(&previous.edges, &self.edges, |edge| &edge.edge_id),\n145:             changed_edges: changed_graph_edges(previous, self),\n146:         }\n147:     }"
+        },
+        {
+          "id": "M7",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/validation_helpers.rs",
+          "member_sha256": "3fb0a9e890d82d9312ffade24d88ad9c1e3e99c6b88cd28cb7339f56d5360699",
+          "line_start": 359,
+          "line_end": 415,
+          "claim": "Structural comparison helpers use nested linear scans keyed by dotted identifiers; do not assume large graph/index performance.",
+          "excerpt": "359: pub(super) fn added_by_key<T, F>(current: &[T], previous: &[T], key: F) -> Vec<T>\n360: where\n361:     T: Clone,\n362:     F: Fn(&T) -> &DottedId,\n363: {\n364:     current\n365:         .iter()\n366:         .filter(|item| {\n367:             !previous\n368:                 .iter()\n369:                 .any(|previous_item| key(previous_item) == key(item))\n370:         })\n371:         .cloned()\n372:         .collect()\n373: }\n374: \n375: pub(super) fn changed_graph_nodes(\n376:     previous: &ManifoldGraphManifest,\n377:     current: &ManifoldGraphManifest,\n378: ) -> Vec<ManifoldGraphNodeChange> {\n379:     current\n380:         .nodes\n381:         .iter()\n382:         .filter_map(|node| {\n383:             let previous_node = previous\n384:                 .nodes\n385:                 .iter()\n386:                 .find(|previous_node| previous_node.node_id == node.node_id)?;\n387:             (previous_node.module_id != node.module_id).then(|| ManifoldGraphNodeChange {\n388:                 node_id: node.node_id.clone(),\n389:                 before_module_id: previous_node.module_id.clone(),\n390:                 after_module_id: node.module_id.clone(),\n391:             })\n392:         })\n393:         .collect()\n394: }\n395: \n396: pub(super) fn changed_graph_edges(\n397:     previous: &ManifoldGraphManifest,\n398:     current: &ManifoldGraphManifest,\n399: ) -> Vec<ManifoldGraphEdgeChange> {\n400:     current\n401:         .edges\n402:         .iter()\n403:         .filter_map(|edge| {\n404:             let previous_edge = previous\n405:                 .edges\n406:                 .iter()\n407:                 .find(|previous_edge| previous_edge.edge_id == edge.edge_id)?;\n408:             (previous_edge != edge).then(|| ManifoldGraphEdgeChange {\n409:                 edge_id: edge.edge_id.clone(),\n410:                 before: previous_edge.clone(),\n411:                 after: edge.clone(),\n412:             })\n413:         })\n414:         .collect()\n415: }"
+        },
+        {
+          "id": "M8",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/lib.rs",
+          "member_sha256": "8f15889d294d29f987dca8574f90942d144e38cadfdc5a1cadb1d8ebe1934c84",
+          "line_start": 274,
+          "line_end": 318,
+          "claim": "Identifiers use lowercase dotted segments with letters/digits and interior hyphen/underscore; existing POLYFORGE kind:UUID record IDs cannot be silently recast into this grammar.",
+          "excerpt": "274: fn validate_dotted_id(value: &str) -> Result<(), IdError> {\n275:     if value.is_empty() {\n276:         return Err(id_error(value, IdErrorReason::Empty));\n277:     }\n278: \n279:     for segment in value.split('.') {\n280:         validate_segment(value, segment)?;\n281:     }\n282: \n283:     Ok(())\n284: }\n285: \n286: fn validate_segment(full_value: &str, segment: &str) -> Result<(), IdError> {\n287:     if segment.is_empty() {\n288:         return Err(id_error(full_value, IdErrorReason::EmptySegment));\n289:     }\n290: \n291:     let mut chars = segment.chars();\n292:     let first = chars.next().expect(\"segment is non-empty\");\n293:     let last = segment.chars().last().expect(\"segment is non-empty\");\n294:     if !is_edge_char(first) || !is_edge_char(last) {\n295:         return Err(id_error(full_value, IdErrorReason::InvalidStartOrEnd));\n296:     }\n297: \n298:     if !segment.chars().all(is_body_char) {\n299:         return Err(id_error(full_value, IdErrorReason::InvalidCharacter));\n300:     }\n301: \n302:     Ok(())\n303: }\n304: \n305: fn id_error(value: &str, reason: IdErrorReason) -> IdError {\n306:     IdError {\n307:         value: value.to_owned(),\n308:         reason,\n309:     }\n310: }\n311: \n312: fn is_edge_char(character: char) -> bool {\n313:     character.is_ascii_lowercase() || character.is_ascii_digit()\n314: }\n315: \n316: fn is_body_char(character: char) -> bool {\n317:     is_edge_char(character) || character == '_' || character == '-'\n318: }"
+        },
+        {
+          "id": "M9",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/samples.rs",
+          "member_sha256": "4029b3cf0bee60fc0b8525af96e01d10fb9358149c37e61d30bab799982d035d",
+          "line_start": 3,
+          "line_end": 27,
+          "claim": "Scalar sample has explicit stream/module IDs, sequence, timestamp domain and declared units alongside raw/normalized float32 values.",
+          "excerpt": "3: /// One scalar `f32` stream sample with both raw and normalized value channels.\n4: #[cfg_attr(feature = \"serde\", derive(serde::Deserialize, serde::Serialize))]\n5: #[derive(Clone, Debug, PartialEq)]\n6: pub struct ManifoldScalarF32Sample {\n7:     /// Schema identifier for this sample.\n8:     #[cfg_attr(feature = \"serde\", serde(rename = \"$schema\"))]\n9:     pub schema_id: SchemaId,\n10:     /// Stream that produced the sample.\n11:     pub stream_id: DottedId,\n12:     /// Source module that emitted the sample.\n13:     pub source_module_id: DottedId,\n14:     /// Monotonic sequence number within this stream.\n15:     pub sequence_id: u64,\n16:     /// Timestamp clock domain.\n17:     pub timestamp_domain: DottedId,\n18:     /// Timestamp in milliseconds within the selected domain.\n19:     pub timestamp_ms: u64,\n20:     /// Raw scalar value in the sample's declared units.\n21:     pub value: f32,\n22:     /// Normalized scalar value for bounded clients.\n23:     pub value01: f32,\n24:     /// Display-safe units for `value`.\n25:     pub units: String,\n26:     /// Producer quality class.\n27:     pub quality: ManifoldSampleQuality,"
+        },
+        {
+          "id": "M10",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/samples.rs",
+          "member_sha256": "4029b3cf0bee60fc0b8525af96e01d10fb9358149c37e61d30bab799982d035d",
+          "line_start": 240,
+          "line_end": 254,
+          "claim": "ManifoldSampleQuality is Synthetic/Live/Replay: source mode, not POLYFORGE good/bad/unknown measurement quality.",
+          "excerpt": "240: /// Sample producer quality class.\n241: #[cfg_attr(\n242:     feature = \"serde\",\n243:     derive(serde::Deserialize, serde::Serialize),\n244:     serde(rename_all = \"snake_case\")\n245: )]\n246: #[derive(Clone, Copy, Debug, Eq, PartialEq)]\n247: pub enum ManifoldSampleQuality {\n248:     /// Synthetic source used for deterministic testing and adapter bring-up.\n249:     Synthetic,\n250:     /// Live sensor or transport source.\n251:     Live,\n252:     /// Replay source from a recorded stream.\n253:     Replay,\n254: }"
+        },
+        {
+          "id": "M11",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/clock.rs",
+          "member_sha256": "eb067706f3c95b20554f0cc6a0f3935438eac581c362a2f619bd94ee198b1019",
+          "line_start": 3,
+          "line_end": 25,
+          "claim": "Clock snapshot separately records domain, epoch, sequence, monotonic elapsed time, wall time, uncertainty, health and adjustment count.",
+          "excerpt": "3: /// Clock snapshot at one read.\n4: #[cfg_attr(feature = \"serde\", derive(serde::Deserialize, serde::Serialize))]\n5: #[derive(Clone, Debug, Eq, PartialEq)]\n6: pub struct ManifoldClockSnapshot {\n7:     /// Schema identifier for this snapshot.\n8:     #[cfg_attr(feature = \"serde\", serde(rename = \"$schema\"))]\n9:     pub schema_id: SchemaId,\n10:     /// Clock domain id.\n11:     pub clock_domain: DottedId,\n12:     /// Clock epoch id.\n13:     pub clock_epoch_id: DottedId,\n14:     /// Monotonic sequence number.\n15:     pub sequence: u64,\n16:     /// Monotonic elapsed nanoseconds.\n17:     pub monotonic_elapsed_ns: u64,\n18:     /// Wall Unix time in milliseconds for export labels.\n19:     pub wall_unix_ms: i64,\n20:     /// Read uncertainty in nanoseconds.\n21:     pub read_uncertainty_ns: u64,\n22:     /// Clock health.\n23:     pub health: ClockHealth,\n24:     /// Number of wall-clock adjustments observed by this epoch.\n25:     pub wall_clock_adjustment_count: u64,"
+        },
+        {
+          "id": "M12",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/clock.rs",
+          "member_sha256": "eb067706f3c95b20554f0cc6a0f3935438eac581c362a2f619bd94ee198b1019",
+          "line_start": 741,
+          "line_end": 746,
+          "claim": "Clock authority review explicitly changes contract state only, not live OS clocks or a synchronization service.",
+          "excerpt": "741: impl ManifoldAuthoritySnapshot {\n742:     /// Deterministically reviews one clock snapshot change request.\n743:     ///\n744:     /// The review is source-only: it accepts or rejects proposed contract state\n745:     /// and does not read a live clock, alter host time, start a clock service,\n746:     /// or contact a platform adapter."
+        },
+        {
+          "id": "M13",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/tests/manifests_and_handoff.rs",
+          "member_sha256": "ad487b2e732bf363c77e901477acf2fbf226aae37fefed6deb5b1cabfebc455f",
+          "line_start": 16,
+          "line_end": 35,
+          "claim": "Test graph_manifest_rejects_unknown_module_link is present; not executed in this audit.",
+          "excerpt": "16: #[test]\n17: fn graph_manifest_rejects_unknown_module_link() {\n18:     let manifest = ManifoldGraphManifest {\n19:         schema_id: schema(\"rusty.manifold.graph.manifest.v1\"),\n20:         graph_id: id(\"graph.synthetic_wave_pipeline\"),\n21:         graph_revision: Revision::INITIAL,\n22:         nodes: vec![ManifoldGraphNode {\n23:             node_id: id(\"node.unknown\"),\n24:             module_id: id(\"module.not_registered\"),\n25:         }],\n26:         edges: Vec::new(),\n27:         required_capabilities: vec![id(\"manifold.graph.run\")],\n28:     };\n29: \n30:     let error = manifest\n31:         .validate_links(&[id(\"module.synthetic_wave_provider\")])\n32:         .unwrap_err();\n33: \n34:     assert_eq!(error.rejection_code(), \"unknown_module_link\");\n35: }"
+        },
+        {
+          "id": "M14",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-model/src/contracts/tests/clock.rs",
+          "member_sha256": "94c580753331e617d56bf1e49e6cb6c3b5aef9b229c807bf6bc9c1159e6d052f",
+          "line_start": 97,
+          "line_end": 147,
+          "claim": "Tests cover sequence gaps and monotonic-clock regression in contract review; not physical clock synchronization.",
+          "excerpt": "97: #[test]\n98: fn clock_snapshot_authority_review_rejects_sequence_gap() {\n99:     let snapshot = authority_snapshot();\n100:     let mut request = clock_snapshot_change_request();\n101:     request.request_id = id(\"request.clock.sequence_gap\");\n102:     request.proposed_snapshot.sequence = 44;\n103:     let review = snapshot\n104:         .review_clock_snapshot_change(\n105:             request,\n106:             command_review_clock(),\n107:             vec![id(\"evidence.clock_snapshot_authority.request.sequence_gap\")],\n108:         )\n109:         .unwrap();\n110: \n111:     assert_eq!(\n112:         review.outcome,\n113:         ManifoldClockSnapshotAuthorityReviewOutcome::ClockSnapshotRejected\n114:     );\n115:     assert_eq!(\n116:         review.rejection.as_ref().unwrap().rejection_code.as_str(),\n117:         \"clock_sequence_mismatch\"\n118:     );\n119:     assert_eq!(review.validate_against_snapshot(&snapshot), Ok(()));\n120: }\n121: \n122: #[test]\n123: fn clock_snapshot_authority_review_rejects_monotonic_regression() {\n124:     let snapshot = authority_snapshot();\n125:     let mut request = clock_snapshot_change_request();\n126:     request.request_id = id(\"request.clock.monotonic_regression\");\n127:     request.proposed_snapshot.monotonic_elapsed_ns = snapshot.clock_snapshot.monotonic_elapsed_ns;\n128:     let review = snapshot\n129:         .review_clock_snapshot_change(\n130:             request,\n131:             command_review_clock(),\n132:             vec![id(\n133:                 \"evidence.clock_snapshot_authority.request.monotonic_regression\",\n134:             )],\n135:         )\n136:         .unwrap();\n137: \n138:     assert_eq!(\n139:         review.outcome,\n140:         ManifoldClockSnapshotAuthorityReviewOutcome::ClockSnapshotRejected\n141:     );\n142:     assert_eq!(\n143:         review.rejection.as_ref().unwrap().rejection_code.as_str(),\n144:         \"monotonic_time_regression\"\n145:     );\n146:     assert_eq!(review.validate_against_snapshot(&snapshot), Ok(()));\n147: }"
+        },
+        {
+          "id": "M15",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/crates/rusty-manifold-fixtures/src/live_synthetic.rs",
+          "member_sha256": "471cca352721b8030f34586686d763bc28f12efe51e644b05d9006adb70afaa9",
+          "line_start": 36,
+          "line_end": 65,
+          "claim": "Fixture publisher opens an explicit broker socket and sends synthetic command JSON; no publisher or broker was invoked.",
+          "excerpt": "36: pub(super) fn publish_synthetic_scalar_samples(\n37:     config: &SyntheticScalarPublishConfig,\n38:     samples: &[ManifoldScalarF32Sample],\n39: ) -> Result<SyntheticScalarPublishReport, CliError> {\n40:     let mut socket = BrokerSocket::connect(\n41:         &config.broker_host,\n42:         config.broker_port,\n43:         &config.broker_path,\n44:         Duration::from_secs(2),\n45:     )?;\n46:     let mut accepted_count = 0usize;\n47:     let mut published_count = 0usize;\n48:     for (index, sample) in samples.iter().enumerate() {\n49:         let payload = serde_json::to_value(sample).map_err(CliError::Serialize)?;\n50:         let command = json!({\n51:             \"type\": \"command\",\n52:             \"schema\": COMMAND_SCHEMA,\n53:             \"request_id\": format!(\"request.synthetic_scalar_publish.{}\", sample.sequence_id),\n54:             \"command\": \"publish_stream_event\",\n55:             \"params\": {\n56:                 \"stream\": sample.stream_id,\n57:                 \"stream_id\": sample.stream_id,\n58:                 \"sequence_id\": sample.sequence_id,\n59:                 \"payload\": payload\n60:             },\n61:             \"client_id\": CLIENT_ID\n62:         });\n63:         socket.send_json(&command)?;\n64:         let ack = socket.recv_json(Duration::from_secs(2))?.ok_or_else(|| {\n65:             CliError::Transport(\"broker did not acknowledge synthetic scalar sample\".to_owned())"
+        },
+        {
+          "id": "M16",
+          "member_path": "Rust-Manifold-Graph-Engine-RND-main/LICENSE",
+          "member_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+          "line_start": 1,
+          "line_end": 5,
+          "claim": "Root licence is GNU Affero General Public License v3; direct integration needs the declared copyleft terms accounted for.",
+          "excerpt": "1:                     GNU AFFERO GENERAL PUBLIC LICENSE\n2:                        Version 3, 19 November 2007\n3: \n4:  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n5:  Everyone is permitted to copy and distribute verbatim copies"
+        }
+      ],
+      "role": "Typed graph/stream/clock contract and fixture reference; not an installed material graph database or authority daemon.",
+      "licence_assessment": {
+        "declared": "AGPL-3.0-or-later",
+        "basis": [
+          "M2",
+          "M16"
+        ],
+        "integration_position": "Do not vendor the model/runtime by default into proprietary POLYFORGE. Independently implement the small needed read/query constraints over existing identities, or deliberately account for the actual copyleft obligations if selecting this code."
+      },
+      "maturity": "v0.1.0 contract/fixture/schema workspace with damaged-input and clock/lease/revision tests. Core networking/runtime is out of scope; explicit synthetic broker publishing exists in the fixture CLI. No tests or broker run here.",
+      "algorithm_assessment": {
+        "graph_validation": "Known module and edge endpoint reference checks; nested linear scans. The inspected method does not itself enforce uniqueness or acyclicity.",
+        "diff": "Key-based structural added/removed/changed comparisons, with quadratic-style repeated scans at scale.",
+        "query_engine_present": false,
+        "physical_authority_daemon_present": false,
+        "measurement_quality_mapping": "Source mode Synthetic/Live/Replay remains distinct from good/bad/unknown and cannot establish physical authenticity."
+      },
+      "concrete_candidates": [
+        {
+          "name": "verified_read_only_lineage_projection",
+          "priority": 1,
+          "existing_boundary": [
+            "polyforge/ledger.py immutable record parents and canonical record hashes",
+            "runner/src/core.rs CoreClient::verified_record and verified_artifact",
+            "existing require_research ancestry walk"
+          ],
+          "contract": "Read-only bounded ancestor/path query rooted in exact retained POLYFORGE record IDs; preserve kind:UUID IDs, hashes, parent direction, original rights and unknowns. Return a projection plus limits/completeness, never a new source of truth.",
+          "guardrails": [
+            "No separate graph writer, mutable identity reconciliation or authority daemon.",
+            "Bounds on visited records, edges, depth and response bytes; deterministic order and explicit truncation/incompleteness.",
+            "Reject missing/hash-mismatched/cyclic source projections rather than reporting a passing path.",
+            "Read permitted rights before traversing or returning protected data.",
+            "A parent edge means recorded lineage, not chemical equivalence, physical causality or qualification."
+          ],
+          "necessary_validation": [
+            "independent ancestry/path oracle including diamonds and disconnected nodes",
+            "wrong IDs/missing parent/hash mismatch/rights denial",
+            "cycle and traversal/output budget behavior",
+            "exact record identifiers and both health-branch joins preserved"
+          ]
+        },
+        {
+          "name": "separate_source_mode_and_clock_fields",
+          "priority": 2,
+          "contract": "Preserve source-mode, measurement quality, clock domain/epoch, capture clock and uncertainty as separate fields in existing evidence adapters. Adopt no live-clock/lease authority from source declarations.",
+          "implementation_position": "Most concepts already exist in auxiliary_samples, edge buffer and Modbus normalization; extend only for an actual missing compatible field and retain old contracts."
+        }
+      ],
+      "costs": [
+        "Core model has optional serde and no default dependencies, but is a separate AGPL schema/namespace ecosystem.",
+        "Direct adoption would create namespace, version/mapping and authority-surface duplication.",
+        "Small independent ledger projection can reuse current verified fetches and avoid a graph service/database."
+      ]
+    },
+    {
+      "filename": "Nexus-zKVM-main.zip",
+      "original_paths": [
+        "/workspace/attachments/a66549fe-28e7-492e-b9be-1a4e4646c876/Nexus-zKVM-main.zip"
+      ],
+      "archive_sha256": "63516955eb66c471062b49f02630e59f1a33d06dbee662e63e9a30db57d059b7",
+      "original_size_bytes": 2800726,
+      "exact_duplicate_upload_count": 1,
+      "duplicates_counted_as_additional_evidence": false,
+      "file_count": 517,
+      "entry_count": 683,
+      "expanded_bytes": 5025670,
+      "largest_member_bytes": 1724336,
+      "compression_methods": [
+        0,
+        8
+      ],
+      "symbolic_links": [],
+      "other_special_members": [],
+      "encrypted_members": [],
+      "instruction_reference_members": [],
+      "instruction_members_have_runtime_authority": false,
+      "member_inventory_sha256": "4df143b215ffb5dbfd453a0d2e61c4f438d52bd3602923da155c5e93450dbca7",
+      "member_inventory_encoding": "SHA256 of UTF-8 json.dumps([{path,size_bytes,sha256} in original ZIP non-directory order],sort_keys=True,separators=(comma,colon)); each member SHA hashes streamed stored-file content, including raw link-target bytes without following links.",
+      "current_reference_inventory": {
+        "status": "rejected_by_current_reference_inventory",
+        "reason": "Source ZIP file budget exceeded"
+      },
+      "cargo_lock_present": false,
+      "source_review_execution_status": "Selected source/manifests/licences/test bodies read; archive code, builds, tests and guest binaries not run.",
+      "evidence": [
+        {
+          "id": "N1",
+          "member_path": "Nexus-zKVM-main/README.md",
+          "member_sha256": "5f2ac7752cd871d0fbc1ca1506803c8b35cbad9a819008848ccbbed80712a0c2",
+          "line_start": 9,
+          "line_end": 17,
+          "claim": "README marks stage Alpha/experimental and not recommended for production.",
+          "excerpt": "9:         <img src=\"https://img.shields.io/static/v1?label=Stage&message=Alpha&color=2BB4AB\"/></a>\n10: </div>\n11: \n12: \n13: The Nexus zero-knowledge virtual machine is a modular, extensible, prover-optimized, fully-specified zkVM written in Rust, focused on performance and security. Built with [Stwo](https://github.com/starkware-libs/stwo) by [StarkWare](https://starkware.co/blog/starkware-new-proving-record/). Review the specification [here](./specification/zkvm-spec-3.0.pdf).\n14: \n15: To get started with the Nexus zkVM, check out the [Getting Started](https://docs.nexus.xyz/zkvm/proving/index) page.\n16: \n17: *The Nexus zkVM is in an experimental stage and is not currently recommended for production use.*"
+        },
+        {
+          "id": "N2",
+          "member_path": "Nexus-zKVM-main/Cargo.toml",
+          "member_sha256": "8d4dfaed5f5dd5e70006a20945822e44d0780246c730da275293676ff0f74963",
+          "line_start": 24,
+          "line_end": 48,
+          "claim": "Workspace declares v0.3.6 and git-pinned Stwo/constraint framework revision 0790eba with parallel prover features.",
+          "excerpt": "24: [workspace.package]\n25: edition = \"2021\"\n26: version = \"0.3.6\"\n27: authors = [\"The Nexus Team <hello@nexus.xyz>\"]\n28: homepage = \"https://nexus.xyz/\"\n29: repository = \"https://github.com/nexus-xyz/nexus-zkvm/\"\n30: keywords = [\"nexus\", \"zero-knowledge\", \"zkvm\", \"cryptography\", \"proofs\"]\n31: categories = [\"cryptography\"]\n32: publish = false\n33: \n34: [workspace.dependencies]\n35: clap = { version = \"4.3\", features = [\"derive\"] }\n36: num-traits = \"0.2\"\n37: num-derive = \"0.4.2\"\n38: serde = { version = \"1.0\", features = [\"derive\"] }\n39: stwo = { git = \"https://github.com/starkware-libs/stwo\", rev = \"0790eba\", features = [\n40:     \"std\",\n41:     \"prover\",\n42:     \"parallel\",\n43: ] }\n44: stwo-constraint-framework = { git = \"https://github.com/starkware-libs/stwo\", rev = \"0790eba\", features = [\n45:     \"std\",\n46:     \"prover\",\n47:     \"parallel\",\n48: ] }"
+        },
+        {
+          "id": "N3",
+          "member_path": "Nexus-zKVM-main/rust-toolchain.toml",
+          "member_sha256": "ae721e28f889082be8647e18904b4dd52a58b6f43c4ffa77eee3a0138baf857f",
+          "line_start": 1,
+          "line_end": 2,
+          "claim": "Archive pins nightly-2025-05-09, separate from the existing POLYFORGE stable Rust core.",
+          "excerpt": "1: [toolchain]\n2: channel = \"nightly-2025-05-09\""
+        },
+        {
+          "id": "N4",
+          "member_path": "Nexus-zKVM-main/LICENSE",
+          "member_sha256": "d059b8e362be9d8f957a81fa95fa585774876b6eed5331d8588781e59eff1cbe",
+          "line_start": 1,
+          "line_end": 27,
+          "claim": "Actual licence is BSL 1.1, with a restricted additional production grant and change date February 10, 2029; change licence MIT or Apache-2.0. It is not an unrestricted Apache/MIT archive today.",
+          "excerpt": "1: Business Source License 1.1\n2: \n3: License text copyright (c) 2017 MariaDB Corporation Ab, All Rights Reserved. “Business Source License” is a trademark of MariaDB Corporation Ab.\n4: \n5: Parameters\n6: \n7: Licensor: Nexus Laboratories, Inc.\n8: \n9: Licensed Work: Nexus zkVM 3.0. The Licensed work is © 2025 Nexus Laboratories.\n10: \n11: Additional Use Grant: You are permitted to use the Licensed Work in production, provided your use does not include offering the Licensed Work, or any derivative thereof, to third parties as a Competitive Offering or otherwise violate the following conditions:\n12: \n13: As used herein, a “Competitive Offering” means any product, service, application or platform that is offered to third parties that: (i) makes the functionality of the Licensed Work available to third parties as a service or product; or (ii) offers the same, or significantly similar, features and functions of the Licensed Work to any third party.\n14: You must ensure that your usage of the Licensed Work does not result in any direct or indirect harm to Nexus Laboratories’ ecosystem or business or the Nexus Laboratories brand.\n15: The name of Nexus Laboratories may not be used to endorse or promote any products, services, applications or platforms derived from the Licensed Work without specific prior written permission from Nexus Laboratories.\n16: \n17: Change Date: February 10, 2029\n18: \n19: Change License: MIT or Apache 2.0\n20: \n21: Terms\n22: \n23: The Licensor hereby grants you the right to copy, modify, create derivative works, redistribute, and make non-production use of the Licensed Work. The Licensor may make an Additional Use Grant, above, permitting limited production use.\n24: \n25: Effective on the Change Date, the Licensor hereby grants you rights under the terms of the Change License, and the rights granted in the paragraph above terminate.\n26: \n27: If your use of the Licensed Work does not comply with the requirements currently in effect as described in this License, you must purchase a commercial license from the Licensor, its affiliated entities, or authorized resellers, or you must refrain from using the Licensed Work."
+        },
+        {
+          "id": "N5",
+          "member_path": "Nexus-zKVM-main/sdk/src/stwo/seq.rs",
+          "member_sha256": "b91b183aab01610afe14082253308f3e28a6ddfd018bf22876ec1811b9af1a99",
+          "line_start": 93,
+          "line_end": 118,
+          "claim": "Associated-data bytes are set explicitly and private/public encoded inputs feed the VM trace.",
+          "excerpt": "93:     /// Set the associated data bytes to be bound into the proof.\n94:     fn set_associated_data(&mut self, ad: &[u8]) -> Result<(), <Self as Prover>::Error> {\n95:         self.ad = ad.to_vec();\n96:         Ok(())\n97:     }\n98: \n99:     /// Run the zkVM on private input of type `S` and public input of type `T` and return a view of the execution output.\n100:     fn run_with_input<S: Serialize + Sized, T: Serialize + DeserializeOwned + Sized>(\n101:         &self,\n102:         private_input: &S,\n103:         public_input: &T,\n104:     ) -> Result<Self::View, <Self as Prover>::Error> {\n105:         let private_encoded =\n106:             <Self as Prover>::encode_input(private_input).map_err(Error::GuestIOError)?;\n107:         let public_encoded =\n108:             <Self as Prover>::encode_input(public_input).map_err(Error::GuestIOError)?;\n109: \n110:         let (view, _) = nexus_core::nvm::k_trace(\n111:             self.elf.clone(),\n112:             self.ad.as_slice(),\n113:             public_encoded.as_slice(),\n114:             private_encoded.as_slice(),\n115:             1,\n116:         )?; // todo: run without tracing?\n117: \n118:         Ok(view)"
+        },
+        {
+          "id": "N6",
+          "member_path": "Nexus-zKVM-main/sdk/src/stwo/seq.rs",
+          "member_sha256": "b91b183aab01610afe14082253308f3e28a6ddfd018bf22876ec1811b9af1a99",
+          "line_start": 121,
+          "line_end": 165,
+          "claim": "prove_with_input produces a trace and Stwo proof; Proof::verify checks against a supplied View, and size_estimate is an estimate rather than a measured firm workload.",
+          "excerpt": "121:     /// Run the zkVM on private input of type `S` and public input of type `T` and return a verifiable proof, along with a view of the execution output.\n122:     fn prove_with_input<S: Serialize + Sized, T: Serialize + DeserializeOwned + Sized>(\n123:         self,\n124:         private_input: &S,\n125:         public_input: &T,\n126:     ) -> Result<(Self::View, Self::Proof), <Self as Prover>::Error> {\n127:         let private_encoded =\n128:             <Self as Prover>::encode_input(private_input).map_err(Error::GuestIOError)?;\n129:         let public_encoded =\n130:             <Self as Prover>::encode_input(public_input).map_err(Error::GuestIOError)?;\n131: \n132:         let (view, trace) = nexus_core::nvm::k_trace(\n133:             self.elf.clone(),\n134:             self.ad.as_slice(),\n135:             public_encoded.as_slice(),\n136:             private_encoded.as_slice(),\n137:             1,\n138:         )?;\n139:         let proof = nexus_core::stwo::prove(&trace, &view)?;\n140: \n141:         Ok((\n142:             view,\n143:             Proof {\n144:                 proof,\n145:                 memory_layout: trace.memory_layout,\n146:             },\n147:         ))\n148:     }\n149: }\n150: \n151: impl Verifiable for Proof {\n152:     type View = nexus_core::nvm::View;\n153:     type Error = Error;\n154: \n155:     fn get_memory_layout(&self) -> &nexus_core::nvm::internals::LinearMemoryLayout {\n156:         &self.memory_layout\n157:     }\n158: \n159:     fn verify(&self, view: &Self::View) -> Result<(), <Self as Verifiable>::Error> {\n160:         nexus_core::stwo::verify(self.proof.clone(), view)?;\n161:         Ok(())\n162:     }\n163: \n164:     fn size_estimate(&self) -> usize {\n165:         self.proof.size_estimate()"
+        },
+        {
+          "id": "N7",
+          "member_path": "Nexus-zKVM-main/sdk/src/traits.rs",
+          "member_sha256": "a2785582bffc9b115f7b4cd53b2512fb3e8850653d6d84e16d97195caa353f11",
+          "line_start": 450,
+          "line_end": 493,
+          "claim": "verify_expected reconstructs the expected view using exact public input, exit code, public output, ELF and associated data before verifying.",
+          "excerpt": "450:     /// Verify the proof of an execution.\n451:     fn verify_expected<\n452:         T: Serialize + DeserializeOwned + Sized,\n453:         U: Serialize + DeserializeOwned + Sized,\n454:     >(\n455:         &self,\n456:         expected_public_input: &T,\n457:         expected_exit_code: u32,\n458:         expected_public_output: &U,\n459:         expected_elf: &nexus_core::nvm::ElfFile,\n460:         expected_ad: &[u8],\n461:     ) -> Result<(), <Self as Verifiable>::Error> {\n462:         let mut input_encoded =\n463:             postcard::to_stdvec(&expected_public_input).map_err(IOError::from)?;\n464:         if !input_encoded.is_empty() {\n465:             input_encoded =\n466:                 postcard::to_stdvec_cobs(&expected_public_input).map_err(IOError::from)?;\n467:             let input_padded_len = (input_encoded.len() + 3) & !3;\n468: \n469:             assert!(input_padded_len >= input_encoded.len());\n470:             input_encoded.resize(input_padded_len, 0x00); // cobs ignores 0x00 padding\n471:         }\n472: \n473:         let mut output_encoded =\n474:             postcard::to_stdvec(&expected_public_output).map_err(IOError::from)?;\n475:         if !output_encoded.is_empty() {\n476:             output_encoded =\n477:                 postcard::to_stdvec_cobs(&expected_public_output).map_err(IOError::from)?;\n478:             let output_padded_len = (output_encoded.len() + 3) & !3;\n479: \n480:             assert!(output_padded_len >= output_encoded.len());\n481:             output_encoded.resize(output_padded_len, 0x00); // cobs ignores 0x00 padding\n482:         }\n483: \n484:         let view = Self::View::new_from_expected(\n485:             self.get_memory_layout(),\n486:             input_encoded.as_slice(),\n487:             &expected_exit_code.to_le_bytes(),\n488:             output_encoded.as_slice(),\n489:             expected_elf,\n490:             expected_ad,\n491:         );\n492: \n493:         self.verify(&view)"
+        },
+        {
+          "id": "N8",
+          "member_path": "Nexus-zKVM-main/sdk/src/traits.rs",
+          "member_sha256": "a2785582bffc9b115f7b4cd53b2512fb3e8850653d6d84e16d97195caa353f11",
+          "line_start": 496,
+          "line_end": 514,
+          "claim": "verify_expected_from_program_bytes explicitly reparses expected ELF bytes; program identity must be independently fixed by a POLYFORGE adapter.",
+          "excerpt": "496:     /// Verify the proof of an execution, with the elf provided as raw bytes.\n497:     fn verify_expected_from_program_bytes<\n498:         T: Serialize + DeserializeOwned + Sized,\n499:         U: Serialize + DeserializeOwned + Sized,\n500:     >(\n501:         &self,\n502:         expected_public_input: &T,\n503:         expected_exit_code: u32,\n504:         expected_public_output: &U,\n505:         expected_elf_bytes: &[u8],\n506:         expected_ad: &[u8],\n507:     ) -> Result<(), <Self as Verifiable>::Error> {\n508:         self.verify_expected(\n509:             expected_public_input,\n510:             expected_exit_code,\n511:             expected_public_output,\n512:             &nexus_core::nvm::ElfFile::from_bytes(expected_elf_bytes)?,\n513:             expected_ad,\n514:         )"
+        },
+        {
+          "id": "N9",
+          "member_path": "Nexus-zKVM-main/core/Cargo.toml",
+          "member_sha256": "976d06f13c8ebaa88588d1d832be37ed928ddcb80a6d75cc32d8ca57677e0bee",
+          "line_start": 12,
+          "line_end": 14,
+          "claim": "Current SDK core depends on ../prover; the included prover2 is not automatically a drop-in SDK replacement.",
+          "excerpt": "12: [dependencies]\n13: nexus-vm = { path = \"../vm\" }\n14: nexus-vm-prover = { path = \"../prover\" }"
+        },
+        {
+          "id": "N10",
+          "member_path": "Nexus-zKVM-main/prover/README.md",
+          "member_sha256": "6a8a6215b1e0fd9a2091d63dd52a602ef01495eac91f569248489c075f75d1b2",
+          "line_start": 11,
+          "line_end": 14,
+          "claim": "The current prover README declares memory-region/program-on-RAM limitations, requiring guest-specific applicability review.",
+          "excerpt": "11: ## Known Limitations\n12: \n13: * The protocol doesn't support read-only or write-only memory regions.\n14: * The protocol doesn't know that the program is on the RAM. Load instructions on the program will result in loading zero value (or any initial value in the public input)."
+        },
+        {
+          "id": "N11",
+          "member_path": "Nexus-zKVM-main/prover/src/machine.rs",
+          "member_sha256": "24e7b661ab63d462fd91c93c559adc645268bd58b5759c16d9063d1bc819df55",
+          "line_start": 505,
+          "line_end": 532,
+          "claim": "A prove_verify test for a six-instruction arithmetic trace is present; this audit did not execute it or establish cryptographic assurance.",
+          "excerpt": "505:     #[test]\n506:     fn prove_verify() {\n507:         let basic_block = vec![BasicBlock::new(vec![\n508:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADDI), 1, 0, 1),\n509:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADD), 2, 1, 0),\n510:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADD), 3, 2, 1),\n511:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADD), 4, 3, 2),\n512:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADD), 5, 4, 3),\n513:             Instruction::new_ir(Opcode::from(BuiltinOpcode::ADD), 6, 5, 4),\n514:         ])];\n515:         let (view, program_trace) =\n516:             k_trace_direct(&basic_block, 1).expect(\"error generating trace\");\n517: \n518:         let proof = Machine::<BaseComponent>::prove(&program_trace, &view).unwrap();\n519:         Machine::<BaseComponent>::verify(\n520:             proof,\n521:             view.get_program_memory(),\n522:             &[],\n523:             &[\n524:                 view.get_public_input(),\n525:                 view.get_ro_initial_memory(),\n526:                 view.get_rw_initial_memory(),\n527:             ]\n528:             .concat(),\n529:             view.get_exit_code(),\n530:             view.get_public_output(),\n531:         )\n532:         .unwrap();"
+        },
+        {
+          "id": "N12",
+          "member_path": "Nexus-zKVM-main/benchmarks/src/runner.rs",
+          "member_sha256": "825e142758d0c54693c9a91f69bd11ae0b7909ae90a469f70d88968afd6d04c4",
+          "line_start": 62,
+          "line_end": 99,
+          "claim": "Benchmark runner compiles guest/native code and tracks phases; no benchmark execution or POLYFORGE proof runtime/memory cost was measured.",
+          "excerpt": "62: /// Benchmarks a test program using specified emulator configuration.\n63: pub fn run_benchmark<T>(\n64:     test: &str,\n65:     compile_flags: &str,\n66:     emulator_type: EmulatorType,\n67:     public_input: Vec<u8>,\n68:     private_input: Vec<u8>,\n69:     results_file: &str,\n70:     iters: u32,\n71: ) where\n72:     T: DeserializeOwned + Serialize + std::fmt::Display,\n73: {\n74:     // Get system info at start.\n75:     let cpu_cores = num_cpus::get();\n76:     let total_ram_gb = sys_info::mem_info()\n77:         .map(|m| (m.total as f64) / (1024.0 * 1024.0))\n78:         .unwrap_or(0.0);\n79: \n80:     // Set up temporary project directory.\n81:     let runtime_path = PathBuf::from(\"../runtime\");\n82:     let tmp_dir = setup_guest_project(&runtime_path);\n83:     let tmp_project_path = tmp_dir.path().join(\"integration\");\n84: \n85:     // Compile test to RISC-V ELF.\n86:     write_guest_source_code(&tmp_project_path, &format!(\"{}.rs\", test));\n87:     let elf_contents = compile_guest_project(\n88:         &tmp_project_path,\n89:         &runtime_path.join(\"linker-scripts/default.x\"),\n90:         compile_flags,\n91:     );\n92: \n93:     // Build the native binary once (release) before measuring runs.\n94:     let build_output = Command::new(\"cargo\")\n95:         .current_dir(&tmp_project_path)\n96:         .arg(\"build\")\n97:         .arg(\"--release\")\n98:         .output()\n99:         .expect(\"Failed to build project\");"
+        }
+      ],
+      "role": "Experimental proof of a deterministic guest computation under exact public-view bindings; separate research branch only.",
+      "licence_assessment": {
+        "declared": "Business Source License 1.1",
+        "licensor": "Nexus Laboratories, Inc.",
+        "licensed_work": "Nexus zkVM 3.0",
+        "change_date": "2029-02-10",
+        "change_licence": "MIT or Apache-2.0",
+        "additional_use_grant": "Production permitted only subject to the archive Competitive Offering/other stated restrictions.",
+        "basis": [
+          "N4"
+        ],
+        "integration_position": "Retain as source-available research reference; do not describe as unrestricted open source or silently integrate a customer-facing proof service under an assumed MIT/Apache grant."
+      },
+      "maturity": "Archive v0.3.6 is explicitly Alpha/experimental and not recommended for production; custom nightly, git Stwo dependencies, no supplied Cargo.lock. Static proof/test code inspection is not an independent cryptographic security audit.",
+      "proof_scope": {
+        "possible_statement": "An independently fixed guest ELF executed a specified deterministic relation over selected encoded input commitments and produced the expected public output/exit code with expected associated data, conditional on the selected proof system and assumptions.",
+        "not_established": [
+          "truth of a laboratory report or sensor reading",
+          "physical sample/lot provenance beyond the submitted data",
+          "material property validity, process safety or quality",
+          "measurement calibration or clock synchronization",
+          "real-world manufacturing execution or customer qualification",
+          "confidentiality/zero-knowledge guarantees for an unreviewed guest/output/memory configuration"
+        ]
+      },
+      "concrete_candidates": [
+        {
+          "name": "deferred_small_evidence_relation_proof",
+          "priority": 3,
+          "contract": "If a real selective-disclosure need emerges, isolate a small deterministic hash/commitment or fixed-point threshold relation in a guest. Freeze ELF/toolchain/backend and verifier identity, canonical input/output encoding, exact retained source commitments, associated-data scope and proof bytes as versioned artifacts.",
+          "guardrails": [
+            "Keep the ordinary ledger/replay/export path authoritative and available without zkVM.",
+            "Do not run arbitrary uploaded ELF or a guest compiler from routine evidence intake.",
+            "Do not insert existing floating-point ML/CAD/MD stacks into the guest by assumption; define exact integer/fixed-point/rounding semantics for the selected relation.",
+            "Proof verified is not physical truth verified or material qualified.",
+            "Disclosure scope must account for public input/output, logs and memory behavior; no assumed formulation secrecy.",
+            "Keep unavailable/invalid/unsupported/resource-exceeded proof results explicit."
+          ],
+          "necessary_validation": [
+            "native reference versus guest relation oracle",
+            "wrong public input/output, ELF, associated data and tampered proof rejection",
+            "execution/memory/proof-size/verifier budgets on the actual selected computation",
+            "licence/applicability decision for the intended deployment",
+            "preservation of rights, original source bytes and NOT_QUALIFIED status"
+          ]
+        }
+      ],
+      "costs": [
+        "Separate nightly RISC-V guest toolchain, host/prover dependencies and proof trace/compute/memory overhead.",
+        "No performance, proof size, privacy or economic benefit for a POLYFORGE workload measured.",
+        "Existing hash-bound ledger and deterministic replay already satisfy the current internal evidence-use case without a zkVM."
+      ],
+      "current_archive_limit_obstacle": "517 non-directory members exceed current MAX_FILES 512; other current numeric size/entry limits fit. Manual bounded streaming review did not change those runtime limits."
+    }
+  ],
+  "unavailable_uploads": [
+    {
+      "filename": "Succinct-Labs-zkVM-RISC-V-main.zip",
+      "status": "not_inspected",
+      "reason": "The upload exceeds the download tool 32 MiB limit and no local archive path was found in the assigned inventory.",
+      "path": null,
+      "sha256": null,
+      "upstream_substituted": false,
+      "claims_based_on_upload": false
+    }
+  ],
+  "existing_system_fit": {
+    "authoritative_store": "Python immutable ledger/artifact store remains authoritative; Rust verifies record/artifact bytes over the same API.",
+    "current_rust_profile": "runner/Cargo.toml: Rust 1.91, edition 2024; reqwest 0.12; serde/serde_json and ring already selected.",
+    "graph_identity": "Existing kind:UUID record identity, canonical record hash and parent links must remain exact.",
+    "comparison_boundaries": [
+      "telemetry is diagnostic and can be sampled/dropped",
+      "graph is a permitted read projection of retained lineage",
+      "cryptographic computation proof is not a physical truth or qualification proof"
+    ],
+    "implementation_order": [
+      "Retain original source identities and the manual audit, preserving archive limit/symlink rejections.",
+      "Implement a bounded read-only verified ancestry/path projection using existing records; avoid a copied AGPL graph/runtime.",
+      "Add optional narrow software diagnostics without polluting JSON stdio or the authoritative evidence path.",
+      "Keep Nexus/Succinct proof runtime unbound; only prepare a concrete research contract when selective disclosure warrants the cost."
+    ],
+    "source_audit_complete_installation_claim": false
+  }
+}

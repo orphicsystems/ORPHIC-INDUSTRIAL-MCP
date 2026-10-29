@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyforge-material-engine"
+version = "0.4.0"
+description = "POLYFORGE materials research, development and manufacturing engine"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.5"]
+
+[project.scripts]
+polyforge = "polyforge.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["polyforge*"]
+
+[tool.setuptools.package-data]
+polyforge = ["static/*"]

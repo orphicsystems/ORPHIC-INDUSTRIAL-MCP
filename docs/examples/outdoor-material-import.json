@@ -1,0 +1,26 @@
+{
+  "name": "Outdoor component material evidence / first pilot",
+  "artifact_id": "RETAINED_POPULATED_CSV_ARTIFACT_ID",
+  "source_ids": ["RETAINED_PILOT_SOURCE_ID"],
+  "smiles_column": "psmiles",
+  "name_column": "material_name",
+  "source_column": "source_group",
+  "properties": [
+    {"name": "retained_strength", "column": "strength_MPa", "unit": "MPa", "origin": "reported", "method_column": "strength_method_revision"},
+    {"name": "simulation_strength", "column": "simulation_strength_MPa", "unit": "MPa", "origin": "simulation", "method_column": "simulation_method_revision"}
+  ],
+  "condition_columns": {
+    "temperature": {"column": "temperature_K", "unit": "K"},
+    "ageing": {"column": "exposure_h", "unit": "h"}
+  },
+  "context_columns": {
+    "grade": "supplier_grade_revision",
+    "formulation": "formulation_revision",
+    "lot": "lot_id",
+    "part": "part_revision",
+    "process": "process_revision",
+    "conditioning": "conditioning_revision",
+    "exposure": "exposure_revision"
+  },
+  "purpose": "research"
+}

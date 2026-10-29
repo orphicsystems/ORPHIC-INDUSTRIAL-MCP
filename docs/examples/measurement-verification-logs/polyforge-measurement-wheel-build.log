@@ -1,0 +1,14 @@
+Looking in links: /workspace/.cache/polyforge-tooling-wheels
+Processing /workspace/PolyForge-Material-Engine
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: polyforge-material-engine
+  Building wheel for polyforge-material-engine (pyproject.toml): started
+  Building wheel for polyforge-material-engine (pyproject.toml): finished with status 'done'
+  Created wheel for polyforge-material-engine: filename=polyforge_material_engine-0.3.0-py3-none-any.whl size=487854 sha256=c63af865e5ed1c4de7c9a1ce0034548f2d3ce6fca5b7d559f85747b7794d3231
+  Stored in directory: /home/agent/.cache/pip/wheels/8a/a0/bd/dc597493391efb0827442338d67fdede8f06ae5b392459ba6f
+Successfully built polyforge-material-engine

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyforge-nvidia-worker"
+version = "0.1.0"
+description = "POLYFORGE isolated NVIDIA physics, learned reference models and USD projection worker"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.5", "warp-lang==1.18.0", "newton==1.7.0", "usd-core==25.11", "nvidia-physicsnemo==2.2.2", "torch==2.10.0", "torchvision==0.25.0", "nvalchemi-toolkit-ops==0.5.0", "lammps==2025.7.22.4.0", "mpich==5.0.2", "MaterialX==1.39.5"]
+
+[tool.setuptools.packages.find]
+include = ["polyforge_nvidia_worker*"]

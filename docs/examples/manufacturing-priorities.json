@@ -1,0 +1,70 @@
+{
+  "schema": "polyforge.manufacturing_priorities/0.1",
+  "recorded_date": "2026-10-28",
+  "recorded_timezone": "America/Toronto",
+  "decision_kind": "working_research_and_commercial_validation_priority",
+  "basis": "User-supplied market framing; external sources and local customer/equipment evidence remain unbound.",
+  "route_priorities": [
+    {
+      "priority": 1,
+      "process": "injection_moulding",
+      "candidate_equipment_brand": "Engel",
+      "role": "lead_development_route",
+      "part_families": ["outdoor_sensor_housing", "technical_fitting_or_nozzle", "closure", "rigid_seal_assembly_component"],
+      "customer_demand_status": "unestablished",
+      "equipment_binding_status": "unconfirmed",
+      "qualified_operator_capacity": null,
+      "qualified_process_window_ids": [],
+      "available_machine_hours": null
+    },
+    {
+      "priority": 2,
+      "process": "extrusion_blow_moulding",
+      "candidate_equipment_brand": "Bekum",
+      "role": "targeted_hollow_part_opportunities",
+      "part_families": ["small_medium_reservoir", "custom_industrial_hollow_article", "duct", "protective_hollow_cover"],
+      "customer_demand_status": "unestablished",
+      "equipment_binding_status": "unconfirmed",
+      "qualified_operator_capacity": null,
+      "qualified_process_window_ids": [],
+      "available_machine_hours": null
+    }
+  ],
+  "market_hypotheses": [
+    {
+      "process": "injection_moulding",
+      "reported_market_size": "$18 billion annually, on the order of",
+      "geography": "United States",
+      "reported_market_definition": "contract injection moulding",
+      "currency": null,
+      "reference_year": null,
+      "normalized_amount": null,
+      "external_source_ids": [],
+      "assessment": "unreviewed_user_supplied_claim",
+      "reported_position": "Competitive established market; technical and short-run contracts can reward process evidence, reliability and regional presence; qualified staffing and process windows may constrain work more than machine hours."
+    },
+    {
+      "process": "extrusion_blow_moulding",
+      "reported_market_size": null,
+      "geography": null,
+      "currency": null,
+      "reference_year": null,
+      "normalized_amount": null,
+      "external_source_ids": [],
+      "assessment": "unreviewed_user_supplied_claim",
+      "reported_position": "Competitive, more consolidated hollow-packaging/industrial market with a narrower custom-contract opportunity set and no established broad machine-capacity shortage."
+    }
+  ],
+  "stage_gates": {
+    "prospect": ["identified_customer_problem", "application_and_part_requirements", "actual_demand_stage"],
+    "development_protocol": ["exact_grade_or_formulation_and_lot", "part_and_interface_scope", "tool_machine_recipe_and_operator_context", "measurement_conditioning_and_ageing_methods"],
+    "budgetary_development_proposal": ["declared_tooling_setup_trial_and_measurement_scope", "explicit_unknowns_and_cost_assumptions"],
+    "production_release_and_capacity_commitment": ["physical_confirmation", "qualified_process_window_boundary_evidence", "responsible_scoped_release", "actual_staffing_tooling_material_and_schedule_evidence"]
+  },
+  "market_shortage_established": false,
+  "local_customer_demand_established": false,
+  "equipment_availability_established": false,
+  "capital_commitment_authorized": false,
+  "production_authorized": false,
+  "machine_write_enabled": false
+}

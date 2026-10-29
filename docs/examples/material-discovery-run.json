@@ -1,0 +1,138 @@
+{
+  "spec_id": "discovery_spec:5a842af8-f07b-4037-b659-f78b37251306",
+  "compilation_id": "discovery_compilation:6253c8d0-fb70-4be8-bd06-a3bfae3422f4",
+  "workflow_id": "workflow_run:41396b2a-b667-401c-a363-4c569bf98c26",
+  "model_id": "material_model:76b95183-b9b5-4177-98ce-a32dc7d29dd9",
+  "decision_id": "discovery_decision:12d83145-bc2e-4848-8ced-23c93c75c14d",
+  "features": [
+    "filler_fraction",
+    "nominal_temperature"
+  ],
+  "holdout": {
+    "elongation_at_break": {
+      "rmse": 0.19460217005026906,
+      "bias": 0.1946004001960643,
+      "coverage_95": 1.0,
+      "unit": "fraction",
+      "gate_passed": true
+    },
+    "tensile_strength": {
+      "rmse": 1.55008781823376,
+      "bias": -1.5500831763012997,
+      "coverage_95": 1.0,
+      "unit": "MPa",
+      "gate_passed": true
+    }
+  },
+  "selected": [
+    {
+      "acquisition_score": 0.012673295643106802,
+      "cost": 75.0,
+      "definition_id": "material_definition:ab29d70a-b613-4a50-bbf8-fc9ad0ce5c07",
+      "eligible": true,
+      "features": [
+        0.25,
+        440.0
+      ],
+      "information_gain_nats": 3.677552540463639,
+      "joint_target_probability": 0.9504971732330101,
+      "material_id": "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4",
+      "pareto_optimal": true,
+      "predictions": {
+        "elongation_at_break": {
+          "epistemic_std": 0.3463346391825188,
+          "in_domain": true,
+          "information_gain_nats": 1.9456965618001925,
+          "mean": 3.0840090527282813,
+          "nearest_training_distance": 0.7319250547113998,
+          "predictive_std": 0.3499252524435547,
+          "target_probability": 0.9524367242627454,
+          "unit": "fraction"
+        },
+        "tensile_strength": {
+          "epistemic_std": 2.7809755142017396,
+          "in_domain": true,
+          "information_gain_nats": 1.7318559786634466,
+          "mean": 33.11634315395366,
+          "nearest_training_distance": 0.7319250547113998,
+          "predictive_std": 2.825566281400886,
+          "target_probability": 0.9979635906718772,
+          "unit": "MPa"
+        }
+      },
+      "reasons": []
+    },
+    {
+      "acquisition_score": 0.012435691987168561,
+      "cost": 75.0,
+      "definition_id": "material_definition:e42714d3-2e28-45e1-b75e-17bf0a168070",
+      "eligible": true,
+      "features": [
+        0.25,
+        460.0
+      ],
+      "information_gain_nats": 3.6775525404636378,
+      "joint_target_probability": 0.9326768990376421,
+      "material_id": "material:c955a64c-562a-4dcd-8ae7-99dc9172dca4",
+      "pareto_optimal": false,
+      "predictions": {
+        "elongation_at_break": {
+          "epistemic_std": 0.3463346391825188,
+          "in_domain": true,
+          "information_gain_nats": 1.9456965618001925,
+          "mean": 3.0286665057254787,
+          "nearest_training_distance": 0.7319250547113998,
+          "predictive_std": 0.3499252524435547,
+          "target_probability": 0.9345800866439615,
+          "unit": "fraction"
+        },
+        "tensile_strength": {
+          "epistemic_std": 2.780975514201736,
+          "in_domain": true,
+          "information_gain_nats": 1.7318559786634453,
+          "mean": 33.11634315395366,
+          "nearest_training_distance": 0.7319250547113998,
+          "predictive_std": 2.8255662814008824,
+          "target_probability": 0.9979635906718773,
+          "unit": "MPa"
+        }
+      },
+      "reasons": []
+    }
+  ],
+  "planned_cost": 150.0,
+  "cost_unit": "fictional_CAD",
+  "nature": "synthetic",
+  "physical_execution_authorized": false,
+  "round2": {
+    "spec_id": "discovery_spec:930cfab3-d229-4cfe-964f-56d2bcaa63af",
+    "model_id": "material_model:89432c6b-2e20-4181-b5fe-1e7e89c31db3",
+    "decision_id": "discovery_decision:93be88fa-67f2-44bc-b09a-cba958bf3b41",
+    "workflow_id": "workflow_run:4886237b-3a13-432c-8a8c-67abd7d34958",
+    "status": "succeeded",
+    "new_group_id": "lot:5d4082ac-2e16-4089-bd31-ebe243ec854a",
+    "new_observation_ids": [
+      "observation:06280f4b-df0e-46db-8aea-71c0e9c48316",
+      "observation:bfd0541d-8319-48ad-8957-0f5fde9c1cd1"
+    ],
+    "pending_definition_ids": [
+      "material_definition:e42714d3-2e28-45e1-b75e-17bf0a168070"
+    ],
+    "epistemic_std_at_newly_observed_candidate": {
+      "elongation_at_break": {
+        "before": 0.34633463918251894,
+        "after": 0.04953109449058512,
+        "unit": "fraction"
+      },
+      "tensile_strength": {
+        "before": 2.780975514201741,
+        "after": 0.4927785276259278,
+        "unit": "MPa"
+      }
+    },
+    "next_planned_cost": 75.0,
+    "next_budget": 125,
+    "evidence_nature": "synthetic",
+    "physical_execution_authorized": false
+  }
+}

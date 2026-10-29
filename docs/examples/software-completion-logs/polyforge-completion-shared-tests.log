@@ -1,0 +1,55 @@
+test_actual_fourteen_stage_program_preserves_physical_gaps_and_continuation (tests.test_completion_program.ResearchCompletionProgramTests.test_actual_fourteen_stage_program_preserves_physical_gaps_and_continuation) ... ok
+test_actual_manufacturing_program_retains_cad_cam_drafts_and_exact_internal_books (tests.test_completion_program.ResearchCompletionProgramTests.test_actual_manufacturing_program_retains_cad_cam_drafts_and_exact_internal_books) ... ERROR
+test_corrupted_completed_source_cannot_be_reused (tests.test_workflow_resume.WorkflowContinuationTests.test_corrupted_completed_source_cannot_be_reused) ... ok
+test_inherited_checkpoint_must_bind_the_same_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_checkpoint_must_bind_the_same_exact_plan) ... ok
+test_inherited_source_rights_preserve_the_existing_compiler_seal (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_source_rights_preserve_the_existing_compiler_seal) ... ERROR
+test_projected_event_cannot_replace_the_original_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_projected_event_cannot_replace_the_original_exact_plan) ... ok
+test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs (tests.test_workflow_resume.WorkflowContinuationTests.test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs) ... ok
+test_request_key_cannot_switch_checkpoint_or_start_mode (tests.test_workflow_resume.WorkflowContinuationTests.test_request_key_cannot_switch_checkpoint_or_start_mode) ... ok
+test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes (tests.test_workflow_resume.WorkflowContinuationTests.test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes) ... ok
+test_success_event_cannot_hide_an_unfinished_node (tests.test_workflow_resume.WorkflowContinuationTests.test_success_event_cannot_hide_an_unfinished_node) ... ok
+test_agents_register_external_service_drafts_but_cannot_forge_derived_gate_results (tests.test_mcp.MCPTests.test_agents_register_external_service_drafts_but_cannot_forge_derived_gate_results) ... ok
+test_checkpoint_and_resume_reuse_exact_completed_outputs_via_stdio_contract (tests.test_mcp.MCPTests.test_checkpoint_and_resume_reuse_exact_completed_outputs_via_stdio_contract) ... ok
+test_protocol_initialization_and_notification (tests.test_mcp.MCPTests.test_protocol_initialization_and_notification) ... ok
+test_stdio_has_only_framed_json_and_retains_tool_errors (tests.test_mcp.MCPTests.test_stdio_has_only_framed_json_and_retains_tool_errors) ... ok
+test_tools_execute_actual_scientific_validation (tests.test_mcp.MCPTests.test_tools_execute_actual_scientific_validation) ... ok
+test_commercial_demo_cannot_bypass_admin_record_and_journal_permissions (tests.test_http_access.AuthenticatedHTTPTests.test_commercial_demo_cannot_bypass_admin_record_and_journal_permissions) ... ok
+test_conflicting_bearer_and_cookie_are_rejected (tests.test_http_access.AuthenticatedHTTPTests.test_conflicting_bearer_and_cookie_are_rejected) ... ok
+test_cookie_session_requires_origin_on_writes_and_logout_revokes_it (tests.test_http_access.AuthenticatedHTTPTests.test_cookie_session_requires_origin_on_writes_and_logout_revokes_it) ... ok
+test_researcher_cannot_bypass_operation_policy_through_a_job_or_workflow (tests.test_http_access.AuthenticatedHTTPTests.test_researcher_cannot_bypass_operation_policy_through_a_job_or_workflow) ... ok
+test_researcher_cannot_run_a_privileged_plan_prepared_by_an_admin (tests.test_http_access.AuthenticatedHTTPTests.test_researcher_cannot_run_a_privileged_plan_prepared_by_an_admin) ... ok
+test_unauthenticated_api_and_workspace_are_protected (tests.test_http_access.AuthenticatedHTTPTests.test_unauthenticated_api_and_workspace_are_protected) ... ok
+test_viewer_reads_but_cannot_create_records_or_jobs (tests.test_http_access.AuthenticatedHTTPTests.test_viewer_reads_but_cannot_create_records_or_jobs) ... ok
+
+======================================================================
+ERROR: test_actual_manufacturing_program_retains_cad_cam_drafts_and_exact_internal_books (tests.test_completion_program.ResearchCompletionProgramTests.test_actual_manufacturing_program_retains_cad_cam_drafts_and_exact_internal_books)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_completion_program.py", line 40, in test_actual_manufacturing_program_retains_cad_cam_drafts_and_exact_internal_books
+    resumed = server.workflows.resume(checkpoint['id'])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/workflows.py", line 137, in resume
+    checkpoint=validated_checkpoint(self,checkpoint_id)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/workflow_checkpoint.py", line 129, in validated_checkpoint
+    raise ValueError('Checkpoint does not reproduce its original completed-node snapshot')
+ValueError: Checkpoint does not reproduce its original completed-node snapshot
+
+======================================================================
+ERROR: test_inherited_source_rights_preserve_the_existing_compiler_seal (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_source_rights_preserve_the_existing_compiler_seal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_workflow_resume.py", line 96, in test_inherited_source_rights_preserve_the_existing_compiler_seal
+    resumed = self.wait(self.workflows.resume(checkpoint['id']))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/workflows.py", line 137, in resume
+    checkpoint=validated_checkpoint(self,checkpoint_id)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/workflow_checkpoint.py", line 129, in validated_checkpoint
+    raise ValueError('Checkpoint does not reproduce its original completed-node snapshot')
+ValueError: Checkpoint does not reproduce its original completed-node snapshot
+
+----------------------------------------------------------------------
+Ran 22 tests in 49.809s
+
+FAILED (errors=2)

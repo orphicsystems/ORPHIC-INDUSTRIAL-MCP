@@ -1,0 +1,14 @@
+test_corrupted_completed_source_cannot_be_reused (tests.test_workflow_resume.WorkflowContinuationTests.test_corrupted_completed_source_cannot_be_reused) ... ok
+test_detached_terminal_job_event_cannot_substitute_another_result (tests.test_workflow_resume.WorkflowContinuationTests.test_detached_terminal_job_event_cannot_substitute_another_result) ... ok
+test_inherited_checkpoint_must_bind_the_same_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_checkpoint_must_bind_the_same_exact_plan) ... ok
+test_inherited_source_rights_preserve_the_existing_compiler_seal (tests.test_workflow_resume.WorkflowContinuationTests.test_inherited_source_rights_preserve_the_existing_compiler_seal) ... ok
+test_projected_event_cannot_replace_the_original_exact_plan (tests.test_workflow_resume.WorkflowContinuationTests.test_projected_event_cannot_replace_the_original_exact_plan) ... ok
+test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs (tests.test_workflow_resume.WorkflowContinuationTests.test_rehashed_checkpoint_cannot_skip_failed_nodes_or_change_inputs) ... ok
+test_request_key_cannot_switch_checkpoint_or_start_mode (tests.test_workflow_resume.WorkflowContinuationTests.test_request_key_cannot_switch_checkpoint_or_start_mode) ... ok
+test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes (tests.test_workflow_resume.WorkflowContinuationTests.test_resume_after_restart_reuses_success_and_runs_only_remaining_nodes) ... ok
+test_success_event_cannot_hide_an_unfinished_node (tests.test_workflow_resume.WorkflowContinuationTests.test_success_event_cannot_hide_an_unfinished_node) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.608s
+
+OK

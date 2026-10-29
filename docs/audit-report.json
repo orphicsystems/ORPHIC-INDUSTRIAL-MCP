@@ -1,0 +1,4030 @@
+{
+  "schema": "polyforge.implementation_audit/0.1",
+  "product": "POLYFORGE",
+  "version": "0.3.0",
+  "revision": "polyforge.governance/0.1",
+  "orders": [
+    {
+      "id": "identity",
+      "title": "Apply the final POLYFORGE identity",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/__init__.py",
+          "present": true
+        },
+        {
+          "type": "user_directive",
+          "value": "POLYFORGE",
+          "authority": "final explicit identity"
+        }
+      ]
+    },
+    {
+      "id": "earlier_identity",
+      "title": "Earlier POLY4GE identity",
+      "priority": 0,
+      "status": "superseded",
+      "dependencies": [
+        "identity"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "user_directive",
+          "value": "POLY4GE",
+          "superseded_by": "POLYFORGE"
+        }
+      ]
+    },
+    {
+      "id": "workspace",
+      "title": "Use the existing isolated repository workspace",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "pyproject.toml",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "runner/Cargo.toml",
+          "present": true
+        },
+        {
+          "type": "runtime",
+          "repository_root": "/workspace/PolyForge-Material-Engine",
+          "new_checkout_required": false
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "Keep POLYFORGE evidence and domain revisions authoritative",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/ledger.py",
+          "present": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "material",
+          "count": 9,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "grade",
+          "count": 5,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "lot",
+          "count": 8,
+          "authenticity_established": false
+        },
+        {
+          "type": "integrity",
+          "result": {
+            "valid": true,
+            "records": 865
+          },
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "raw_artifacts",
+      "title": "Retain original files and immutable artifact identities",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [
+        "ledger"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/artifacts.py",
+          "present": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "evidence_artifact",
+          "count": 96,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "source_claims",
+      "title": "Separate sources, extracted claims and interpretations",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts"
+      ],
+      "operations": [
+        "register_claim"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/evidence.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "register_claim",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "source",
+          "count": 11,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "claim",
+          "count": 1,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "evidence_index",
+      "title": "Retrieve evidence with exact identity and context filters",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "source_claims"
+      ],
+      "operations": [
+        "search_evidence",
+        "resolve_definition"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/evidence.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "search_evidence",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "resolve_definition",
+          "registered": true
+        }
+      ]
+    },
+    {
+      "id": "scientific_compiler",
+      "title": "Compile family-aware campaigns and sealed material-research workflows",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [
+        "ledger"
+      ],
+      "operations": [
+        "validate_formulation",
+        "compile_campaign",
+        "compile_material_research",
+        "transform_materials",
+        "propose_composite_formulations"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/science.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/materials.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/discovery.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/supply.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/composites.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "validate_formulation",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_campaign",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_material_research",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "transform_materials",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "propose_composite_formulations",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "campaign",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "compiled_plan",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_definition",
+          "count": 31,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "feature_schema",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "discovery_spec",
+          "count": 4,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "discovery_ir",
+          "count": 6,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "discovery_compilation",
+          "count": 6,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "composite_design_space",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "composite_design_proposal",
+          "count": 1,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "measurement_ingestion",
+      "title": "Import measurements and process histories without losing originals",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "ingest_measurement_csv",
+        "derive_curve_features",
+        "normalize_process_csv",
+        "import_benchmark_dataset",
+        "reconcile_benchmark_dataset",
+        "create_benchmark_split",
+        "compile_development_trial",
+        "assess_development_trial"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/ingestion.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/benchmark_data.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/development_trials.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "ingest_measurement_csv",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "derive_curve_features",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "normalize_process_csv",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "import_benchmark_dataset",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "reconcile_benchmark_dataset",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "create_benchmark_split",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_development_trial",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "assess_development_trial",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "observation",
+          "count": 28,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "inspection",
+          "count": 30,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "transform_run",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "benchmark_dataset",
+          "count": 3,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "benchmark_split",
+          "count": 3,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "development_trial_plan",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "development_trial_assessment",
+          "count": 2,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "polymetrix",
+      "title": "PolyMetriX bounded scientific worker",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "describe_polymer"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/adapters.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/scientific_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "describe_polymer",
+          "registered": true
+        },
+        {
+          "type": "backend_capability",
+          "value": {
+            "name": "PolyMetriX",
+            "version": "0.2.0",
+            "installed": true,
+            "registered": true,
+            "operations": [
+              "describe_polymer"
+            ],
+            "worker_operations": [
+              "describe_polymer"
+            ],
+            "adapter_registered": true,
+            "worker_revision": "0.1.0",
+            "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polyconstruct",
+      "title": "PolyConstruct bounded scientific worker",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "build_polymer"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/adapters.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/scientific_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "build_polymer",
+          "registered": true
+        },
+        {
+          "type": "backend_capability",
+          "value": {
+            "name": "PolyConstruct",
+            "version": "1.0",
+            "installed": true,
+            "registered": true,
+            "operations": [
+              "build_polymer",
+              "build_polymer_topology"
+            ],
+            "component_versions": {
+              "PolyConf": "1.0",
+              "PolyTop": "1.0"
+            },
+            "worker_operations": [
+              "build_polymer",
+              "build_polymer_topology"
+            ],
+            "adapter_registered": true,
+            "worker_revision": "0.1.0",
+            "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cosmolkit",
+      "title": "COSMolKit bounded scientific worker",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "analyze_structure"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/adapters.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/scientific_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "analyze_structure",
+          "registered": true
+        },
+        {
+          "type": "backend_capability",
+          "value": {
+            "name": "COSMolKit",
+            "version": "0.5.0",
+            "installed": true,
+            "registered": true,
+            "operations": [
+              "analyze_structure"
+            ],
+            "worker_operations": [
+              "analyze_structure"
+            ],
+            "adapter_registered": true,
+            "worker_revision": "0.1.0",
+            "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "molrs",
+      "title": "molrs bounded scientific worker",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "analyze_trajectory"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/adapters.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/scientific_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "analyze_trajectory",
+          "registered": true
+        },
+        {
+          "type": "backend_capability",
+          "value": {
+            "name": "molrs",
+            "version": "0.19.0",
+            "installed": true,
+            "registered": true,
+            "operations": [
+              "analyze_trajectory"
+            ],
+            "worker_operations": [
+              "analyze_trajectory"
+            ],
+            "adapter_registered": true,
+            "worker_revision": "0.1.0",
+            "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gromacs",
+      "title": "GROMACS bounded scientific worker",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "scientific_compiler"
+      ],
+      "operations": [
+        "prepare_md",
+        "run_md",
+        "compile_thermal_md_protocol",
+        "run_thermal_verification",
+        "analyze_density_temperature",
+        "analyze_diffusion_window"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/adapters.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/scientific_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "prepare_md",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "run_md",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_thermal_md_protocol",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "run_thermal_verification",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "analyze_density_temperature",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "analyze_diffusion_window",
+          "registered": true
+        },
+        {
+          "type": "backend_capability",
+          "value": {
+            "name": "GROMACS",
+            "version": "2025.2-Debian_2025.2_1",
+            "installed": true,
+            "registered": true,
+            "operations": [
+              "prepare_md",
+              "run_md",
+              "run_thermal_verification"
+            ],
+            "worker_operations": [
+              "prepare_md",
+              "run_md",
+              "verify_thermal_npt"
+            ],
+            "adapter_registered": true,
+            "worker_revision": "0.1.0",
+            "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bevy_runner",
+      "title": "Use Bevy for interactive and headless execution views",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [
+        "ledger",
+        "scientific_compiler"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "runner/src/main.rs",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "runner/src/lib.rs",
+          "present": true
+        },
+        {
+          "type": "boundary",
+          "value": "ECS projections are session-local; the Python ledger retains authoritative IDs."
+        }
+      ]
+    },
+    {
+      "id": "geometry_views",
+      "title": "Retain geometry and timed trajectory previews in Bevy",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "bevy_runner"
+      ],
+      "operations": [
+        "import_geometry"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/geometry.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "runner/src/geometry.rs",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "import_geometry",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "scene_geometry",
+          "count": 3,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "title": "Fit process, material and residual models with frozen grouped benchmarks",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "measurement_ingestion"
+      ],
+      "operations": [
+        "fit_process_model",
+        "fit_bayesian_process_model",
+        "build_material_dataset",
+        "fit_material_model",
+        "build_material_representation",
+        "import_material_representation",
+        "benchmark_material_model",
+        "fit_material_residual_model",
+        "predict_material_model"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/learning.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/research.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/discovery_models.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/discovery.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/material_ml.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/ml_worker.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "workers/materials/polyforge_materials_worker.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "fit_process_model",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "fit_bayesian_process_model",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "build_material_dataset",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "fit_material_model",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "build_material_representation",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "import_material_representation",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "benchmark_material_model",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "fit_material_residual_model",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "predict_material_model",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "dataset_snapshot",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "process_model",
+          "count": 2,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "bayesian_model",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_feature_table",
+          "count": 17,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_dataset",
+          "count": 6,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_model",
+          "count": 6,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_representation",
+          "count": 3,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "benchmark_result",
+          "count": 9,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_residual_model",
+          "count": 2,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_model_predictions",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "worker_configuration",
+          "configured": true,
+          "setup_script": "scripts/setup-materials.sh",
+          "physical_accuracy_established": false
+        }
+      ]
+    },
+    {
+      "id": "recursive_research",
+      "title": "Retain hypotheses, next experiments and recursive stopping decisions",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "models"
+      ],
+      "operations": [
+        "propose_model_experiments",
+        "evaluate_hypothesis",
+        "compare_candidates",
+        "rank_material_candidates",
+        "advance_material_research",
+        "advance_development_trial"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/research.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/discovery.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/development_trials.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "propose_model_experiments",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_hypothesis",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compare_candidates",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "rank_material_candidates",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "advance_material_research",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "advance_development_trial",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "research_iteration",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "model_experiment_proposal",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "discovery_decision",
+          "count": 6,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "development_trial_iteration",
+          "count": 1,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "confirmation_contracts",
+      "title": "Freeze candidates, exclude inspected lots and evaluate exact physical scopes",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "models"
+      ],
+      "operations": [
+        "evaluate_qualification",
+        "evaluate_process_window",
+        "export_transfer_package",
+        "build_material_handoff",
+        "assess_material_substitution"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/material_handoff.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_qualification",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_process_window",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "export_transfer_package",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "build_material_handoff",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "assess_material_substitution",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "confirmation_plan",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "qualification_evaluation",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "release_decision",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_handoff",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_substitution_assessment",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "physical_campaign",
+      "title": "Qualify a selected real part, grade, process and application",
+      "priority": 2,
+      "status": "awaiting_evidence",
+      "dependencies": [
+        "measurement_ingestion",
+        "confirmation_contracts"
+      ],
+      "operations": [],
+      "blockers": [
+        "Bind exact service limits, geometry, grade/lot revisions, machine/tool/recipe, measurement capability and untouched physical confirmation lots.",
+        "Retained physical declarations and accepted dispositions do not authenticate experiments or confer regulatory certification."
+      ],
+      "evidence": [
+        {
+          "type": "retained_records",
+          "kind": "application_profile",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "qualification_plan",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "inspection",
+          "count": 30,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "observation",
+          "count": 28,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "release_decision",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "extended_processes",
+      "title": "Compile route-specific forms, mechanisms and intermediate genealogy",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "scientific_compiler"
+      ],
+      "operations": [
+        "compile_manufacturing_plan"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/processes.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_manufacturing_plan",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_profile",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "process_route",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "intermediate",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "multilayer_continuous",
+      "title": "Preserve layer interfaces, continuous runs and production segments",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "extended_processes"
+      ],
+      "operations": [
+        "assess_material_efficiency"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/processes.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "assess_material_efficiency",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_architecture",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "continuous_run",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "production_segment",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "formulation_design",
+      "title": "Search bounded formulations and source-linked molecular candidates",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "scientific_compiler"
+      ],
+      "operations": [
+        "propose_formulations",
+        "propose_molecular_designs"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/design.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "propose_formulations",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "propose_molecular_designs",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "design_space",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "price_snapshot",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "parameterized_physics",
+      "title": "Evaluate source-linked rheology, PVT, thermal, cure and stretch baselines",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts"
+      ],
+      "operations": [
+        "evaluate_viscosity",
+        "evaluate_pvt",
+        "simulate_thermal_history",
+        "simulate_cure_kinetics",
+        "estimate_stretch_thickness"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/physics.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_viscosity",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_pvt",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "simulate_thermal_history",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "simulate_cure_kinetics",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "estimate_stretch_thickness",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "physics_model",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "physics_result",
+          "count": 1,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "portable_packages",
+      "title": "Export immutable records and original artifact bytes in one purpose-scoped package",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts"
+      ],
+      "operations": [
+        "export_material_package"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/packages.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "export_material_package",
+          "registered": true
+        }
+      ]
+    },
+    {
+      "id": "continuum_solver",
+      "title": "Bind a separately selected molding or multiphysics solver",
+      "priority": 2,
+      "status": "awaiting_binding",
+      "dependencies": [
+        "extended_processes",
+        "geometry_views"
+      ],
+      "operations": [],
+      "blockers": [
+        "Select an applicable solver, executable adapter, constitutive data, geometry/mesh and boundary conditions; route contracts do not solve polymer flow."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "read_only_gateway",
+      "title": "Read retained exports and bounded OPC UA observations",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "measurement_ingestion"
+      ],
+      "operations": [
+        "ingest_gateway_export",
+        "read_opcua",
+        "close_acquisition"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/gateway.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "ingest_gateway_export",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "read_opcua",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "close_acquisition",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "interface_capability",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "signal_definition",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "acquisition_session",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "live_gateway_binding",
+      "title": "Bind the selected physical machine or instrument",
+      "priority": 2,
+      "status": "awaiting_binding",
+      "dependencies": [
+        "read_only_gateway"
+      ],
+      "operations": [],
+      "blockers": [
+        "No selected live controller endpoint, credentials or signal/calibration map is supplied; current acquisition is local/read-only test capability.",
+        "Bind the actual controller revision, supported protocol, source semantics, units, timestamp policy and environment credential names."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "bounded_commands",
+      "title": "Supervise external advice without replacing machine control",
+      "priority": 3,
+      "status": "awaiting_binding",
+      "dependencies": [
+        "models",
+        "live_gateway_binding"
+      ],
+      "operations": [
+        "recommend_adjustment",
+        "apply_machine_change"
+      ],
+      "blockers": [
+        "apply_machine_change is a registered denial; no machine-write adapter is implemented.",
+        "A future supported interface needs exact set-point mapping, bounded envelope, responsible authorization, acknowledgment and rollback semantics; controller safety loops remain authoritative."
+      ],
+      "evidence": [
+        {
+          "type": "operation_registration",
+          "name": "recommend_adjustment",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "apply_machine_change",
+          "registered": true
+        }
+      ]
+    },
+    {
+      "id": "application_interfaces",
+      "title": "Bind loads, environmental exposure, interfaces and exact configuration claims",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "geometry_views",
+        "confirmation_contracts"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "application_profile",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "interface_revision",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "load_case",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "build_configuration",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "change_assessment",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "sku_economics",
+      "title": "Evaluate exact SKUs, tooling, yield, contribution and cash assumptions",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "application_interfaces"
+      ],
+      "operations": [
+        "assess_manufacturability",
+        "evaluate_quote"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "assess_manufacturability",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_quote",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "sku_configuration",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "tooling_option",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "cost_snapshot",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "offer_revision",
+          "count": 1,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "market_accounts",
+      "title": "Retain account/site identity, demand stage, alternatives and static material-flow scenarios",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "source_claims",
+        "sku_economics"
+      ],
+      "operations": [
+        "import_supply_geojson",
+        "evaluate_supply_scenario",
+        "assess_material_supply"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/supply.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/supply_flow.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "import_supply_geojson",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_supply_scenario",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "assess_material_supply",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "market_account",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "demand_evidence",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "supplier_alternative",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "trade_flow_evidence",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_flow_snapshot",
+          "count": 2,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "supply_scenario",
+          "count": 2,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "supply_geo_context",
+          "count": 1,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "supply_evaluation",
+          "count": 4,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "material_supply_assessment",
+          "count": 6,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "Assess source-backed applicant/site/call criteria and prevent cost double counting",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "market_accounts"
+      ],
+      "operations": [
+        "evaluate_funding"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "evaluate_funding",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "funding_assessment",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "services_shipments_chemicals",
+      "title": "Record service evidence, logistics roles and chemical declaration limits",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "application_interfaces",
+        "source_claims"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/lifecycle.py",
+          "present": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "service_work_order",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "shipment_evidence",
+          "count": 0,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "chemical_declaration",
+          "count": 0,
+          "authenticity_established": false
+        }
+      ]
+    },
+    {
+      "id": "evidence_rights",
+      "title": "Propagate declared data-use limits and enforce artifact transformation purposes",
+      "priority": 0,
+      "status": "available",
+      "dependencies": [
+        "raw_artifacts",
+        "source_claims"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/ledger.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/artifacts.py",
+          "present": true
+        },
+        {
+          "type": "boundary",
+          "value": "Local purpose checks and inherited metadata are not authentication, tenancy or a legal-rights determination."
+        }
+      ]
+    },
+    {
+      "id": "workflow_dag",
+      "title": "Compile unified computational programs and retain dependency attempts",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "scientific_compiler"
+      ],
+      "operations": [
+        "compile_computational_program",
+        "require_program_result"
+      ],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/workflows.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/programs.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "polyforge/catalog.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "tests/test_workflows.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "tests/test_programs.py",
+          "present": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "compile_computational_program",
+          "registered": true
+        },
+        {
+          "type": "operation_registration",
+          "name": "require_program_result",
+          "registered": true
+        },
+        {
+          "type": "retained_records",
+          "kind": "workflow_plan",
+          "count": 10,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "workflow_run",
+          "count": 8,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "computational_program",
+          "count": 3,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "program_compilation",
+          "count": 3,
+          "authenticity_established": false
+        },
+        {
+          "type": "retained_records",
+          "kind": "program_result_check",
+          "count": 23,
+          "authenticity_established": false
+        },
+        {
+          "type": "dedicated_surface",
+          "compile": "POST /api/workflows/compile",
+          "submit": "POST /api/workflows"
+        }
+      ]
+    },
+    {
+      "id": "mcp_interoperability",
+      "title": "Expose the evidence and operation contracts through local MCP",
+      "priority": 1,
+      "status": "available",
+      "dependencies": [
+        "evidence_index",
+        "workflow_dag"
+      ],
+      "operations": [],
+      "blockers": [],
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "polyforge/mcp.py",
+          "present": true
+        },
+        {
+          "type": "implementation",
+          "path": "tests/test_mcp.py",
+          "present": true
+        },
+        {
+          "type": "boundary",
+          "value": "A local stdio interface is not a connected NCP, State-Ledger, GaugeLink or Industrial Twin deployment."
+        }
+      ]
+    },
+    {
+      "id": "shared_auth_deployment",
+      "title": "Optional authenticated shared deployment and tenant enforcement",
+      "priority": 3,
+      "status": "not_selected",
+      "dependencies": [
+        "evidence_rights",
+        "mcp_interoperability"
+      ],
+      "operations": [],
+      "blockers": [
+        "The selected runtime is a single-owner loopback service; shared identity, roles, tenancy, deployment and credential operations require a separate selected deployment contract."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "polymer_archive",
+      "title": "Assign a concrete role to the Polymer archive",
+      "priority": 3,
+      "status": "not_selected",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [
+        "The archive exceeds the 32 MiB transfer limit; exact source identity and a useful operation remain unassigned."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "fluid_archive",
+      "title": "Assign a concrete role to the fluid-simulation archive",
+      "priority": 3,
+      "status": "not_selected",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [
+        "The archive exceeds the 32 MiB transfer limit; exact model/identity is unassigned and cannot establish polymer molding capability."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "polymer_builder_reference",
+      "title": "Retain polymer-builder as an exploratory reference",
+      "priority": 3,
+      "status": "not_selected",
+      "dependencies": [],
+      "operations": [],
+      "blockers": [
+        "The supplied README explicitly calls its stretching demonstration unrealistic; no license was identified and it is not a default scientific backend."
+      ],
+      "evidence": []
+    }
+  ],
+  "design_inputs": [
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "13c61b68edb1244301738085730eeb52ce3bf2f7e0a900d7a3b35a6fe946b592",
+      "role": "design_input",
+      "runtime_instruction_authority": false
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895",
+      "role": "design_input",
+      "runtime_instruction_authority": false
+    }
+  ],
+  "directives": {
+    "identity": "POLYFORGE",
+    "superseded_identity": "POLY4GE",
+    "runner": "Bevy",
+    "evidence_authority": "POLYFORGE ledger",
+    "workspace": "existing isolated checkout",
+    "evidence_policy": "Preserve origin, unknowns and censored limits.",
+    "controller_policy": "External research/ML supervision does not replace controller safety or process loops."
+  },
+  "operation_names": [
+    "advance_development_trial",
+    "advance_material_research",
+    "analyze_cycles",
+    "analyze_density_temperature",
+    "analyze_diffusion_window",
+    "analyze_structure",
+    "analyze_trajectory",
+    "apply_machine_change",
+    "assess_development_trial",
+    "assess_manufacturability",
+    "assess_material_efficiency",
+    "assess_material_substitution",
+    "assess_material_supply",
+    "audit_implementation",
+    "audit_work_orders",
+    "benchmark_material_model",
+    "build_material_dataset",
+    "build_material_handoff",
+    "build_material_representation",
+    "build_polymer",
+    "build_polymer_topology",
+    "close_acquisition",
+    "compare_candidates",
+    "compile_campaign",
+    "compile_computational_program",
+    "compile_development_trial",
+    "compile_lab_protocol",
+    "compile_manufacturing_plan",
+    "compile_material_research",
+    "compile_thermal_md_protocol",
+    "create_benchmark_split",
+    "derive_curve_features",
+    "describe_polymer",
+    "estimate_stretch_thickness",
+    "evaluate_funding",
+    "evaluate_hypothesis",
+    "evaluate_process_window",
+    "evaluate_pvt",
+    "evaluate_qualification",
+    "evaluate_quote",
+    "evaluate_supply_scenario",
+    "evaluate_viscosity",
+    "export_material_package",
+    "export_transfer_package",
+    "fit_bayesian_process_model",
+    "fit_material_model",
+    "fit_material_residual_model",
+    "fit_process_model",
+    "import_benchmark_dataset",
+    "import_geometry",
+    "import_material_representation",
+    "import_supply_geojson",
+    "ingest_gateway_export",
+    "ingest_measurement_csv",
+    "normalize_observation",
+    "normalize_process_csv",
+    "predict_material_model",
+    "prepare_md",
+    "propose_composite_formulations",
+    "propose_experiments",
+    "propose_formulations",
+    "propose_model_experiments",
+    "propose_molecular_designs",
+    "rank_material_candidates",
+    "read_opcua",
+    "recommend_adjustment",
+    "reconcile_benchmark_dataset",
+    "register_claim",
+    "require_program_result",
+    "resolve_definition",
+    "revise_work_order",
+    "run_md",
+    "run_thermal_verification",
+    "search_evidence",
+    "simulate_cure",
+    "simulate_cure_kinetics",
+    "simulate_thermal_history",
+    "transform_materials",
+    "validate_formulation",
+    "verify_requirement"
+  ],
+  "scientific_backends": [
+    {
+      "name": "PolyMetriX",
+      "version": "0.2.0",
+      "installed": true,
+      "registered": true,
+      "operations": [
+        "describe_polymer"
+      ],
+      "worker_operations": [
+        "describe_polymer"
+      ],
+      "adapter_registered": true,
+      "worker_revision": "0.1.0",
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    },
+    {
+      "name": "PolyConstruct",
+      "version": "1.0",
+      "installed": true,
+      "registered": true,
+      "operations": [
+        "build_polymer",
+        "build_polymer_topology"
+      ],
+      "component_versions": {
+        "PolyConf": "1.0",
+        "PolyTop": "1.0"
+      },
+      "worker_operations": [
+        "build_polymer",
+        "build_polymer_topology"
+      ],
+      "adapter_registered": true,
+      "worker_revision": "0.1.0",
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    },
+    {
+      "name": "COSMolKit",
+      "version": "0.5.0",
+      "installed": true,
+      "registered": true,
+      "operations": [
+        "analyze_structure"
+      ],
+      "worker_operations": [
+        "analyze_structure"
+      ],
+      "adapter_registered": true,
+      "worker_revision": "0.1.0",
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    },
+    {
+      "name": "molrs",
+      "version": "0.19.0",
+      "installed": true,
+      "registered": true,
+      "operations": [
+        "analyze_trajectory"
+      ],
+      "worker_operations": [
+        "analyze_trajectory"
+      ],
+      "adapter_registered": true,
+      "worker_revision": "0.1.0",
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    },
+    {
+      "name": "GROMACS",
+      "version": "2025.2-Debian_2025.2_1",
+      "installed": true,
+      "registered": true,
+      "operations": [
+        "prepare_md",
+        "run_md",
+        "run_thermal_verification"
+      ],
+      "worker_operations": [
+        "prepare_md",
+        "run_md",
+        "verify_thermal_npt"
+      ],
+      "adapter_registered": true,
+      "worker_revision": "0.1.0",
+      "worker_code_sha256": "dc9c7008b95049ba41172567c394d4de9fb6f292fba48a1a95059fc05738d980"
+    }
+  ],
+  "status_counts": {
+    "available": 32,
+    "superseded": 1,
+    "awaiting_evidence": 1,
+    "awaiting_binding": 3,
+    "not_selected": 4
+  },
+  "workspace_record_counts": {
+    "adjustment_envelope": 1,
+    "application_profile": 1,
+    "assembly": 1,
+    "bayesian_model": 1,
+    "benchmark_dataset": 3,
+    "benchmark_result": 9,
+    "benchmark_split": 3,
+    "campaign": 1,
+    "change_proposal": 2,
+    "claim": 1,
+    "compiled_plan": 1,
+    "composite_design_proposal": 1,
+    "composite_design_space": 1,
+    "computational_program": 3,
+    "cost_snapshot": 1,
+    "cycle": 27,
+    "cycle_analysis": 1,
+    "dataset_snapshot": 1,
+    "density_temperature_analysis": 1,
+    "descriptor_result": 1,
+    "design_proposal": 1,
+    "design_space": 1,
+    "development_platform_demo": 1,
+    "development_trial_assessment": 2,
+    "development_trial_iteration": 1,
+    "development_trial_plan": 1,
+    "development_trial_protocol": 1,
+    "diffusion_window_analysis": 1,
+    "discovery_compilation": 6,
+    "discovery_decision": 6,
+    "discovery_demo": 1,
+    "discovery_ir": 6,
+    "discovery_spec": 4,
+    "engine_demo": 1,
+    "evidence_artifact": 96,
+    "feature_schema": 1,
+    "formulation_revision": 30,
+    "grade": 5,
+    "hypothesis": 1,
+    "hypothesis_assessment": 1,
+    "implementation_audit": 1,
+    "inspection": 30,
+    "job": 65,
+    "job_event": 195,
+    "lot": 8,
+    "machine": 1,
+    "manufacturing_demo": 1,
+    "manufacturing_plan": 1,
+    "material": 9,
+    "material_dataset": 6,
+    "material_definition": 31,
+    "material_feature_table": 17,
+    "material_flow_snapshot": 2,
+    "material_handoff": 1,
+    "material_lab_demo": 1,
+    "material_model": 6,
+    "material_profile": 1,
+    "material_representation": 3,
+    "material_residual_model": 2,
+    "material_supply_assessment": 6,
+    "md_preparation": 2,
+    "md_simulation": 1,
+    "measurement_import": 1,
+    "model_experiment_proposal": 1,
+    "molecular_analysis": 1,
+    "observation": 28,
+    "offer_revision": 1,
+    "operation_result": 1,
+    "package_export": 4,
+    "part": 2,
+    "physics_model": 1,
+    "physics_result": 1,
+    "platform_demo": 1,
+    "process_model": 2,
+    "process_route": 1,
+    "program_compilation": 3,
+    "program_demo": 1,
+    "program_result_check": 23,
+    "proposal": 1,
+    "qualification_evaluation": 1,
+    "qualification_plan": 1,
+    "quote_assessment": 1,
+    "recipe": 1,
+    "research_question": 1,
+    "research_table_benchmark": 2,
+    "research_table_import": 2,
+    "scene_geometry": 3,
+    "simulation": 1,
+    "sku_configuration": 1,
+    "source": 11,
+    "supply_demo": 1,
+    "supply_evaluation": 4,
+    "supply_geo_context": 1,
+    "supply_scenario": 2,
+    "thermal_md_protocol": 1,
+    "thermal_md_verification": 1,
+    "tool": 1,
+    "tooling_option": 1,
+    "trade_flow_evidence": 1,
+    "transform_run": 1,
+    "work_order": 7,
+    "work_order_audit": 2,
+    "workflow_event": 108,
+    "workflow_plan": 10,
+    "workflow_run": 8
+  },
+  "work_order_audit": {
+    "schema": "polyforge.work_order_audit/0.1",
+    "revision": "polyforge.governance/0.1",
+    "orders": [
+      {
+        "work_order_id": "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+        "name": "Housing research run 1 \u00b7 synthetic",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "superseded",
+        "supersedes": null,
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:af994751-344f-4ad3-806f-65fd937a5cc3",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:af994751-344f-4ad3-806f-65fd937a5cc3"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:18a39cde-513e-4f81-8057-ffc7b20f57bf",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:18a39cde-513e-4f81-8057-ffc7b20f57bf"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:d1839afb-75da-41af-925c-dc1230f37b59",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:d1839afb-75da-41af-925c-dc1230f37b59"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:6b6f8f3b-1153-43d1-9bc0-562bc0548915",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:6b6f8f3b-1153-43d1-9bc0-562bc0548915"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:dd5e7bb0-8987-4cdf-aa1e-87e7a1825e4a",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:dd5e7bb0-8987-4cdf-aa1e-87e7a1825e4a"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:3e36a6f2-0722-4743-8661-fa1ce221adf4",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:3e36a6f2-0722-4743-8661-fa1ce221adf4"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:5feca719-645d-4a35-b169-0396f49e340c",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:5feca719-645d-4a35-b169-0396f49e340c"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:89320377-22c2-4dcf-9c8a-38fa1671d005",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:89320377-22c2-4dcf-9c8a-38fa1671d005"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:9178bb06-90e6-4efa-ae15-be2153ae43ef",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:b30bfca6-873e-4289-8f52-4e4f2de4ef23",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:78761cf5-1702-4994-9d11-4f5552bddc1a",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:d88872f0-4a61-4b1d-874c-2f32720ac464",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:c6885cbd-9a8e-4474-9c61-f44b3e96ba24",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:8bbad134-9034-4138-b617-5ac092d07d5e",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:24f4e59f-0a74-446d-bc3c-1b37d72c07de",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:326546b5-77a2-408a-a9b0-e3283814551b",
+              "work_order:9b5951ab-7297-4785-b7b3-01818c136703"
+            ]
+          }
+        ],
+        "audit_status": "missing_data",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 8,
+        "cycle_outcomes": {
+          "completed": 7,
+          "rejected": 1
+        },
+        "completed_cycle_output_estimate": 7,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [
+          {
+            "record_id": "inspection:9178bb06-90e6-4efa-ae15-be2153ae43ef",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:b30bfca6-873e-4289-8f52-4e4f2de4ef23",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:78761cf5-1702-4994-9d11-4f5552bddc1a",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:d88872f0-4a61-4b1d-874c-2f32720ac464",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:c6885cbd-9a8e-4474-9c61-f44b3e96ba24",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:8bbad134-9034-4138-b617-5ac092d07d5e",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:24f4e59f-0a74-446d-bc3c-1b37d72c07de",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:326546b5-77a2-408a-a9b0-e3283814551b",
+            "field": "conditions"
+          }
+        ],
+        "missing_data_count": 8,
+        "evidence_ids": [
+          "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "cycle:af994751-344f-4ad3-806f-65fd937a5cc3",
+          "cycle:18a39cde-513e-4f81-8057-ffc7b20f57bf",
+          "cycle:d1839afb-75da-41af-925c-dc1230f37b59",
+          "cycle:6b6f8f3b-1153-43d1-9bc0-562bc0548915",
+          "cycle:dd5e7bb0-8987-4cdf-aa1e-87e7a1825e4a",
+          "cycle:3e36a6f2-0722-4743-8661-fa1ce221adf4",
+          "cycle:5feca719-645d-4a35-b169-0396f49e340c",
+          "cycle:89320377-22c2-4dcf-9c8a-38fa1671d005",
+          "inspection:9178bb06-90e6-4efa-ae15-be2153ae43ef",
+          "inspection:b30bfca6-873e-4289-8f52-4e4f2de4ef23",
+          "inspection:78761cf5-1702-4994-9d11-4f5552bddc1a",
+          "inspection:d88872f0-4a61-4b1d-874c-2f32720ac464",
+          "inspection:c6885cbd-9a8e-4474-9c61-f44b3e96ba24",
+          "inspection:8bbad134-9034-4138-b617-5ac092d07d5e",
+          "inspection:24f4e59f-0a74-446d-bc3c-1b37d72c07de",
+          "inspection:326546b5-77a2-408a-a9b0-e3283814551b"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff",
+        "name": "Housing research run 2 \u00b7 synthetic",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "superseded",
+        "supersedes": null,
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:ff12c820-f829-476a-8835-975392a3ed99",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:5a112eba-a39c-4873-a398-6c2409f90288",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:5a112eba-a39c-4873-a398-6c2409f90288"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:c5ce177a-b2fb-4362-bc0a-e0f2c665547c",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:c5ce177a-b2fb-4362-bc0a-e0f2c665547c"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:c14bbffb-8ef4-4b5a-8952-ffa123aa8900",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:c14bbffb-8ef4-4b5a-8952-ffa123aa8900"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:5ea2db81-ec04-4208-945c-b6cf78b31c2a",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:5ea2db81-ec04-4208-945c-b6cf78b31c2a"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:3ce25dac-d113-404e-ae17-35160cfa57ac",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:3ce25dac-d113-404e-ae17-35160cfa57ac"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:ace0f1f5-82b4-42bc-9cc0-18261b9919a3",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:ace0f1f5-82b4-42bc-9cc0-18261b9919a3"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:162b2b07-eea8-4147-96b2-b6cbf5aa6cdd",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:162b2b07-eea8-4147-96b2-b6cbf5aa6cdd"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:20f32c48-897d-4258-b270-2c54cd7a2bed",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:20f32c48-897d-4258-b270-2c54cd7a2bed"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:0b10ed64-5757-4b4f-bc64-5b8142d0e0d7",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:fc8d5219-dffb-413b-bef4-b2cd9232d2f7",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:a71d019f-4c46-4398-a935-1609e618b5b6",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:83b5d1d9-4582-48df-bde6-2e69f6f229fe",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:c195a64f-e8e4-4d7a-ae02-2fe98193d8c5",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:1e379e37-fff3-424c-9659-5de7fb04a948",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:ab4d7874-bda6-49a6-88de-daca1b39067c",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:2581b4c2-9f5d-498b-8725-00538247d9e2",
+              "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff"
+            ]
+          }
+        ],
+        "audit_status": "missing_data",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 8,
+        "cycle_outcomes": {
+          "completed": 7,
+          "rejected": 1
+        },
+        "completed_cycle_output_estimate": 7,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [
+          {
+            "record_id": "cycle:5ea2db81-ec04-4208-945c-b6cf78b31c2a",
+            "field": "actuals.melt_temperature"
+          },
+          {
+            "record_id": "inspection:0b10ed64-5757-4b4f-bc64-5b8142d0e0d7",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:fc8d5219-dffb-413b-bef4-b2cd9232d2f7",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:a71d019f-4c46-4398-a935-1609e618b5b6",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:83b5d1d9-4582-48df-bde6-2e69f6f229fe",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:c195a64f-e8e4-4d7a-ae02-2fe98193d8c5",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:1e379e37-fff3-424c-9659-5de7fb04a948",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:ab4d7874-bda6-49a6-88de-daca1b39067c",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:2581b4c2-9f5d-498b-8725-00538247d9e2",
+            "field": "conditions"
+          }
+        ],
+        "missing_data_count": 9,
+        "evidence_ids": [
+          "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:ff12c820-f829-476a-8835-975392a3ed99",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "cycle:5a112eba-a39c-4873-a398-6c2409f90288",
+          "cycle:c5ce177a-b2fb-4362-bc0a-e0f2c665547c",
+          "cycle:c14bbffb-8ef4-4b5a-8952-ffa123aa8900",
+          "cycle:5ea2db81-ec04-4208-945c-b6cf78b31c2a",
+          "cycle:3ce25dac-d113-404e-ae17-35160cfa57ac",
+          "cycle:ace0f1f5-82b4-42bc-9cc0-18261b9919a3",
+          "cycle:162b2b07-eea8-4147-96b2-b6cbf5aa6cdd",
+          "cycle:20f32c48-897d-4258-b270-2c54cd7a2bed",
+          "inspection:0b10ed64-5757-4b4f-bc64-5b8142d0e0d7",
+          "inspection:fc8d5219-dffb-413b-bef4-b2cd9232d2f7",
+          "inspection:a71d019f-4c46-4398-a935-1609e618b5b6",
+          "inspection:83b5d1d9-4582-48df-bde6-2e69f6f229fe",
+          "inspection:c195a64f-e8e4-4d7a-ae02-2fe98193d8c5",
+          "inspection:1e379e37-fff3-424c-9659-5de7fb04a948",
+          "inspection:ab4d7874-bda6-49a6-88de-daca1b39067c",
+          "inspection:2581b4c2-9f5d-498b-8725-00538247d9e2"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38",
+        "name": "Housing research run 3 \u00b7 synthetic",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "superseded",
+        "supersedes": null,
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:995a7d61-809c-4ab2-8ec0-a7f02d1f08de",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:3b979a34-9257-43ed-88d0-51d4b3af3200",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:3b979a34-9257-43ed-88d0-51d4b3af3200"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:fe87caf8-230f-478c-8768-593c11e3cb1a",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:fe87caf8-230f-478c-8768-593c11e3cb1a"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:ccffb8f9-7af3-42d2-9add-2a3d09c39bb6",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:ccffb8f9-7af3-42d2-9add-2a3d09c39bb6"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:b1a2ebd2-cce6-4fb7-858b-353281e4b150",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:b1a2ebd2-cce6-4fb7-858b-353281e4b150"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:d4f8a6ce-c90f-4823-b1fd-84f79ab98d3f",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:d4f8a6ce-c90f-4823-b1fd-84f79ab98d3f"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:3786b531-130c-4d78-8773-9a9cfa036050",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:3786b531-130c-4d78-8773-9a9cfa036050"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:cfa095c5-8d88-4bbb-9ff4-313a195cbec4",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:cfa095c5-8d88-4bbb-9ff4-313a195cbec4"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:f8af78e5-87d8-4c39-879c-8c37a6fec0e8",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:f8af78e5-87d8-4c39-879c-8c37a6fec0e8"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:9fa653c6-cca7-4d50-9f4f-e81d9fd7f2f8",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:a76ecf94-5706-4c03-9f63-7621e7540142",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:4bf319a2-426e-4658-8b38-844fc595401b",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:50700521-d399-4817-86ce-325f62c8e8d9",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:7b77f10d-e327-487b-b3c1-7bd93118b09c",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:df9bd484-9d8d-488a-a011-933b61827874",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:56c824f3-2d63-44f4-a153-9ff0a22d19a1",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:d7de770e-c2c5-445f-9216-9600af73b2f3",
+              "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38"
+            ]
+          }
+        ],
+        "audit_status": "missing_data",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 8,
+        "cycle_outcomes": {
+          "completed": 7,
+          "rejected": 1
+        },
+        "completed_cycle_output_estimate": 7,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [
+          {
+            "record_id": "inspection:9fa653c6-cca7-4d50-9f4f-e81d9fd7f2f8",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:a76ecf94-5706-4c03-9f63-7621e7540142",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:4bf319a2-426e-4658-8b38-844fc595401b",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:50700521-d399-4817-86ce-325f62c8e8d9",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:7b77f10d-e327-487b-b3c1-7bd93118b09c",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:df9bd484-9d8d-488a-a011-933b61827874",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:56c824f3-2d63-44f4-a153-9ff0a22d19a1",
+            "field": "conditions"
+          },
+          {
+            "record_id": "inspection:d7de770e-c2c5-445f-9216-9600af73b2f3",
+            "field": "conditions"
+          }
+        ],
+        "missing_data_count": 8,
+        "evidence_ids": [
+          "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:995a7d61-809c-4ab2-8ec0-a7f02d1f08de",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "cycle:3b979a34-9257-43ed-88d0-51d4b3af3200",
+          "cycle:fe87caf8-230f-478c-8768-593c11e3cb1a",
+          "cycle:ccffb8f9-7af3-42d2-9add-2a3d09c39bb6",
+          "cycle:b1a2ebd2-cce6-4fb7-858b-353281e4b150",
+          "cycle:d4f8a6ce-c90f-4823-b1fd-84f79ab98d3f",
+          "cycle:3786b531-130c-4d78-8773-9a9cfa036050",
+          "cycle:cfa095c5-8d88-4bbb-9ff4-313a195cbec4",
+          "cycle:f8af78e5-87d8-4c39-879c-8c37a6fec0e8",
+          "inspection:9fa653c6-cca7-4d50-9f4f-e81d9fd7f2f8",
+          "inspection:a76ecf94-5706-4c03-9f63-7621e7540142",
+          "inspection:4bf319a2-426e-4658-8b38-844fc595401b",
+          "inspection:50700521-d399-4817-86ce-325f62c8e8d9",
+          "inspection:7b77f10d-e327-487b-b3c1-7bd93118b09c",
+          "inspection:df9bd484-9d8d-488a-a011-933b61827874",
+          "inspection:56c824f3-2d63-44f4-a153-9ff0a22d19a1",
+          "inspection:d7de770e-c2c5-445f-9216-9600af73b2f3"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:bdba5518-ea29-4eac-b559-767ec21ffbd1",
+        "name": "Housing research run 1 \u00b7 synthetic \u00b7 reviewed 0.3",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "current",
+        "supersedes": "work_order:9b5951ab-7297-4785-b7b3-01818c136703",
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          }
+        ],
+        "audit_status": "context_consistent",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 0,
+        "cycle_outcomes": {},
+        "completed_cycle_output_estimate": 0,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [],
+        "missing_data_count": 0,
+        "evidence_ids": [
+          "work_order:bdba5518-ea29-4eac-b559-767ec21ffbd1",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:5a7ef36a-a76e-49c1-ad25-d6bdcaaf037d",
+        "name": "Housing research run 2 \u00b7 synthetic \u00b7 reviewed 0.3",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "current",
+        "supersedes": "work_order:058dae9f-9066-4f14-a93e-fcdb41486bff",
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:ff12c820-f829-476a-8835-975392a3ed99",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          }
+        ],
+        "audit_status": "context_consistent",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 0,
+        "cycle_outcomes": {},
+        "completed_cycle_output_estimate": 0,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [],
+        "missing_data_count": 0,
+        "evidence_ids": [
+          "work_order:5a7ef36a-a76e-49c1-ad25-d6bdcaaf037d",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:ff12c820-f829-476a-8835-975392a3ed99",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:e823cb2f-a501-40ae-8422-9e856e052618",
+        "name": "Housing research run 3 \u00b7 synthetic \u00b7 reviewed 0.3",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "current",
+        "supersedes": "work_order:15a6c55d-ac27-4ff9-b98c-aee6b81d7e38",
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:995a7d61-809c-4ab2-8ec0-a7f02d1f08de",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          }
+        ],
+        "audit_status": "context_consistent",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 0,
+        "cycle_outcomes": {},
+        "completed_cycle_output_estimate": 0,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [],
+        "missing_data_count": 0,
+        "evidence_ids": [
+          "work_order:e823cb2f-a501-40ae-8422-9e856e052618",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:995a7d61-809c-4ab2-8ec0-a7f02d1f08de",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758"
+        ],
+        "machine_write_enabled": false
+      },
+      {
+        "work_order_id": "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+        "name": "Synthetic instrumented-reference trial",
+        "nature": "synthetic",
+        "operating_status": "planned",
+        "revision_status": "current",
+        "supersedes": null,
+        "checks": [
+          {
+            "code": "assembly_part",
+            "status": "pass",
+            "detail": "The produced part must belong to the exact assembly.",
+            "record_ids": [
+              "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_part",
+            "status": "pass",
+            "detail": "The tool must make this part revision.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "tool_process",
+            "status": "pass",
+            "detail": "Tool and part process routes must match.",
+            "record_ids": [
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "recipe_bindings",
+            "status": "pass",
+            "detail": "The prescribed recipe must bind the same machine and tool.",
+            "record_ids": [
+              "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1"
+            ]
+          },
+          {
+            "code": "machine_process",
+            "status": "pass",
+            "detail": "The machine declaration must include the part process.",
+            "record_ids": [
+              "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+              "part:9a973705-4101-4ed4-812b-2de4f05989fa"
+            ]
+          },
+          {
+            "code": "lot_grade",
+            "status": "pass",
+            "detail": "The lot must have the exact part grade.",
+            "record_ids": [
+              "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+              "grade:c9048550-d929-444b-9d68-72965c8e0531"
+            ]
+          },
+          {
+            "code": "order_origin",
+            "status": "pass",
+            "detail": "Order origin must be explicit.",
+            "record_ids": []
+          },
+          {
+            "code": "planned_target",
+            "status": "pass",
+            "detail": "The target is a positive planned part quantity.",
+            "record_ids": []
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7"
+            ]
+          },
+          {
+            "code": "cycle_origin",
+            "status": "pass",
+            "detail": "Cycle and work-order origins must match.",
+            "record_ids": [
+              "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "cycle_outcome",
+            "status": "pass",
+            "detail": "Interrupted/rejected outcomes remain distinct from completed cycles.",
+            "record_ids": [
+              "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:b71c700a-b743-46c2-a294-3e571c9e95aa",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          },
+          {
+            "code": "inspection_origin",
+            "status": "pass",
+            "detail": "Inspection and order origins must match.",
+            "record_ids": [
+              "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd",
+              "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03"
+            ]
+          }
+        ],
+        "audit_status": "missing_data",
+        "grade_origin": {
+          "grade_id": "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "nature": "synthetic",
+          "material_nature": "synthetic",
+          "supplier": "Fictional supplier \u2014 no commercial grade claim",
+          "specification_revision": "synthetic/1",
+          "authenticity_established": false
+        },
+        "declared_context_origins": {
+          "machine": "synthetic",
+          "lot": "synthetic",
+          "grade": "synthetic",
+          "material": "synthetic"
+        },
+        "target_quantity": 8,
+        "target_basis": "planned_parts",
+        "cycle_count": 3,
+        "cycle_outcomes": {
+          "completed": 2,
+          "rejected": 1
+        },
+        "completed_cycle_output_estimate": 2,
+        "output_estimate_unit": "nominal_cavity_opportunities",
+        "output_estimate_assumptions": "Completed-cycle count \u00d7 declared cavity count; cavity fill, scrap and acceptance are unestablished.",
+        "accepted_quality_quantity": null,
+        "quality_acceptance_established": false,
+        "missing_data": [
+          {
+            "record_id": "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+            "field": "actuals.cycle_time"
+          },
+          {
+            "record_id": "inspection:b71c700a-b743-46c2-a294-3e571c9e95aa",
+            "field": "uncensored_value",
+            "state": "censored"
+          }
+        ],
+        "missing_data_count": 2,
+        "evidence_ids": [
+          "work_order:897f3a97-04f3-4d5f-8b09-6f10767aad03",
+          "assembly:d2244718-6e5d-4c7f-843a-06b6c399d23c",
+          "part:9a973705-4101-4ed4-812b-2de4f05989fa",
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+          "tool:ad775646-5b0b-4ae4-83aa-9e5524fa31c1",
+          "recipe:fcb1229c-a7d0-48ef-98c6-96023c7996db",
+          "lot:a9b133c0-2468-4e50-8d7c-4c29429b0a5b",
+          "grade:c9048550-d929-444b-9d68-72965c8e0531",
+          "material:6d7db0f5-b451-4753-934d-83138a509758",
+          "cycle:e9da685f-c6f9-44a3-a8e7-db299693f85e",
+          "cycle:18d92d54-9e12-4cc2-95e6-f53fe9ffcda7",
+          "cycle:cf844722-3e3d-4223-ac4e-0c7b7230b3bb",
+          "inspection:84280d7c-2a72-4c9b-b854-8258cef7e4ce",
+          "inspection:501eb3a9-ba2c-4bb1-a165-577501667d78",
+          "inspection:fa649e14-09c6-45ba-9f53-404071b4a08b",
+          "inspection:b71c700a-b743-46c2-a294-3e571c9e95aa",
+          "inspection:e28dd638-9eb9-428d-8ae4-83a6314074c4",
+          "inspection:b2e38e80-2e6b-4380-9d93-658ed52ba0cd"
+        ],
+        "machine_write_enabled": false
+      }
+    ],
+    "summary": {
+      "order_count": 7,
+      "inconsistent_orders": 0,
+      "orders_with_missing_data": 4,
+      "superseded_orders": 3
+    },
+    "physical_authenticity_established": false,
+    "machine_write_enabled": false,
+    "policy": "Targets are plans; completed cycles supply a nominal cavity-output estimate, never an accepted-quality count."
+  },
+  "qualification": "NOT_ESTABLISHED_BY_AUDIT",
+  "physical_experiments_claimed": 0,
+  "machine_write_enabled": false,
+  "limitations": [
+    "Available means the listed software contracts or implementation surface is present; physical capability, authenticity and certification are separate.",
+    "The audit does not contact equipment, inspect credential values, check market demand, submit funding applications, or book transport."
+  ]
+}

@@ -1,0 +1,2017 @@
+{
+  "schema": "polyforge.retrofit_execution_report/0.1",
+  "recorded_at_utc": "2026-10-29T01:45:20.652198+00:00",
+  "firm_local_date": "2026-10-28",
+  "scope": "Actual read-only Modbus TCP software-server exchange, recorded synthetic LinuxCNC/ROS auxiliary controls and original user archive inventories. No physical machine/robot, auxiliary runtime, motion, supplier/customer contact or FPGA execution is established.",
+  "program_id": "computational_program:9b72f723-ea34-4d7a-8ca8-340f6af0da9f",
+  "run_id": "workflow_run:d1c8fe91-2be3-45c5-a849-fb0ae6d59f45",
+  "run_status": "succeeded",
+  "stage_count": 8,
+  "workflow_node_count": 16,
+  "outputs": {
+    "plan": {
+      "record_id": "retrofit_plan_assessment:22348030-0917-423e-93e6-f1f7168f5964",
+      "kind": "retrofit_plan_assessment",
+      "hash": "39f2f4b006c80f3289520e9028ac6ce9ecdd8f648b1942a2231955a968b8e13a"
+    },
+    "fixture": {
+      "record_id": "auxiliary_recording:9da6ee28-2120-4da8-951f-5226e90e5e9b",
+      "kind": "auxiliary_recording",
+      "hash": "4438a18eee1c8a3a5ce7537e340afb0531eedf0059ecc9224f24aa86e0ef1276"
+    },
+    "ros": {
+      "record_id": "auxiliary_recording:bd208cd4-4277-4746-897e-d9643761d363",
+      "kind": "auxiliary_recording",
+      "hash": "e9d4139fe446b89ae84fa3c68c2d09a2c8a1224b3290a6893dea5ed93381eec4"
+    },
+    "fixture_health": {
+      "record_id": "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+      "kind": "auxiliary_health_assessment",
+      "hash": "8e8232e580d31dbb5c1b6c76abaefad1aa3783874a3356cdf738df1e4d08018a"
+    },
+    "ros_health": {
+      "record_id": "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8",
+      "kind": "auxiliary_health_assessment",
+      "hash": "8b2bd95b88b517e95638edc19918e6f6e2cb73f9e982e7b10721ae2dcb39bb11"
+    },
+    "exceptions": {
+      "record_id": "retrofit_exception_report:4bd8d2df-6872-4ca1-9eed-64ac6f371ee9",
+      "kind": "retrofit_exception_report",
+      "hash": "8e1e57e8b48e6f6f6eea009a8f98566b5c5ac09650cfef0c11d92cda977b65d7"
+    },
+    "packet": {
+      "record_id": "retrofit_review_packet:33595b76-d10a-4788-8ae7-69ba92211069",
+      "kind": "retrofit_review_packet",
+      "hash": "fc284548928c70e1691f995f4939ec972fcb8d5ed4bec7e42c8ea52d98985b71"
+    },
+    "export": {
+      "record_id": "package_export:9d3d62fa-4fb3-4671-a710-7b59d9c4f171",
+      "kind": "package_export",
+      "hash": "3c8c453e81404f0e7cab51245a3bdd09aa0c50cb14286d5e9a63a0a3efeeff73"
+    }
+  },
+  "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+  "primary_machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+  "auxiliary_machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+  "source_archives": [
+    {
+      "artifact_id": "evidence_artifact:1a7ce03d-d9d6-40e6-ab91-5861dc13b1ab",
+      "audit_id": "engineering_source_audit:972dcf39-227f-405a-b9b8-82efb793e358",
+      "archive_sha256": "a1b9e4341fecf75da1fbda15c5e9fae3f2eacd469cf962d017a819427325e1a6",
+      "archive_filename": "composites-design-guide-master.zip",
+      "file_count": 159,
+      "expanded_bytes": 2773859,
+      "index_artifact_id": "evidence_artifact:74b8cc48-22db-48e5-8b69-483d7ccab7a9",
+      "index_sha256": "95ddf80afa9e4dbf432c161198e86abf2fc552e2264851932fd8cd400849c2a7",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false
+    },
+    {
+      "artifact_id": "evidence_artifact:8d26f528-4a3f-4485-b2ea-bfe2afa8bfb7",
+      "audit_id": "engineering_source_audit:5bf0b4f6-249d-4f1e-84c8-8f6fc4ce4e2d",
+      "archive_sha256": "6502fe1e5cfe6cadb8f23de38b27958c653cb7cda31b1876d63b711306c995b3",
+      "archive_filename": "moldgen-main.zip",
+      "file_count": 52,
+      "expanded_bytes": 365224,
+      "index_artifact_id": "evidence_artifact:536b7c2f-68a6-4354-85a1-eb2c422971db",
+      "index_sha256": "109653332bcee9c405e846d2b4cfcb0773723eab25c1091aaaf4f272c3453822",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false
+    },
+    {
+      "artifact_id": "evidence_artifact:04786862-7005-4a08-b28a-b2e2fd05526f",
+      "audit_id": "engineering_source_audit:aaced1f3-ccfc-43a1-9bca-ca6076b18234",
+      "archive_sha256": "83926d504ae5de19a4d186c4c86723cf21c9547deba5ea90e67100a1f416d986",
+      "archive_filename": "Openpoly_benchmark-main.zip",
+      "file_count": 26,
+      "expanded_bytes": 2240567,
+      "index_artifact_id": "evidence_artifact:0524041d-bd92-462c-b986-d90d0c3cc795",
+      "index_sha256": "b805af6fa12101e6399d6360347d2ceac0ed40e672c9d4a4f45405c8d877b121",
+      "runtime_instruction_authority": false,
+      "code_executed": false,
+      "imported_training_labels": false
+    }
+  ],
+  "openpoly_original_artifact_reused": true,
+  "recorded_program": {
+    "plan": {
+      "auxiliary_machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+      "checks": [
+        {
+          "code": "primary_controller_preserved",
+          "controller_revision": "unconfigured",
+          "status": "within"
+        },
+        {
+          "code": "auxiliary_target_distinct",
+          "machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+          "status": "within"
+        },
+        {
+          "code": "primary_read_interface",
+          "status": "within"
+        },
+        {
+          "code": "auxiliary_runtime_revision",
+          "status": "unresolved"
+        },
+        {
+          "code": "physical_equipment_binding",
+          "status": "unresolved"
+        },
+        {
+          "code": "recorded_export_formats",
+          "formats": [
+            "linuxcnc_status",
+            "ros2_joint_state"
+          ],
+          "status": "within"
+        }
+      ],
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "input_digest": "a447ee66e61b49f024b9217563a16cc09a8a74d4dd9db67832f01739e7ad142c",
+      "input_snapshot": {
+        "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa"
+      },
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "fc3a45fae51f349678fc091da4bb084d5149c015bf64130e4d6a5a9e890618ad",
+      "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+      "primary_controller_replacement_authorized": false,
+      "primary_controller_rewritten": false,
+      "primary_machine_id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "read_only_contract_supported": true,
+      "revision": "polyforge.retrofit/0.1",
+      "robot_motion_or_collision_model_bound": false,
+      "runtime_installation_claimed": false,
+      "schema": "polyforge.retrofit_plan_assessment/0.1",
+      "status": "hold_for_equipment_binding"
+    },
+    "fixture_health": {
+      "as_of": "2026-10-29T01:37:39.437928+00:00",
+      "channels": {
+        "fixture_a": {
+          "eligible_quality_count": 2,
+          "excluded_count": 1,
+          "max": 0.17453292519943295,
+          "max_abs_slew_per_s": 0.17453292519943295,
+          "mean": 0.08726646259971647,
+          "min": 0.0,
+          "rms": 0.12341341494884348,
+          "sample_count": 3,
+          "slew_intervals": [
+            {
+              "sample_index": 2,
+              "source_interval_s": 1.0,
+              "value": 0.17453292519943295
+            }
+          ],
+          "slew_time_basis": "declared_source_clock_relative",
+          "slew_unit": "rad/source_s",
+          "unit": "rad"
+        },
+        "fixture_x": {
+          "eligible_quality_count": 3,
+          "excluded_count": 0,
+          "max": 120.0,
+          "max_abs_slew_per_s": 110.0,
+          "mean": 76.66666666666667,
+          "min": 10.0,
+          "rms": 90.3696114115064,
+          "sample_count": 3,
+          "slew_intervals": [
+            {
+              "sample_index": 2,
+              "source_interval_s": 1.0,
+              "value": 110.0
+            },
+            {
+              "sample_index": 3,
+              "source_interval_s": 1.0,
+              "value": 20.0
+            }
+          ],
+          "slew_time_basis": "declared_source_clock_relative",
+          "slew_unit": "mm/source_s",
+          "unit": "mm"
+        }
+      },
+      "checks": [
+        {
+          "code": "capture_timestamp",
+          "receive_age_s": 2.0,
+          "sample_index": 1,
+          "status": "within"
+        },
+        {
+          "code": "source_freshness",
+          "limit_s": 30.0,
+          "sample_index": 1,
+          "status": "within",
+          "value_s": 2.1
+        },
+        {
+          "code": "capture_timestamp",
+          "receive_age_s": 1.0,
+          "sample_index": 2,
+          "status": "within"
+        },
+        {
+          "code": "source_freshness",
+          "limit_s": 30.0,
+          "sample_index": 2,
+          "status": "within",
+          "value_s": 1.1
+        },
+        {
+          "code": "source_interval",
+          "limit_s": 2.0,
+          "sample_index": 2,
+          "status": "within",
+          "value_s": 1.0
+        },
+        {
+          "code": "capture_timestamp",
+          "receive_age_s": 0.0,
+          "sample_index": 3,
+          "status": "within"
+        },
+        {
+          "code": "source_freshness",
+          "limit_s": 30.0,
+          "sample_index": 3,
+          "status": "within",
+          "value_s": 0.1
+        },
+        {
+          "code": "source_interval",
+          "limit_s": 2.0,
+          "sample_index": 3,
+          "status": "within",
+          "value_s": 1.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "lower_position_limit",
+          "limit": 0.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "mm",
+          "value": 10.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "upper_position_limit",
+          "limit": 100.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "mm",
+          "value": 10.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "lower_position_limit",
+          "limit": 0.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "mm",
+          "value": 120.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "upper_limit_breach",
+          "limit": 100.0,
+          "sample_index": 2,
+          "status": "breach",
+          "unit": "mm",
+          "value": 120.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "lower_position_limit",
+          "limit": 0.0,
+          "sample_index": 3,
+          "status": "within",
+          "unit": "mm",
+          "value": 100.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "upper_position_limit",
+          "limit": 100.0,
+          "sample_index": 3,
+          "status": "within",
+          "unit": "mm",
+          "value": 100.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "slew_limit_breach",
+          "limit": 50.0,
+          "sample_index": 2,
+          "status": "breach",
+          "unit": "mm/source_s",
+          "value": 110.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "source_time_slew_limit",
+          "limit": 50.0,
+          "sample_index": 3,
+          "status": "within",
+          "unit": "mm/source_s",
+          "value": 20.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "lower_position_limit",
+          "limit": -1.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "upper_position_limit",
+          "limit": 1.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "lower_position_limit",
+          "limit": -1.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.17453292519943295
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "upper_position_limit",
+          "limit": 1.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.17453292519943295
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "unknown_quality",
+          "sample_index": 3,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "source_time_slew_limit",
+          "limit": 1.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "rad/source_s",
+          "value": 0.17453292519943295
+        }
+      ],
+      "clock_domain": "system_time",
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "format": "linuxcnc_status",
+      "input_digest": "2e2fd4d4f750ecd478c7737a0ddee35321aab3393d66fea3e2fa83554f2b24dd",
+      "input_snapshot": {
+        "as_of": "2026-10-29T01:37:39.437928+00:00",
+        "recording_id": "auxiliary_recording:9da6ee28-2120-4da8-951f-5226e90e5e9b"
+      },
+      "limitations": [
+        "Statistics describe retained, explicitly good position samples, not machine health or remaining life.",
+        "Source clocks/quality, controller versions and joint types are exporter declarations, not authenticated equipment evidence.",
+        "No sorting, gap interpolation, stale-to-fresh relabeling, motion command, collision check or process release is performed."
+      ],
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "fc3a45fae51f349678fc091da4bb084d5149c015bf64130e4d6a5a9e890618ad",
+      "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+      "policy": {
+        "freshness_s": 30.0,
+        "limits": {
+          "fixture_a": {
+            "max": 1.0,
+            "max_abs_slew_per_s": 1.0,
+            "min": -1.0
+          },
+          "fixture_x": {
+            "max": 100.0,
+            "max_abs_slew_per_s": 50.0,
+            "min": 0.0
+          }
+        },
+        "max_sample_gap_s": 2.0
+      },
+      "predictive_maintenance_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "reasons": [
+        "slew_limit_breach",
+        "unknown_quality",
+        "upper_limit_breach"
+      ],
+      "recording_id": "auxiliary_recording:9da6ee28-2120-4da8-951f-5226e90e5e9b",
+      "recording_sha256": "defe1c16c87fe29b90da1a1d78867b72d2f8a1c071a909a0ffef878ace888c32",
+      "revision": "polyforge.retrofit/0.1",
+      "sample_times": [
+        {
+          "receive_age_s": 2.0,
+          "sample_index": 1,
+          "source_age_s": 2.1
+        },
+        {
+          "receive_age_s": 1.0,
+          "sample_index": 2,
+          "source_age_s": 1.1
+        },
+        {
+          "receive_age_s": 0.0,
+          "sample_index": 3,
+          "source_age_s": 0.1
+        }
+      ],
+      "schema": "polyforge.auxiliary_health_assessment/0.1",
+      "source_authenticity_established": false,
+      "status": "threshold_breach",
+      "stream": "fixture_status"
+    },
+    "ros_health": {
+      "as_of": "2026-10-29T01:37:39.437928+00:00",
+      "channels": {
+        "fixture_a": {
+          "eligible_quality_count": 1,
+          "excluded_count": 1,
+          "max": 0.0,
+          "max_abs_slew_per_s": null,
+          "mean": 0.0,
+          "min": 0.0,
+          "rms": 0.0,
+          "sample_count": 2,
+          "slew_intervals": [],
+          "slew_time_basis": "declared_source_clock_relative",
+          "slew_unit": "rad/source_s",
+          "unit": "rad"
+        },
+        "fixture_x": {
+          "eligible_quality_count": 2,
+          "excluded_count": 0,
+          "max": 6.0,
+          "max_abs_slew_per_s": 1.0,
+          "mean": 5.5,
+          "min": 5.0,
+          "rms": 5.52268050859363,
+          "sample_count": 2,
+          "slew_intervals": [
+            {
+              "sample_index": 2,
+              "source_interval_s": 1.0,
+              "value": 1.0
+            }
+          ],
+          "slew_time_basis": "declared_source_clock_relative",
+          "slew_unit": "mm/source_s",
+          "unit": "mm"
+        }
+      },
+      "checks": [
+        {
+          "code": "capture_timestamp",
+          "receive_age_s": 1.0,
+          "sample_index": 1,
+          "status": "within"
+        },
+        {
+          "clock_domain": "ros_time",
+          "code": "source_clock_not_wall_time",
+          "sample_index": 1,
+          "status": "unresolved"
+        },
+        {
+          "code": "capture_timestamp",
+          "receive_age_s": 0.0,
+          "sample_index": 2,
+          "status": "within"
+        },
+        {
+          "clock_domain": "ros_time",
+          "code": "source_clock_not_wall_time",
+          "sample_index": 2,
+          "status": "unresolved"
+        },
+        {
+          "code": "source_interval",
+          "limit_s": 2.0,
+          "sample_index": 2,
+          "status": "within",
+          "value_s": 1.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "lower_position_limit",
+          "limit": 0.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "mm",
+          "value": 5.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "upper_position_limit",
+          "limit": 100.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "mm",
+          "value": 5.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "lower_position_limit",
+          "limit": 0.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "mm",
+          "value": 6.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "upper_position_limit",
+          "limit": 100.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "mm",
+          "value": 6.0
+        },
+        {
+          "channel_id": "fixture_x",
+          "code": "source_time_slew_limit",
+          "limit": 50.0,
+          "sample_index": 2,
+          "status": "within",
+          "unit": "mm/source_s",
+          "value": 1.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "lower_position_limit",
+          "limit": -1.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "upper_position_limit",
+          "limit": 1.0,
+          "sample_index": 1,
+          "status": "within",
+          "unit": "rad",
+          "value": 0.0
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "unknown_quality",
+          "sample_index": 2,
+          "status": "unresolved"
+        },
+        {
+          "channel_id": "fixture_a",
+          "code": "insufficient_slew_samples",
+          "status": "unresolved"
+        }
+      ],
+      "clock_domain": "ros_time",
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "format": "ros2_joint_state",
+      "input_digest": "fdd859050a42a6d7394767b35df1b0b2a4b85cb08d6bc8bcf669e6c8d784e089",
+      "input_snapshot": {
+        "as_of": "2026-10-29T01:37:39.437928+00:00",
+        "recording_id": "auxiliary_recording:bd208cd4-4277-4746-897e-d9643761d363"
+      },
+      "limitations": [
+        "Statistics describe retained, explicitly good position samples, not machine health or remaining life.",
+        "Source clocks/quality, controller versions and joint types are exporter declarations, not authenticated equipment evidence.",
+        "No sorting, gap interpolation, stale-to-fresh relabeling, motion command, collision check or process release is performed."
+      ],
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "fc3a45fae51f349678fc091da4bb084d5149c015bf64130e4d6a5a9e890618ad",
+      "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+      "policy": {
+        "freshness_s": 30.0,
+        "limits": {
+          "fixture_a": {
+            "max": 1.0,
+            "max_abs_slew_per_s": 1.0,
+            "min": -1.0
+          },
+          "fixture_x": {
+            "max": 100.0,
+            "max_abs_slew_per_s": 50.0,
+            "min": 0.0
+          }
+        },
+        "max_sample_gap_s": 2.0
+      },
+      "predictive_maintenance_established": false,
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "reasons": [
+        "insufficient_slew_samples",
+        "source_clock_not_wall_time",
+        "unknown_quality"
+      ],
+      "recording_id": "auxiliary_recording:bd208cd4-4277-4746-897e-d9643761d363",
+      "recording_sha256": "ac29722e3b7b0d1c908020672b60af96b4e29ca38cfb782094eab08615b0db88",
+      "revision": "polyforge.retrofit/0.1",
+      "sample_times": [
+        {
+          "receive_age_s": 1.0,
+          "sample_index": 1,
+          "source_age_s": null
+        },
+        {
+          "receive_age_s": 0.0,
+          "sample_index": 2,
+          "source_age_s": null
+        }
+      ],
+      "schema": "polyforge.auxiliary_health_assessment/0.1",
+      "source_authenticity_established": false,
+      "status": "unresolved",
+      "stream": "joint_state_bridge"
+    },
+    "exceptions": {
+      "as_of": "2026-10-29T01:37:39.437928+00:00",
+      "case_count": 8,
+      "cases": [
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "equipment_binding",
+          "code": "physical_controller_runtime_unbound",
+          "detail": [
+            {
+              "code": "primary_controller_preserved",
+              "controller_revision": "unconfigured",
+              "status": "within"
+            },
+            {
+              "code": "auxiliary_target_distinct",
+              "machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+              "status": "within"
+            },
+            {
+              "code": "primary_read_interface",
+              "status": "within"
+            },
+            {
+              "code": "auxiliary_runtime_revision",
+              "status": "unresolved"
+            },
+            {
+              "code": "physical_equipment_binding",
+              "status": "unresolved"
+            },
+            {
+              "code": "recorded_export_formats",
+              "formats": [
+                "linuxcnc_status",
+                "ros2_joint_state"
+              ],
+              "status": "within"
+            }
+          ],
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "retrofit_plan_assessment:22348030-0917-423e-93e6-f1f7168f5964",
+          "sample_indices": [],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "limit_breach",
+          "code": "upper_limit_breach",
+          "detail": {
+            "channel_id": "fixture_x",
+            "code": "upper_limit_breach",
+            "limit": 100.0,
+            "sample_index": 2,
+            "status": "breach",
+            "unit": "mm",
+            "value": 120.0
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+          "sample_indices": [
+            2
+          ],
+          "severity": "hold_for_review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "limit_breach",
+          "code": "slew_limit_breach",
+          "detail": {
+            "channel_id": "fixture_x",
+            "code": "slew_limit_breach",
+            "limit": 50.0,
+            "sample_index": 2,
+            "status": "breach",
+            "unit": "mm/source_s",
+            "value": 110.0
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+          "sample_indices": [
+            2
+          ],
+          "severity": "hold_for_review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "sample_quality",
+          "code": "unknown_quality",
+          "detail": {
+            "channel_id": "fixture_a",
+            "code": "unknown_quality",
+            "sample_index": 3,
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+          "sample_indices": [
+            3
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "automation_maintainer",
+          "assignee": null,
+          "assignment_status": "unassigned_role",
+          "category": "source_clock",
+          "code": "source_clock_not_wall_time",
+          "detail": {
+            "clock_domain": "ros_time",
+            "code": "source_clock_not_wall_time",
+            "sample_index": 1,
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 2,
+          "origin_record_id": "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8",
+          "sample_indices": [
+            1,
+            2
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "cell_operator",
+          "assignee": "Synthetic cell reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "sample_quality",
+          "code": "unknown_quality",
+          "detail": {
+            "channel_id": "fixture_a",
+            "code": "unknown_quality",
+            "sample_index": 2,
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8",
+          "sample_indices": [
+            2
+          ],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "automation_maintainer",
+          "assignee": null,
+          "assignment_status": "unassigned_role",
+          "category": "source_clock",
+          "code": "insufficient_slew_samples",
+          "detail": {
+            "channel_id": "fixture_a",
+            "code": "insufficient_slew_samples",
+            "status": "unresolved"
+          },
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8",
+          "sample_indices": [],
+          "severity": "review"
+        },
+        {
+          "assigned_role": "setup_lead",
+          "assignee": "Synthetic setup reviewer",
+          "assignment_status": "assigned_internal_role",
+          "category": "source_data",
+          "code": "primary_read_capture_not_selected",
+          "detail": null,
+          "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+          "machine_action_authorized": false,
+          "notification_sent": false,
+          "occurrence_count": 1,
+          "origin_record_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+          "sample_indices": [],
+          "severity": "review"
+        }
+      ],
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "input_digest": "9888c07a6c302ed12d8624f86884e6e0a9392bbe0445986d271cf50223b0fcec",
+      "input_snapshot": {
+        "as_of": "2026-10-29T01:37:39.437928+00:00",
+        "health_ids": [
+          "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+          "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8"
+        ],
+        "plan_assessment_id": "retrofit_plan_assessment:22348030-0917-423e-93e6-f1f7168f5964"
+      },
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_hash": "fc3a45fae51f349678fc091da4bb084d5149c015bf64130e4d6a5a9e890618ad",
+      "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "queue_semantics": "Retained internal operator-role assignments; no background notification or machine command.",
+      "revision": "polyforge.retrofit/0.1",
+      "schema": "polyforge.retrofit_exception_report/0.1",
+      "status": "review_required",
+      "unassigned_count": 2
+    },
+    "packet": {
+      "archive_audit_ids": [
+        "engineering_source_audit:972dcf39-227f-405a-b9b8-82efb793e358",
+        "engineering_source_audit:5bf0b4f6-249d-4f1e-84c8-8f6fc4ce4e2d",
+        "engineering_source_audit:aaced1f3-ccfc-43a1-9bca-ca6076b18234"
+      ],
+      "artifact_id": "evidence_artifact:768d5649-c074-4bc6-a919-98cb60cb70a0",
+      "artifact_sha256": "eeb848809757dbe09bf5e99b5bea1ea48d950b34c9405139f3214dff25181796",
+      "case_count": 8,
+      "controller_runtime_bound": false,
+      "external_message_sent": false,
+      "input_digest": "63c08a1a201692668b49bdb519eb3497f3bdd95d10856b63371267461ce3f494",
+      "machine_write_enabled": false,
+      "motion_authorized": false,
+      "nature": "synthetic",
+      "permitted_uses": [
+        "research"
+      ],
+      "physical_execution_authorized": false,
+      "physical_qualification_established": false,
+      "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+      "primary_controller_replacement_authorized": false,
+      "procurement_authorized": false,
+      "production_authorized": false,
+      "purpose": "research",
+      "qualification": "NOT_QUALIFIED",
+      "report_id": "retrofit_exception_report:4bd8d2df-6872-4ca1-9eed-64ac6f371ee9",
+      "revision": "polyforge.retrofit/0.1",
+      "runtime_boundary": "LinuxCNC/Machinekit/ROS formats are supported; their hardware drivers/runtimes remain unbound.",
+      "schema": "polyforge.retrofit_review_packet/0.1",
+      "status": "prepared_for_internal_review"
+    }
+  },
+  "actual_modbus_control": {
+    "gateway_import_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+    "artifact_id": "evidence_artifact:93a0b7f1-3218-4d32-8cb9-3068b2c52e0a",
+    "raw_sha256": "18ce2e263fd15fbcb4415bddb4cd2fba9d96b9d2278b25bde1ef2bc18091a099",
+    "cycle_id": "cycle:108b3fd9-2e35-43a3-a039-a3790a88511d",
+    "cycle_actuals": {
+      "pack_pressure": {
+        "unit": "bar",
+        "value": 450.0
+      }
+    },
+    "snapshot": {
+      "captured_at": "2026-10-29T01:38:00.572239+00:00",
+      "clock_basis": "gateway_read_completion",
+      "cycle_association": {
+        "cycle_number": 990001,
+        "pressure": 450.0,
+        "started_at": "2026-10-29T01:38:00.342023+00:00",
+        "status": "completed",
+        "temperature": null
+      },
+      "cycle_association_basis": "caller_declared; not a read machine cycle counter",
+      "device_id": 1,
+      "function_codes_sent": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "interface_hash": "14536a4433536ab63e413921cea68290868cbfc400a411fbdd929b88819b946e",
+      "interface_id": "interface_capability:4590583d-bf7d-4834-a0e3-d916cad37ace",
+      "machine_write_enabled": false,
+      "native_quality_available": false,
+      "nature": "synthetic",
+      "normalized_samples": [
+        {
+          "calibration_status": "unverified",
+          "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+          "decoded_value": 450.0,
+          "numeric_actual_retained": true,
+          "parameter": "pack_pressure",
+          "signal_id": "signal_definition:599ef113-3c90-4862-90ec-2c5845efb2f0",
+          "signal_key": "pressure",
+          "snapshot_atomic": false,
+          "source_quality": "good",
+          "source_time_basis": "declared_controller_unix_register",
+          "source_timestamp": "2026-10-29T01:38:00+00:00",
+          "unit": "bar",
+          "unknown_reasons": [],
+          "vendor_status_value": 1.0
+        },
+        {
+          "calibration_status": "unverified",
+          "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+          "decoded_value": null,
+          "numeric_actual_retained": false,
+          "parameter": "melt_temperature",
+          "signal_id": "signal_definition:8c44be17-010d-45aa-81bc-4d498a0c6cbe",
+          "signal_key": "temperature",
+          "snapshot_atomic": false,
+          "source_quality": "bad",
+          "source_time_basis": "unavailable",
+          "source_timestamp": null,
+          "unit": "C",
+          "unknown_reasons": [
+            "missing_value",
+            "transport_or_decode_failure",
+            "source_quality_not_good",
+            "source_timestamp_unknown"
+          ],
+          "vendor_status_value": null
+        }
+      ],
+      "normalized_signal_metadata": {
+        "pressure": {
+          "calibration_status": "unverified",
+          "quality": "good",
+          "server_timestamp": null,
+          "source_timestamp": "2026-10-29T01:38:00+00:00",
+          "status_code": null
+        },
+        "temperature": {
+          "calibration_status": "unverified",
+          "quality": "bad",
+          "server_timestamp": null,
+          "source_timestamp": null,
+          "status_code": null
+        }
+      },
+      "ok": true,
+      "protocol": "modbus_tcp",
+      "pymodbus_version": "3.11.4",
+      "register_allowlist": {
+        "controller_time": {
+          "address": 2,
+          "byte_order": "big",
+          "data_type": "uint32",
+          "invalid_raw_values": [],
+          "offset": 0.0,
+          "scale": 1.0,
+          "table": "holding_register",
+          "word_order": "big"
+        },
+        "device_status": {
+          "address": 1,
+          "byte_order": "big",
+          "data_type": "uint16",
+          "invalid_raw_values": [],
+          "offset": 0.0,
+          "scale": 1.0,
+          "table": "holding_register",
+          "word_order": "big"
+        },
+        "pressure": {
+          "address": 0,
+          "byte_order": "big",
+          "data_type": "uint16",
+          "invalid_raw_values": [],
+          "offset": 0.0,
+          "scale": 1.0,
+          "table": "holding_register",
+          "word_order": "big"
+        },
+        "temperature": {
+          "address": 4,
+          "byte_order": "big",
+          "data_type": "float32",
+          "invalid_raw_values": [],
+          "offset": 0.0,
+          "scale": 1.0,
+          "table": "holding_register",
+          "word_order": "big"
+        }
+      },
+      "register_map_sha256": "d9fa170d6ee889b6039dac7c1a96b3d62e6082852e8390d42250738493fd4333",
+      "requested_tag_order": [
+        "controller_time",
+        "device_status",
+        "pressure",
+        "temperature"
+      ],
+      "samples": {
+        "controller_time": {
+          "address": 2,
+          "data_type": "uint32",
+          "exception_code": null,
+          "function_code": 3,
+          "gateway_read_completed_at": "2026-10-29T01:38:00.570845+00:00",
+          "gateway_read_started_at": "2026-10-29T01:38:00.569774+00:00",
+          "quality": "unknown",
+          "quality_semantics": "Modbus TCP supplies no native measurement-quality metadata; a completed read is not device quality.",
+          "raw_bits": null,
+          "raw_decoded_value": 1793237880,
+          "raw_registers": [
+            27362,
+            41848
+          ],
+          "response_function_code": null,
+          "server_timestamp": null,
+          "source_timestamp": null,
+          "status_code": null,
+          "table": "holding_register",
+          "transport_status": "read_complete",
+          "value": 1793237880.0,
+          "word_count": 2
+        },
+        "device_status": {
+          "address": 1,
+          "data_type": "uint16",
+          "exception_code": null,
+          "function_code": 3,
+          "gateway_read_completed_at": "2026-10-29T01:38:00.571422+00:00",
+          "gateway_read_started_at": "2026-10-29T01:38:00.570888+00:00",
+          "quality": "unknown",
+          "quality_semantics": "Modbus TCP supplies no native measurement-quality metadata; a completed read is not device quality.",
+          "raw_bits": null,
+          "raw_decoded_value": 1,
+          "raw_registers": [
+            1
+          ],
+          "response_function_code": null,
+          "server_timestamp": null,
+          "source_timestamp": null,
+          "status_code": null,
+          "table": "holding_register",
+          "transport_status": "read_complete",
+          "value": 1.0,
+          "word_count": 1
+        },
+        "pressure": {
+          "address": 0,
+          "data_type": "uint16",
+          "exception_code": null,
+          "function_code": 3,
+          "gateway_read_completed_at": "2026-10-29T01:38:00.571829+00:00",
+          "gateway_read_started_at": "2026-10-29T01:38:00.571474+00:00",
+          "quality": "unknown",
+          "quality_semantics": "Modbus TCP supplies no native measurement-quality metadata; a completed read is not device quality.",
+          "raw_bits": null,
+          "raw_decoded_value": 450,
+          "raw_registers": [
+            450
+          ],
+          "response_function_code": null,
+          "server_timestamp": null,
+          "source_timestamp": null,
+          "status_code": null,
+          "table": "holding_register",
+          "transport_status": "read_complete",
+          "value": 450.0,
+          "word_count": 1
+        },
+        "temperature": {
+          "address": 4,
+          "data_type": "float32",
+          "exception_code": null,
+          "function_code": 3,
+          "gateway_read_completed_at": "2026-10-29T01:38:00.572192+00:00",
+          "gateway_read_started_at": "2026-10-29T01:38:00.571845+00:00",
+          "quality": "bad",
+          "quality_semantics": "Modbus TCP supplies no native measurement-quality metadata; a completed read is not device quality.",
+          "raw_bits": null,
+          "raw_decoded_value": null,
+          "raw_registers": [
+            32704,
+            0
+          ],
+          "response_function_code": null,
+          "server_timestamp": null,
+          "source_timestamp": null,
+          "status_code": null,
+          "table": "holding_register",
+          "transport_status": "nonfinite_decoded_value",
+          "value": null,
+          "word_count": 2
+        }
+      },
+      "session_id": "acquisition_session:3bbcac13-2669-4f19-97f3-c7d8a117309c",
+      "signal_quality": {
+        "pressure": {
+          "bad_values": [
+            0
+          ],
+          "good_values": [
+            1
+          ],
+          "source_key": "device_status",
+          "timestamp_key": "controller_time"
+        },
+        "temperature": null
+      },
+      "snapshot_atomic": false,
+      "source_authenticity_established": false,
+      "status": "partial",
+      "time_semantics": "captured_at and per-tag gateway times are client read clocks; Modbus source/server timestamps remain unknown.",
+      "values": {
+        "controller_time": 1793237880.0,
+        "device_status": 1.0,
+        "pressure": 450.0,
+        "temperature": null
+      },
+      "worker_code_sha256": "5f91e6e46b90bc53f4eb45dda1f76ce8d3175c4ed41b9f764770737657b300ff",
+      "worker_revision": "polyforge.modbus_tcp_read/0.1"
+    },
+    "observed_function_codes": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "software_server_stopped": true,
+    "connected_exception_report": {
+      "sequence": 1808,
+      "id": "retrofit_exception_report:08d8fdb3-ea42-4358-a835-f39320eaec1f",
+      "kind": "retrofit_exception_report",
+      "created_at": "2026-10-29T01:38:00.765761+00:00",
+      "payload": {
+        "as_of": "2026-10-29T01:38:00.616224+00:00",
+        "case_count": 11,
+        "cases": [
+          {
+            "assigned_role": "setup_lead",
+            "assignee": "Synthetic setup reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "equipment_binding",
+            "code": "physical_controller_runtime_unbound",
+            "detail": [
+              {
+                "code": "primary_controller_preserved",
+                "controller_revision": "unconfigured",
+                "status": "within"
+              },
+              {
+                "code": "auxiliary_target_distinct",
+                "machine_id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+                "status": "within"
+              },
+              {
+                "code": "primary_read_interface",
+                "status": "within"
+              },
+              {
+                "code": "auxiliary_runtime_revision",
+                "status": "unresolved"
+              },
+              {
+                "code": "physical_equipment_binding",
+                "status": "unresolved"
+              },
+              {
+                "code": "recorded_export_formats",
+                "formats": [
+                  "linuxcnc_status",
+                  "ros2_joint_state"
+                ],
+                "status": "within"
+              }
+            ],
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "retrofit_plan_assessment:a73308d8-e0d5-4301-9606-934878640bc4",
+            "sample_indices": [],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "limit_breach",
+            "code": "upper_limit_breach",
+            "detail": {
+              "channel_id": "fixture_x",
+              "code": "upper_limit_breach",
+              "limit": 100.0,
+              "sample_index": 2,
+              "status": "breach",
+              "unit": "mm",
+              "value": 120.0
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "auxiliary_health_assessment:7fb2dc21-4b5b-4ac0-9dac-15780a81a91d",
+            "sample_indices": [
+              2
+            ],
+            "severity": "hold_for_review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "limit_breach",
+            "code": "slew_limit_breach",
+            "detail": {
+              "channel_id": "fixture_x",
+              "code": "slew_limit_breach",
+              "limit": 50.0,
+              "sample_index": 2,
+              "status": "breach",
+              "unit": "mm/source_s",
+              "value": 110.0
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "auxiliary_health_assessment:7fb2dc21-4b5b-4ac0-9dac-15780a81a91d",
+            "sample_indices": [
+              2
+            ],
+            "severity": "hold_for_review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "sample_quality",
+            "code": "unknown_quality",
+            "detail": {
+              "channel_id": "fixture_a",
+              "code": "unknown_quality",
+              "sample_index": 3,
+              "status": "unresolved"
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "auxiliary_health_assessment:7fb2dc21-4b5b-4ac0-9dac-15780a81a91d",
+            "sample_indices": [
+              3
+            ],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "automation_maintainer",
+            "assignee": null,
+            "assignment_status": "unassigned_role",
+            "category": "source_clock",
+            "code": "source_clock_not_wall_time",
+            "detail": {
+              "clock_domain": "ros_time",
+              "code": "source_clock_not_wall_time",
+              "sample_index": 1,
+              "status": "unresolved"
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 2,
+            "origin_record_id": "auxiliary_health_assessment:55b77256-403e-45f1-9127-a813728b16b0",
+            "sample_indices": [
+              1,
+              2
+            ],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "sample_quality",
+            "code": "unknown_quality",
+            "detail": {
+              "channel_id": "fixture_a",
+              "code": "unknown_quality",
+              "sample_index": 2,
+              "status": "unresolved"
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "auxiliary_health_assessment:55b77256-403e-45f1-9127-a813728b16b0",
+            "sample_indices": [
+              2
+            ],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "automation_maintainer",
+            "assignee": null,
+            "assignment_status": "unassigned_role",
+            "category": "source_clock",
+            "code": "insufficient_slew_samples",
+            "detail": {
+              "channel_id": "fixture_a",
+              "code": "insufficient_slew_samples",
+              "status": "unresolved"
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "auxiliary_health_assessment:55b77256-403e-45f1-9127-a813728b16b0",
+            "sample_indices": [],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "sample_quality",
+            "code": "missing_value",
+            "detail": {
+              "calibration_status": "unverified",
+              "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+              "decoded_value": null,
+              "numeric_actual_retained": false,
+              "parameter": "melt_temperature",
+              "signal_id": "signal_definition:8c44be17-010d-45aa-81bc-4d498a0c6cbe",
+              "signal_key": "temperature",
+              "snapshot_atomic": false,
+              "source_quality": "bad",
+              "source_time_basis": "unavailable",
+              "source_timestamp": null,
+              "unit": "C",
+              "unknown_reasons": [
+                "missing_value",
+                "transport_or_decode_failure",
+                "source_quality_not_good",
+                "source_timestamp_unknown"
+              ],
+              "vendor_status_value": null
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+            "sample_indices": [],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "automation_maintainer",
+            "assignee": null,
+            "assignment_status": "unassigned_role",
+            "category": "source_clock",
+            "code": "transport_or_decode_failure",
+            "detail": {
+              "calibration_status": "unverified",
+              "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+              "decoded_value": null,
+              "numeric_actual_retained": false,
+              "parameter": "melt_temperature",
+              "signal_id": "signal_definition:8c44be17-010d-45aa-81bc-4d498a0c6cbe",
+              "signal_key": "temperature",
+              "snapshot_atomic": false,
+              "source_quality": "bad",
+              "source_time_basis": "unavailable",
+              "source_timestamp": null,
+              "unit": "C",
+              "unknown_reasons": [
+                "missing_value",
+                "transport_or_decode_failure",
+                "source_quality_not_good",
+                "source_timestamp_unknown"
+              ],
+              "vendor_status_value": null
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+            "sample_indices": [],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "cell_operator",
+            "assignee": "Synthetic cell reviewer",
+            "assignment_status": "assigned_internal_role",
+            "category": "sample_quality",
+            "code": "source_quality_not_good",
+            "detail": {
+              "calibration_status": "unverified",
+              "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+              "decoded_value": null,
+              "numeric_actual_retained": false,
+              "parameter": "melt_temperature",
+              "signal_id": "signal_definition:8c44be17-010d-45aa-81bc-4d498a0c6cbe",
+              "signal_key": "temperature",
+              "snapshot_atomic": false,
+              "source_quality": "bad",
+              "source_time_basis": "unavailable",
+              "source_timestamp": null,
+              "unit": "C",
+              "unknown_reasons": [
+                "missing_value",
+                "transport_or_decode_failure",
+                "source_quality_not_good",
+                "source_timestamp_unknown"
+              ],
+              "vendor_status_value": null
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+            "sample_indices": [],
+            "severity": "review"
+          },
+          {
+            "assigned_role": "automation_maintainer",
+            "assignee": null,
+            "assignment_status": "unassigned_role",
+            "category": "source_clock",
+            "code": "source_timestamp_unknown",
+            "detail": {
+              "calibration_status": "unverified",
+              "client_read_completed_at": "2026-10-29T01:38:00.572239+00:00",
+              "decoded_value": null,
+              "numeric_actual_retained": false,
+              "parameter": "melt_temperature",
+              "signal_id": "signal_definition:8c44be17-010d-45aa-81bc-4d498a0c6cbe",
+              "signal_key": "temperature",
+              "snapshot_atomic": false,
+              "source_quality": "bad",
+              "source_time_basis": "unavailable",
+              "source_timestamp": null,
+              "unit": "C",
+              "unknown_reasons": [
+                "missing_value",
+                "transport_or_decode_failure",
+                "source_quality_not_good",
+                "source_timestamp_unknown"
+              ],
+              "vendor_status_value": null
+            },
+            "detail_semantics": "First occurrence; all original checks remain in the referenced source result.",
+            "machine_action_authorized": false,
+            "notification_sent": false,
+            "occurrence_count": 1,
+            "origin_record_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+            "sample_indices": [],
+            "severity": "review"
+          }
+        ],
+        "controller_runtime_bound": false,
+        "external_message_sent": false,
+        "input_digest": "558e0356a023b4872aedbb82ba646be7ec81600dddb3f8e444056d448a885390",
+        "input_snapshot": {
+          "as_of": "2026-10-29T01:38:00.616224+00:00",
+          "gateway_import_id": "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+          "health_ids": [
+            "auxiliary_health_assessment:7fb2dc21-4b5b-4ac0-9dac-15780a81a91d",
+            "auxiliary_health_assessment:55b77256-403e-45f1-9127-a813728b16b0"
+          ],
+          "plan_assessment_id": "retrofit_plan_assessment:a73308d8-e0d5-4301-9606-934878640bc4"
+        },
+        "machine_write_enabled": false,
+        "motion_authorized": false,
+        "nature": "synthetic",
+        "permitted_uses": [
+          "research"
+        ],
+        "physical_execution_authorized": false,
+        "physical_qualification_established": false,
+        "plan_hash": "fc3a45fae51f349678fc091da4bb084d5149c015bf64130e4d6a5a9e890618ad",
+        "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "production_authorized": false,
+        "purpose": "research",
+        "qualification": "NOT_QUALIFIED",
+        "queue_semantics": "Retained internal operator-role assignments; no background notification or machine command.",
+        "revision": "polyforge.retrofit/0.1",
+        "schema": "polyforge.retrofit_exception_report/0.1",
+        "status": "review_required",
+        "unassigned_count": 4
+      },
+      "parents": [
+        "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+        "retrofit_plan_assessment:a73308d8-e0d5-4301-9606-934878640bc4",
+        "retrofit_operator_roster:28001cb0-7694-4590-a650-0d31f063dc2f",
+        "auxiliary_health_assessment:7fb2dc21-4b5b-4ac0-9dac-15780a81a91d",
+        "auxiliary_health_assessment:55b77256-403e-45f1-9127-a813728b16b0",
+        "gateway_import:0fb788ec-4e02-45b2-bac4-5c2b4a2e67f9",
+        "evidence_artifact:93a0b7f1-3218-4d32-8cb9-3068b2c52e0a"
+      ],
+      "previous_hash": "9588e8e803dc281e88e78c0d6d2a6a9529c8f9fd8ae522c592c932087dd9e27d",
+      "hash": "37937581d592bc8de5e46e0ee77b52bbd82f4a929c1a250573011a5122091384"
+    },
+    "connected_review_packet": {
+      "sequence": 1810,
+      "id": "retrofit_review_packet:ac6cfadd-32fb-4c04-9a4b-59a24cf1be45",
+      "kind": "retrofit_review_packet",
+      "created_at": "2026-10-29T01:38:00.929146+00:00",
+      "payload": {
+        "archive_audit_ids": [
+          "engineering_source_audit:972dcf39-227f-405a-b9b8-82efb793e358",
+          "engineering_source_audit:5bf0b4f6-249d-4f1e-84c8-8f6fc4ce4e2d",
+          "engineering_source_audit:aaced1f3-ccfc-43a1-9bca-ca6076b18234"
+        ],
+        "artifact_id": "evidence_artifact:3989a110-1999-4953-844a-d4a7c37e52ea",
+        "artifact_sha256": "49c0e15a7392889f17cb83674590ab30b297009bab41eef4609d05b0aea8859a",
+        "case_count": 11,
+        "controller_runtime_bound": false,
+        "external_message_sent": false,
+        "input_digest": "b8af3a4df5556439d4d8602b73723281672934f8a949f61c8d350f6fefa7b5b2",
+        "machine_write_enabled": false,
+        "motion_authorized": false,
+        "nature": "synthetic",
+        "permitted_uses": [
+          "research"
+        ],
+        "physical_execution_authorized": false,
+        "physical_qualification_established": false,
+        "plan_id": "retrofit_plan:ad4cb47d-5a6a-4cc8-916a-987f1d957cfa",
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "production_authorized": false,
+        "purpose": "research",
+        "qualification": "NOT_QUALIFIED",
+        "report_id": "retrofit_exception_report:08d8fdb3-ea42-4358-a835-f39320eaec1f",
+        "revision": "polyforge.retrofit/0.1",
+        "runtime_boundary": "LinuxCNC/Machinekit/ROS formats are supported; their hardware drivers/runtimes remain unbound.",
+        "schema": "polyforge.retrofit_review_packet/0.1",
+        "status": "prepared_for_internal_review"
+      },
+      "parents": [
+        "retrofit_exception_report:08d8fdb3-ea42-4358-a835-f39320eaec1f",
+        "engineering_source_audit:972dcf39-227f-405a-b9b8-82efb793e358",
+        "engineering_source_audit:5bf0b4f6-249d-4f1e-84c8-8f6fc4ce4e2d",
+        "engineering_source_audit:aaced1f3-ccfc-43a1-9bca-ca6076b18234",
+        "evidence_artifact:3989a110-1999-4953-844a-d4a7c37e52ea"
+      ],
+      "previous_hash": "17191640b8c42a3bbc7ead455a40ea4dfe0fe9066da0cd4106ec8c12681cd933",
+      "hash": "3cf26e1179335b6a0e1ba2ef8f96c215fdcb0c788b3907be17c1ef83043e4a15"
+    }
+  },
+  "rust_core": {
+    "binary_sha256": "35df1d2b31ed4e3e973a340301bc3df07e07ae54c339c1baa496d2da652cc547",
+    "cargo_lock_sha256": "deb82ba8f302b9ec06ed9b036211413ad0fbc74e2ca4d5d1a9f609bb34b47f12",
+    "computational_success": true,
+    "gate_decisions": [
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:d7bb2555-64c4-4ef6-9332-68b8ac85d01c",
+        "reference_screen_passed": null,
+        "status": "threshold_breach",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_exception_report",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_exception_report:4bd8d2df-6872-4ca1-9eed-64ac6f371ee9",
+        "reference_screen_passed": null,
+        "status": "review_required",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_plan_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_plan_assessment:22348030-0917-423e-93e6-f1f7168f5964",
+        "reference_screen_passed": null,
+        "status": "hold_for_equipment_binding",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_review_packet",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_review_packet:33595b76-d10a-4788-8ae7-69ba92211069",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:c211e9a6-f573-4140-9841-b35a92d620c8",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "artifact_id": "evidence_artifact:1fed0b95-9763-4db1-90c0-48f7967dd140",
+        "sha256": "defe1c16c87fe29b90da1a1d78867b72d2f8a1c071a909a0ffef878ace888c32",
+        "size_bytes": 617,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:768d5649-c074-4bc6-a919-98cb60cb70a0",
+        "sha256": "eeb848809757dbe09bf5e99b5bea1ea48d950b34c9405139f3214dff25181796",
+        "size_bytes": 6392,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:8ed92670-fc1b-4d24-885f-8fbab69d9554",
+        "sha256": "53f37823c52dab5ea92e3950741b455bdcd595acd771caadf2bfc42c4b648dac",
+        "size_bytes": 3548,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:918a54dd-b24d-4ea8-848b-0fb746e847c5",
+        "sha256": "54eeedeb7dfca866f8f2870852246003f6e9a40fb83ba89567da76f948f65520",
+        "size_bytes": 1807187,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:c4f071fb-0c39-462a-98a5-2574976d5d58",
+        "sha256": "16989b4e9bbe34159347966ddb125985226a24be6f39187cc2dba5d17c033807",
+        "size_bytes": 2772,
+        "verified": true
+      },
+      {
+        "artifact_id": "evidence_artifact:e52c3797-aab9-459c-af48-44de31c6d51a",
+        "sha256": "ac29722e3b7b0d1c908020672b60af96b4e29ca38cfb782094eab08615b0db88",
+        "size_bytes": 573,
+        "verified": true
+      }
+    ],
+    "request_key_recovered_same_run": true,
+    "retry_added_records": false
+  },
+  "package": {
+    "record_id": "package_export:851b65df-896b-4862-a6a5-241e83573c83",
+    "artifact_id": "evidence_artifact:1e280ad0-6652-4ce1-93eb-42596c1182a5",
+    "record_count": 114,
+    "artifact_files": 16,
+    "sha256": "3e311a05e22442955c3d866a20d92b5d10beccae04656412e69546016a973875",
+    "local_path": "docs/examples/retrofit-run-evidence.zip",
+    "every_stage_output_and_check_included": true,
+    "actual_modbus_read_included": true,
+    "all_three_original_archives_included": true
+  },
+  "ledger_integrity": {
+    "valid": true,
+    "records": 1813
+  },
+  "ledger_records": 1813,
+  "preserved_record_hashes": 1665,
+  "physical_observations": 0,
+  "operations": 125,
+  "record_kinds": 90,
+  "domains": 37,
+  "program_statuses": [
+    {
+      "id": "computational_program:8b0b74ef-daa5-48c1-b989-1040c076c7b4",
+      "name": "POLYFORGE \u00b7 material development program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:0d990eff-8637-42c0-9447-f85d2397cd18",
+      "name": "POLYFORGE \u00b7 audited material-learning and thermal program",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:b93d5f52-2f03-42ef-8c3e-04cd214dfce2",
+      "name": "POLYFORGE \u00b7 composite development and evidence hand-off",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:d976289b-64bc-4a82-b2bf-bc28088a3739",
+      "name": "POLYFORGE \u00b7 NVIDIA numerical references and twin replay",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:124ff480-ed2e-4389-a168-5677a0a8398b",
+      "name": "POLYFORGE \u00b7 molecular, rheology and compound research",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:69a0edd7-9ab4-4f52-8bcf-59716e083512",
+      "name": "POLYFORGE \u00b7 evidence before outsourced development",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:a96c700e-5d0e-45e0-84e3-01ebb6bc5376",
+      "name": "POLYFORGE \u00b7 mixture simulation and process evidence",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:c5d47ce6-7ff9-488a-a43c-99122c5daca1",
+      "name": "POLYFORGE \u00b7 prototype tooling and dimensional feedback",
+      "status": "succeeded"
+    },
+    {
+      "id": "computational_program:9b72f723-ea34-4d7a-8ca8-340f6af0da9f",
+      "name": "POLYFORGE \u00b7 read-only retrofit and auxiliary evidence",
+      "status": "succeeded"
+    }
+  ],
+  "governance": {
+    "tracks": 52,
+    "status_counts": {
+      "available": 43,
+      "superseded": 1,
+      "awaiting_evidence": 1,
+      "awaiting_binding": 3,
+      "not_selected": 4
+    }
+  },
+  "python_verification": {
+    "status": "passed",
+    "unique_python_tests": 1087,
+    "skips": 0,
+    "failures": 0,
+    "errors": 0,
+    "source_snapshot_sha256": "d811041af5a47f151328412c9dfd831c32dd3c89c32f32fcc42ee605c8b52607",
+    "batches": {
+      "01_foundation": {
+        "tests_run": 85,
+        "seconds": 89.36810851799964,
+        "status": "passed",
+        "skips": 0
+      },
+      "02_development": {
+        "tests_run": 286,
+        "seconds": 78.40511941901059,
+        "status": "passed",
+        "skips": 0
+      },
+      "03_models": {
+        "tests_run": 294,
+        "seconds": 87.89857943299285,
+        "status": "passed",
+        "skips": 0
+      },
+      "04_nvidia_physics": {
+        "tests_run": 40,
+        "seconds": 136.2450910389889,
+        "status": "passed",
+        "skips": 0
+      },
+      "05_thermal_models": {
+        "tests_run": 30,
+        "seconds": 123.02923560798808,
+        "status": "passed",
+        "skips": 0
+      },
+      "06_platform": {
+        "tests_run": 247,
+        "seconds": 74.407648376,
+        "status": "passed",
+        "skips": 0
+      },
+      "07_thermal_workflows": {
+        "tests_run": 105,
+        "seconds": 104.65247978799744,
+        "status": "passed",
+        "skips": 0
+      }
+    }
+  },
+  "rust_tests_passed": 69,
+  "browser_workflows_passed": 12,
+  "wheel_verification": {
+    "module_path": "/tmp/polyforge-retrofit-release-env/lib/python3.12/site-packages/polyforge/retrofit.py",
+    "checkout_on_python_path": false,
+    "run_status": "succeeded",
+    "stage_count": 8,
+    "plan_status": "hold_for_equipment_binding",
+    "fixture_health": "threshold_breach",
+    "ros_health": "unresolved",
+    "exception_count": 8,
+    "unassigned_count": 2,
+    "motion_authorized": false,
+    "gate_decisions": [
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:837b4ed8-d05e-4d2c-8055-2287229357a1",
+        "reference_screen_passed": null,
+        "status": "unresolved",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_exception_report",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_exception_report:6510abbc-333b-4d80-8eb7-32a46b11ef9e",
+        "reference_screen_passed": null,
+        "status": "review_required",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_plan_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_plan_assessment:bb7c96b6-e945-493b-9bba-47fac12409c5",
+        "reference_screen_passed": null,
+        "status": "hold_for_equipment_binding",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "retrofit_review_packet",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "retrofit_review_packet:90723c28-7c9b-47a5-8c66-191e650c6252",
+        "reference_screen_passed": null,
+        "status": "prepared_for_internal_review",
+        "tool_cutting_authorized": null
+      },
+      {
+        "controller_runtime_bound": false,
+        "engineering_status": null,
+        "external_message_sent": false,
+        "kind": "auxiliary_health_assessment",
+        "motion_authorized": false,
+        "primary_controller_replacement_authorized": false,
+        "procurement_authorized": false,
+        "ready_for_toll_review": null,
+        "record_id": "auxiliary_health_assessment:64814c42-eda2-435a-a720-37990aaffb35",
+        "reference_screen_passed": null,
+        "status": "threshold_breach",
+        "tool_cutting_authorized": null
+      }
+    ],
+    "verified_artifact_count": 6,
+    "integrity": {
+      "valid": true,
+      "records": 325
+    },
+    "operations": 125,
+    "database_path": "/tmp/polyforge-retrofit-wheel-run-wgi1p_yw/ledger.sqlite3"
+  },
+  "core_wheel": {
+    "sha256": "eac710460bac9878339aa6b7cffab08907c69d5b62b485fd4dbabdf2df3dad4f",
+    "matched_package_files": 78
+  },
+  "setup_draft": {
+    "revision": 11,
+    "start_skill_matches": true,
+    "install_script_unchanged": true,
+    "network_unchanged": true,
+    "secrets_unchanged": true,
+    "repositories_unchanged": true,
+    "name": "POLYFORGE",
+    "published": false,
+    "fresh_task_restoration_verified": false
+  },
+  "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895",
+  "native_review": {
+    "renderer": "Bevy 0.16.1 with Xvfb/Lavapipe software rendering",
+    "programs_displayed": 9,
+    "records_displayed": 1813,
+    "inspected": [
+      "retrofit_plan_assessment: hold_for_equipment_binding",
+      "retrofit_exception_report: review_required"
+    ],
+    "screenshots": {
+      "retrofit-browser.png": "217e174fe68fae8c68d083b680baf32de7994b5eeb691538e9b0d934e9c7900c",
+      "retrofit-bevy.png": "10f0a3125d457e2591bf9f441877e192b8d611eb6ba4f2d4af10de6304151e51",
+      "retrofit-binding-bevy.png": "cafc99f6e99f86734e9c9ea88b14d7768c73f5ae2f72a1bb71786ddd1d275da4",
+      "retrofit-exceptions-bevy.png": "6f6ae242211c0299c8d94169faa1710160790f055fd42fd8979ba12c6dcca006"
+    },
+    "physical_machine_connection_established": false
+  }
+}

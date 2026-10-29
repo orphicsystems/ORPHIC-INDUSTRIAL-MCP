@@ -1,0 +1,98 @@
+{
+  "schema": "polyforge.operator_view_verification/0.1",
+  "recorded_at_utc": "2026-10-29T18:45:25.237515+00:00",
+  "status": "passed",
+  "binary_sha256": "e8b944ad73596441aa28d23120feed5bb5d2c4ce8ebea805dde0bcf87d76fc69",
+  "ledger_records_preserved": 2813,
+  "ledger_writes": 0,
+  "physical_observations": 0,
+  "operator_view": {
+    "data_mode": "retained_evidence",
+    "drift_count": 2,
+    "drifts": [
+      {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "evaluated_sample_count": 8,
+        "excluded_count": 1,
+        "id": "signal_drift_assessment:5e0feddf-3dd2-4678-a8e3-b4b8904446a5",
+        "insufficient_sample_count": 1,
+        "issues": [],
+        "plotted_segment_indices": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "plotted_segments": 2,
+        "sample_count": 10,
+        "status": "threshold_breach",
+        "unit": "mm"
+      },
+      {
+        "as_of": "2026-10-29T02:26:10.488422+00:00",
+        "evaluated_sample_count": 0,
+        "excluded_count": 3,
+        "id": "signal_drift_assessment:bffedeea-5779-4557-b4a7-bd25ca104f0d",
+        "insufficient_sample_count": 0,
+        "issues": [],
+        "plotted_segment_indices": [],
+        "plotted_segments": 0,
+        "sample_count": 3,
+        "status": "unresolved",
+        "unit": "mm"
+      }
+    ],
+    "geometry_count": 16,
+    "integrity_confirmed": true,
+    "interface_count": 3,
+    "issues": [],
+    "machine_count": 2,
+    "machine_write_enabled": false,
+    "machines": [
+      {
+        "declared_connection_status": "not_connected",
+        "id": "machine:7f9d485f-2edf-47f2-93f9-05500309da3e",
+        "interface_count": 3,
+        "nature": "synthetic"
+      },
+      {
+        "declared_connection_status": "not_connected",
+        "id": "machine:e87aaec9-2bec-4b4b-9271-40d869d7175e",
+        "interface_count": 0,
+        "nature": "synthetic"
+      }
+    ],
+    "motion_authorized": false,
+    "physical_connection_established": false,
+    "physical_qualification_established": false,
+    "procurement_authorized": false,
+    "replay_count": 1,
+    "replays": [
+      {
+        "as_of": "2026-10-28T12:00:10+00:00",
+        "id": "twin_telemetry_replay:d6b0ecd4-967c-4acc-80ee-175e8c933b49",
+        "incomplete_context_count": 1,
+        "issues": [],
+        "machine_ids": [
+          "machine:7f9d485f-2edf-47f2-93f9-05500309da3e"
+        ],
+        "mode": "recorded_replay",
+        "replay_value_count": 2,
+        "row_count": 3,
+        "synchronization_status": "not_live",
+        "unknown_source_clock_count": 0
+      }
+    ],
+    "schema": "polyforge.operator_projection/0.1",
+    "window_count": 1
+  },
+  "inspection_only": true
+}

@@ -1,0 +1,320 @@
+test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) ... 
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='request', operation='verify_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='request', operation='resume_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='response', operation='verify_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='response', operation='resume_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='checkpoint', operation='verify_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='checkpoint', operation='resume_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='claim_ancestor', operation='verify_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='claim_ancestor', operation='resume_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='artifact_scope', operation='verify_continuum_study') ... FAIL
+  test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='artifact_scope', operation='resume_continuum_study') ... FAIL
+test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts (tests.test_continuum.ContinuumEvidenceTests.test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts) ... 
+  test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts (tests.test_continuum.ContinuumEvidenceTests.test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts) (first='source:52a09634-c48f-4020-b9d1-5aaf95a0d8cd') ... FAIL
+  test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts (tests.test_continuum.ContinuumEvidenceTests.test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts) (first='source:50bb4cba-8dc1-4588-83de-186c7c9a55bd') ... FAIL
+test_consistent_artifact_grade_provenance_preserves_unknown_declared_scope (tests.test_continuum.ContinuumEvidenceTests.test_consistent_artifact_grade_provenance_preserves_unknown_declared_scope) ... ok
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='request', operation='verify_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='request', operation='resume_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 391, in operate
+    previous = self._replay(data['result_id'], purpose)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='response', operation='verify_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='response', operation='resume_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 391, in operate
+    previous = self._replay(data['result_id'], purpose)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='checkpoint', operation='verify_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='checkpoint', operation='resume_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 391, in operate
+    previous = self._replay(data['result_id'], purpose)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='claim_ancestor', operation='verify_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='claim_ancestor', operation='resume_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 391, in operate
+    previous = self._replay(data['result_id'], purpose)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='artifact_scope', operation='verify_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker (tests.test_continuum.ContinuumEvidenceTests.test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker) (label='artifact_scope', operation='resume_continuum_study')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 387, in test_every_original_artifact_scope_is_checked_before_any_bytes_or_worker
+    self.domain.operate(operation, data)
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 391, in operate
+    previous = self._replay(data['result_id'], purpose)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Contradictory scope reached artifact bytes
+
+======================================================================
+FAIL: test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts (tests.test_continuum.ContinuumEvidenceTests.test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts) (first='source:52a09634-c48f-4020-b9d1-5aaf95a0d8cd')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 405, in test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts
+    self.domain.operate('verify_continuum_study', {'result_id': forged['record']['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Cross-artifact grade conflict reached bytes
+
+======================================================================
+FAIL: test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts (tests.test_continuum.ContinuumEvidenceTests.test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts) (first='source:50bb4cba-8dc1-4588-83de-186c7c9a55bd')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_continuum.py", line 405, in test_unknown_plan_grade_cannot_hide_cross_artifact_grade_conflicts
+    self.domain.operate('verify_continuum_study', {'result_id': forged['record']['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 374, in operate
+    checked = self._replay(data['result_id'], purpose)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 346, in _replay
+    original_request, original_response, checkpoint = [self._artifact(r['id'], p.get(label + '_sha256'), purpose)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/continuum.py", line 207, in _artifact
+    return _json(self.artifacts.read(key))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Cross-artifact grade conflict reached bytes
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.375s
+
+FAILED (failures=12)

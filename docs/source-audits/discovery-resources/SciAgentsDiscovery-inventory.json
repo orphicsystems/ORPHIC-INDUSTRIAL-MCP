@@ -1,0 +1,85 @@
+{
+  "schema": "polyforge.reference_archive_inventory/0.1",
+  "name": "SciAgentsDiscovery",
+  "upload_pointer": "sediment://file_00000000fc3481f5a92e70791af16d57",
+  "archive_path": "/workspace/attachments/a4a69c0a-f72f-465a-88e8-fb8faafc81d1/SciAgentsDiscovery-main.zip",
+  "archive_sha256": "d6505750f43149f13221c9914c301f955ddecb4f5c45199ab563ae1d3b52907a",
+  "archive_size_bytes": 33142,
+  "file_count": 12,
+  "expanded_bytes": 89165,
+  "files": [
+    {
+      "path": "SciAgentsDiscovery-main/LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_automated.ipynb",
+      "sha256": "cd9cb072bb5f34cd9f07a063e8e910e20b2564288d98e1ef20b89120fe420772",
+      "size_bytes": 3617,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/Notebooks/SciAgents_ScienceDiscovery_GraphReasoning_non-automated.ipynb",
+      "sha256": "bda37ae1eb44c3031c87839759f18c6d482e095b4944724c2a426347f8c771b5",
+      "size_bytes": 3416,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/README.md",
+      "sha256": "f31fb9e8ff70581d84eab658de9491acc91ea9ce5fdbfa92cc4c49025925c149",
+      "size_bytes": 8756,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__init__.py",
+      "sha256": "72d56a19ef45b57155ce4c6197bd51936845e7cec17572f290c0d0cd3339ef23",
+      "size_bytes": 74,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__pycache__/__init__.cpython-310.pyc",
+      "sha256": "2654d50c4a8ddd32b7d18c80e01a9fde0e8defba7de9cd2f64dbbb6b25331c2d",
+      "size_bytes": 188,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/__pycache__/utils.cpython-310.pyc",
+      "sha256": "a9504fd72c25ae8f4c9dad6422def9d4c517cb74dd06b6a878aeeab0af04f5ac",
+      "size_bytes": 13208,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/agents.py",
+      "sha256": "08a90d583f4320a3cfc4570ee28c5b43f3dcf466855119bc59a354037b5b4e21",
+      "size_bytes": 22864,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/graph.py",
+      "sha256": "10424e3ce87a1270417221fe4b5b7d2f57e3c9b12fb3f62de775eb516536d3f4",
+      "size_bytes": 761,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/llm_config.py",
+      "sha256": "db2010f9fd2775e74b5f4782c3fca4ae005f145155a19814136b41bda2b012f2",
+      "size_bytes": 895,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/ScienceDiscovery/utils.py",
+      "sha256": "6c43aff8cac09512011f0ac93273bed6cd8aecfaa91fa33349916b460b5cf961",
+      "size_bytes": 22433,
+      "symlink_reference": false
+    },
+    {
+      "path": "SciAgentsDiscovery-main/setup.py",
+      "sha256": "0810267d0f083134bd30a3d528e5782b7ea58a286c25fe191b408c457273abac",
+      "size_bytes": 1596,
+      "symlink_reference": false
+    }
+  ],
+  "source_execution_authorized": false
+}

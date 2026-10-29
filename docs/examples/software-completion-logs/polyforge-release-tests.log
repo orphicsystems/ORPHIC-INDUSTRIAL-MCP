@@ -1,0 +1,20 @@
+test_actual_command_refuses_failed_report_without_publishing (tests.test_release.ReleaseTests.test_actual_command_refuses_failed_report_without_publishing) ... ok
+test_any_selected_symbolic_link_is_refused_instead_of_followed (tests.test_release.ReleaseTests.test_any_selected_symbolic_link_is_refused_instead_of_followed) ... ok
+test_captured_verified_bytes_remain_bound_when_checkout_changes_during_archive_write (tests.test_release.ReleaseTests.test_captured_verified_bytes_remain_bound_when_checkout_changes_during_archive_write) ... ok
+test_changed_and_uncovered_source_are_refused_without_creating_output (tests.test_release.ReleaseTests.test_changed_and_uncovered_source_are_refused_without_creating_output) ... ok
+test_duplicate_keys_nonfinite_json_and_unsafe_map_paths_are_refused (tests.test_release.ReleaseTests.test_duplicate_keys_nonfinite_json_and_unsafe_map_paths_are_refused) ... ok
+test_existing_and_racing_destinations_are_preserved (tests.test_release.ReleaseTests.test_existing_and_racing_destinations_are_preserved) ... ok
+test_nested_source_map_is_accepted_and_conflicting_maps_are_refused (tests.test_release.ReleaseTests.test_nested_source_map_is_accepted_and_conflicting_maps_are_refused) ... ok
+test_passed_status_and_nonempty_identity_map_are_required (tests.test_release.ReleaseTests.test_passed_status_and_nonempty_identity_map_are_required) ... ok
+test_produced_archive_is_reopened_and_checked_before_destination_creation (tests.test_release.ReleaseTests.test_produced_archive_is_reopened_and_checked_before_destination_creation) ... ok
+test_repeated_bundle_bytes_are_deterministic (tests.test_release.ReleaseTests.test_repeated_bundle_bytes_are_deterministic) ... ok
+test_report_and_source_byte_budgets_are_enforced (tests.test_release.ReleaseTests.test_report_and_source_byte_budgets_are_enforced) ... ok
+test_round_trip_retains_exact_sources_report_and_original_evidence (tests.test_release.ReleaseTests.test_round_trip_retains_exact_sources_report_and_original_evidence) ... ok
+test_runtime_build_and_private_files_are_excluded_even_with_report_hashes (tests.test_release.ReleaseTests.test_runtime_build_and_private_files_are_excluded_even_with_report_hashes) ... ok
+test_symbolic_link_reports_and_nonregular_source_files_are_refused (tests.test_release.ReleaseTests.test_symbolic_link_reports_and_nonregular_source_files_are_refused) ... ok
+test_wheel_requires_exact_report_identity_and_retains_original_bytes (tests.test_release.ReleaseTests.test_wheel_requires_exact_report_identity_and_retains_original_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.164s
+
+OK

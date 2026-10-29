@@ -1,0 +1,46 @@
+[package]
+name = "polyforge-runner"
+version = "0.4.0"
+edition = "2024"
+rust-version = "1.91"
+description = "POLYFORGE Bevy research and manufacturing runner"
+publish = false
+default-run = "polyforge-runner"
+
+[features]
+default = []
+diagnostics = ["dep:opentelemetry", "dep:opentelemetry_sdk"]
+desktop = [
+    "dep:bevy_egui",
+    "bevy/bevy_asset",
+    "bevy/bevy_color",
+    "bevy/bevy_core_pipeline",
+    "bevy/bevy_image",
+    "bevy/bevy_log",
+    "bevy/bevy_render",
+    "bevy/bevy_pbr",
+    "bevy/bevy_window",
+    "bevy/bevy_winit",
+    "bevy/x11",
+    "bevy/png",
+]
+
+[dependencies]
+bevy = { version = "=0.16.1", default-features = false, features = ["std", "async_executor", "multi_threaded"] }
+bevy_egui = { version = "=0.35.0", optional = true, default-features = false, features = ["render", "default_fonts"] }
+clap = { version = "4.5", features = ["derive"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "=0.22.1"
+ring = "=0.17.14"
+opentelemetry = { version = "=0.32.0", optional = true, default-features = false, features = ["trace"] }
+opentelemetry_sdk = { version = "=0.32.1", optional = true, default-features = false, features = ["trace"] }
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false

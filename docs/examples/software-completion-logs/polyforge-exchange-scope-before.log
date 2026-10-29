@@ -1,0 +1,108 @@
+test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) ... 
+  test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'material_id': 'material:2e088984-bd06-42d2-a594-60738f484041'}) ... FAIL
+  test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'provider_id': 'external_service_provider:bee75dce-010e-4db5-9a86-9a29552b2165'}) ... FAIL
+  test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'material_definition_id': 'material_definition:d4d79b17-50e9-47fe-ab90-05605dccbab1'}) ... FAIL
+test_binding_rejects_conflicting_source_scope_before_retention (tests.test_service_exchange.ServiceExchangeTests.test_binding_rejects_conflicting_source_scope_before_retention) ... FAIL
+test_replay_rejects_rehashed_conflicting_artifact_ancestry_before_read (tests.test_service_exchange.ServiceExchangeTests.test_replay_rejects_rehashed_conflicting_artifact_ancestry_before_read) ... FAIL
+
+======================================================================
+FAIL: test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'material_id': 'material:2e088984-bd06-42d2-a594-60738f484041'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_service_exchange.py", line 363, in test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes
+    self.module.operate('import_external_response', {'binding_id': self.binding['id'], 'artifact_id': wrapper['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 670, in operate
+    return {'pull_external_response': self.pull, 'import_external_response': self.import_response,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 582, in import_response
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Conflicting scope reached bytes
+
+======================================================================
+FAIL: test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'provider_id': 'external_service_provider:bee75dce-010e-4db5-9a86-9a29552b2165'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_service_exchange.py", line 363, in test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes
+    self.module.operate('import_external_response', {'binding_id': self.binding['id'], 'artifact_id': wrapper['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 670, in operate
+    return {'pull_external_response': self.pull, 'import_external_response': self.import_response,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 582, in import_response
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Conflicting scope reached bytes
+
+======================================================================
+FAIL: test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes (tests.test_service_exchange.ServiceExchangeTests.test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes) (scope={'material_definition_id': 'material_definition:d4d79b17-50e9-47fe-ab90-05605dccbab1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_service_exchange.py", line 363, in test_import_rejects_wrapped_conflicting_source_scope_before_reading_bytes
+    self.module.operate('import_external_response', {'binding_id': self.binding['id'], 'artifact_id': wrapper['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 670, in operate
+    return {'pull_external_response': self.pull, 'import_external_response': self.import_response,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 582, in import_response
+    raw = self.artifacts.read(artifact['id'])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Conflicting scope reached bytes
+
+======================================================================
+FAIL: test_binding_rejects_conflicting_source_scope_before_retention (tests.test_service_exchange.ServiceExchangeTests.test_binding_rejects_conflicting_source_scope_before_retention)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_service_exchange.py", line 371, in test_binding_rejects_conflicting_source_scope_before_retention
+    with self.assertRaisesRegex(ValueError, 'scope'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_replay_rejects_rehashed_conflicting_artifact_ancestry_before_read (tests.test_service_exchange.ServiceExchangeTests.test_replay_rejects_rehashed_conflicting_artifact_ancestry_before_read)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PolyForge-Material-Engine/tests/test_service_exchange.py", line 387, in test_replay_rejects_rehashed_conflicting_artifact_ancestry_before_read
+    self.module.operate('verify_external_exchange', {'receipt_id': forged['id']})
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 670, in operate
+    return {'pull_external_response': self.pull, 'import_external_response': self.import_response,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/PolyForge-Material-Engine/polyforge/service_exchange.py", line 593, in verify
+    self.artifacts.require_use(original['id'], p['purpose']); raw = self.artifacts.read(original['id'])
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+AssertionError: Conflicting replay reached bytes
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.657s
+
+FAILED (failures=5)
