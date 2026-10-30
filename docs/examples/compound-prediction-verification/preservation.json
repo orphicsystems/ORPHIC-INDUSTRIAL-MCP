@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "baseline_records_preserved": 2813,
+  "current_records": 3031,
+  "physical_observations": 0,
+  "original_artifacts_read_and_hash_verified": 340,
+  "registry": {
+    "operations": 166,
+    "input_kinds": 107,
+    "domains": 50
+  },
+  "known_separate_mcp_audit_records": [
+    "compound_evidence_audit:8aa46d53-e942-4708-a38d-79a224c26bc2"
+  ],
+  "unexpected_native_review_writes": 0,
+  "architecture_sha256": "2158b156aece529b400900df63af3532ee17e04b6338e969bfbe71b7bb4e0895"
+}

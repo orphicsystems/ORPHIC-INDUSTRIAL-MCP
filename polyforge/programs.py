@@ -29,10 +29,11 @@ REFERENCE_FIELDS=frozenset({'material_id','grade_id','definition_id','material_d
     'design_id','compilation_id','cell_profile_id','cnc_machine_id','fit_assessment_id','inspection_assessment_id','feedback_assessment_id','feedback_proposal_id','runtime_probe_id','supersedes_id',
     'primary_machine_id','auxiliary_machine_id','roster_id','recording_id','plan_assessment_id','gateway_import_id','limits_id',
     'screening_id','screening_verification_id','candidate_artifact_id','reference_artifact_id','brief_id','question_id','hypothesis_id','model_artifact_id','requirement_id','result_id','checkpoint_id','mould_plan_id','mould_result_id','inverse_plan_id','pilot_plan_id',
-    'stock_id','customer_account_id','reservation_id','entry_id','offer_id','binding_id','receipt_id','account_id'})
+    'stock_id','customer_account_id','reservation_id','entry_id','offer_id','binding_id','receipt_id','account_id',
+    'fit_id','prediction_id','query_artifact_id','study_plan_id'})
 REFERENCE_LISTS=frozenset({'material_ids','grade_ids','definition_ids','training_definition_ids','candidate_definition_ids',
     'inspection_ids','observation_ids','evaluation_ids','supply_assessment_ids','holdout_lot_ids','holdout_group_ids','cycle_ids','interface_ids',
-    'resource_ids','task_ids','evidence_ids','artifact_ids','health_ids','archive_audit_ids','signal_assessment_ids','claim_ids'})
+    'resource_ids','task_ids','evidence_ids','artifact_ids','health_ids','archive_audit_ids','signal_assessment_ids','claim_ids','profile_ids'})
 
 
 def obj(value,name):

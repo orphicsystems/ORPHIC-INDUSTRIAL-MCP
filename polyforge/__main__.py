@@ -24,7 +24,7 @@ def main():
     server.add_argument('--auth-config',type=Path);server.add_argument('--public-origin')
     backup=sub.add_parser('workspace-backup');backup.add_argument('--output',required=True,type=Path)
     restore=sub.add_parser('workspace-restore');restore.add_argument('archive',type=Path);restore.add_argument('--target',required=True,type=Path)
-    for name in ('demo','engine-demo','platform-demo','discovery-demo','supply-demo','program-demo','material-lab-demo','development-demo','development-os-demo','mix-simulation-demo','tooling-demo','retrofit-demo','industrial-demo','measurement-demo','candidate-discovery-demo','research-completion-demo','manufacturing-completion-demo','nvidia-demo','polymer-informatics-demo','manufacturing-demo','integrity','audit-plan'):sub.add_parser(name)
+    for name in ('demo','engine-demo','platform-demo','discovery-demo','supply-demo','program-demo','material-lab-demo','development-demo','development-os-demo','mix-simulation-demo','tooling-demo','retrofit-demo','industrial-demo','measurement-demo','candidate-discovery-demo','research-completion-demo','manufacturing-completion-demo','compound-prediction-demo','nvidia-demo','polymer-informatics-demo','manufacturing-demo','integrity','audit-plan'):sub.add_parser(name)
     export=sub.add_parser('export');export.add_argument('record_id')
     operate=sub.add_parser('operate');operate.add_argument('operation');operate.add_argument('input',type=Path)
     submit=sub.add_parser('submit');submit.add_argument('operation');submit.add_argument('input',type=Path);submit.add_argument('--wait',action='store_true')
@@ -103,6 +103,12 @@ def main():
         elif args.command=='development-demo':
             from .development_demo import seed_development
             result=seed_development(service)
+            compilation=service.operate('compile_computational_program',{'program_id':result['program_id']})
+            result.update(compilation_id=compilation['record']['id'],workflow_plan_id=compilation['result']['workflow_plan_id'],
+                          compilation_status=compilation['result']['status'],diagnostics=compilation['result']['diagnostics'])
+        elif args.command=='compound-prediction-demo':
+            from .compound_demo import seed_compound_prediction
+            result=seed_compound_prediction(service)
             compilation=service.operate('compile_computational_program',{'program_id':result['program_id']})
             result.update(compilation_id=compilation['record']['id'],workflow_plan_id=compilation['result']['workflow_plan_id'],
                           compilation_status=compilation['result']['status'],diagnostics=compilation['result']['diagnostics'])

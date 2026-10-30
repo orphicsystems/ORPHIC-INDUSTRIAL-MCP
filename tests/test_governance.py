@@ -71,6 +71,18 @@ class GovernanceTests(unittest.TestCase):
         self.assertEqual(len(report['scientific_backends']), 5)
         self.assertTrue(all(source['sha256'] and not source['runtime_instruction_authority'] for source in report['design_inputs']))
 
+    def test_compound_software_availability_does_not_close_real_measurement_gap(self):
+        rows = {row['id']: row for row in self.governance.audit()['orders']}
+        self.assertEqual(rows['compound_prediction_contracts']['status'], 'available')
+        self.assertEqual(rows['actual_compound_confirmation']['status'], 'awaiting_evidence')
+        self.ledger.append('compound_confirmation_assessment', {'nature': 'synthetic',
+            'reported_prediction_validation_passed': True, 'all_numerical_criteria_met': True})
+        rows = {row['id']: row for row in self.governance.audit()['orders']}
+        self.assertEqual(rows['actual_compound_confirmation']['status'], 'awaiting_evidence')
+        with patch.object(self.service, 'operation_names', return_value=self.service.operation_names() - {'fit_compound_models'}):
+            rows = {row['id']: row for row in self.governance.audit()['orders']}
+            self.assertEqual(rows['compound_prediction_contracts']['status'], 'build_required')
+
     def test_every_plan_track_is_visible_and_dependencies_resolve(self):
         rows = self.governance.audit()['orders']
         by_id = {row['id']: row for row in rows}

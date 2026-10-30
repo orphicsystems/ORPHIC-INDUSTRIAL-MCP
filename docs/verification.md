@@ -1,5 +1,7 @@
 # POLYFORGE 0.3 verification
 
+The current compound-prediction source increment is documented in its [separate verification report](compound-prediction-verification.md). The dated results below remain historical evidence for their original scopes.
+
 Verification was performed in the selected Debian 13/Linux x86_64 cloud workspace. The dated increments below distinguish fresh checks from historical results. These checks exercise the delivered software and numerical implementations; no physical plant equipment was contacted and no material/application qualification is claimed.
 
 The latest completion is [the NCP build and record-integrity check](#ncp-build-and-record-integrity-completion): **147 targeted Python tests, 110 Rust tests, the twelve-stage browser workflow and rebuilt-package execution passed**. The preceding full platform run passed 1,293 Python tests and fifteen browser workflows; that complete-suite result remains historical. Earlier sections preserve their original counts and evidence.

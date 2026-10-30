@@ -1306,6 +1306,26 @@ fn completed_program(records: &[(&str, Value)]) -> Value {
 }
 
 #[test]
+fn compound_criteria_keep_success_failure_unknown_and_synthetic_release_separate() {
+    let result = completed_program(&[(
+        "compound_confirmation_assessment",
+        json!({"status":"incomplete","nature":"synthetic",
+            "actual_compound_validation_established":false,
+            "reported_prediction_validation_passed":false,
+            "all_numerical_criteria_met":false,
+            "target_results":{"viscosity":{"criteria_passed":true},
+                "uv_retention":{"criteria_passed":false},"sealing":{}}}),
+    )]);
+    assert_eq!(result["computational_success"], true);
+    let decision = &result["gate_decisions"][0];
+    assert_eq!(decision["target_criteria_passed"]["viscosity"], true);
+    assert_eq!(decision["target_criteria_passed"]["uv_retention"], false);
+    assert!(decision["target_criteria_passed"]["sealing"].is_null());
+    assert_eq!(decision["actual_compound_validation_established"], false);
+    assert_eq!(decision["reported_prediction_validation_passed"], false);
+}
+
+#[test]
 fn completed_extension_program_preserves_held_states_context_and_all_declared_authority_limits() {
     let kinds_and_states = [
         ("temporal_measurement_analysis", "unresolved"),
@@ -1332,6 +1352,13 @@ fn completed_extension_program_preserves_held_states_context_and_all_declared_au
         ),
         ("external_exchange_receipt", "reported_unverified"),
         ("external_exchange_verification", "verified_computation"),
+        ("compound_evidence_audit", "incomplete"),
+        ("compound_model_fit", "partial"),
+        ("compound_property_prediction", "withheld"),
+        ("compound_model_verification", "verified_computation"),
+        ("compound_confirmation_plan", "frozen_awaiting_measurements"),
+        ("compound_confirmation_assessment", "incomplete"),
+        ("compound_confirmation_verification", "verified_computation"),
     ];
     let limits = [
         "procurement_authorized",
@@ -1361,6 +1388,8 @@ fn completed_extension_program_preserves_held_states_context_and_all_declared_au
         "invoice_issued",
         "provider_authenticated",
         "physical_observation_created",
+        "actual_compound_validation_established",
+        "reported_prediction_validation_passed",
     ];
     let mut records: Vec<_> = kinds_and_states
         .iter()

@@ -615,6 +615,13 @@ fn gate_decision(record: &VerifiedRecord) -> Option<Value> {
             | "commercial_operation_verification"
             | "external_exchange_receipt"
             | "external_exchange_verification"
+            | "compound_evidence_audit"
+            | "compound_model_fit"
+            | "compound_property_prediction"
+            | "compound_model_verification"
+            | "compound_confirmation_plan"
+            | "compound_confirmation_assessment"
+            | "compound_confirmation_verification"
     ) {
         return None;
     }
@@ -670,11 +677,34 @@ fn gate_decision(record: &VerifiedRecord) -> Option<Value> {
         "as_of",
         "missing_inputs",
         "engineering_gaps",
+        "actual_compound_validation_established",
+        "reported_prediction_validation_passed",
+        "all_numerical_criteria_met",
+        "all_retrospective_criteria_passed",
+        "evidence_status",
+        "evidence_classification",
+        "validation_scope",
+        "independence_unit",
+        "gaps",
     ] {
         if let Some(value) = payload.get(field) {
             // Retain false and null exactly. An absent declaration must never
             // become a positive release or be converted into a false fact.
             decision[field] = value.clone();
+        }
+    }
+    if let Some(targets) = payload.get("target_results").and_then(Value::as_object) {
+        if record.identity.kind.starts_with("compound_") {
+            let criteria: serde_json::Map<String, Value> = targets
+                .iter()
+                .map(|(key, value)| {
+                    (
+                        key.clone(),
+                        value.get("criteria_passed").cloned().unwrap_or(Value::Null),
+                    )
+                })
+                .collect();
+            decision["target_criteria_passed"] = Value::Object(criteria);
         }
     }
     if record.identity.kind == "measurement_conformance" {

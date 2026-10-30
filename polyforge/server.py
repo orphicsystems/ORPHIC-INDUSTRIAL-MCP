@@ -136,6 +136,9 @@ def make_server(path,host='127.0.0.1',port=8080,access=None,public_origin=None):
                 elif path=='/api/tooling-completion':self.reply(200,service.tooling_completion.state())
                 elif path=='/api/commercial-operations':self.reply(200,service.commercial_operations.state())
                 elif path=='/api/service-exchange':self.reply(200,service.service_exchange.state())
+                elif path=='/api/compound-evidence':self.reply(200,service.compound_evidence.state())
+                elif path=='/api/compound-models':self.reply(200,service.compound_models.state())
+                elif path=='/api/compound-confirmation':self.reply(200,service.compound_validation.state())
                 elif path=='/api/continuum':self.reply(200,service.continuum.state())
                 elif path=='/api/measurement-evidence':self.reply(200,service.measurement_evidence.state())
                 elif path=='/api/molecular-screening':self.reply(200,service.molecular_screening.state())
@@ -248,6 +251,13 @@ def make_server(path,host='127.0.0.1',port=8080,access=None,public_origin=None):
                 elif path=='/api/mix-simulation/demo':
                     from .mix_simulation_demo import seed_mix_simulation
                     result=seed_mix_simulation(service)
+                    compilation=service.operate('compile_computational_program',{'program_id':result['program_id']})
+                    result.update(compilation_id=compilation['record']['id'],workflow_plan_id=compilation['result']['workflow_plan_id'],
+                        compilation_status=compilation['result']['status'],diagnostics=compilation['result']['diagnostics'])
+                elif path=='/api/compound-prediction/demo':
+                    if body:raise ValueError('Compound control preparation does not accept measurement values')
+                    from .compound_demo import seed_compound_prediction
+                    result=seed_compound_prediction(service)
                     compilation=service.operate('compile_computational_program',{'program_id':result['program_id']})
                     result.update(compilation_id=compilation['record']['id'],workflow_plan_id=compilation['result']['workflow_plan_id'],
                         compilation_status=compilation['result']['status'],diagnostics=compilation['result']['diagnostics'])

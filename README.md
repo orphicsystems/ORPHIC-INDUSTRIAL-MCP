@@ -2,11 +2,13 @@
 
 Orphic Systems' materials research, development and manufacturing engine. Version **0.4.0** connects scientific workers, research models, process planning, manufacturing evidence and commercial qualification through a shared ledger, browser workspace and **Bevy runner**.
 
+The unreleased compound-prediction increment adds exact recipe/process/ageing evidence, five property-response model families and prospective independent-batch confirmation. `polyforge compound-prediction-demo` prepares a connected eight-stage synthetic control. **Actual firm-compound validation still requires measured batch-linked results.** [Implementation and measured pilot](docs/compound-prediction-validation.md) · [Increment verification](docs/compound-prediction-verification.md).
+
 The completed software expansion adds continuous constrained inverse design, pilot evidence preparation, temporal uncertainty and state estimation, checkpointed thin-cavity flow, mould assemblies and offline plate CAM, internal accounting and stock allocations, and exact-scope external report intake. Optional workspace roles, snapshot/restore and verified local release packaging support deployment. [Delivered capabilities and remaining external milestones](docs/remaining-work-completion.md).
 
 `polyforge research-completion-demo` and `polyforge manufacturing-completion-demo` prepare separate fourteen-stage synthetic controls for the common program runtime. They retain held pilots, unknown covariance, numerical checkpoints, draft financials and machining-review limits alongside successful calculations. Use the browser or Rust `polyforge-core run-program` to run them.
 
-Current verification passed **1,530 Python tests, 113 Rust tests and 18 browser workflows**, plus installed-wheel execution, native Bevy review and complete workspace recovery. [Executed evidence and limits](docs/verification.md).
+The 0.4.0 baseline verification passed **1,530 Python tests, 113 Rust tests and 18 browser workflows**, plus installed-wheel execution, native Bevy review and complete workspace recovery. [Historical evidence and limits](docs/verification.md). The compound increment has a [separate verification report](docs/compound-prediction-verification.md).
 
 The [revised implementation plan](docs/implementation-plan.md) audits 56 workstreams. `polyforge audit-plan` reports their current status and audits retained work orders. Software availability, equipment binding and physical qualification are separate outcomes.
 

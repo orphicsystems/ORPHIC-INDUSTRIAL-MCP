@@ -1,0 +1,199 @@
+    Finished `test` profile [unoptimized] target(s) in 2.26s
+     Running unittests src/lib.rs (runner/target/debug/deps/polyforge_runner-59ec68afc161c0ed)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/polyforge-core.rs (runner/target/debug/deps/polyforge_core-02ec53217a3fe89e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (runner/target/debug/deps/polyforge_runner-6eef1c60164d3a33)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/polyforge-signal-worker.rs (runner/target/debug/deps/polyforge_signal_worker-2245e73e7eee1a92)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/authentication.rs (runner/target/debug/deps/authentication-10b8a3c6635d53c8)
+
+running 2 tests
+test malformed_credential_errors_do_not_echo_the_supplied_value ... ok
+test authenticated_core_sends_a_header_and_still_verifies_original_record_bytes ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/core.rs (runner/target/debug/deps/core-b91216545cea4115)
+
+running 35 tests
+test accepts_a_bounded_source_timed_packet_and_retains_unknown_signal_quality ... ok
+test artifact_bytes_are_checked_against_verified_identity_size_and_digest ... ok
+test artifact_corruption_fails_even_when_http_succeeds ... ok
+test canonical_record_corruption_or_missing_digest_fails_closed ... ok
+test canonical_record_identity_and_duplicate_keys_are_validated_after_hash ... ok
+test completed_discovery_program_preserves_research_outcomes_without_authorizing_release ... ok
+test completed_measurement_program_keeps_conformance_separate_from_execution_success ... ok
+test completed_retrofit_program_retains_binding_motion_and_message_holds_separately ... ok
+test completed_program_surfaces_engineering_procurement_and_tooling_holds ... ok
+test explicit_null_quality_or_calibration_is_rejected_before_upload ... ok
+test endpoint_policy_accepts_only_loopback_origins_without_proxy_credentials_or_paths ... ok
+test failed_workflow_returns_verified_partial_evidence_instead_of_success ... ok
+test gate_input_rejects_extra_authority_flags_and_invalid_time_without_api_writes ... ok
+test compound_criteria_keep_success_failure_unknown_and_synthetic_release_separate ... ok
+test gateway_errors_keep_status_and_retained_failure_reference ... ok
+test gate_rejects_an_incorrect_record_kind_for_mix_assessment_before_writing ... ok
+test gate_accepts_exact_mix_assessment_binding_and_preserves_the_hold ... ok
+test held_gate_is_returned_as_held_without_procurement_authority ... ok
+test modbus_packet_cannot_promote_write_capability_or_an_unselected_motion_protocol ... ok
+test packet_timestamp_bounds_require_valid_calendar_and_timezone ... ok
+test parser_preserves_numbers_unicode_and_accepts_utf8_bom_without_hash_reencoding ... ok
+test program_deadlines_and_request_keys_are_bounded_before_network ... ok
+test record_ids_are_encoded_as_a_single_url_segment ... ok
+test redirects_are_rejected_without_following_another_endpoint ... ok
+test rejects_credentials_and_write_fields_at_any_packet_depth ... ok
+test modbus_read_only_packet_passes_preflight_before_the_owned_upload_boundary ... ok
+test rejects_duplicate_json_keys_at_every_level_and_after_unescaping ... ok
+test rejects_packet_unknown_fields_wrong_identity_and_unsupported_numeric_values ... ok
+test sha256_known_vectors ... ok
+test stdio_correlates_valid_id_on_a_bounded_tool_error ... ok
+test strict_json_rejects_nonfinite_trailing_and_oversized_input ... ok
+test stdio_exposes_only_fixed_tools_and_denies_unknown_or_duplicate_fields ... ok
+test verifies_the_exact_python_canonical_bytes_without_rust_float_serialization ... ok
+test packet_row_count_and_size_are_bounded_before_network ... ok
+test completed_extension_program_preserves_held_states_context_and_all_declared_authority_limits ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+
+     Running tests/ecs_projection.rs (runner/target/debug/deps/ecs_projection-3bc4bf206d450bdb)
+
+running 8 tests
+test authoritative_snapshot_prunes_only_absent_entities ... ok
+test changes_to_immutable_identity_are_rejected_without_partial_insert ... ok
+test backend_job_statuses_are_recognized_as_terminal ... ok
+test corrupt_ledger_snapshot_is_not_presented_as_healthy_workspace ... ok
+test duplicate_persistent_ids_are_rejected_before_projection ... ok
+test operation_registry_uses_only_advertised_available_capabilities ... ok
+test missing_registry_does_not_advertise_locally_invented_operations ... ok
+test repeat_snapshots_keep_persistent_id_entity_mapping ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/geometry.rs (runner/target/debug/deps/geometry-6fef34c5716f1c85)
+
+running 13 tests
+test canonical_trajectory_json_and_unassigned_elements_are_preserved ... ok
+test degenerate_single_point_is_a_supported_display_not_fake_extent ... ok
+test element_labels_cannot_reorder_or_drop_source_points ... ok
+test frame_times_must_be_ordered_and_units_consistent ... ok
+test arbitrary_units_are_not_silently_assumed ... ok
+test only_explicit_retained_times_enable_playback ... ok
+test retained_frames_preserve_vertex_identity_count ... ok
+test femtosecond_source_time_remains_visible_in_operator_label ... ok
+test source_coordinates_and_units_survive_camera_normalization ... ok
+test source_bounds_and_numeric_values_are_checked_before_rendering ... ok
+test retained_openusd_projection_preserves_declared_geometry_and_validation ... ok
+test triangle_indices_must_address_retained_vertices ... ok
+test huge_preview_is_rejected_without_allocating_render_entities ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/http_client.rs (runner/target/debug/deps/http_client-f973f366b371a5cc)
+
+running 4 tests
+test invalid_endpoints_are_rejected ... ok
+test reads_real_http_workspace_response ... ok
+test malformed_gateway_data_is_an_error ... ok
+test preserves_gateway_error_instead_of_treating_failure_as_empty_workspace ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/operator.rs (runner/target/debug/deps/operator-485889ea59a0e62f)
+
+running 12 tests
+test absent_baseline_or_unevaluated_record_produces_no_invented_plot ... ok
+test claimed_complete_replay_cannot_override_unknown_calibration ... ok
+test missing_false_or_duplicate_integrity_cannot_produce_operator_values ... ok
+test malformed_chart_never_draws_partial_or_bridged_lines_but_record_stays_visible ... ok
+test replay_definition_hash_signal_scope_unit_or_geometry_mismatch_stays_unbound ... ok
+test replay_retains_frozen_clock_units_and_unknowns_without_wall_clock_refresh ... ok
+test same_names_do_not_merge_machines_or_invent_a_live_connection ... ok
+test geometry_and_all_retained_revisions_keep_original_units_and_identity ... ok
+test unsupported_live_mode_or_incomplete_quality_cannot_supply_replay_values ... ok
+test chart_points_preserve_original_indices_and_independent_segments ... ok
+test windows_bind_exact_order_recipe_and_machine_without_zero_defaults ... ok
+test oversized_replay_or_chart_is_not_silently_displayed_as_a_selected_subset ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/programs.rs (runner/target/debug/deps/programs-1ceaf936e4dc949a)
+
+running 13 tests
+test duplicate_identity_and_malformed_projection_are_errors ... ok
+test draft_blocked_and_active_programs_do_not_offer_another_execution ... ok
+test current_revision_is_preferred_without_mutating_historical_programs ... ok
+test older_workspace_without_program_projection_is_not_faked ... ok
+test projection_preserves_exact_stage_outputs_and_domain_capabilities ... ok
+test job_cancellation_uses_one_encoded_path_segment_without_an_empty_prefix ... ok
+test routine_polling_keeps_actions_available_but_pending_actions_are_deduplicated ... ok
+test rejected_workflow_is_preserved_as_an_error ... ok
+test run_workflow_uses_the_existing_http_runtime_and_preserves_its_run_identity ... ok
+test run_workflow_and_submit_are_mutually_exclusive ... ok
+test workflow_cancellation_encodes_the_entire_id_as_one_path_segment ... ok
+test headless_runner_waits_for_the_workflow_and_retained_result_projection ... ok
+test headless_runner_propagates_failed_and_rejected_workflows_as_nonzero_exit ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+     Running tests/signal_analysis.rs (runner/target/debug/deps/signal_analysis-6959bc9302481dd3)
+
+running 15 tests
+test accepts_exact_budgets_and_finite_numeric_extremes ... ok
+test empty_or_mismatched_segments_and_global_reordering_are_rejected ... ok
+test affine_unit_change_preserves_signals_and_standardized_cusum ... ok
+test ewma_matches_independent_finite_sample_oracle ... ok
+test limits_and_cusum_threshold_use_strict_inequalities ... ok
+test policy_numeric_domains_and_nonfinite_typed_values_are_enforced ... ok
+test positive_variance_underflow_is_a_typed_error ... ok
+test sample_and_segment_budgets_fail_before_any_result ... ok
+test segment_gaps_reset_all_state_and_preserve_original_indices ... ok
+test input_byte_bound_and_compile_time_source_identity_are_verified ... ok
+test small_lambda_matches_geometric_sum_and_single_point_limit ... ok
+test two_sided_cusum_matches_oracle_and_does_not_reset_after_signal ... ok
+test actual_binary_fails_closed_without_echoing_input_or_interpreting_arguments ... ok
+test strict_json_denies_duplicates_unknown_fields_nonfinite_and_wrong_types ... ok
+test actual_binary_accepts_one_request_and_emits_only_computational_metadata ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/telemetry.rs (runner/target/debug/deps/telemetry-4841cf4a47015b07)
+
+running 12 tests
+test enabled::busy_sink_reports_failure_without_blocking_or_overwriting ... ok
+test enabled::actual_sdk_emits_private_root_spans_and_explicit_resource ... ok
+test enabled::default_cli_has_no_diagnostic_file_and_keeps_json_stdio ... ok
+test enabled::file_and_record_limits_preserve_existing_bytes_and_report_failure ... ok
+test enabled::malformed_existing_log_is_never_modified ... ok
+test enabled::run_program_cli_emits_a_fixed_error_without_request_or_program_ids ... ok
+test enabled::stdio_diagnostics_do_not_leak_requests_environment_or_pollute_stdout ... ok
+POLYFORGE diagnostics unavailable: diagnostic_symlink_rejected
+test enabled::symlinks_special_files_and_changed_names_are_rejected_without_writes ... ok
+test enabled::append_preserves_original_bytes_and_does_not_truncate ... ok
+test enabled::local_input_errors_emit_only_fixed_codes_for_both_file_commands ... ok
+test enabled::unsafe_sink_does_not_change_a_successful_authoritative_gate_result ... ok
+test enabled::successful_authoritative_cli_emits_an_actual_sdk_success_span ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+   Doc-tests polyforge_runner
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

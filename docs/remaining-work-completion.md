@@ -1,5 +1,7 @@
 # Completion of the remaining software work
 
+An unreleased increment adds [exact compound prediction and prospective confirmation](compound-prediction-validation.md): source-bound recipe/process/ageing evidence, grouped property models, withheld unsupported queries and frozen fresh-batch outcome assessment. The corresponding measured firm-compound campaign remains pending real data. Its [separate verification report](compound-prediction-verification.md) distinguishes this increment from the historical 0.4.0 results below.
+
 The 0.4.0 implementation extends the existing POLYFORGE platform with continuous
 material design, prospective pilot preparation, temporal measurement models,
 transient thin-cavity flow, mould assembly and offline plate CAM, internal
@@ -71,7 +73,7 @@ evidence.
 
 ## Audit and recovery evidence
 
-`audit_implementation` lists seventy distinct implementation tracks. Its statuses
+`audit_implementation` now lists seventy-two distinct implementation tracks, including separate compound software and measured-confirmation tracks. Its statuses
 are computed from registered operations, implementation-file presence, selected
 runtime probes and retained declarations. `available` is software availability;
 it is not an industrial qualification or a claim that every optional deployment

@@ -19,6 +19,9 @@ Successful reads return **200**. Ordinary successful mutations and synchronous o
 | GET `/api/tooling-completion` | — | Mould assemblies, offline plate CAM and original-artifact verification |
 | GET `/api/commercial-operations` | — | Source-declared journal, draft invoices and internal stock allocations |
 | GET `/api/service-exchange` | — | Exact-request bindings, imported/read-only responses and offline verification |
+| GET `/api/compound-evidence` | — | Exact recipes, frozen compound studies, normalized datasets, audits and blank collection templates |
+| GET `/api/compound-models` | — | Property-specific fits, scoped predictions and numerical verification |
+| GET `/api/compound-confirmation` | — | Frozen prospective plans, measured-outcome assessments and replay verification |
 | GET `/api/auth/session` | — | Enabled access mode and current identity; authentication required when configured |
 | POST `/api/auth/login` | `{token}` with exact Origin | HttpOnly session cookie and identity; no token in response |
 | POST `/api/auth/logout` | `{}` | Revoke the current browser session |
@@ -72,6 +75,7 @@ Successful reads return **200**. Ordinary successful mutations and synchronous o
 | POST `/api/development/demo` | `{}` | Idempotent six-stage composite/trial/hand-off controls; no physical execution |
 | POST `/api/platform/demo` | `{}` | Idempotent synthetic unified-program fixture identifiers; does not execute it |
 | POST `/api/material-lab/demo` | `{}` | Idempotent material-learning/thermal program controls; synthetic outdoor material data and a separate water numerical reference |
+| POST `/api/compound-prediction/demo` | `{}` | Prepare and compile eight stages of explicitly invented five-property controls, blank collection and a held confirmation; no measured values accepted |
 | POST `/api/mix-simulation/demo` | `{}` | Retain and compile a ten-stage/twenty-node mixture/process reference with required held toll review |
 | POST `/api/tooling/demo` | `{}` | Retain and compile the eight-stage/sixteen-node CAD, declared cell-fit and dimensional-feedback control |
 | POST `/api/development-os/demo` | `{}` | Twelve-stage/twenty-four-node synthetic held toll review, external report, paid calendar and historical edge control |

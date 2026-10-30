@@ -25,6 +25,7 @@ def input_record_ids(operation,inputs):
         'import_material_representation': {'row_ids'},
         'retain_edge_packet': {'message_id'},
         'compile_discovery_brief': {'selected_candidate_ids'},
+        'freeze_compound_confirmation': {'target_ids'},
     }.get(operation, set())
     references=[]
     for key,value in inputs.items():

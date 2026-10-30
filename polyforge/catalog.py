@@ -21,6 +21,7 @@ _MATERIAL_DEVELOPMENT = frozenset({
     'manufacturing','process_learning','research','ingestion','gateway',
     'composite_development','development_trials','foundation','nvidia_research','digital_twins','polymer_informatics','material_assets',
     'development_gate','external_services','service_exchange','cell_planning','edge_buffer','mix_simulation','tooling','retrofit','signal_drift','measurement_evidence','molecular_screening','discovery_review','measurement_dynamics','material_optimization','continuum','tooling_completion',
+    'compound_evidence','compound_models','compound_validation',
 })
 _SUPPLY_OPERATIONS = frozenset({'supply','material_handoff'})
 
@@ -36,6 +37,12 @@ def intelligence_layer(domain_id):
 # operation lists into another service registry. Imports are deferred so this
 # directory can be imported while Service and its modules are being initialized.
 _DOMAINS = (
+    ('compound_evidence', 'Exact compound experimental evidence',
+     'Frozen ingredient grades and amounts, process and exposure context, original response provenance and independent batch grouping.', 'compound_evidence'),
+    ('compound_models', 'Compound response models',
+     'Independent property heads, fixed grouped baselines, calibrated uncertainty and conservative mixture/process applicability.', 'compound_models'),
+    ('compound_validation', 'Prospective compound prediction confirmation',
+     'Freeze predictions for fresh preparations before outcomes, compare exact source-bound measurements and retain unresolved evidence.', 'compound_validation'),
     ('service_exchange', 'Bounded external report exchange',
      'Exact-request JSON/CSV import and configured read-only GET capture with retained original bytes and offline verification.', 'service_exchange'),
     ('tooling_completion', 'Mould assembly and offline machining plans',

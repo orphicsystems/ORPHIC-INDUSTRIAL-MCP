@@ -235,6 +235,23 @@ class Governance:
               ('raw_artifacts', 'scientific_compiler'),
               expected=('ingest_measurement_csv', 'derive_curve_features', 'normalize_process_csv', 'import_benchmark_dataset', 'reconcile_benchmark_dataset', 'create_benchmark_split','compile_development_trial','assess_development_trial'),
               paths=('polyforge/ingestion.py','polyforge/benchmark_data.py','polyforge/development_trials.py'), kinds=('observation', 'inspection', 'transform_run','benchmark_dataset','benchmark_split','development_trial_plan','development_trial_assessment'))
+        track('compound_prediction_contracts', 'Model exact compound recipes, process histories and property-specific exposure conditions', 1,
+              ('measurement_ingestion','models','raw_artifacts'),
+              expected=('import_compound_evidence','audit_compound_evidence','prepare_compound_collection',
+                        'fit_compound_models','predict_compound_properties','verify_compound_models',
+                        'freeze_compound_confirmation','assess_compound_confirmation','verify_compound_confirmation'),
+              paths=('polyforge/compound_evidence.py','polyforge/compound_models.py','polyforge/compound_validation.py',
+                     'tests/test_compound_evidence.py','tests/test_compound_models.py','tests/test_compound_confirmation.py'),
+              kinds=('compound_profile','compound_study_plan','compound_dataset','compound_model_fit','compound_confirmation_assessment'),
+              extra=({'type':'boundary','value':'Exact ingredient grades/fractions, independent preparation groups, fixed validation-only model selection and calibrated conditional predictions do not establish physical validity. Missing/censored responses and unsupported mixture/process combinations remain withheld.'},))
+        compound_confirmations = [r for r in records if r['kind']=='compound_confirmation_assessment'
+            and r['payload'].get('nature')!='synthetic' and r['payload'].get('reported_prediction_validation_passed') is True]
+        track('actual_compound_confirmation', 'Confirm compound predictions against fresh exact-scope measured evidence', 2,
+              ('compound_prediction_contracts','physical_campaign'),
+              status='available' if compound_confirmations else 'awaiting_evidence',
+              kinds=('compound_confirmation_plan','compound_confirmation_assessment'),
+              blockers=() if compound_confirmations else ('No accepted non-synthetic prospective compound prediction confirmation is retained. Exact grade/formulation, batches, process/exposure/method/uncertainty and independent results are required.',),
+              extra=({'type':'boundary','value':'A source-reported numerical confirmation is conditional on declared provenance and population. It does not authenticate a laboratory, prove external blinding or grant part qualification/production release.'},))
         for name, key, expected in (
                 ('PolyMetriX', 'polymetrix', ('describe_polymer',)),
                 ('PolyConstruct', 'polyconstruct', ('build_polymer',)),

@@ -2,6 +2,7 @@
 import hashlib
 from .ledger import Ledger
 from . import measurement_dynamics, material_optimization, continuum, tooling_completion, commercial_operations, service_exchange
+from . import compound_evidence, compound_models, compound_validation
 from . import __version__
 from . import science
 from .artifacts import ArtifactStore
@@ -98,7 +99,10 @@ class Service:
                 ('continuum', continuum, 'ContinuumResearch'),
                 ('tooling_completion', tooling_completion, 'ToolingCompletion'),
                 ('commercial_operations', commercial_operations, 'CommercialOperations'),
-                ('service_exchange', service_exchange, 'ServiceExchange')):
+                ('service_exchange', service_exchange, 'ServiceExchange'),
+                ('compound_evidence', compound_evidence, 'CompoundEvidence'),
+                ('compound_models', compound_models, 'CompoundModels'),
+                ('compound_validation', compound_validation, 'CompoundValidation')):
             instance = getattr(module, class_name)(self)
             setattr(self, name, instance)
             self._extensions.append((module, instance))
@@ -112,7 +116,7 @@ class Service:
                 'record_kinds':sorted(self.record_kinds()),
                 'platform':self.programs.state(records=records),
                 'integrity':self.ledger.verify_chain(),
-                'capabilities':['simulation','manual_protocol','manufacturing_records','cycle_analysis','process_learning','advisory_recommendations','raw_artifacts','scientific_adapters','parameterized_physics','candidate_design','bayesian_research','process_routes','qualification_contracts','commercial_assessments','read_only_acquisition','source_claims','portable_packages','geometry','material_transformer','material_discovery_compiler','multivariate_property_models','static_material_supply_scenarios','computational_programs','unified_engine_directory','external_dataset_audit','versioned_material_representations','fixed_grouped_benchmarks','simulation_residual_models','thermal_trajectory_research','prospective_development_confirmation','outsourced_development_evidence','budgeted_toll_development_review','residual_cell_capacity_proposals','offline_read_only_edge_buffer','formulation_bound_molecular_mixtures','source_bound_moulding_screens','revision_bound_tooling_design','dimensional_tooling_feedback','read_only_modbus_tcp','auxiliary_retrofit_recordings','internal_exception_role_assignments','nonexecuting_engineering_archive_audit','fixed_baseline_signal_drift','correlated_measurement_evidence','molecular_candidate_screening','evidence_bound_discovery_review','measurement_dynamics','continuous_material_optimization','material_pilot_compilation','checkpointed_continuum_research','workflow_continuation','offline_mould_assembly_cam','internal_journal_and_inventory','read_only_external_response_exchange'],
+                'capabilities':['simulation','manual_protocol','manufacturing_records','cycle_analysis','process_learning','advisory_recommendations','raw_artifacts','scientific_adapters','parameterized_physics','candidate_design','bayesian_research','process_routes','qualification_contracts','commercial_assessments','read_only_acquisition','source_claims','portable_packages','geometry','material_transformer','material_discovery_compiler','multivariate_property_models','static_material_supply_scenarios','computational_programs','unified_engine_directory','external_dataset_audit','versioned_material_representations','fixed_grouped_benchmarks','simulation_residual_models','thermal_trajectory_research','prospective_development_confirmation','outsourced_development_evidence','budgeted_toll_development_review','residual_cell_capacity_proposals','offline_read_only_edge_buffer','formulation_bound_molecular_mixtures','source_bound_moulding_screens','revision_bound_tooling_design','dimensional_tooling_feedback','read_only_modbus_tcp','auxiliary_retrofit_recordings','internal_exception_role_assignments','nonexecuting_engineering_archive_audit','fixed_baseline_signal_drift','correlated_measurement_evidence','molecular_candidate_screening','evidence_bound_discovery_review','measurement_dynamics','continuous_material_optimization','material_pilot_compilation','checkpointed_continuum_research','workflow_continuation','offline_mould_assembly_cam','internal_journal_and_inventory','read_only_external_response_exchange','exact_compound_evidence','compound_property_models','prospective_compound_confirmation'],
                 'machine_write_enabled':False,
                 'qualification':'NOT_QUALIFIED',
                 'physical_observations':sum(r['kind']=='observation' and r['payload'].get('nature')=='physical' for r in records)}

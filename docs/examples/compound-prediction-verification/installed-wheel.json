@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "installed_module": "/tmp/polyforge-compound-installed/lib/python3.12/site-packages/polyforge/__init__.py",
+  "operations": 166,
+  "prediction_id": "compound_property_prediction:ba052e85-374a-4adc-8613-b3d341954c5a",
+  "prediction_hash": "d3d78f5aba6fafac06942f8702ffaa7d617bb1132dc28ffb109f2e7151d3b809",
+  "property_heads": [
+    "leak",
+    "strength",
+    "uptake",
+    "uv_retention",
+    "viscosity"
+  ],
+  "replay_writes": 0,
+  "fresh_program_compilation": "ready",
+  "physical_observations": 0,
+  "runtime": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "isolated_import": true
+}
